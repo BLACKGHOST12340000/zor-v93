@@ -1,0 +1,15 @@
+textid: muslim:6447
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6447
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَهَارُونُ بْنُ عَبْدِ اللهِ، قَالَا: حَدَّثَنَا عَبْدُ الصَّمَدِ، ح وحَدَّثَنِيهِ عَمْرٌو النَّاقِدُ، حَدَّثَنَا شَبَابَةُ بْنُ سَوَّارٍ، قَالَا: حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي بِشْرٍ، بِهَذَا الْإِسْنَادِ
+traduction: This hadith has been reported on the authority of Abu Bishr with the same chain of transmitters.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَهَارُونُ بْنُ عَبْدِ اللهِ، قَالَا: حَدَّثَنَا عَبْدُ الصَّمَدِ، ح وحَدَّثَنِيهِ عَمْرٌو النَّاقِدُ، حَدَّثَنَا شَبَابَةُ بْنُ سَوَّارٍ، قَالَا: حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي بِشْرٍ، بِهَذَا الْإِسْنَادِ
+::ZOR//FICHE_MUSLIM_6447::

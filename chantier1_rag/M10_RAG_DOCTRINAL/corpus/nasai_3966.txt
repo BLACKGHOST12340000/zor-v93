@@ -1,0 +1,15 @@
+textid: nasai:3966
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3966
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، وَسَعِيدِ بْنِ جُبَيْرٍ: أَنَّهُمَا كَانَا لَا يَرَيَانِ بَأْسًا بِاسْتِئْجَارِ الْأَرْضِ الْبَيْضَاءِ .
+traduction: It was narrated from Ibrahim and Sa'eed bin Jubair that they did not see anything wrong with renting uncultivated land.
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، وَسَعِيدِ بْنِ جُبَيْرٍ: أَنَّهُمَا كَانَا لَا يَرَيَانِ بَأْسًا بِاسْتِئْجَارِ الْأَرْضِ الْبَيْضَاءِ .
+::ZOR//FICHE_NASAI_3966::

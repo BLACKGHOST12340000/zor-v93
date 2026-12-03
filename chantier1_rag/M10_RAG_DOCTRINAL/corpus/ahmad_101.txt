@@ -1,0 +1,15 @@
+textid: ahmad:101
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:101
+arabe: حَدَّثَنَا الْحَسَنُ بْنُ يَحْيَى، قَالَ أَخْبَرَنَا ابْنُ الْمُبَارَكِ، قَالَ حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ رَبِيعَةَ بْنِ دَرَّاجٍ، أَنَّ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ صَلَّى بَعْدَ الْعَصْرِ رَكْعَتَيْنِ فَتَغَيَّظَ عَلَيْهِ عُمَرُ رَضِيَ اللَّهُ عَنْهُ وَقَالَ أَمَا عَلِمْتَ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَنْهَانَا عَنْهَا‏.‏
+traduction: {'narrator': "It was narrated from Rabee'ah bin Darraj, that 'Ali رضي الله عنه prayed two rakʼahs after ‘Asr, and ‘Umar got angry with him and said:", 'text': "Don't you know that the Messenger of Allah ﷺ used to forbid this?"}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا الْحَسَنُ بْنُ يَحْيَى، قَالَ أَخْبَرَنَا ابْنُ الْمُبَارَكِ، قَالَ حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ رَبِيعَةَ بْنِ دَرَّاجٍ، أَنَّ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ صَلَّى بَعْدَ الْعَصْرِ رَكْعَتَيْنِ فَتَغَيَّظَ عَلَيْهِ عُمَرُ رَضِيَ اللَّهُ عَنْهُ وَقَالَ أَمَا عَلِمْتَ أَن
+::ZOR//FICHE_AHMAD_101::

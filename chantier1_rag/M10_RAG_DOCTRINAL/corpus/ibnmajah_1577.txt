@@ -1,0 +1,15 @@
+textid: ibnmajah:1577
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1577
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ حَفْصَةَ، عَنْ أُمِّ عَطِيَّةَ، قَالَتْ: نُهِينَا عَنِ اتِّبَاعِ الْجَنَائِزِ وَلَمْ يُعْزَمْ عَلَيْنَا .
+traduction: It was narrated that Umm ‘Atiyyah said: “We were prevented from following the funeral, but that was not made binding on us.”
+grade: sahih
+chapitre: 8 - Chapter Regarding Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ حَفْصَةَ، عَنْ أُمِّ عَطِيَّةَ، قَالَتْ: نُهِينَا عَنِ اتِّبَاعِ الْجَنَائِزِ وَلَمْ يُعْزَمْ عَلَيْنَا .
+::ZOR//FICHE_IBNMAJAH_1577::

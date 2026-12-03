@@ -1,0 +1,15 @@
+textid: ibnmajah:2200
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2200
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا حَجَّاجٌ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ قَتَادَةَ،  وَحُمَيْدٌ وَثَابِتٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: غَلَا السِّعْرُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالُوا: يَا رَسُولَ اللَّهِ، قَدْ غَلَا السِّعْرُ فَسَعِّرْ لَنَا، فَقَالَ: إِنَّ اللَّهَ هُوَ الْمُسَعِّرُ الْقَابِضُ الْبَاسِطُ الرَّازِقُ، إِنِّي لَأَرْجُو، أَنْ أَلْقَى رَبِّي وَلَيْسَ أَحَدٌ يَطْلُبُنِي بِمَظْلَمَةٍ فِي دَمٍ وَلَا مَالٍ .
+traduction: It was nanated that Anas bin Malik said: Prices rose during the time of the Messenger of Allah (ﷺ), and they said: 'O Messenger of Allah, prices have risen, so fix the prices for us.' He said: 'Indeed Allah is the Musa'ir, [1] the Qabid, (Restrainer) the Basit,[2] the Razzaq (Provider). And I am hopeful that I meet my Lord and none of you are seeking (recompense from) me for an injustice involving blood or wealth.
+grade: sahih
+chapitre: 14 - The Chapter on Business Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا حَجَّاجٌ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ قَتَادَةَ،  وَحُمَيْدٌ وَثَابِتٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: غَلَا السِّعْرُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالُوا: يَا رَسُولَ اللَّهِ، قَدْ غَلَا السِّعْرُ 
+::ZOR//FICHE_IBNMAJAH_2200::

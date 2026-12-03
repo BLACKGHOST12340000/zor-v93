@@ -1,0 +1,15 @@
+textid: tirmidhi:1017
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1017
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، أَخْبَرَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ مُسْلِمٍ الْأَعْوَرِ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَعُودُ الْمَرِيضَ، وَيَشْهَدُ الْجَنَازَةَ، وَيَرْكَبُ الْحِمَارَ، وَيُجِيبُ دَعْوَةَ الْعَبْدِ، وَكَانَ يَوْمَ بَنِي قُرَيْظَةَ عَلَى حِمَارٍ مَخْطُومٍ بِحَبْلٍ مِنْ لِيفٍ عَلَيْهِ إِكَافٌ مِنْ لِيفٍ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ مُسْلِمٍ، عَنْ أَنَسٍ، وَمُسْلِمٌ الْأَعْوَر
+traduction: Anas bin Malik narrated: The Messenger of Allah would visit the sick, attend the funerals, ride a donkey, accept the invitation of a slave, and on the Day of Banu Quraizah he was on a donkey muzzled with a cord of fibers and a pack-saddle made of fibers.
+grade: sahih
+chapitre: 11 - The Book on Jana`iz (Funerals)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، أَخْبَرَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ مُسْلِمٍ الْأَعْوَرِ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَعُودُ الْمَرِيضَ، وَيَشْهَدُ الْجَنَازَةَ، وَيَرْكَبُ الْحِمَارَ، وَيُجِيبُ دَعْوَةَ الْعَبْدِ، وَكَانَ يَوْمَ بَنِ
+::ZOR//FICHE_TIRMIDHI_1017::

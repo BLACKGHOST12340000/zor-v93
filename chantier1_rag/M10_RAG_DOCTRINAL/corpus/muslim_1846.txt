@@ -1,0 +1,15 @@
+textid: muslim:1846
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1846
+arabe: و حَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى أَخْبَرَنَا ابْنُ وَهْبٍ أَخْبَرَنِي يُونُسُ ح و حَدَّثَنِي يُونُسُ بْنُ عَبْدِ الْأَعْلَى أَخْبَرَنَا ابْنُ وَهْبٍ أَخْبَرَنِي عَمْرٌو كِلَاهُمَا عَنْ ابْنِ شِهَابٍ بِهَذَا الْإِسْنَادِ قَالَ كَمَا يَأْذَنُ لِنَبِيٍّ يَتَغَنَّى بِالْقُرْآنِ
+traduction: This hadith has been narrated by Ibn Shihab with the same chain of transmitters with words: As He listens to a Prophet (PBUH) reciting the Qur'an in a sweet voice.
+grade: sahih
+chapitre: 7 - The Book Of the Merit Of The Holy Quran
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى أَخْبَرَنَا ابْنُ وَهْبٍ أَخْبَرَنِي يُونُسُ ح و حَدَّثَنِي يُونُسُ بْنُ عَبْدِ الْأَعْلَى أَخْبَرَنَا ابْنُ وَهْبٍ أَخْبَرَنِي عَمْرٌو كِلَاهُمَا عَنْ ابْنِ شِهَابٍ بِهَذَا الْإِسْنَادِ قَالَ كَمَا يَأْذَنُ لِنَبِيٍّ يَتَغَنَّى بِالْقُرْآنِ
+::ZOR//FICHE_MUSLIM_1846::

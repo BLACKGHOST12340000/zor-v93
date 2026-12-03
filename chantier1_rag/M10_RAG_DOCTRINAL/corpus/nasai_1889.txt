@@ -1,0 +1,15 @@
+textid: nasai:1889
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1889
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ حَفْصَةَ، عَنْ أُمِّ عَطِيَّةَ نَحْوَهُ، غَيْرَ أَنَّهُ قَالَ: ثَلَاثًا أَوْ خَمْسًا أَوْ سَبْعًا أَوْ أَكْثَرَ مِنْ ذَلِكِ إِنْ رَأَيْتُنَّ ذَلِكِ .
+traduction: Something similar was narrated from Umm 'Atiyyah except, that he (the narrator) said: Three times or five, or seven, or more than that, if you think that (is necessary).
+grade: sahih
+chapitre: 21 - The Book of Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ حَفْصَةَ، عَنْ أُمِّ عَطِيَّةَ نَحْوَهُ، غَيْرَ أَنَّهُ قَالَ: ثَلَاثًا أَوْ خَمْسًا أَوْ سَبْعًا أَوْ أَكْثَرَ مِنْ ذَلِكِ إِنْ رَأَيْتُنَّ ذَلِكِ .
+::ZOR//FICHE_NASAI_1889::

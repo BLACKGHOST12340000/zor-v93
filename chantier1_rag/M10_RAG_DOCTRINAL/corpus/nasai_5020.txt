@@ -1,0 +1,15 @@
+textid: nasai:5020
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5020
+arabe: أَخْبَرَنَا مُوسَى بْنُ عَبْدِ الرَّحْمَنِ، قَالَ: حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ حُسَيْنٍ وَهُوَ الْمُعَلِّمُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ، لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ مِنَ الْخَيْرِ .
+traduction: It was narrated from Anas that : The Messenger of Allah [SAW] said: By the One in Whose hand is the soul of Muhammad, none of you has believed until he loves for his brother what he loves for himself of goodness.
+grade: sahih
+chapitre: 48 - The Book Of Faith and its Signs
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُوسَى بْنُ عَبْدِ الرَّحْمَنِ، قَالَ: حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ حُسَيْنٍ وَهُوَ الْمُعَلِّمُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ، لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُح
+::ZOR//FICHE_NASAI_5020::

@@ -1,0 +1,15 @@
+textid: muslim:1066
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1066
+arabe: حَدَّثَنَا مُحْرِزُ بْنُ عَوْنِ بْنِ أَبِي عَوْنٍ، حَدَّثَنَا خَلَفُ بْنُ خَلِيفَةَ الْأَشْجَعِيُّ أَبُو أَحْمَدَ، عَنِ الْوَلِيدِ بْنِ سَرِيعٍ، مَوْلَى آلِ عَمْرِو بْنِ حُرَيْثٍ، عَنْ عَمْرِو بْنِ حُرَيْثٍ، قَالَ: صَلَّيْتُ خَلْفَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْفَجْرَ فَسَمِعْتُهُ يَقْرَأُ {فَلَا أُقْسِمُ بِالْخُنَّسِ} [التكوير: 16] الْجَوَارِ الْكُنَّسِ وَكَانَ لَا يَحْنِي رَجُلٌ مِنَّا ظَهْرَهُ حَتَّى يَسْتَتِمَّ سَاجِدًا
+traduction: Amr b. Huraith reported: I said the dawn prayer behind the Apostle of ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and heard him reciting: 'Nay. I call to witness the stars, running their courses and setting (al-Qur'an, lxxxi. 15-16) and Done of us bent his back till he completed prostration.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحْرِزُ بْنُ عَوْنِ بْنِ أَبِي عَوْنٍ، حَدَّثَنَا خَلَفُ بْنُ خَلِيفَةَ الْأَشْجَعِيُّ أَبُو أَحْمَدَ، عَنِ الْوَلِيدِ بْنِ سَرِيعٍ، مَوْلَى آلِ عَمْرِو بْنِ حُرَيْثٍ، عَنْ عَمْرِو بْنِ حُرَيْثٍ، قَالَ: صَلَّيْتُ خَلْفَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْفَجْرَ فَسَمِعْتُهُ يَ
+::ZOR//FICHE_MUSLIM_1066::

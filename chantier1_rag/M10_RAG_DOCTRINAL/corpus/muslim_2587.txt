@@ -1,0 +1,15 @@
+textid: muslim:2587
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2587
+arabe: وحَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا أَبُو عَوَانَةَ، ح وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، عَنْ جَرِيرٍ، كِلَاهُمَا عَنْ مَنْصُورٍ، عَنْ مُسْلِمٍ، عَنْ شُتَيْرِ بْنِ شَكَلٍ، عَنْ حَفْصَةَ رَضِيَ اللهُ عَنْهَا، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمِثْلِهِ
+traduction: A hadith like this has been narrated by Hafsa (Allah be pleased with her) through another chain of transmitters.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا أَبُو عَوَانَةَ، ح وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، عَنْ جَرِيرٍ، كِلَاهُمَا عَنْ مَنْصُورٍ، عَنْ مُسْلِمٍ، عَنْ شُتَيْرِ بْنِ شَكَلٍ، عَنْ حَفْصَةَ رَضِيَ اللهُ عَنْهَا، عَنِ النَّبِيِّ صَلَّى اللهُ
+::ZOR//FICHE_MUSLIM_2587::

@@ -1,0 +1,15 @@
+textid: nasai:400
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:400
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا سُفْيَانُ، عَنْ أَيُّوبَ، عَنْ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قال: لَا يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ الدَّائِمِ الَّذِي لَا يَجْرِي، ثُمَّ يَغْتَسِلُ مِنْهُ . قَالَ سُفْيَانُ: قَالُوا لِهِشَامٍ يَعْنِي ابْنَ حَسَّانَ: إِنَّ أَيُّوبَ إِنَّمَا يَنْتَهِي بِهَذَا الْحَدِيثِ إِلَى أَبِي هُرَيْرَةَ، فَقَالَ: إِنَّ أَيُّوبَ لَوِ اسْتَطَاعَ أَنْ لَا يَرْفَعَ حَدِيثًا لَمْ يَرْفَعْهُ.
+traduction: It was narrated that Abu Hurairah said: None of you should urinate into standing water which does not flow and then perform Ghusl with it. (One of the narrators) Sufyan said: They said to Hisham - meaning Ibn Hassan - 'Ayyub only attributed this Hadith to Abu Hurairah?' So he said: 'If Ayyub is not able to raise up a narration then he does not raise it.' [1] [1] That is, he narrated it from Abu Hurairah, rather than from him from the Prophet (ﷺ) while others narrated it in Marfu' form or raised 
+grade: sahih
+chapitre: 4 - The Book of Ghusl and Tayammum
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا سُفْيَانُ، عَنْ أَيُّوبَ، عَنْ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قال: لَا يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ الدَّائِمِ الَّذِي لَا يَجْرِي، ثُمَّ يَغْتَسِلُ مِنْهُ . قَالَ سُفْيَانُ: قَالُوا لِهِشَامٍ يَعْنِي ابْنَ حَسَّانَ: إِنَّ أَيُّوبَ إِنَّمَا يَنْت
+::ZOR//FICHE_NASAI_400::

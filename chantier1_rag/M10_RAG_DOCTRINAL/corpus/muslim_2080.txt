@@ -1,0 +1,15 @@
+textid: muslim:2080
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2080
+arabe: و حَدَّثَنِي عَبْدُ الْأَعْلَى بْنُ حَمَّادٍ وَمُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ قَالَا حَدَّثَنَا مُعْتَمِرٌ حَدَّثَنَا عُبَيْدُ اللَّهِ عَنْ ثَابِتٍ الْبُنَانِيِّ عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ يَوْمَ الْجُمُعَةِ فَقَامَ إِلَيْهِ النَّاسُ فَصَاحُوا وَقَالُوا يَا نَبِيَّ اللَّهِ قَحَطَ الْمَطَرُ وَاحْمَرَّ الشَّجَرُ وَهَلَكَتْ الْبَهَائِمُ وَسَاقَ الْحَدِيثَ وَفِيهِ مِنْ رِوَايَةِ عَبْدِ الْأَعْلَى فَتَقَشَّعَتْ عَنْ الْمَدِي
+traduction: Anas b. Malik reported that while the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was delivering the sermon on Friday, people stood up before him and said in a loud voice: Apostle of Allah, there is a drought and the trees have become yellow, the animals have died; and the rest of the hadith is the same, and in the narration transmitted by 'Abd al-A'la the words are: The clouds cleard from Medina and it began to rain around it and not a single drop of rain fell in Medina. And as I looked tow
+grade: sahih
+chapitre: 10 - The Book of Prayer - Rain
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي عَبْدُ الْأَعْلَى بْنُ حَمَّادٍ وَمُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ قَالَا حَدَّثَنَا مُعْتَمِرٌ حَدَّثَنَا عُبَيْدُ اللَّهِ عَنْ ثَابِتٍ الْبُنَانِيِّ عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ يَوْمَ الْجُمُعَةِ فَقَامَ إِلَيْه
+::ZOR//FICHE_MUSLIM_2080::

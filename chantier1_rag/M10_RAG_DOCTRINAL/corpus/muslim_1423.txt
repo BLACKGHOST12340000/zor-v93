@@ -1,0 +1,15 @@
+textid: muslim:1423
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1423
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «بُيُوتَهُمْ وَقُبُورَهُمْ»، وَلَمْ يَشُكَّ
+traduction: This hadith has heed narrated by Qatada with the same chain of transmitters. And he said: Their houses and their graves (be filled with fire), and did not express doubt over the words, houses and graves .
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «بُيُوتَهُمْ وَقُبُورَهُمْ»، وَلَمْ يَشُكَّ
+::ZOR//FICHE_MUSLIM_1423::

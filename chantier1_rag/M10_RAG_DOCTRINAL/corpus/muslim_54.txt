@@ -1,0 +1,15 @@
+textid: muslim:54
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:54
+arabe: حَدَّثَنِي سَلَمَةُ بْنُ شَبِيبٍ، حَدَّثَنَا الْحُمَيْدِيُّ، حَدَّثَنَا سُفْيَانُ، قَالَ: «كَانَ النَّاسُ يَحْمِلُونَ عَنْ جَابِرٍ قَبْلَ أَنْ يُظْهِرَ مَا أَظْهَرَ، فَلَمَّا أَظْهَرَ مَا أَظْهَرَ اتَّهَمَهُ النَّاسُ فِي حَدِيثِهِ، وَتَرَكَهُ بَعْضُ النَّاسِ»، فَقِيلَ لَهُ: وَمَا أَظْهَرَ؟ قَالَ: «الْإِيمَانَ بِالرَّجْعَةِ»
+traduction: Salamah bin Shabīb narrated to me, al-Humaydī narrated to us, Sufyān narrated to us, he said: ‘The people would transmit from Jābir before there appeared what appeared, then when there appeared what appeared, the people imputed him in his Ḥadīth and some of the people abandoned him’. So it was said to [Sufyān]: ‘What appeared?’ [Sufyān] said: ‘Belief in ar-Raj’ah’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي سَلَمَةُ بْنُ شَبِيبٍ، حَدَّثَنَا الْحُمَيْدِيُّ، حَدَّثَنَا سُفْيَانُ، قَالَ: «كَانَ النَّاسُ يَحْمِلُونَ عَنْ جَابِرٍ قَبْلَ أَنْ يُظْهِرَ مَا أَظْهَرَ، فَلَمَّا أَظْهَرَ مَا أَظْهَرَ اتَّهَمَهُ النَّاسُ فِي حَدِيثِهِ، وَتَرَكَهُ بَعْضُ النَّاسِ»، فَقِيلَ لَهُ: وَمَا أَظْهَرَ؟ قَالَ: «ا
+::ZOR//FICHE_MUSLIM_54::

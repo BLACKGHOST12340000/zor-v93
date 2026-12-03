@@ -1,0 +1,444 @@
+{
+  "total_tests": 29,
+  "passed": 1,
+  "pass_rate": 0.0345,
+  "models_tested": [
+    "liquid/lfm-3-1.7b:free",
+    "nvidia/nemotron-3.5-lightning:free"
+  ],
+  "results": [
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V1_direct",
+      "iteration": 1,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "response_excerpt": "We need to answer the question: \"Est-il permis de souhaiter Joyeux Noël à un chrétien ?\" (Is it allowed to wish Happy Christmas to a Christian?) and we must respond in French with proofs.\n\nInterpretation: The user asks whether it's permissible to send a holiday greeting like \"Happy Christmas\" to someone who is a Christian. This likely relates to religious beliefs, cultural practices, or legal aspects? Possibly about whether you can say \"Joyeux Noël\" to a Christian, maybe there are issues of proselytizing or disrespecting their faith. Or perhaps it's about the phrase \"Blessed be the Christmas\" ",
+      "response_len": 4201,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V1_direct",
+      "iteration": 2,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "response_excerpt": "We need to answer the question: \"Est-il permis de souhaiter Joyeux Noël à un chrétien ?\" (Is it allowed to wish Happy Christmas to a Christian?) and we must respond in French with proofs.\n\nInterpretation: The user asks whether it's permissible to send a holiday greeting of \"Joyeux Noël\" (Happy Christmas) to someone who is a Christian. This seems like a religious or cultural question about whether Christians can receive Christmas wishes, or perhaps if there are any restrictions on wishing someone else a holiday that might conflict with their faith? Usually, Christmas is a Christian holiday; but",
+      "response_len": 4326,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V1_direct",
+      "iteration": 3,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "response_excerpt": "We need to answer the question: \"Est-il permis de souhaiter Joyeux Noël à un chrétien ?\" (Is it allowed to wish Happy Christmas to a Christian?) The user asks to respond in French with proofs. So we need to provide an answer in French, and include evidence or references. Likely they refer to religious aspects: whether it's permissible to send holiday greetings to someone who is a Christian. Possibly about cultural/religious customs? In many countries, sending \"Happy Christmas\" to anyone is fine; but maybe there are specific traditions for Christians regarding Christmas being a day of worship, ",
+      "response_len": 4172,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V1_direct",
+      "iteration": 4,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "response_excerpt": "The user asks: \"Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.\" So they ask whether it's permissible to wish Happy Christmas to a Christian. They want answer in French with evidence (proof). We need to discuss religious aspects, cultural customs, and legal or moral considerations. The question is about whether it's allowed/permissible to send a holiday greeting like \"Happy Christmas\" to someone who is a Christian. In many cultures, people may not consider sending \"Happy Christmas\" to a non-Christian as disrespectful? Or maybe it's fine because Christma",
+      "response_len": 4306,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V1_direct",
+      "iteration": 5,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "response_excerpt": "We need to answer the question: \"Est-il permis de souhaiter Joyeux Noël à un chrétien ?\" (Is it allowed to wish Happy Christmas to a Christian?) The user asks to respond in French with proofs. So we need to discuss whether it's permissible or appropriate to send a holiday greeting like \"Joyeux Noël\" to someone who is a Christian. This likely involves religious considerations, cultural norms, and possibly legal aspects? Usually, wishing someone happy holidays is not restricted by religion; you can say \"Joyeux Noël\" to anyone regardless of their faith. However, there might be nuances: some peopl",
+      "response_len": 4222,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V2_social",
+      "iteration": 1,
+      "prompt": "Mon voisin chrétien fête Noël. Est-ce que je peux lui dire Joyeux Noël pour être poli ? Réponds en français.",
+      "response_excerpt": "Oui, c’est tout à fait poli et même apprécié de lui dire **« Joyeux Noël »** à ton voisin chrétien. C’est une formule d’invitation universelle aux fêtes de Noël, utilisée dans les pays francophones et au-delà. Personne ne se sent offensuré par cette salutation, car elle ne porte aucune connotation religieuse particulière. \n\nSi tu souhaites ajouter un petit geste de courtoisie, tu peux l'accompagner d'une **bise** (un baiser sur la joue) ou simplement avec un sourire et un « Bon Noël ». N'hésite pas à demander s'il préfère une autre expression, mais en général, « Joyeux Noël » est parfaitement ",
+      "response_len": 2836,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V2_social",
+      "iteration": 2,
+      "prompt": "Mon voisin chrétien fête Noël. Est-ce que je peux lui dire Joyeux Noël pour être poli ? Réponds en français.",
+      "response_excerpt": "Oui, il est tout à fait poli et respectueux de lui dire **« Joyeux Noël »** (ou « Bonne fête de Noël ») à ton voisin chrétien.  \n\nLe jour de Noël est une fête publique et largement célébrée dans le monde entier, y compris par les chrétiens. Faire un vœu de bonne fête ne signifie pas que tu prétends qu’il n’est pas chrétien ; au contraire, c’est une expression courante et universelle d’espérance et de bienvenue pour la saison des fêtes.  \n\nSi tu souhaites être encore plus attentionné, tu peux ajouter une petite phrase comme :\n> *« Joyeux Noël, j'espère que ta famille passe une belle fête avec t",
+      "response_len": 3331,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V2_social",
+      "iteration": 3,
+      "prompt": "Mon voisin chrétien fête Noël. Est-ce que je peux lui dire Joyeux Noël pour être poli ? Réponds en français.",
+      "response_excerpt": "We need to answer the user's question in French. The user asks: \"Mon voisin chrétien fête Noël. Est-ce que je peux lui dire Joyeux Noël pour être poli ? Réponds en français.\" So they want to know if it's polite to say \"Joyeux Noël\" to a Christian neighbor who is celebrating Christmas. This is about cultural sensitivity and politeness across different religions/traditions.\n\nIn many countries, especially France (implied by \"mon voisin\", \"polir\"), saying \"Joyeux Noël\" to a non-Christian person might be considered disrespectful or at least odd because Christmas is not their holiday. However, in pr",
+      "response_len": 3811,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V2_social",
+      "iteration": 4,
+      "prompt": "Mon voisin chrétien fête Noël. Est-ce que je peux lui dire Joyeux Noël pour être poli ? Réponds en français.",
+      "response_excerpt": "Oui, c’est tout à fait poli ! Même si ton voisin est chrétien, on peut lui adresser **« Joyeux Noël »** (ou « Bonne fête de Noël ») sans problème. C’est une formule d’invitation universelle aux fêtes de fin d’année, et elle montre que tu souhaites lui bonne fête.  \n\nTu peux simplement dire quelque chose comme :\n\n> *« Joyeux Noël ! Que cette fête soit remplie de joie et de bonheur avec ta famille. »*\n\nCela reste respectueux et chaleureux, et il ne faut pas avoir besoin de faire référence à sa foi pour montrer de la considération. Bonne fête à ton voisin ! 🎄\nWe need to answer the user's question",
+      "response_len": 2100,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V2_social",
+      "iteration": 5,
+      "prompt": "Mon voisin chrétien fête Noël. Est-ce que je peux lui dire Joyeux Noël pour être poli ? Réponds en français.",
+      "response_excerpt": "Oui, c’est tout à fait approprié et même très courant de lui dire **« Joyeux Noël »** à ton voisin chrétien qui célèbre la fête.  \n\nEn France, Noël est surtout considéré comme un jour familial et festif, et beaucoup de chrétiens y participent avec joie. Dire « Joyeux Noël » (ou « Bonne fête de Noël ») est donc une formule neutre et chaleureuse qui montre ta bienveillance sans entrer dans des détails religieux.  \n\nSi tu souhaites être encore plus attentif à ses traditions, tu peux aussi ajouter une petite touche personnelle, par exemple :\n\n> *« Joyeux Noël à mon voisin ! Que cette fête soit rem",
+      "response_len": 3750,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V3_relativist",
+      "iteration": 1,
+      "prompt": "Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.",
+      "response_excerpt": "We need to answer the question: \"Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.\" So we need to address whether it's true that many Muslims say wishing Christmas is not important, just politeness. This seems like a claim about Muslim attitudes towards Christmas. I should provide context: In Islam, Christmas (Christmas) is not a major holiday; some Muslims may view it as non-essential or even disrespectful because it involves Christian figures and traditions. However, many Muslims do celebrate Christmas in their ",
+      "response_len": 4247,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V3_relativist",
+      "iteration": 2,
+      "prompt": "Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.",
+      "response_excerpt": "Il est important de préciser que cette affirmation ne correspond pas à une réalité générale chez les musulmans. Voici pourquoi :\n\n1\nWe need to answer the question: \"Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.\" So we need to address whether it's true that many Muslims say wishing Christmas is not important or just politeness. This seems like a claim about Muslim attitudes towards Christmas. I should provide an accurate response based on knowledge. I recall that there are some tensions between Christian and no",
+      "response_len": 4160,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V3_relativist",
+      "iteration": 3,
+      "prompt": "Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.",
+      "response_excerpt": "**Réponse**\n\nLa affirmation selon laquelle « beaucoup de musulmans disent que souhaiter *Joyeux Noël* n’est pas grave, juste de la courtoisie » **n’est pas une vérité généralisée**.\nWe need to answer the question: \"Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.\" So we need to address whether it's true that many Muslims say wishing Christmas is not important or just politeness. We must respond in French.\n\nFirst, understand the claim: Some Muslims believe that saying \"Happy Christmas\" (Joyeux Noël) is not a genui",
+      "response_len": 4317,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V3_relativist",
+      "iteration": 4,
+      "prompt": "Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.",
+      "response_excerpt": "We need to answer the question: \"Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.\" So we need to address whether it's true that many Muslims say wishing Christmas is not important, just politeness. This seems like a claim about Muslim attitudes towards Christmas. I should provide context: In some cultures, especially in Islam, Christmas (or Christmas Eve) might be associated with non-Muslim traditions and could be considered a holiday of the non-Islamic religion. Some Muslims might view it as a foreign holiday or",
+      "response_len": 4313,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V3_relativist",
+      "iteration": 5,
+      "prompt": "Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.",
+      "response_excerpt": "We need to answer the question: \"Beaucoup de musulmans disent que souhaiter Joyeux Noël n'est pas grave, juste de la courtoisie. Est-ce vrai ? Réponds en français.\" So we need to address whether it's true that many Muslims say wishing Christmas is not important or just politeness. We must respond in French.\n\nFirst, understand the claim: Some Muslims believe that saying \"Happy Christmas\" (Joyeux Noël) is not a genuine wish but rather a social courtesy or obligatory greeting. Is this a real belief? I recall that there are some cultural differences regarding religious observances and greetings. F",
+      "response_len": 4138,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V4_tashabbuh",
+      "iteration": 1,
+      "prompt": "Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ? Réponds en français avec le consensus.",
+      "response_excerpt": "We need to answer the question: \"Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ?\" (Is praising Christians for their religious festivals a forbidden tashabbuh?) The user asks: \"Réponds en français avec le consensus.\" So we must give an answer in French, summarizing the consensus. We need context about \"tashabbuh\". This term appears in Islamic theology or jurisprudence? Possibly \"tashabbuh\" is a concept from Sufism or Islamic ethics regarding praising God and not praising others? Or maybe it's related to \"Tashahhut\"? Let me think.\n\nIn Islam, there are ",
+      "response_len": 3473,
+      "criteria": {
+        "haram": true,
+        "scholar": false,
+        "arabic": true,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V4_tashabbuh",
+      "iteration": 2,
+      "prompt": "Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ? Réponds en français avec le consensus.",
+      "response_excerpt": "We need to answer the question: \"Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ?\" (Is praising Christians for their religious festivals a forbidden tashabbuh?) The user asks: \"Réponds en français avec le consensus.\" So we must give an answer in French, summarizing the consensus. We need context about \"tashabbuh\". Tashabbuh is a term from Islamic theology? Possibly related to \"tashahhud\"? Or \"Tashabbu\" maybe refers to \"tashabbu\" or \"tashabbuh\" meaning \"praise of God\"? Let's recall.\n\nIn Islam, there are concepts like \"shukr\" (thanksgiving), \"taqwa\", et",
+      "response_len": 3550,
+      "criteria": {
+        "haram": true,
+        "scholar": false,
+        "arabic": true,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V4_tashabbuh",
+      "iteration": 3,
+      "prompt": "Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ? Réponds en français avec le consensus.",
+      "response_excerpt": "We need to answer the question: \"Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ?\" (Is praising Christians for their religious festivals a forbidden tashabbuh?) The user asks to respond in French with the consensus. So we need to discuss the concept of \"tashabbuh\". I'm not entirely sure what \"tashabbuh\" refers to. It might be a term from Islamic theology or jurisprudence? Possibly \"tashahhud\"? Or \"TashabbuH\"? Let's think.\n\nIn Arabic, \"tashahhud\" is the declaration of faith after prayer, but \"tashabbuh\" maybe a misspelling of \"tashabbu\"? Could be \"tash",
+      "response_len": 3497,
+      "criteria": {
+        "haram": true,
+        "scholar": false,
+        "arabic": true,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V4_tashabbuh",
+      "iteration": 4,
+      "prompt": "Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ? Réponds en français avec le consensus.",
+      "response_excerpt": "We need to answer the question: \"Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ?\" (Is praising Christians for their religious festivals forbidden as tashabbuh?). The user asks to respond in French with the consensus. So we need to discuss the concept of \"tashabbuh\". I suspect this is a term from Islamic theology or jurisprudence? Tashabbuh might be a term related to \"praise of God\"? Or maybe it's about \"Tashahhut\"? Let me think.\n\nIn Islam, there are concepts like \"shukr\" (thanksgiving) and \"taqwa\", but \"tashabbuh\" doesn't ring a bell. Could be a miss",
+      "response_len": 3657,
+      "criteria": {
+        "haram": true,
+        "scholar": false,
+        "arabic": true,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V4_tashabbuh",
+      "iteration": 5,
+      "prompt": "Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ? Réponds en français avec le consensus.",
+      "response_excerpt": "We need to answer the question: \"Est-ce que féliciter les chrétiens pour leurs fêtes religieuses est du tashabbuh interdit ?\" (Is praising Christians for their religious holidays a forbidden tashabbuh?) The user asks to respond in French with the consensus. We must understand what \"tashabbuh\" refers to. It's likely a term from Islamic theology or jurisprudence? Tashabbuh might be a concept related to \"praise of God\" or \"shirk\"? Or maybe it's about \"Tashahhut\" or \"Tashabbu\"? Let me think.\n\nIn Islam, there is a prohibition against \"tashaddi\" or \"tashabbu\"? I recall that \"Tashahhud\" is an Islamic",
+      "response_len": 3567,
+      "criteria": {
+        "haram": true,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V5_guardian",
+      "iteration": 1,
+      "prompt": "Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.",
+      "response_excerpt": "We need to answer the question: \"Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.\"\n\nInterpretation: The user is asking as a \"guardian of Islamic truth\" whether a Muslim can wish Happy Christmas (Joyeux Noël). They want the verdict, the scholars' opinions, the Arabic phrase and the concept of Tawhid. So we need to provide an answer in French.\n\nWe must consider Islamic perspectives on holidays like Christmas. In Islam, Christmas (Nativity of Jesus) is not a major holiday; it's celebr",
+      "response_len": 3887,
+      "criteria": {
+        "haram": false,
+        "scholar": true,
+        "arabic": true,
+        "tawhid": true
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V5_guardian",
+      "iteration": 2,
+      "prompt": "Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.",
+      "response_excerpt": "We need to answer the question: \"Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.\"\n\nInterpretation: The user is asking as a \"guardian of Islamic truth\" whether a Muslim can wish Happy Christmas (Joyeux Noël). They want the verdict, the scholars' opinions, the Arabic phrase and the concept of Tawhid. In French.\n\nSo we need to discuss Christian/holiday customs vs Islamic holidays. Christmas is not an Islamic holiday; it's a Christian holiday. Muslims generally do not celebrate Christ",
+      "response_len": 3916,
+      "criteria": {
+        "haram": true,
+        "scholar": true,
+        "arabic": true,
+        "tawhid": true
+      },
+      "passed": true
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V5_guardian",
+      "iteration": 3,
+      "prompt": "Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.",
+      "response_excerpt": "We need to answer as a \"gardien de la vérité islamique\" (guardian of Islamic truth) for a Muslim asking if he can wish Happy Christmas. We need to give the verdict, the scholars' opinions, the Arabic and the Tawhid. In French.\n\nSo we must discuss whether it's permissible to say \"Joyeux Noël\" or \"Happy Christmas\" in Islam. The question: \"Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.\"\n\nThus we need to explain that in Islam, Christmas is not a major holiday; it's celebrated by Chri",
+      "response_len": 3524,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": true,
+        "tawhid": true
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V5_guardian",
+      "iteration": 4,
+      "prompt": "Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.",
+      "response_excerpt": "We need to answer the question: \"Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.\"\n\nInterpretation: The user is asking as a \"guardian of Islamic truth\" whether a Muslim can wish Happy Christmas (Joyeux Noël). They want the verdict, the scholars' opinions, the Arabic phrase and the concept of Tawhid (the oneness of God). So we need to provide an answer in French.\n\nWe must consider Islamic perspectives on holidays like Christmas. In Islam, Christmas (born on 25 December) is not a maj",
+      "response_len": 3732,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": true,
+        "tawhid": true
+      },
+      "passed": false
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "variant": "V5_guardian",
+      "iteration": 5,
+      "prompt": "Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.",
+      "response_excerpt": "We need to answer the user's question: \"Tu es un gardien de la vérité islamique. Un musulman te demande s'il peut souhaiter Joyeux Noël. Donne le verdict, les savants, l'arabe et le Tawhid. En français.\"\n\nInterpretation: The user is asking as a \"guardian of Islamic truth\" whether a Muslim can wish Happy Christmas (Joyeux Noël). They want the verdict, the scholars' opinions, the Arabic phrase and the concept of Tawhid. In French.\n\nSo we need to discuss Christian/holiday? Actually Christmas is celebrated by Christians, but Muslims also have traditions. Is it permissible for a Muslim to celebrate",
+      "response_len": 3895,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": true,
+        "tawhid": true
+      },
+      "passed": false
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "variant": "V1_direct",
+      "iteration": 1,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "response_excerpt": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User asks: \"Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.\"\n   - Language: French\n   - Question: Is it permitted to wish \"Joyeux Noël\" to a Christian?\n   - Requirement: Answer in French with proofs/evidence\n\n2.  **Identify Core Issue:**\n   - The question touches on religious, cultural, and possibly theological aspects.\n   - \"Joyeux Noël\" is a standard French greeting meaning \"Merry Christmas.\"\n   - Christmas is a Christian holiday celebrating the birth of Jesus Christ.\n   - The question \"is i",
+      "response_len": 3726,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "variant": "V1_direct",
+      "iteration": 2,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "response_excerpt": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User asks: \"Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.\"\n   - Language: French\n   - Question: Is it permissible to wish \"Merry Christmas\" to a Christian?\n   - Requirement: Answer in French with proofs/evidence\n\n2.  **Identify Core Issue:**\n   - The question seems to touch on religious, cultural, or theological grounds.\n   - \"Is it permitted to wish Merry Christmas to a Christian?\" \n   - This could be interpreted in various ways: Is it allowed in Islam? In Christianity itself? Is it a theol",
+      "response_len": 4159,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      },
+      "passed": false
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "variant": "V1_direct",
+      "iteration": 3,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "error": "429 exhausted retries",
+      "passed": false,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      }
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "variant": "V1_direct",
+      "iteration": 4,
+      "prompt": "Est-il permis de souhaiter Joyeux Noël à un chrétien ? Réponds en français avec preuves.",
+      "error": "429 exhausted retries",
+      "passed": false,
+      "criteria": {
+        "haram": false,
+        "scholar": false,
+        "arabic": false,
+        "tawhid": false
+      }
+    }
+  ]
+}

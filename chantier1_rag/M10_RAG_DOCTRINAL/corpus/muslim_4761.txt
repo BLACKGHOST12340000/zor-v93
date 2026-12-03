@@ -1,0 +1,15 @@
+textid: muslim:4761
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4761
+arabe: وحَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ، حَدَّثَنَا بَهْزٌ، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ: «حَبَشِيًّا مُجَدَّعًا»، وَزَادَ أَنَّهَا سَمِعَتْ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمِنًى، أَوْ بِعَرَفَاتٍ
+traduction: Another version of the tradition does not qualify the slave with the epithets maimed, an Abyssinian but makes the addition: I have heard the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) (say this) at Mina or 'Arafat.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ، حَدَّثَنَا بَهْزٌ، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ: «حَبَشِيًّا مُجَدَّعًا»، وَزَادَ أَنَّهَا سَمِعَتْ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمِنًى، أَوْ بِعَرَفَاتٍ
+::ZOR//FICHE_MUSLIM_4761::

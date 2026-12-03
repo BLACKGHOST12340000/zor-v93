@@ -1,0 +1,15 @@
+textid: ahmad:255
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:255
+arabe: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ قَزَعَةَ، قَالَ قُلْتُ لِابْنِ عُمَرَ يُعَذِّبُ اللَّهُ هَذَا الْمَيِّتَ بِبُكَاءِ هَذَا الْحَيِّ فَقَالَ حَدَّثَنِي عُمَرُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا كَذَبْتُ عَلَى عُمَرَ وَلَا كَذَبَ عُمَرُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ‏.‏
+traduction: {'narrator': 'It was narrated that Qaza`ah said:', 'text': 'I said to Ibn ‘Umar: is the deceased tormented because of the weeping of this living one? He said: ‘Umar narrated to me from the Messenger of Allah (ﷺ), and I did not lie when narrating from `Umar, and `Umar did not lie when narrating from the Messenger of Allah (ﷺ).'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ قَزَعَةَ، قَالَ قُلْتُ لِابْنِ عُمَرَ يُعَذِّبُ اللَّهُ هَذَا الْمَيِّتَ بِبُكَاءِ هَذَا الْحَيِّ فَقَالَ حَدَّثَنِي عُمَرُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا كَذَبْتُ عَلَى عُمَرَ وَلَا كَذَبَ عُمَرُ عَلَى رَسُول
+::ZOR//FICHE_AHMAD_255::

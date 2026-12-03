@@ -1,0 +1,15 @@
+textid: nasai:191
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:191
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قال: سَمِعْتُ الْحَسَنَ، يُحَدِّثُ عَنْأَبِي رَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا جَلَسَ بَيْنَ شُعَبِهَا الْأَرْبَعِ ثُمَّ اجْتَهَدَ، فَقَدْ وَجَبَ الْغُسْلُ .
+traduction: It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said: When (a man) sits between the four parts of his wife's body and exerts himself, then Ghusl becomes obligatory.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قال: سَمِعْتُ الْحَسَنَ، يُحَدِّثُ عَنْأَبِي رَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا جَلَسَ بَيْنَ شُعَبِهَا الْأَرْبَعِ ثُمَّ
+::ZOR//FICHE_NASAI_191::

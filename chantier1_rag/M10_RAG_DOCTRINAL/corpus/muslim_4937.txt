@@ -1,0 +1,15 @@
+textid: muslim:4937
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4937
+arabe: حَدَّثَنِي يَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ، وَابْنُ حُجْرٍ، قَالُوا: حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ جَعْفَرٍ، عَنْ عَبْدِ اللهِ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَقُولُ: أَتَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ابْنَةَ مِلْحَانَ، خَالَةَ أَنَسٍ، فَوَضَعَ رَأْسَهُ عِنْدَهَا، وَسَاقَ الْحَدِيثَ بِمَعْنَى حَدِيثِ إِسْحَاقَ بْنِ أَبِي طَلْحَةَ، وَمُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ
+traduction: It has been reported by 'Abdullah b. 'Abd al-Rahman that he heard Anas b. Malik say: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) paid a visit to Milhan's daughter, maternal aunt of Anas (and the sister of the Holy Prophet (PBUH)'s foster-mother). He placed his head near her (from this point onward, the narrator carried on the previous tradition to its end).
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي يَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ، وَابْنُ حُجْرٍ، قَالُوا: حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ جَعْفَرٍ، عَنْ عَبْدِ اللهِ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَقُولُ: أَتَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ابْنَةَ مِلْحَانَ، خَالَةَ أَنَسٍ، فَوَض
+::ZOR//FICHE_MUSLIM_4937::

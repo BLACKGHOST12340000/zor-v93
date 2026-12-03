@@ -1,0 +1,15 @@
+textid: ibnmajah:1090
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1090
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ تَوَضَّأَ فَأَحْسَنَ الْوُضُوءَ، ثُمَّ أَتَى الْجُمُعَةَ فَدَنَا وَأَنْصَتَ وَاسْتَمَعَ، غُفِرَ لَهُ مَا بَيْنَهُ وَبَيْنَ الْجُمُعَةِ الْأُخْرَى، وَزِيَادَةُ ثَلَاثَةِ أَيَّامٍ، وَمَنْ مَسَّ الْحَصَى فَقَدْ لَغَا .
+traduction: It was narrated that Abu Hurairah said: “The Messenger of Allah (ﷺ) said: ‘Whoever performs ablution and performs ablution well, then comes to Friday (prayer) and sits near (the Imam), and keeps quiet and listens, he will be forgiven for what was between that and the previous Friday (of sins), and three days more. And whoever touches the pebbles then he has engaged in Laghw (idle talk or behaviour).”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ تَوَضَّأَ فَأَحْسَنَ الْوُضُوءَ، ثُمَّ أَتَى الْجُمُعَةَ فَدَنَا وَأَنْصَتَ وَاسْتَمَعَ، غُفِرَ
+::ZOR//FICHE_IBNMAJAH_1090::

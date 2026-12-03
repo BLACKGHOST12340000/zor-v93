@@ -1,0 +1,15 @@
+textid: ahmad:319
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:319
+arabe: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنِ الزُّهْرِيِّ، عَنْ مَالِكِ بْنِ أَوْسٍ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِنَّا لَا نُورَثُ مَا تَرَكْنَا صَدَقَةٌ‏.‏
+traduction: {'narrator': 'It was narrated that ‘Umar said:', 'text': 'The Messenger of Allah (ﷺ) said: `We are not to be inherited from; what we leave behind is charity.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنِ الزُّهْرِيِّ، عَنْ مَالِكِ بْنِ أَوْسٍ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِنَّا لَا نُورَثُ مَا تَرَكْنَا صَدَقَةٌ‏.‏
+::ZOR//FICHE_AHMAD_319::

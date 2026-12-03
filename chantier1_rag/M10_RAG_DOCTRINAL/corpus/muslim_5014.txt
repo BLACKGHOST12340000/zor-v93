@@ -1,0 +1,15 @@
+textid: muslim:5014
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5014
+arabe: وحَدَّثَنَا أَبُو كُرَيْبٍ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ أَبُو كُرَيْبٍ: حَدَّثَنَا ابْنُ بِشْرٍ، عَنْ مِسْعَرٍ، عَنْ ثَابِتِ بْنِ عُبَيْدٍ، قَالَ: سَمِعْتُ الْبَرَاءَ، يَقُولُ: «نُهِينَا عَنْ لُحُومِ الْحُمُرِ الْأَهْلِيَّةِ»
+traduction: Bara was heard saying: We were forbidden (to eat) the flesh of the domestic asses.
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو كُرَيْبٍ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ أَبُو كُرَيْبٍ: حَدَّثَنَا ابْنُ بِشْرٍ، عَنْ مِسْعَرٍ، عَنْ ثَابِتِ بْنِ عُبَيْدٍ، قَالَ: سَمِعْتُ الْبَرَاءَ، يَقُولُ: «نُهِينَا عَنْ لُحُومِ الْحُمُرِ الْأَهْلِيَّةِ»
+::ZOR//FICHE_MUSLIM_5014::

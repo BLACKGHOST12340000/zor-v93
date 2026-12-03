@@ -1,0 +1,15 @@
+textid: malik:166
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:166
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، أَنَّ أَبَا هُرَيْرَةَ، كَانَ يُصَلِّي لَهُمْ فَيُكَبِّرُ كُلَّمَا خَفَضَ وَرَفَعَ فَإِذَا انْصَرَفَ قَالَ وَاللَّهِ إِنِّي لأَشْبَهُكُمْ بِصَلاَةِ رَسُولِ اللَّهِ صلى الله عليه وسلم ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ibn Shihab from Abu Salama\nibn Abdar-Rahman ibn Awf that Abu Hurayra used to lead them in prayer\nand would say "Allah is greater" whenever he lowered himself and\nraised himself. When he had finished he would say, "By Allah, I am the\nperson whose prayer most resembles the prayer of the Messenger of\nAllah, may Allah bless him and grant him peace."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، أَنَّ أَبَا هُرَيْرَةَ، كَانَ يُصَلِّي لَهُمْ فَيُكَبِّرُ كُلَّمَا خَفَضَ وَرَفَعَ فَإِذَا انْصَرَفَ قَالَ وَاللَّهِ إِنِّي لأَشْبَهُكُمْ بِصَلاَةِ رَسُولِ اللَّهِ صلى الله عليه وسلم ‏.‏
+::ZOR//FICHE_MALIK_166::

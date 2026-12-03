@@ -1,0 +1,17 @@
+textid: malik:826
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:826
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ خَمْسٌ فَوَاسِقُ يُقْتَلْنَ فِي الْحَرَمِ الْفَأْرَةُ وَالْعَقْرَبُ وَالْغُرَابُ وَالْحِدَأَةُ وَالْكَلْبُ الْعَقُورُ ‏"‏ ‏.‏
+traduction: {'narrator': 'Yahya related to me from Malik from Hisham ibn Urwa from his\nfather that the Messenger of Allah, may Allah bless him and grant him\npeace, said, "There are five trespassers that can be killed in the\nHaram:', 'text': 'rats and mice, scorpions, crows, kites and wild dogs."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ خَمْسٌ فَوَاسِقُ يُقْتَلْنَ فِي الْحَرَمِ الْفَأْرَةُ وَالْعَقْرَبُ وَالْغُرَابُ وَالْحِدَأَةُ وَالْكَلْبُ الْعَقُورُ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_826::

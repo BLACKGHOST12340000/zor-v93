@@ -1,0 +1,15 @@
+textid: tirmidhi:668
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:668
+arabe: حَدَّثَنَا هَارُونُ بْنُ إِسْحَاق الْهَمْدَانِيُّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ ابْنِ عُمَرَ، عَنْ عُمَرَ: أَنَّهُ حَمَلَ عَلَى فَرَسٍ فِي سَبِيلِ اللَّهِ ثُمَّ رَآهَا تُبَاعُ فَأَرَادَ أَنْ يَشْتَرِيَهَا، فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَعُدْ فِي صَدَقَتِكَ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَكْثَرِ أَهْلِ الْعِلْمِ.
+traduction: Ibn Umar narrated that : Umar gave a horse to be used in the cause of Allah. Then he saw it being sold, so he wanted to buy it, but the Prophet (PBUH) said: Do not take back what you have given in charity.
+grade: sahih
+chapitre: 8 - The Book on Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَارُونُ بْنُ إِسْحَاق الْهَمْدَانِيُّ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ ابْنِ عُمَرَ، عَنْ عُمَرَ: أَنَّهُ حَمَلَ عَلَى فَرَسٍ فِي سَبِيلِ اللَّهِ ثُمَّ رَآهَا تُبَاعُ فَأَرَادَ أَنْ يَشْتَرِيَهَا، فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَي
+::ZOR//FICHE_TIRMIDHI_668::

@@ -1,0 +1,15 @@
+textid: ibnmajah:4191
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4191
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الصَّمَدِ بْنُ عَبْدِ الْوَارِثِ، حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَوْ تَعْلَمُونَ مَا أَعْلَمُ لَضَحِكْتُمْ قَلِيلًا وَلَبَكَيْتُمْ كَثِيرًا .
+traduction: It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said: “If you knew what I know, you would laugh little and weep much.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الصَّمَدِ بْنُ عَبْدِ الْوَارِثِ، حَدَّثَنَا هَمَّامٌ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَوْ تَعْلَمُونَ مَا أَعْلَمُ لَضَحِكْتُمْ قَلِيلًا وَلَبَكَيْتُمْ كَثِيرًا .
+::ZOR//FICHE_IBNMAJAH_4191::

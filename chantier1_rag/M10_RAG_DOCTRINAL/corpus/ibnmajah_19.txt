@@ -1,0 +1,15 @@
+textid: ibnmajah:19
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:19
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ الْخَلَّادِ الْبَاهِلِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنِ ابْنِ عَجْلَانَ، أَنْبَأَنَا عَوْنُ بْنُ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ: إِذَا حَدَّثْتُكُمْ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَظُنُّوا بِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الَّذِي هُوَ أَهْنَاهُ، وَأَهْدَاهُ، وَأَتْقَاهُ .
+traduction: Abdullah bin Mas'ud said: When I tell you of a Hadith from the Messenger of Alllah (ﷺ), then think of the Messenger of Allah (ﷺ) as being the best, the utmost rightly guided and the one with the utmost Taqwa (piety, righteousness).
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ الْخَلَّادِ الْبَاهِلِيُّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنِ ابْنِ عَجْلَانَ، أَنْبَأَنَا عَوْنُ بْنُ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ: إِذَا حَدَّثْتُكُمْ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَظُنُّوا بِرَسُ
+::ZOR//FICHE_IBNMAJAH_19::

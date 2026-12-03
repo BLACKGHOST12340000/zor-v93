@@ -1,0 +1,15 @@
+textid: nasai:2589
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2589
+arabe: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ نَاسًا مِنَ الْأَنْصَارِ سَأَلُوا رَسُولَ اللَّهِ فَأَعْطَاهُمْ، ثُمَّ سَأَلُوهُ فَأَعْطَاهُمْ، حَتَّى إِذَا نَفِدَ مَا عِنْدَهُ قَالَ: مَا يَكُونُ عِنْدِي مِنْ خَيْرٍ فَلَنْ أَدَّخِرَهُ عَنْكُمْ، وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ عَزَّ وَجَلَّ، وَمَنْ يَصْبِرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً هُوَ خَيْرٌ وَأَوْسَعُ مِنَ الصَّبْرِ .
+traduction: It was narrated from Abu Sa'eed Al-Khudri that: some of the Ansar asked the Messenger of Allah (for help) and he gave them (something). Then they asked him and he gave them, then when he had ran out he said: Whatever I have of good, I will never keep it from you, but whoever wants to refrain from asking, Allah, the Mighty and Sublime, will help him to do so, and whoever wants to be patient, Allah will help him to be patient. None is ever given anything better and more far-reaching than patience.
+grade: sahih
+chapitre: 23 - The Book of Zakah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ نَاسًا مِنَ الْأَنْصَارِ سَأَلُوا رَسُولَ اللَّهِ فَأَعْطَاهُمْ، ثُمَّ سَأَلُوهُ فَأَعْطَاهُمْ، حَتَّى إِذَا نَفِدَ مَا عِنْدَهُ قَالَ: مَا يَكُونُ عِنْدِي مِنْ خَيْرٍ فَلَنْ أ
+::ZOR//FICHE_NASAI_2589::

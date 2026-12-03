@@ -1,0 +1,15 @@
+textid: nasai:1943
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1943
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا أَشْعَثُ، عَنِ الْحَسَنِ، عَنْ عَبْدِ اللَّهِ بْنِ الْمُغَفَّلِ، قال: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ تَبِعَ جِنَازَةً حَتَّى يُفْرَغَ مِنْهَا فَلَهُ قِيرَاطَانِ، فَإِنْ رَجَعَ قَبْلَ أَنْ يُفْرَغَ مِنْهَا فَلَهُ قِيرَاطٌ .
+traduction: It was narrated that 'Abdullah bin Al-Mughaffal said: The Messenger of Allah said: 'Whoever follows a Janazah until it is finished, he will have two Qirats, and whoever goes back before it is finished, he will have one Qirat.
+grade: sahih
+chapitre: 21 - The Book of Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا أَشْعَثُ، عَنِ الْحَسَنِ، عَنْ عَبْدِ اللَّهِ بْنِ الْمُغَفَّلِ، قال: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ تَبِعَ جِنَازَةً حَتَّى يُفْرَغَ مِنْهَا فَلَهُ قِيرَاطَانِ، فَإِنْ رَجَعَ قَبْلَ
+::ZOR//FICHE_NASAI_1943::

@@ -1,0 +1,15 @@
+textid: tirmidhi:2870
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2870
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل، حَدَّثَنَا خَلَّادُ بْنُ يَحْيَي، حَدَّثَنَا بَشِيرُ بْنُ الْمُهَاجِرِ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ: قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: هَلْ تَدْرُونَ مَا هَذِهِ وَمَا هَذِهِ ؟ وَرَمَى بِحَصَاتَيْنِ ، قَالُوا: اللَّهُ وَرَسُولُهُ أَعْلَمُ، قَالَ: هَذَاكَ الْأَمَلُ وَهَذَاكَ الْأَجَلُ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ.
+traduction: Narrated 'Abdullah bin Buraidah: from his father that the Prophet (PBUH) (ﷺ) said: Do you know what the parable of this and this is? - and he tossed two pebbles. They said: Allah and His Messenger (ﷺ) know better. He said: This (the farther) one is hope, and this (closer) one is death.
+grade: sahih
+chapitre: 45 - Chapter on Parables
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل، حَدَّثَنَا خَلَّادُ بْنُ يَحْيَي، حَدَّثَنَا بَشِيرُ بْنُ الْمُهَاجِرِ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ: قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: هَلْ تَدْرُونَ مَا هَذِهِ وَمَا هَذِهِ ؟ وَرَمَى بِحَصَاتَيْنِ ، قَالُوا
+::ZOR//FICHE_TIRMIDHI_2870::

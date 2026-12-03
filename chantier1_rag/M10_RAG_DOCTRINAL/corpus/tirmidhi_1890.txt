@@ -1,0 +1,15 @@
+textid: tirmidhi:1890
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1890
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا سُفْيَانُ، عَنْ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي سَعِيدٍ رِوَايَةً أَنَّهُ نَهَى عَنِ اخْتِنَاثِ الْأَسْقِيَةِ ، قَالَ: وَفِي الْبَاب عَنْ جَابِرٍ، وَابْنِ عَبَّاسٍ، وَأَبِي هُرَيْرَةَ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Ubaidullah bin 'Abdullah narrated a report (of the Messenger of Allah (ﷺ) from Abu Sa'eed, that he prohibited bending the mouths of the water-skins. He said: There are narrations on this topic from Jabir, Ibn 'Abbas, and Abu Hurairah. [Abu 'Eisa said:] This Hadith is Hasan Sahih.
+grade: sahih
+chapitre: 27 - The Book on Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا سُفْيَانُ، عَنْ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي سَعِيدٍ رِوَايَةً أَنَّهُ نَهَى عَنِ اخْتِنَاثِ الْأَسْقِيَةِ ، قَالَ: وَفِي الْبَاب عَنْ جَابِرٍ، وَابْنِ عَبَّاسٍ، وَأَبِي هُرَيْرَةَ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِ
+::ZOR//FICHE_TIRMIDHI_1890::

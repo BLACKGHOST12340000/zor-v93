@@ -1,0 +1,15 @@
+textid: muslim:3071
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3071
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، جَمِيعًا عَنْ وَكِيعٍ، قَالَ أَبُو بَكْرٍ: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ الْأَعْلَى، عَنْ سُوَيْدِ بْنِ غَفَلَةَ، قَالَ: رَأَيْتُ عُمَرَ قَبَّلَ الْحَجَرَ وَالْتَزَمَهُ، وَقَالَ: رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِكَ حَفِيًّا
+traduction: Suwaid b. Ghafala reported: I saw Umar (Allah be pleased with him) kissing the Stone and clinging to it and saying: I saw Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) having great love for you.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، جَمِيعًا عَنْ وَكِيعٍ، قَالَ أَبُو بَكْرٍ: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ الْأَعْلَى، عَنْ سُوَيْدِ بْنِ غَفَلَةَ، قَالَ: رَأَيْتُ عُمَرَ قَبَّلَ الْحَجَرَ وَالْتَزَمَهُ، وَقَالَ: رَأَيْتُ رَسُول
+::ZOR//FICHE_MUSLIM_3071::

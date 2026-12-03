@@ -1,0 +1,15 @@
+textid: ibnmajah:1658
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1658
+arabe: حَدَّثَنَا مُجَاهِدُ بْنُ مُوسَى، حَدَّثَنَا الْقَاسِمُ بْنُ مَالِكٍ الْمُزَنِيُّ، حَدَّثَنَا الْجُرَيْرِيُّ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: مَا صُمْنَا عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تِسْعًا وَعِشْرِينَ أَكْثَرُ مِمَّا صُمْنَا ثَلَاثِينَ .
+traduction: It was narrated that Abu Hurairah said: (The months in which) We fasted twenty-nine days at the time of the Messenger of Allah (ﷺ), were more than (the months in which) we fasted thirty days.
+grade: sahih
+chapitre: 9 - Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُجَاهِدُ بْنُ مُوسَى، حَدَّثَنَا الْقَاسِمُ بْنُ مَالِكٍ الْمُزَنِيُّ، حَدَّثَنَا الْجُرَيْرِيُّ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: مَا صُمْنَا عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تِسْعًا وَعِشْرِينَ أَكْثَرُ مِمَّا صُمْنَا ثَلَاثِينَ .
+::ZOR//FICHE_IBNMAJAH_1658::

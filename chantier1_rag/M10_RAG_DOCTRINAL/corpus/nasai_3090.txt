@@ -1,0 +1,15 @@
+textid: nasai:3090
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3090
+arabe: أَخْبَرَنَا هَارُونُ بْنُ سَعِيدٍ، عَنْ خَالِدِ بْنِ نِزَارٍ، قَالَ: أَخْبَرَنِي الْقَاسِمُ بْنُ مَبْرُورٍ، عَنْ يُونُسَ، عَنْ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، نَحْوَهُ.
+traduction: Narrated It was narrated that Abu Hurairah said: : “I heard the Messenger of Allah say” a similar Hadith
+grade: sahih
+chapitre: 25 - The Book of Jihad
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَارُونُ بْنُ سَعِيدٍ، عَنْ خَالِدِ بْنِ نِزَارٍ، قَالَ: أَخْبَرَنِي الْقَاسِمُ بْنُ مَبْرُورٍ، عَنْ يُونُسَ، عَنْ ابْنِ شِهَابٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، نَحْوَهُ.
+::ZOR//FICHE_NASAI_3090::

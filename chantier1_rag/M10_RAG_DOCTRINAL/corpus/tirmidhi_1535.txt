@@ -1,0 +1,15 @@
+textid: tirmidhi:1535
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1535
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ الْحَسَنِ بْنِ عُبَيْدِ اللَّهِ، عَنْ سَعْدِ بْنِ عُبَيْدَةَ، أَنَّ ابْنَ عُمَرَ سَمِعَ رَجُلًا يَقُولُ: لَا، وَالْكَعْبَةِ، فَقَالَ ابْنُ عُمَرَ: لَا يُحْلَفُ بِغَيْرِ اللَّهِ، سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: مَنْ حَلَفَ بِغَيْرِ اللَّهِ فَقَدْ كَفَرَ أَوْ أَشْرَكَ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ، وَفُسِّرَ هَذَا الْحَدِيثُ عِنْدَ بَعْضِ أَهْلِ الْعِلْمِ، أَنَّ قَوْلَهُ: فَقَدْ كَفَر
+traduction: Narrated Sa'd bin 'Ubaidah: That Ibn 'Umar heard a man saying: No by the Ka'bah so Ibn 'Umar said: Nothing is sworn by other than Allah, for I heard the Messenger of Allah (ﷺ) say: 'Whoever swears by other than Allah, he has committed disbelief or shirk.'
+grade: sahih
+chapitre: 21 - The Book on Vows and Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ الْحَسَنِ بْنِ عُبَيْدِ اللَّهِ، عَنْ سَعْدِ بْنِ عُبَيْدَةَ، أَنَّ ابْنَ عُمَرَ سَمِعَ رَجُلًا يَقُولُ: لَا، وَالْكَعْبَةِ، فَقَالَ ابْنُ عُمَرَ: لَا يُحْلَفُ بِغَيْرِ اللَّهِ، سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّ
+::ZOR//FICHE_TIRMIDHI_1535::

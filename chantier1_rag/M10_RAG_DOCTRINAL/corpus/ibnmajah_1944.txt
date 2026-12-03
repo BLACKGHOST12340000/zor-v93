@@ -1,0 +1,15 @@
+textid: ibnmajah:1944
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1944
+arabe: حَدَّثَنَا أَبُو سَلَمَةَ يَحْيَى بْنُ خَلَفٍ، حَدَّثَنَا عَبْدُ الْأَعْلَى، عَنْ مُحَمَّدِ بْنِ إِسْحَاق، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْعَمْرَةَ، عَنْ عَائِشَةَ، وعَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: لَقَدْ نَزَلَتْ آيَةُ الرَّجْمِ، وَرَضَاعَةُ الْكَبِيرِ عَشْرًا وَلَقَدْ كَانَ فِي صَحِيفَةٍ تَحْتَ سَرِيرِي، فَلَمَّا مَاتَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَتَشَاغَلْنَا بِمَوْتِهِ دَخَلَ دَاجِنٌ فَأَكَلَهَا .
+traduction: It was narrated that 'Aishah said: “The Verse of stoning and of breastfeeding an adult ten times was revealed1, and the paper was with me under my pillow. When the Messenger of Allah died, we were preoccupied with his death, and a tame sheep came in and ate it.” 1: These verses were abrogated in recitation but not ruling. Other ahadith establish the number for fosterage to be 5.
+grade: sahih
+chapitre: 11 - The Chapter on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو سَلَمَةَ يَحْيَى بْنُ خَلَفٍ، حَدَّثَنَا عَبْدُ الْأَعْلَى، عَنْ مُحَمَّدِ بْنِ إِسْحَاق، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْعَمْرَةَ، عَنْ عَائِشَةَ، وعَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: لَقَدْ نَزَلَتْ آيَةُ الرَّجْمِ، وَرَضَاعَة
+::ZOR//FICHE_IBNMAJAH_1944::

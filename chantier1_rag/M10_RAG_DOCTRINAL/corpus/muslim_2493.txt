@@ -1,0 +1,15 @@
+textid: muslim:2493
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2493
+arabe: وَحَدَّثَنَاه ابْنُ نُمَيْرٍ، حَدَّثَنَا عَبْدُ اللهِ بْنُ إِدْرِيسَ، عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّهُ قَالَ: «صَلِّ عَلَيْهِمْ»
+traduction: This hadith has been narrated by Shu'ba with the same chain of transmitters (but with a slight variation of words, that he said): (O Allah), bless them.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاه ابْنُ نُمَيْرٍ، حَدَّثَنَا عَبْدُ اللهِ بْنُ إِدْرِيسَ، عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّهُ قَالَ: «صَلِّ عَلَيْهِمْ»
+::ZOR//FICHE_MUSLIM_2493::

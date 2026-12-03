@@ -1,0 +1,15 @@
+textid: malik:1390
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1390
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ كُنَّا فِي زَمَانِ رَسُولِ اللَّهِ صلى الله عليه وسلم نَبْتَاعُ الطَّعَامَ فَيَبْعَثُ عَلَيْنَا مَنْ يَأْمُرُنَا بِانْتِقَالِهِ مِنَ الْمَكَانِ الَّذِي ابْتَعْنَاهُ فِيهِ إِلَى مَكَانٍ سِوَاهُ قَبْلَ أَنْ نَبِيعَهُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Abdullah ibn Umar\nsaid, "In the time of the Messenger of Allah, may Allah bless him and\ngrant him peace, we used to buy food. He sent orders for us to move\nour purchases from the place in which we purchased them to another\nplace before we re-sold them."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Business Transactions
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ كُنَّا فِي زَمَانِ رَسُولِ اللَّهِ صلى الله عليه وسلم نَبْتَاعُ الطَّعَامَ فَيَبْعَثُ عَلَيْنَا مَنْ يَأْمُرُنَا بِانْتِقَالِهِ مِنَ الْمَكَانِ الَّذِي ابْتَعْنَاهُ فِيهِ إِلَى مَكَانٍ سِوَاهُ قَبْلَ أَنْ نَبِيعَ
+::ZOR//FICHE_MALIK_1390::

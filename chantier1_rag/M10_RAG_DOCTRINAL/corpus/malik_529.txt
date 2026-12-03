@@ -1,0 +1,15 @@
+textid: malik:529
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:529
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم غُسِّلَ فِي قَمِيصٍ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Jafar ibn Muhammad from his\nfather that the Messenger of Allah, may Allah bless him and grant him\npeace, was washed in a long shirt.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Burials
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم غُسِّلَ فِي قَمِيصٍ ‏.‏
+::ZOR//FICHE_MALIK_529::

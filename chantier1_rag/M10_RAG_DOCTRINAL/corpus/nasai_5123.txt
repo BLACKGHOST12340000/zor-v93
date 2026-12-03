@@ -1,0 +1,15 @@
+textid: nasai:5123
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5123
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ عِمْرَانَ بْنِ ظَبْيَانَ، عَنْ حُكَيْمِ بْنِ سَعْدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: جَاءَ رَجُلٌ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِهِ رَدْعٌ مِنْ خَلُوقٍ، فَقَالَ لَهُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اذْهَبْ فَانْهَكْهُ ، ثُمَّ أَتَاهُ، فَقَالَ: اذْهَبْ فَانْهَكْهُ ، ثُمَّ أَتَاهُ، فَقَالَ: اذْهَبْ فَانْهَكْهُ ثُمَّ لَا تَعُدْ .
+traduction: It was narrated that Abu Hurairah said: A man came to the Prophet [SAW] wearing a little dab of Khaluq. The Prophet [SAW] said to him: 'Go and scrub it off.' Then he came (again) and he said: 'Go and scrub it off.' Then he came to him (again) and he said: 'Go and scrub it off, and don't put it on again.'
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ عِمْرَانَ بْنِ ظَبْيَانَ، عَنْ حُكَيْمِ بْنِ سَعْدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: جَاءَ رَجُلٌ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِهِ رَدْعٌ مِنْ خَلُوقٍ، فَقَالَ لَهُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّ
+::ZOR//FICHE_NASAI_5123::

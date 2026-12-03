@@ -1,0 +1,15 @@
+textid: malik:501
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:501
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عُمَارَةَ بْنِ صَيَّادٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ سَمِعَهُ يَقُولُ فِي الْبَاقِيَاتِ الصَّالِحَاتِ إِنَّهَا قَوْلُ الْعَبْدِ اللَّهُ أَكْبَرُ وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ ‏.‏
+traduction: {'narrator': '', 'text': "Yahya related to me from Malik that Umara ibn Sayyad had heard\nSaid ibn al Musayyab say about abiding good deeds that they were a\nslave's saying 'Allah is greater' (Allahu akbar) and 'Glory be to\nAllah' (Subahana'llah) and 'Praise be to Allah' (al-hamdu lillah) and\n'There is no god but Allah and there is no power and no strength\nexcept by Allah.' (La ilaha illa'llah wa la hawla wa la\nquwwata illa bi'llah.)"}
+grade: Sahih (Muwatta authentique)
+chapitre: The Qur'an
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عُمَارَةَ بْنِ صَيَّادٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ سَمِعَهُ يَقُولُ فِي الْبَاقِيَاتِ الصَّالِحَاتِ إِنَّهَا قَوْلُ الْعَبْدِ اللَّهُ أَكْبَرُ وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلاَ إِلَهَ إِلاَّ اللَّهُ وَلاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ
+::ZOR//FICHE_MALIK_501::

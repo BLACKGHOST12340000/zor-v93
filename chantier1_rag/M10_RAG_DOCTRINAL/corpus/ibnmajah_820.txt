@@ -1,0 +1,15 @@
+textid: ibnmajah:820
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:820
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ ابْنِ جُرَيْجٍ، عَنْ ابْنِ أَبِي مُلَيْكَةَ، عَنْ عَبْدِ اللَّهِ بْنِ السَّائِبِ، قَالَ: قَرَأَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي صَلَاةِ الصُّبْحِ بِالْمُؤْمِنُونَ فَلَمَّا أَتَى عَلَى ذِكْرِ عِيسَى أَصَابَتْهُ شَرْقَةٌ، فَرَكَعَ ، يَعْنِي: سَعْلَةً.
+traduction: It was narrated that ‘Abdullah bin Sa’ib said: “The Messenger of Allah (ﷺ) recited Al-Mu’minun [Al-Mu’minun 23] in the Subh prayer, and when he came to the mention of ‘Eisa, he was overcome with a cough, so he bowed in Ruku’.”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ ابْنِ جُرَيْجٍ، عَنْ ابْنِ أَبِي مُلَيْكَةَ، عَنْ عَبْدِ اللَّهِ بْنِ السَّائِبِ، قَالَ: قَرَأَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي صَلَاةِ الصُّبْحِ بِالْمُؤْمِنُونَ فَلَمَّا أَتَى عَلَى ذِكْرِ عِيسَى أَصَابَت
+::ZOR//FICHE_IBNMAJAH_820::

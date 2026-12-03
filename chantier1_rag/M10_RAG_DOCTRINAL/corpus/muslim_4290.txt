@@ -1,0 +1,15 @@
+textid: muslim:4290
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4290
+arabe: وحَدَّثَنِيهِ سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا حَفْصُ بْنُ مَيْسَرَةَ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ أَبِي الزِّنَادِ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، غَيْرَ أَنَّهُ قَالَ: كُلُّهَا تَحْمِلُ غُلَامًا يُجَاهِدُ فِي سَبِيلِ اللهِ
+traduction: This hadith has been narrated on the authority of Abu Zinad with the same chain of transmitters with a variation of (these words): Every one of them giving birth to a child, who would have fought in the cause of Allah.
+grade: sahih
+chapitre: 28 - The Book Of Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا حَفْصُ بْنُ مَيْسَرَةَ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ أَبِي الزِّنَادِ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، غَيْرَ أَنَّهُ قَالَ: كُلُّهَا تَحْمِلُ غُلَامًا يُجَاهِدُ فِي سَبِيلِ اللهِ
+::ZOR//FICHE_MUSLIM_4290::

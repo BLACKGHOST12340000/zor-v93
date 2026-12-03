@@ -1,0 +1,15 @@
+textid: ibnmajah:2022
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2022
+arabe: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَبْدُ الْأَعْلَى، قَالَ: حَدَّثَنَا هِشَامٌ، عَنْ مُحَمَّدٍ، عَنْ يُونُسَ بْنِ جُبَيْرٍ أَبِي غَلَّابٍ، قَالَ: سَأَلْتُ ابْنَ عُمَرَ، عَنْ رَجُلٍ طَلَّقَ امْرَأَتَهُ وَهِيَ حَائِضٌ، فَقَالَ: تَعْرِفُ عَبْدَ اللَّهِ بْنَ عُمَرَ طَلَّقَ امْرَأَتَهُ وَهِيَ حَائِضٌ، فَأَتَى عُمَرُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَأَمَرَهُ أَنْ يُرَاجِعَهَا، قُلْتُ: أَيُعْتَدُّ بِتِلْكَ؟، قَالَ: أَرَأَيْتَ إِنْ عَجَزَ وَاسْتَحْمَقَ .
+traduction: It was narrated that Yunus bin Jubair, Abu Ghallab, said: I asked Ibn 'Umar about a man who divorced his wife when she was menstruating. He said: 'Do you know 'Abdullah bin 'Umar? He divorced his wife when she was menstruating then 'Umar came to the Prophet (PBUH) (ﷺ) (and told him what had happened). He ordered him to take her back.' I said: 'Will that be counted (as a divorce)?' He said: 'Do You think he was helpless and behaving foolishly? [i.e., Yes, it counts (as a divorce).]. '
+grade: sahih
+chapitre: 12 - The Chapter on Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا عَبْدُ الْأَعْلَى، قَالَ: حَدَّثَنَا هِشَامٌ، عَنْ مُحَمَّدٍ، عَنْ يُونُسَ بْنِ جُبَيْرٍ أَبِي غَلَّابٍ، قَالَ: سَأَلْتُ ابْنَ عُمَرَ، عَنْ رَجُلٍ طَلَّقَ امْرَأَتَهُ وَهِيَ حَائِضٌ، فَقَالَ: تَعْرِفُ عَبْدَ اللَّهِ بْنَ عُمَرَ طَلَّقَ امْرَأ
+::ZOR//FICHE_IBNMAJAH_2022::

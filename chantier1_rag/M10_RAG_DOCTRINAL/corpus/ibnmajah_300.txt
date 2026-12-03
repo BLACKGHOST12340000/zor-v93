@@ -1,0 +1,15 @@
+textid: ibnmajah:300
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:300
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، حَدَّثَنَا إِسْرَائِيلُ، حَدَّثَنَا يُوسُفُ بْنُ أَبِي بُرْدَةَ، قَالَ: سَمِعْتُ أَبِي، يَقُولُ: دَخَلْتُ عَلَى عَائِشَةَ فَسَمِعْتُهَا، تَقُولُ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا خَرَجَ مِنَ الْغَائِطِ، قَالَ: غُفْرَانَكَ .
+traduction: Yusuf bin Abi Burdah narrated: I heard my father say: 'I entered upon 'Aishah, and I heard her say: When the Messenger of Allah exited the toilet, he would say: Ghufranaka (I seek Your forgiveness).' (Sahih) Another chain with similar wording.
+grade: sahih
+chapitre: 2 - The Book of Purification and its Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، حَدَّثَنَا إِسْرَائِيلُ، حَدَّثَنَا يُوسُفُ بْنُ أَبِي بُرْدَةَ، قَالَ: سَمِعْتُ أَبِي، يَقُولُ: دَخَلْتُ عَلَى عَائِشَةَ فَسَمِعْتُهَا، تَقُولُ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا خَرَجَ 
+::ZOR//FICHE_IBNMAJAH_300::

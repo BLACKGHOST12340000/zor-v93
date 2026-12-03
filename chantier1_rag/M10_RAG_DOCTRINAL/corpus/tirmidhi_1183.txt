@@ -1,0 +1,15 @@
+textid: tirmidhi:1183
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1183
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: تَجَاوَزَ اللَّهُ لِأُمَّتِي مَا حَدَّثَتْ بِهِ أَنْفُسَهَا، مَا لَمْ تَكَلَّمْ بِهِ، أَوْ تَعْمَلْ بِهِ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَهْلِ الْعِلْمِ، أَنَّ الرَّجُلَ إِذَا حَدَّثَ نَفْسَهُ بِالطَّلَاقِ لَمْ يَكُنْ شَيْءٌ حَتَّى يَتَكَلَّمَ بِهِ.
+traduction: Abu Hurairah narraed that: The Messenger of Allah said: Allah has permitted my Ummah what occurs in their mines, as long as it is not spoken or acted upon.
+grade: sahih
+chapitre: 14 - The Book on Divorce and Li'an
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: تَجَاوَزَ اللَّهُ لِأُمَّتِي مَا حَدَّثَتْ بِهِ أَنْفُسَهَا، مَا لَمْ تَكَلَّمْ بِهِ، أَوْ تَعْمَلْ بِهِ . قَالَ أَبُ
+::ZOR//FICHE_TIRMIDHI_1183::

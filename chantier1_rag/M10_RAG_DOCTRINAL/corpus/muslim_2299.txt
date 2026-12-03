@@ -1,0 +1,15 @@
+textid: muslim:2299
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2299
+arabe: و حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ سُلَيْمَانَ ح و حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ ح و حَدَّثَنَا إِسْحَقُ أَخْبَرَنَا أَبُو أُسَامَةَ كُلُّهُمْ عَنْ مُحَمَّدِ بْنِ أَبِي إِسْمَعِيلَ بِهَذَا الْإِسْنَادِ نَحْوَهُ
+traduction: This hadith has been narrated by Muhammad b. Isma'il with the same chain of transmitters.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا عَبْدُ الرَّحِيمِ بْنُ سُلَيْمَانَ ح و حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ ح و حَدَّثَنَا إِسْحَقُ أَخْبَرَنَا أَبُو أُسَامَةَ كُلُّهُمْ عَنْ مُحَمَّدِ بْنِ أَبِي إِسْمَعِيلَ بِهَذَا الْإِسْنَادِ نَحْوَهُ
+::ZOR//FICHE_MUSLIM_2299::

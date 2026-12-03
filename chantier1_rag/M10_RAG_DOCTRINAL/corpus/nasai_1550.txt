@@ -1,0 +1,15 @@
+textid: nasai:1550
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1550
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَمُحَمَّدُ بْنُ بَشَّارٍ، عَنْ مُحَمَّدٍ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ مَنْصُورٍ، قال: سَمِعْتُ مُجَاهِدًا يُحَدِّثُ، عَنْ أَبِي عَيَّاشٍ الزُّرَقِيِّ، قال شُعْبَةُ: كَتَبَ بِهِ إِلَيَّ وَقَرَأْتُهُ عَلَيْهِ وَسَمِعْتُهُ مِنْهُ يُحَدِّثُ وَلَكِنِّي حَفِظْتُهُ، قال ابْنُ بَشَّارٍ فِي حَدِيثِهِ: حِفْظِي مِنَ الْكِتَابِ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ مُصَافَّ الْعَدُوِّ بِعُسْفَانَ وَعَلَى الْمُشْرِكِينَ خَالِدُ بْنُ الْوَلِيدِ، 
+traduction: Shu'bah narrated from Mansur who said: I heard Mujahid narrating from Abu Ayyash Az-Zuraqi - Shu'bah said: He had written it for me, and I read it before him, and I heard him narrating it; rather, I even memorized it. Ibn Bashshar said: I memorized it from the book - The Prophet (ﷺ) was drawing up ranks facing the enemy in 'Usfan when the idolaters were led by Khalid bin Al-Walid. The Prophet (ﷺ) led them in praying Zuhr. The idolaters said: 'They have a prayer after this that is dearer to them 
+grade: sahih
+chapitre: 18 - The Book of the Fear Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَمُحَمَّدُ بْنُ بَشَّارٍ، عَنْ مُحَمَّدٍ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ مَنْصُورٍ، قال: سَمِعْتُ مُجَاهِدًا يُحَدِّثُ، عَنْ أَبِي عَيَّاشٍ الزُّرَقِيِّ، قال شُعْبَةُ: كَتَبَ بِهِ إِلَيَّ وَقَرَأْتُهُ عَلَيْهِ وَسَمِعْتُهُ مِنْهُ يُحَدِّثُ وَلَكِنِّي حَفِظْتُ
+::ZOR//FICHE_NASAI_1550::

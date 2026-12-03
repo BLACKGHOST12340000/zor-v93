@@ -1,0 +1,15 @@
+textid: muslim:3335
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3335
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الْمَدَنِيُّ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِح، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يُؤْتَى بِأَوَّلِ الثَّمَرِ، فَيَقُولُ: «اللهُمَّ بَارِكْ لَنَا فِي مَدِينَتِنَا، وَفِي ثِمَارِنَا، وَفِي مُدِّنَا، وَفِي صَاعِنَا بَرَكَةً مَعَ بَرَكَةٍ»، ثُمَّ يُعْطِيهِ أَصْغَرَ مَنْ يَحْضُرُهُ مِنَ الْوِلْدَانِ
+traduction: Abu Huraira (Allah be pleased with him) reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was given the first fruit and he said: O Allah, shower blessings upon us in our city, and in our fruits, in our mudd and in our sa's, blessings upon blessings, and he would then give that to the youngest of the children present there.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الْمَدَنِيُّ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِح، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يُؤْتَى بِأَوَّلِ الثَّمَرِ، فَيَقُولُ: «اللهُمَّ بَارِكْ لَنَا فِي مَدِينَتِنَا
+::ZOR//FICHE_MUSLIM_3335::

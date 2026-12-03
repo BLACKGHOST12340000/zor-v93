@@ -1,0 +1,15 @@
+textid: nasai:2836
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2836
+arabe: أَخْبَرَنَا زِيَادُ بْنُ أَيُّوبَ، قَالَ: حَدَّثَنَا ابْنُ عُلَيَّةَ، قَالَ: أَنْبَأَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ مَا نَقْتُلُ مِنَ الدَّوَابِّ إِذَا أَحْرَمْنَا ؟ قَالَ: خَمْسٌ لَا جُنَاحَ عَلَى مَنْ قَتَلَهُنَّ: الْحِدَأَةُ، وَالْغُرَابُ، وَالْفَأْرَةُ، وَالْعَقْرَبُ، وَالْكَلْبُ الْعَقُورُ .
+traduction: It was narrated that Ibn Umar said: A man said: O Messenger of Allah, what animals may we kill when we are in Ihram?' He said: there are five for which there is no sin in killing them: Kites, crows, mice, scorpions and vicious dogs.'
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا زِيَادُ بْنُ أَيُّوبَ، قَالَ: حَدَّثَنَا ابْنُ عُلَيَّةَ، قَالَ: أَنْبَأَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ مَا نَقْتُلُ مِنَ الدَّوَابِّ إِذَا أَحْرَمْنَا ؟ قَالَ: خَمْسٌ لَا جُنَاحَ عَلَى مَنْ قَتَلَهُنَّ: الْحِدَأَةُ، وَالْغُرَابُ، 
+::ZOR//FICHE_NASAI_2836::

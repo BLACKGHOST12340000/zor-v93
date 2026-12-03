@@ -1,0 +1,15 @@
+textid: muslim:5198
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5198
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ جَبَلَةَ، قَالَ: سَمِعْتُ ابْنَ عُمَرَ، يُحَدِّثُ، قَالَ: «نَهَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنِ الْحَنْتَمَةِ»، فَقُلْتُ: مَا الْحَنْتَمَةُ؟ قَالَ: «الْجَرَّةُ»
+traduction: Jabalah reported: I heard Ibn 'Umar narrating that Allah's messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had forbidden (the preparation of Nabidh) in the pitcher besmeared with pitch. I said to him: What is Huntama? He said: It is a pitcher (besmeared with pitch).
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ جَبَلَةَ، قَالَ: سَمِعْتُ ابْنَ عُمَرَ، يُحَدِّثُ، قَالَ: «نَهَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنِ الْحَنْتَمَةِ»، فَقُلْتُ: مَا الْحَنْتَمَةُ؟ قَالَ: «الْجَرَّةُ»
+::ZOR//FICHE_MUSLIM_5198::

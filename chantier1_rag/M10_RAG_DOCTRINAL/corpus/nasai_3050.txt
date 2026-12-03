@@ -1,0 +1,15 @@
+textid: nasai:3050
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3050
+arabe: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاق، عَنْ عَمْرِو بْنِ مَيْمُونٍ، قَالَ: سَمِعْتُهُ يَقُولُ: شَهِدْتُ عُمَرَ بِجَمْعٍ فَقَالَ: إِنَّ أَهْلَ الْجَاهِلِيَّةِ كَانُوا لَا يُفِيضُونَ حَتَّى تَطْلُعَ الشَّمْسُ، وَيَقُولُونَ أَشْرِقْ ثَبِيرُ، وَإِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَالَفَهُمْ، ثُمَّ أَفَاضَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ .
+traduction: It was narrated that Amr bin Maimun aid: I head him say 'I saw 'Umar in Al-Muzdalifah and he said: The people of the Jahiliyyah would not depart until the sun had risen, and they would say: Shine, O Thabir! The Messenger of Allah differed from them and departed before the sun had risen.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاق، عَنْ عَمْرِو بْنِ مَيْمُونٍ، قَالَ: سَمِعْتُهُ يَقُولُ: شَهِدْتُ عُمَرَ بِجَمْعٍ فَقَالَ: إِنَّ أَهْلَ الْجَاهِلِيَّةِ كَانُوا لَا يُفِيضُونَ حَتَّى تَطْلُعَ الشَّمْسُ، وَيَقُولُونَ أَ
+::ZOR//FICHE_NASAI_3050::

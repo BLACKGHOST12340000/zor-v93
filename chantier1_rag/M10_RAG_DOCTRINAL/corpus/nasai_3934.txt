@@ -1,0 +1,15 @@
+textid: nasai:3934
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3934
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ يَحْيَى بْنِ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ أَسْمَاءَ، عَنْ جُوَيْرِيَةَ، عَنْ مَالِكٍ، عَنِالزُّهْرِيِّ، أَنَّ سَالِمَ بْنَ عَبْدِ اللَّهِ وَذَكَرَ نَحْوَهُ. تَابَعَهُ عُقَيْلُ بْنُ خَالِدٍ.
+traduction: It was narrated from Az-Zuhri that Salim bin 'Abdullah narrated something similar.
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ يَحْيَى بْنِ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ أَسْمَاءَ، عَنْ جُوَيْرِيَةَ، عَنْ مَالِكٍ، عَنِالزُّهْرِيِّ، أَنَّ سَالِمَ بْنَ عَبْدِ اللَّهِ وَذَكَرَ نَحْوَهُ. تَابَعَهُ عُقَيْلُ بْنُ خَالِدٍ.
+::ZOR//FICHE_NASAI_3934::

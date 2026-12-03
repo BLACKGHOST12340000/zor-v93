@@ -1,0 +1,15 @@
+textid: nasai:1575
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1575
+arabe: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكٍ، قال: سَأَلْتُ جَابِرًا أَكَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ قَائِمًا ؟ قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ قَائِمًا ثُمَّ يَقْعُدُ قَعْدَةً ثُمَّ يَقُومُ .
+traduction: It was narrated that Simak said: I asked Jabir: 'Did the Messenger of Allah (ﷺ) deliver the Khutbah standing?' He said: 'The Messenger of Allah (ﷺ) used to deliver the Khutbah standing, then he would sit for a while, then stand up again.'
+grade: sahih
+chapitre: 19 - The Book of the Prayer for the Two `Eids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكٍ، قال: سَأَلْتُ جَابِرًا أَكَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ قَائِمًا ؟ قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ قَائِمًا ثُمَّ يَقْعُ
+::ZOR//FICHE_NASAI_1575::

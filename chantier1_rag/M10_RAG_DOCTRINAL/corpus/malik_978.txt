@@ -1,0 +1,15 @@
+textid: malik:978
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:978
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، أَنَّ أَبَاهُ، كَانَ يَقُولُ فِي الْبَقَرَةِ مِنَ الْوَحْشِ بَقَرَةٌ وَفِي الشَّاةِ مِنَ الظِّبَاءِ شَاةٌ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Hisham ibn Urwa that his\nfather used to say, "For the female of wild animals a cow is given and\nfor the female of gazelles a sheep."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، أَنَّ أَبَاهُ، كَانَ يَقُولُ فِي الْبَقَرَةِ مِنَ الْوَحْشِ بَقَرَةٌ وَفِي الشَّاةِ مِنَ الظِّبَاءِ شَاةٌ ‏.‏
+::ZOR//FICHE_MALIK_978::

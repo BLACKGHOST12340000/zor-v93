@@ -1,0 +1,15 @@
+textid: nasai:989
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:989
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ يَزِيدَ الْمُقْرِئُ، قال: حَدَّثَنَا أَبِي، قال: حَدَّثَنَا حَيْوَةُ، وَذَكَرَ آخَرَ، قَالَا: حَدَّثَنَا جَعْفَرُ بْنُ رَبِيعَةَ، أَنَّ عَبْدَ الرَّحْمَنِ بْنَ هُرْمُزَ حَدَّثَهُ، أَنَّ مُعَاوِيَةَ بْنَ عَبْدِ اللَّهِ بْنِ جَعْفَرٍ حَدَّثَهُ، أَنَّ عَبْدَ اللَّهِ بْنَ عُتْبَةَ بْنِ مَسْعُودٍ حَدَّثَهُ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قَرَأَ فِي صَلَاةِ الْمَغْرِبِ بِ حم، الدُّخَانِ .
+traduction: Mu'awiyah bin Abdullah bin Ja'far narrated that Abdullah bin 'Utbah bin Mas'ud told him that: The Messenger of Allah (ﷺ) recited 'Ha- Mim Ad-Dukhan' in Maghrib.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ يَزِيدَ الْمُقْرِئُ، قال: حَدَّثَنَا أَبِي، قال: حَدَّثَنَا حَيْوَةُ، وَذَكَرَ آخَرَ، قَالَا: حَدَّثَنَا جَعْفَرُ بْنُ رَبِيعَةَ، أَنَّ عَبْدَ الرَّحْمَنِ بْنَ هُرْمُزَ حَدَّثَهُ، أَنَّ مُعَاوِيَةَ بْنَ عَبْدِ اللَّهِ بْنِ جَعْفَرٍ حَدَّثَهُ، أَنَّ عَبْ
+::ZOR//FICHE_NASAI_989::

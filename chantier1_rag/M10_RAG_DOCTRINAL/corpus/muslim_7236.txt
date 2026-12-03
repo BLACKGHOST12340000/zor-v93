@@ -1,0 +1,15 @@
+textid: muslim:7236
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7236
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَسَعِيدُ بْنُ عَمْرٍو الْأَشْعَثِيُّ وَزُهَيْرُ بْنُ حَرْبٍ وَابْنُ أَبِي عُمَرَ قَالُوا حَدَّثَنَا سُفْيَانُ عَنْ الزُّهْرِيِّ بِهَذَا الْإِسْنَادِ وَزَادُوا فِي الْإِسْنَادِ عَنْ سُفْيَانَ فَقَالُوا عَنْ زَيْنَبَ بِنْتِ أَبِي سَلَمَةَ عَنْ حَبِيبَةَ عَنْ أُمِّ حَبِيبَةَ عَنْ زَيْنَبَ بِنْتِ جَحْشٍ
+traduction: This hadith has been narrated on the authority of Zainab bint Jahsh with a slight variation in the chain of transmitters.
+grade: sahih
+chapitre: 53 - The Book of Tribulations and Portents of the Last Hour
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَسَعِيدُ بْنُ عَمْرٍو الْأَشْعَثِيُّ وَزُهَيْرُ بْنُ حَرْبٍ وَابْنُ أَبِي عُمَرَ قَالُوا حَدَّثَنَا سُفْيَانُ عَنْ الزُّهْرِيِّ بِهَذَا الْإِسْنَادِ وَزَادُوا فِي الْإِسْنَادِ عَنْ سُفْيَانَ فَقَالُوا عَنْ زَيْنَبَ بِنْتِ أَبِي سَلَمَةَ عَنْ حَبِيبَةَ عَن
+::ZOR//FICHE_MUSLIM_7236::

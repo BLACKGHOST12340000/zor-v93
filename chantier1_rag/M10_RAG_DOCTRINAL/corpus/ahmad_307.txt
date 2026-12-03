@@ -1,0 +1,15 @@
+textid: ahmad:307
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:307
+arabe: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ زَيْدٍ، أَخْبَرَنَا ابْنُ لَهِيعَةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ يَرِثُ الْوَلَاءَ مَنْ وَرِثَ الْمَالَ مِنْ وَالِدٍ أَوْ وَلَدٍ‏.‏
+traduction: {'narrator': 'It was narrated that ʼUmar bin al-Khattab said:', 'text': 'I heard the Messenger of Allah (ﷺ) say: `The loyalty (wala`) of a freed slave (to his former master) is passed on to the one who inherits his wealth, father or son.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ زَيْدٍ، أَخْبَرَنَا ابْنُ لَهِيعَةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ يَرِثُ الْوَلَاءَ مَنْ وَرِثَ الْمَالَ مِنْ وَالِدٍ
+::ZOR//FICHE_AHMAD_307::

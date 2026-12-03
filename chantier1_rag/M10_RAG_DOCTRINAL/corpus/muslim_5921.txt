@@ -1,0 +1,15 @@
+textid: muslim:5921
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5921
+arabe: وَقَالَ: فَقَالَ أَبُو سَلَمَةَ: قَالَ أَبُو قَتَادَةَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ رَآنِي فَقَدْ رَأَى الْحَقَّ»
+traduction: Abu Qatada reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: He who saw me in dream in fact saw the truth (what is true).
+grade: sahih
+chapitre: 43 - The Book of Dreams
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَقَالَ: فَقَالَ أَبُو سَلَمَةَ: قَالَ أَبُو قَتَادَةَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ رَآنِي فَقَدْ رَأَى الْحَقَّ»
+::ZOR//FICHE_MUSLIM_5921::

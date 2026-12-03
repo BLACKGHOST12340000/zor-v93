@@ -1,0 +1,15 @@
+textid: tirmidhi:424
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:424
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنْ عَاصِمِ بْنِ ضَمْرَةَ، عَنْ عَلِيٍّ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي قَبْلَ الظُّهْرِ أَرْبَعًا وَبَعْدَهَا رَكْعَتَيْنِ قَالَ: وَفِي الْبَاب عَنْ عَائِشَةَ، وَأُمِّ حَبِيبَةَ، قَالَ أَبُو عِيسَى: حَدِيثُ عَلِيٍّ حَدِيثٌ حَسَنٌ، حَدَّثَنَا أَبُو بَكْرٍ الْعَطَّارُ، قَالَ عَلِيُّ بْنُ عَبْدِ اللَّهِ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سُفْيَانَ
+traduction: Ali narrated: The Prophet (PBUH) (S) would pray four Rak'ah before Az-Zuhr and two Rak'ah after it.
+grade: sahih
+chapitre: 3 - The Book on Rulings and issues related to forgetfulness in prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنْ عَاصِمِ بْنِ ضَمْرَةَ، عَنْ عَلِيٍّ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي قَبْلَ الظُّهْرِ أَرْبَعًا وَبَعْدَهَا رَكْعَتَيْنِ قَالَ: وَفِي الْبَاب 
+::ZOR//FICHE_TIRMIDHI_424::

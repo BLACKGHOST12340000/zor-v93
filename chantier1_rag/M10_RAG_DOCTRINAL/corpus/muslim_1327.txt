@@ -1,0 +1,15 @@
+textid: muslim:1327
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1327
+arabe: وحَدَّثَنِيهِ الْحَكَمُ بْنُ مُوسَى، حَدَّثَنَا هِقْلُ بْنُ زِيَادٍ، ح قَالَ: وَحَدَّثَنَا عَلِيُّ بْنُ خَشْرَمٍ، أَخْبَرَنَا عِيسَى يَعْنِي ابْنَ يُونُسَ، جَمِيعًا عَنِ الْأَوْزَاعِيِّ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «إِذَا فَرَغَ أَحَدُكُمْ مِنَ التَّشَهُّدِ» وَلَمْ يَذْكُرِ «الْآخِرَ»
+traduction: Same as Hadees 1326
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ الْحَكَمُ بْنُ مُوسَى، حَدَّثَنَا هِقْلُ بْنُ زِيَادٍ، ح قَالَ: وَحَدَّثَنَا عَلِيُّ بْنُ خَشْرَمٍ، أَخْبَرَنَا عِيسَى يَعْنِي ابْنَ يُونُسَ، جَمِيعًا عَنِ الْأَوْزَاعِيِّ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «إِذَا فَرَغَ أَحَدُكُمْ مِنَ التَّشَهُّدِ» وَلَمْ يَذْكُرِ «الْآخِرَ»
+::ZOR//FICHE_MUSLIM_1327::

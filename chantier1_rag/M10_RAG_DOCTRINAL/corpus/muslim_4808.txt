@@ -1,0 +1,15 @@
+textid: muslim:4808
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4808
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ عُيَيْنَةَ، ح وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: «لَمْ نُبَايِعْ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى الْمَوْتِ، إِنَّمَا بَايَعْنَاهُ عَلَى أَنْ لَا نَفِرَّ
+traduction: It has been narrated (through a different chain of transmitters) on the authority of Jabir who said: While swearing fealty to the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) we did not take the oath to death but that we would not run away (from the battlefield).
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ عُيَيْنَةَ، ح وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: «لَمْ نُبَايِعْ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى الْمَوْتِ، إِنَّمَا بَايَعْنَاهُ عَلَى أَنْ لَا نَفِرَّ
+::ZOR//FICHE_MUSLIM_4808::

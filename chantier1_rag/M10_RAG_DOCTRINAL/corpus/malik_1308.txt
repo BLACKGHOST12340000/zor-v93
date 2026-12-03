@@ -1,0 +1,15 @@
+textid: malik:1308
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1308
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ لاَ تَبِيتُ الْمُتَوَفَّى عَنْهَا زَوْجُهَا وَلاَ الْمَبْتُوتَةُ إِلاَّ فِي بَيْتِهَا ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Abdullan ibn Umar\nsaid, "The only place a woman whose husband has died and a woman who\nis absolutely divorced can spend the night is in their houses."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ لاَ تَبِيتُ الْمُتَوَفَّى عَنْهَا زَوْجُهَا وَلاَ الْمَبْتُوتَةُ إِلاَّ فِي بَيْتِهَا ‏.‏
+::ZOR//FICHE_MALIK_1308::

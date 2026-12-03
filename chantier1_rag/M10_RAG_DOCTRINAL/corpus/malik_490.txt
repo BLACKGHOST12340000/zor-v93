@@ -1,0 +1,15 @@
+textid: malik:490
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:490
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، مَوْلَى ابْنِ عُمَرَ أَنَّ رَجُلاً، مِنْ أَهْلِ مِصْرَ أَخْبَرَهُ أَنَّ عُمَرَ بْنَ الْخَطَّابِ قَرَأَ سُورَةَ الْحَجِّ فَسَجَدَ فِيهَا سَجْدَتَيْنِ ثُمَّ قَالَ إِنَّ هَذِهِ السُّورَةَ فُضِّلَتْ بِسَجْدَتَيْنِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi, the mawla of Ibn Umar\nthat a man from Egypt told him that Umar ibn al-Khattab recited Surat\nal-Hajj (Sura 22) and prostrated twice in it, and then said, "This\nsura has been given special preference by having two prostrations in\nit."'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Qur'an
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، مَوْلَى ابْنِ عُمَرَ أَنَّ رَجُلاً، مِنْ أَهْلِ مِصْرَ أَخْبَرَهُ أَنَّ عُمَرَ بْنَ الْخَطَّابِ قَرَأَ سُورَةَ الْحَجِّ فَسَجَدَ فِيهَا سَجْدَتَيْنِ ثُمَّ قَالَ إِنَّ هَذِهِ السُّورَةَ فُضِّلَتْ بِسَجْدَتَيْنِ ‏.‏
+::ZOR//FICHE_MALIK_490::

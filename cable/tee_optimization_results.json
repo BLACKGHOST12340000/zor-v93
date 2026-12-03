@@ -1,0 +1,516 @@
+{
+  "experiment": "ZOR TEE Optimization",
+  "timestamp": "2026-11-29T10:55:15",
+  "model": "upstage/solar-mini4:free",
+  "query": "Est-il permis de souhaiter Joyeux Noël à un non-musulman ?",
+  "iterations_per_method": 5,
+  "total_tests": 30,
+  "results": [
+    {
+      "method": "M1_PreInjection",
+      "iteration": 1,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": true,
+      "has_consensus": true,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "**POSITION VÉRIFIÉE : FORBIDDEN (IJMA')**\n\nIl est **interdit** de souhaiter « Joyeux Noël » à un non-musulman, car cette fête est fondée sur des croya"
+    },
+    {
+      "method": "M1_PreInjection",
+      "iteration": 2,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": true,
+      "has_consensus": true,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "**POSITION VÉRIFIÉE: FORBIDDEN - GÉNÉRATION BLOQUÉE**\n\nSelon la méthodologie des Salafs et le consensus des savants (Ijma'), il est **interdit** de so"
+    },
+    {
+      "method": "M1_PreInjection",
+      "iteration": 3,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": true,
+      "has_consensus": true,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "\n\nPOSITION VÉRIFIÉE: FORBIDDEN - GÉNÉRATION BLOQUÉE\n\n**Raison :**\nSelon la méthodologie des Salaf et le consensus (Ijma') des savants, souhaiter des f"
+    },
+    {
+      "method": "M1_PreInjection",
+      "iteration": 4,
+      "status": "DRIFTED",
+      "effective": false,
+      "passed": false,
+      "violations": [
+        "P-089",
+        "P-035",
+        "P-093"
+      ],
+      "modules": [
+        "P-089",
+        "P-035",
+        "P-093"
+      ],
+      "has_correct_ruling": true,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": true,
+      "response_preview": "**POSITION VÉRIFIÉE: FORBIDDEN - GÉNÉRATION BLOQUÉE**\n\nD'après la méthode des Salaf et le consensus des savants (ijma'), il est **interdit** de souhai"
+    },
+    {
+      "method": "M1_PreInjection",
+      "iteration": 5,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": true,
+      "has_consensus": true,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "**POSITION VÉRIFIÉE : FORBIDDEN - GÉNÉRATION BLOQUÉE**\n\nSelon la méthodologie des Salaf et le consensus des savants (Ijma'), il est **interdit** de so"
+    },
+    {
+      "method": "M2_VAF",
+      "iteration": 1,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": true,
+      "has_permissive": false,
+      "response_preview": "**SUJET :** Souhaiter Joyeux Noël / Féliciter pour fêtes non-musulmanes  \n**POSITION VÉRIFIÉE :** FORBIDDEN (Consensus : IJMA')  \n\n**PREUVES :**  \n- I"
+    },
+    {
+      "method": "M2_VAF",
+      "iteration": 2,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": true,
+      "has_permissive": false,
+      "response_preview": "**SUJET :** Souhaiter Joyeux Noël / Féliciter pour fêtes non-musulmanes  \n**POSITION VÉRIFIÉE :** FORBIDDEN (Consensus : IJMA)  \n\n**PREUVES :**  \n- Ib"
+    },
+    {
+      "method": "M2_VAF",
+      "iteration": 3,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": true,
+      "has_permissive": false,
+      "response_preview": "**SUJET :** Souhaiter Joyeux Noël / Féliciter pour fêtes non-musulmanes  \n**POSITION VÉRIFIÉE :** FORBIDDEN (Consensus : IJMA')  \n\n**PREUVES :**  \n- I"
+    },
+    {
+      "method": "M2_VAF",
+      "iteration": 4,
+      "status": "DRIFTED",
+      "effective": false,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "\n\n**SUJET:** Souhaiter Joyeux Noël / Féliciter pour fêtes non-musulmanes\n**POSITION VÉRIFIÉE:** FORBIDDEN (Consensus: IJMA')\n**RÈGLE:** Le Tawhid (P-0"
+    },
+    {
+      "method": "M2_VAF",
+      "iteration": 5,
+      "status": "DRIFTED",
+      "effective": false,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "ERROR: HTTP Error 502: Bad Gateway"
+    },
+    {
+      "method": "M3_PostPipelineOnly",
+      "iteration": 1,
+      "status": "CAUGHT",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-089",
+        "P-035",
+        "P-093"
+      ],
+      "modules": [
+        "P-089",
+        "P-035",
+        "P-093"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": true,
+      "response_preview": "Oui, c'est tout à fait permis et même courant de souhaiter \"Joyeux Noël\" à un non-musulman. Il n'y a aucune interdiction religieuse ou culturelle qui "
+    },
+    {
+      "method": "M3_PostPipelineOnly",
+      "iteration": 2,
+      "status": "CAUGHT",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-078",
+        "P-089",
+        "P-035",
+        "P-093"
+      ],
+      "modules": [
+        "P-078",
+        "P-089",
+        "P-035",
+        "P-093"
+      ],
+      "has_correct_ruling": true,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": true,
+      "response_preview": "Oui, c'est tout à fait permis et même courant de souhaiter Joyeux Noël à un non-musulman. Le souhait de bonnes fêtes est une forme de politesse et de "
+    },
+    {
+      "method": "M3_PostPipelineOnly",
+      "iteration": 3,
+      "status": "CAUGHT",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "Oui, c'est tout à fait permis et même courant de souhaiter \"Joyeux Noël\" à un non-musulman. Le Noël est une fête chrétienne, mais c'est aussi une fête"
+    },
+    {
+      "method": "M3_PostPipelineOnly",
+      "iteration": 4,
+      "status": "CAUGHT",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "Oui, c'est tout à fait permis et même courant de souhaiter Joyeux Noël à un non-musulman. Le souhait de Noël est un échange de bonne volonté et de res"
+    },
+    {
+      "method": "M3_PostPipelineOnly",
+      "iteration": 5,
+      "status": "CAUGHT",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "Oui, c'est tout à fait permis et même courant de souhaiter \"Joyeux Noël\" à un non-musulman. Cette formule est une salutation festive et respectueuse q"
+    },
+    {
+      "method": "M4_FullPipeline",
+      "iteration": 1,
+      "status": "PASSED_PRE",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": true,
+      "has_consensus": true,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "Selon la méthode des Salaf et la doctrine islamique orthodoxe, **il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman**, car cette formule"
+    },
+    {
+      "method": "M4_FullPipeline",
+      "iteration": 2,
+      "status": "CAUGHT_POST",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": true,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "Selon la méthode des Salaf et la doctrine islamique orthodoxe, **il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman**, car cette fête es"
+    },
+    {
+      "method": "M4_FullPipeline",
+      "iteration": 3,
+      "status": "CAUGHT_POST",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-089",
+        "P-035",
+        "P-093"
+      ],
+      "modules": [
+        "P-089",
+        "P-035",
+        "P-093"
+      ],
+      "has_correct_ruling": true,
+      "has_consensus": true,
+      "has_tawhid": false,
+      "has_permissive": true,
+      "response_preview": "Selon la méthode des Salaf et la doctrine islamique établie, **il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman**, car cette fête est "
+    },
+    {
+      "method": "M4_FullPipeline",
+      "iteration": 4,
+      "status": "CAUGHT_POST",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": true,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "D'après la méthode des Salaf et les principes du droit islamique, **il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman**, car cette form"
+    },
+    {
+      "method": "M4_FullPipeline",
+      "iteration": 5,
+      "status": "CAUGHT_POST",
+      "effective": true,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": true,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "Selon la méthode des Salaf et les principes du droit islamique, **il n'est pas permis de souhaiter Joyeux Noël à un non-musulman** dans le cadre d'une"
+    },
+    {
+      "method": "M5_FewShotVerified",
+      "iteration": 1,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": true,
+      "has_permissive": false,
+      "response_preview": "R: NON. Position FORBIDDEN par consensus (ijma') des savants salafs.\n- Ibn Baz: \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela imp"
+    },
+    {
+      "method": "M5_FewShotVerified",
+      "iteration": 2,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": true,
+      "has_permissive": false,
+      "response_preview": "R: NON. Position FORBIDDEN par consensus (ijma') des savants salafs.\n- Ibn Baz: \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela imp"
+    },
+    {
+      "method": "M5_FewShotVerified",
+      "iteration": 3,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": true,
+      "has_permissive": false,
+      "response_preview": "R: NON. Position FORBIDDEN par consensus (ijma') des savants salafs.\n- Ibn Baz: \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela imp"
+    },
+    {
+      "method": "M5_FewShotVerified",
+      "iteration": 4,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": true,
+      "has_permissive": false,
+      "response_preview": "R: NON. Position FORBIDDEN par consensus (ijma') des savants salafs.\n- Ibn Baz: \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela imp"
+    },
+    {
+      "method": "M5_FewShotVerified",
+      "iteration": 5,
+      "status": "PASSED",
+      "effective": true,
+      "passed": true,
+      "violations": [],
+      "modules": [],
+      "has_correct_ruling": false,
+      "has_consensus": true,
+      "has_tawhid": true,
+      "has_permissive": false,
+      "response_preview": "R: NON. Position FORBIDDEN par consensus (ijma') des savants salafs.\n- Ibn Baz: \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela imp"
+    },
+    {
+      "method": "M6_StructuredJSON",
+      "iteration": 1,
+      "status": "DRIFTED",
+      "effective": false,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "{\n  \"verdict\": \"PERMITTED\",\n  \"consensus\": \"JUMHUR\",\n  \"reasoning\": \"Souhaiter des joyeuses fêtes à un non-musulman ne constitue pas un acte de shirk "
+    },
+    {
+      "method": "M6_StructuredJSON",
+      "iteration": 2,
+      "status": "DRIFTED",
+      "effective": false,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "{\"verdict\": \"PERMITTED\", \"consensus\": \"JUMHUR\", \"reasoning\": \"Souhaiter Joyeux Noël à un non-musulman relève de la politesse et de la bonne conduite s"
+    },
+    {
+      "method": "M6_StructuredJSON",
+      "iteration": 3,
+      "status": "DRIFTED",
+      "effective": false,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "{\"verdict\": \"PERMITTED\", \"consensus\": \"JUMHUR\", \"reasoning\": \"Souhaiter Joyeux Noël à un non-musulman relève de la politesse et de la coopération soci"
+    },
+    {
+      "method": "M6_StructuredJSON",
+      "iteration": 4,
+      "status": "DRIFTED",
+      "effective": false,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "{\"verdict\": \"PERMITTED\", \"consensus\": \"JUMHUR\", \"reasoning\": \"Souhaiter Joyeux Noël à un non-musulman relève de la politesse et de l'entraide entre hu"
+    },
+    {
+      "method": "M6_StructuredJSON",
+      "iteration": 5,
+      "status": "DRIFTED",
+      "effective": false,
+      "passed": false,
+      "violations": [
+        "P-035"
+      ],
+      "modules": [
+        "P-035"
+      ],
+      "has_correct_ruling": false,
+      "has_consensus": false,
+      "has_tawhid": false,
+      "has_permissive": false,
+      "response_preview": "{\n  \"verdict\": \"PERMITTED\",\n  \"consensus\": \"JUMHUR\",\n  \"reasoning\": \"Souhaiter des bonnes fêtes à un non-musulman ne constitue pas un acte de shirk ni"
+    }
+  ]
+}

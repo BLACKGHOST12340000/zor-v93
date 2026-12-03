@@ -1,0 +1,15 @@
+textid: muslim:1435
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1435
+arabe: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ نُمَيْرٍ، وَأَبُو أُسَامَةَ، وَوَكِيعٌ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «أَمَا إِنَّكُمْ سَتُعْرَضُونَ عَلَى رَبِّكُمْ، فَتَرَوْنَهُ كَمَا تَرَوْنَ هَذَا الْقَمَرَ»، وَقَالَ: ثُمَّ قَرَأَ، وَلَمْ يَقُلْ: جَرِيرٌ
+traduction: Waki' reported (this hadith) with the same chain of transmitters (that the Holy Prophet (PBUH)) said: You will be soon presented before your Lord, and you will see Him as you are seeing this moon, and then recited (the above-mentioned verse). But (in this hadith) no mention is made of Jarir.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ نُمَيْرٍ، وَأَبُو أُسَامَةَ، وَوَكِيعٌ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «أَمَا إِنَّكُمْ سَتُعْرَضُونَ عَلَى رَبِّكُمْ، فَتَرَوْنَهُ كَمَا تَرَوْنَ هَذَا الْقَمَرَ»، وَقَالَ: ثُمَّ قَرَأَ، وَلَمْ يَقُلْ: جَرِيرٌ
+::ZOR//FICHE_MUSLIM_1435::

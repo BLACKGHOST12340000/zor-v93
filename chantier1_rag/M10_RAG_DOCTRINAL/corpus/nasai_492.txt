@@ -1,0 +1,15 @@
+textid: nasai:492
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:492
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ وَمُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ يَحْيَى، عَنْ عَبْدِ الْمَلِكِ، قال: حَدَّثَنَا سَعِيدُ بْنُ جُبَيْرٍ، عَنْ ابْنِ عُمَرَ، قال: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي عَلَى دَابَّتِهِ وَهُوَ مُقْبِلٌ مِنْ مَكَّةَ إِلَى الْمَدِينَةِ، وَفِيهِ أُنْزِلَتْ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ سورة البقرة آية 115 .
+traduction: It was narrated that Ibn 'Umar said: The Messenger of Allah (ﷺ) used to pray while on his animal when he was coming back from Makkah to Madinah. Concerning this, the verse was revealed: So wherever you turn (yourselves or your faces) there is the Face of Allah.' [1] [1] Al-Baqarah 2:115.
+grade: sahih
+chapitre: 5 - The Book of Salah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ وَمُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ يَحْيَى، عَنْ عَبْدِ الْمَلِكِ، قال: حَدَّثَنَا سَعِيدُ بْنُ جُبَيْرٍ، عَنْ ابْنِ عُمَرَ، قال: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي عَلَى دَابَّتِهِ وَهُوَ مُقْبِلٌ مِنْ مَكَّةَ إِلَى الْمَدِينَةِ، وَفِيه
+::ZOR//FICHE_NASAI_492::

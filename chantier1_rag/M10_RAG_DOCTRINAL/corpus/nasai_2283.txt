@@ -1,0 +1,15 @@
+textid: nasai:2283
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2283
+arabe: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ عَبْدِ الْكَرِيمِ، قَالَ: حَدَّثَنَا سَهْلُ بْنُ بَكَّارٍ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ أَبِي بِشْرٍ، عَنْ هَانِئِ بْنِ عَبْدِ اللَّهِ بْنِ الشِّخِّيرِ، عَنْ أَبِيهِ، قَالَ: كُنْتُ مُسَافِرًا فَأَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ يَأْكُلُ، وَأَنَا صَائِمٌ، فَقَالَ: هَلُمَّ ، قُلْتُ: إِنِّي صَائِمٌ، قَالَ: أَتَدْرِي مَا وَضَعَ اللَّهُ عَنِ الْمُسَافِرِ ؟ ، قُلْتُ: وَمَا وَضَعَ اللَّهُ عَنِ الْمُسَافِرِ ؟ قَالَ: الصَّوْمَ وَشَطْ
+traduction: It was narrated from Hani bin 'Abdullah bin Shikhkhir that his father said: I was traveling and I came to the Prophet when he was eating and I was fasting. He said: 'Come and eat.' I said: 'I am fasting.' He said: 'Do you know what Allah has waived for the traveler?' he said: 'Do you know what Allah has waived for the traveler?' I said: 'What has Allah waived for the traveler?' He said: 'Fasting and half of the prayer. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ عَبْدِ الْكَرِيمِ، قَالَ: حَدَّثَنَا سَهْلُ بْنُ بَكَّارٍ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ أَبِي بِشْرٍ، عَنْ هَانِئِ بْنِ عَبْدِ اللَّهِ بْنِ الشِّخِّيرِ، عَنْ أَبِيهِ، قَالَ: كُنْتُ مُسَافِرًا فَأَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ 
+::ZOR//FICHE_NASAI_2283::

@@ -1,0 +1,15 @@
+textid: ibnmajah:2903
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2903
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ عَزْرَةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ ابْنِ عَبَّاسٍ: أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سَمِعَ رَجُلًا يَقُولُ: لَبَّيْكَ عَنْ شُبْرُمَةَ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ شُبْرُمَةُ؟ ، قَالَ: قَرِيبٌ لِي، قَالَ: هَلْ حَجَجْتَ قَطُّ؟ ، قَالَ: لَا، قَالَ: فَاجْعَلْ هَذِهِ عَنْ نَفْسِكَ، ثُمَّ أحْجُجَّ عَنْ شُبْرُم
+traduction: It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) heard a man saying: “Labbaik ‘an Shubrumah (Here I am (O Allah) on behalf of Shubrumah.” The Messenger of Allah (ﷺ) said: “Who is Shubrumah?” He said: “A relative of mine.” He said: “Have you ever performed Hajj?” He said: “No.” He said: “Then make this for yourself, then perform Hajj on behalf of Shubrumah.”
+grade: sahih
+chapitre: 27 - The Chapter on Hajj Rituals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ عَزْرَةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ ابْنِ عَبَّاسٍ: أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سَمِعَ رَجُلًا يَقُولُ: لَبَّيْكَ عَنْ شُبْرُمَةَ، فَقَال
+::ZOR//FICHE_IBNMAJAH_2903::

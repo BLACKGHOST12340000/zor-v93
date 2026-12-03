@@ -1,0 +1,15 @@
+textid: nasai:4745
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4745
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، قَالَ: حَدَّثَنَا أَبُو هِشَامٍ، قَالَ: حَدَّثَنَا أَبَانُ بْنُ يَزِيدَ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ: أَنَّ يَهُودِيًّا أَخَذَ أَوْضَاحًا مِنْ جَارِيَةٍ، ثُمَّ رَضَخَ رَأْسَهَا بَيْنَ حَجَرَيْنِ، فَأَدْرَكُوهَا وَبِهَا رَمَقٌ، فَجَعَلُوا يَتَّبِعُونَ بِهَا النَّاسَ، هُوَ هَذَا، هُوَ هَذَا، قَالَتْ: نَعَمْ،  فَأَمَرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَرُضِخَ رَأْسُهُ بَيْنَ حَجَرَيْنِ .
+traduction: It was narrated from Anas bin Malik that: a Jew took some jewelry from a girl, then he crushed her head between two rocks. They found her as she was breathing her last, and they took her around among the people (saying); Was it this one? Was it this one? (When) she said yes, the Messenger of Allah ordered that his head be crushed between two rocks.
+grade: sahih
+chapitre: 46 - The Book of Oaths (qasamah), Retaliation and Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، قَالَ: حَدَّثَنَا أَبُو هِشَامٍ، قَالَ: حَدَّثَنَا أَبَانُ بْنُ يَزِيدَ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ: أَنَّ يَهُودِيًّا أَخَذَ أَوْضَاحًا مِنْ جَارِيَةٍ، ثُمَّ رَضَخَ رَأْسَهَا بَيْنَ حَجَرَيْنِ، فَأَدْرَكُوهَا وَبِهَا رَمَقٌ،
+::ZOR//FICHE_NASAI_4745::

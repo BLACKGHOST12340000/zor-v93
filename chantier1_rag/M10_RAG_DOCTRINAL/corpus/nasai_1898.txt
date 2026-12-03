@@ -1,0 +1,15 @@
+textid: nasai:1898
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1898
+arabe: أَخْبَرَنَا إِسْحَاقُ، قال: أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، قال: حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: كُفِّنَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي ثَلَاثَةِ أَثْوَابٍ سُحُولِيَّةٍ بِيضٍ .
+traduction: It was narrated from Samurah that the Prophet said: Wear white clothes for they are purer and better, and shroud your dead in them. '
+grade: sahih
+chapitre: 21 - The Book of Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ، قال: أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، قال: حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: كُفِّنَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي ثَلَاثَةِ أَثْوَابٍ سُحُولِيَّةٍ بِيضٍ .
+::ZOR//FICHE_NASAI_1898::

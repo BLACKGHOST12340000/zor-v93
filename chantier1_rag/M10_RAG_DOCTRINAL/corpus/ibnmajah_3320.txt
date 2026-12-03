@@ -1,0 +1,15 @@
+textid: ibnmajah:3320
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3320
+arabe: حَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ، حَدَّثَنَا صَفْوَانُ بْنُ عِيسَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، عَنْ جَدِّهِ، قَالَ: سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: كُلُوا الزَّيْتَ وَادَّهِنُوا بِهِ، فَإِنَّهُ مُبَارَكٌ .
+traduction: ‘Abdullah bin Sa’eed narrated that his grandfather said: “I heard Abu Hurairah say: The Messenger of Allah (ﷺ) said: ‘Eat (olive) oil and anoint yourselves with it, for it is blessed.’”
+grade: sahih
+chapitre: 31 - The Chapter on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ، حَدَّثَنَا صَفْوَانُ بْنُ عِيسَى، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، عَنْ جَدِّهِ، قَالَ: سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: كُلُوا الزَّيْتَ وَادَّهِنُوا بِهِ، فَإِنَّهُ مُبَارَكٌ .
+::ZOR//FICHE_IBNMAJAH_3320::

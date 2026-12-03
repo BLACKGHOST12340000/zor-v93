@@ -1,0 +1,15 @@
+textid: ibnmajah:2245
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2245
+arabe: حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ يُونُسَ بْنِ عُبَيْدٍ، عَنْ الْحَسَنِ، عَنْ عُقْبَةَ بْنِ عَامِرٍ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا عُهْدَةَ بَعْدَ أَرْبَعٍ .
+traduction: It was narrated from 'Uqbah bin 'Amir that the Messenger of Allah (ﷺ) said: There is no contractual obligation after four (days).
+grade: sahih
+chapitre: 14 - The Chapter on Business Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ يُونُسَ بْنِ عُبَيْدٍ، عَنْ الْحَسَنِ، عَنْ عُقْبَةَ بْنِ عَامِرٍ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا عُهْدَةَ بَعْدَ أَرْبَعٍ .
+::ZOR//FICHE_IBNMAJAH_2245::

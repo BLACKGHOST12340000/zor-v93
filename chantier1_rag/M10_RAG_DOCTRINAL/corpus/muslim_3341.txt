@@ -1,0 +1,15 @@
+textid: muslim:3341
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3341
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنِ الشَّيْبَانِيِّ، عَنْ يُسَيْرِ بْنِ عَمْرٍو، عَنْ سَهْلِ بْنِ حُنَيْفٍ، قَالَ: أَهْوَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِيَدِهِ إِلَى الْمَدِينَةِ، فَقَالَ: «إِنَّهَا حَرَمٌ آمِنٌ»
+traduction: Sahl b. Hunif reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) pointed with his hands towards Medina and said: That is a sacred territory and a place of safety.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنِ الشَّيْبَانِيِّ، عَنْ يُسَيْرِ بْنِ عَمْرٍو، عَنْ سَهْلِ بْنِ حُنَيْفٍ، قَالَ: أَهْوَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِيَدِهِ إِلَى الْمَدِينَةِ، فَقَالَ: «إِنَّهَا حَرَمٌ آمِنٌ»
+::ZOR//FICHE_MUSLIM_3341::

@@ -1,0 +1,15 @@
+textid: malik:443
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:443
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، أَنَّ أَبَاهُ الْقَاسِمَ، كَانَ يُصَلِّي قَبْلَ أَنْ يَغْدُوَ، إِلَى الْمُصَلَّى أَرْبَعَ رَكَعَاتٍ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Abd ar-Rahman ibn al-Qasim\nthat his father used to pray four rakas before he went to the place of\nprayer.'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Two 'Ids
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ، أَنَّ أَبَاهُ الْقَاسِمَ، كَانَ يُصَلِّي قَبْلَ أَنْ يَغْدُوَ، إِلَى الْمُصَلَّى أَرْبَعَ رَكَعَاتٍ ‏.‏
+::ZOR//FICHE_MALIK_443::

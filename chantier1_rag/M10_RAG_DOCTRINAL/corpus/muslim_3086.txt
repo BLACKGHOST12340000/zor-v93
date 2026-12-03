@@ -1,0 +1,15 @@
+textid: muslim:3086
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3086
+arabe: وحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا مُحَمَّدُ بْنُ بَكْرٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَقَالَ: إِلَّا طَوَافًا وَاحِدًا، طَوَافَهُ الْأَوَّلَ
+traduction: Ibn Juraij reported on the same authority a hadith like that, and said: But one Tawaf and that was the first Tawaf.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا مُحَمَّدُ بْنُ بَكْرٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَقَالَ: إِلَّا طَوَافًا وَاحِدًا، طَوَافَهُ الْأَوَّلَ
+::ZOR//FICHE_MUSLIM_3086::

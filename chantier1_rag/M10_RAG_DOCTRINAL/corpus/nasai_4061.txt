@@ -1,0 +1,15 @@
+textid: nasai:4061
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4061
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاق، عَنْ عَامِرٍ، عَنْ جَرِيرٍ، قَالَ: أَيُّمَا عَبْدٍ أَبَقَ مِنْ مَوَالِيهِ وَلَحِقَ بِالْعَدُوِّ، فَقَدْ أَحَلَّ بِنَفْسِهِ .
+traduction: It was narrated that Jarir said: Any slave who runs away from his masters and joins the enemy, he has made it permissible to shed his blood.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاق، عَنْ عَامِرٍ، عَنْ جَرِيرٍ، قَالَ: أَيُّمَا عَبْدٍ أَبَقَ مِنْ مَوَالِيهِ وَلَحِقَ بِالْعَدُوِّ، فَقَدْ أَحَلَّ بِنَفْسِهِ .
+::ZOR//FICHE_NASAI_4061::

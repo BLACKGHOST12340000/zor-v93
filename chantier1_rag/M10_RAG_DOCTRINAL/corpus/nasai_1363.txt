@@ -1,0 +1,15 @@
+textid: nasai:1363
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1363
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ خَشْرَمٍ، قَالَ: أَنْبَأَنَا عِيسَى بْنُ يُونُسَ، عَنِ الْأَوْزَاعِيِّ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ النِّسَاءُ يُصَلِّينَ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْفَجْرَ، فَكَانَ إِذَا سَلَّمَ انْصَرَفْنَ مُتَلَفِّعَاتٍ بِمُرُوطِهِنَّ فَلَا يُعْرَفْنَ مِنَ الْغَلَسِ .
+traduction: It was narrated that 'Aishah said: Women used to pray fajr with the Messenger of Allah (ﷺ), and when he said the taslim they would leave, wrapped in their Mirts, unrecognizable because of the darkness.
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ خَشْرَمٍ، قَالَ: أَنْبَأَنَا عِيسَى بْنُ يُونُسَ، عَنِ الْأَوْزَاعِيِّ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ النِّسَاءُ يُصَلِّينَ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْفَجْرَ، فَكَانَ إِذَا سَلَّمَ انْصَرَفْنَ مُتَلَفِّعَاتٍ ب
+::ZOR//FICHE_NASAI_1363::

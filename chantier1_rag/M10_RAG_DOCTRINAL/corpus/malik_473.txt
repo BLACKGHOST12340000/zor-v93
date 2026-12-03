@@ -1,0 +1,17 @@
+textid: malik:473
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:473
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ لاَ تَمْنَعُوا إِمَاءَ اللَّهِ مَسَاجِدَ اللَّهِ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that Abdullah\nibn Umar said, "The Messenger of Allah, may Allah bless him and grant\nhim peace, said, \'Do not forbid the female slaves of Allah from (going\ninto) the mosques of Allah.\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Qibla
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ لاَ تَمْنَعُوا إِمَاءَ اللَّهِ مَسَاجِدَ اللَّهِ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_473::

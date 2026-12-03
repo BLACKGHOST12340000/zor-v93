@@ -1,0 +1,15 @@
+textid: muslim:99
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:99
+arabe: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ عُمَارَةَ وَهُوَ ابْنُ الْقَعْقَاعِ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «سَلُونِي»، فَهَابُوهُ أَنْ يَسْأَلُوهُ، فَجَاءَ رَجُلٌ، فَجَلَسَ عِنْدَ رُكْبَتَيْهِ، فَقَالَ: يَا رَسُولَ اللهِ، مَا الْإِسْلَامُ؟ قَالَ: «لَا تُشْرِكُ بِاللهِ شَيْئًا، وَتُقِيمُ الصَّلَاةَ، وَتُؤْتِي الزَّكَاةَ، وَتَصُومُ رَمَضَانَ»، قَالَ: صَدَقْتَ، قَالَ: يَا رَسُولَ اللهِ، مَا الْإِيمَانُ؟ قَال
+traduction: It is narrated on the authority of Abu Huraira that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: Ask me (about matters pertaining to religion), but they (the Companions of the Holy Prophet (PBUH)) were too much overawed out of profound respect for him to ask him (anything). In the meanwhile a man came there, and sat near his knees and said: Messenger of Allah, what al-lslam is? -to which he (the Holy Prophet (PBUH)) replied: You must not associate anything with Allah, and establish 
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ عُمَارَةَ وَهُوَ ابْنُ الْقَعْقَاعِ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «سَلُونِي»، فَهَابُوهُ أَنْ يَسْأَلُوهُ، فَجَاءَ رَجُلٌ، فَجَلَسَ عِنْدَ رُكْبَتَيْهِ، فَقَالَ: يَا ر
+::ZOR//FICHE_MUSLIM_99::

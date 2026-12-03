@@ -1,0 +1,15 @@
+textid: ibnmajah:1643
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1643
+arabe: حدثنا ابو كريب محمد بن العلاء ، حدثنا ابو بكر بن عياش ، عن الاعمش ، عن ابي صالح ، عن ابي هريرة ، عن رسول الله صلى الله عليه وسلم قال: "إذا كانت اول ليلة من رمضان صفدت الشياطين، ومردة الجن، وغلقت ابواب النار، فلم يفتح منها باب، وفتحت ابواب الجنة، فلم يغلق منها باب، ونادى مناد يا باغي الخير اقبل، ويا باغي الشر اقصر، ولله عتقاء من النار، وذلك في كل ليلة".
+traduction: It was narrated from Jabir that the Messenger of Allah (ﷺ) said: “At every breaking of the fast Allah has people whom He frees (from the Fire), and that happens every night.”
+grade: sahih
+chapitre: 9 - Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا ابو كريب محمد بن العلاء ، حدثنا ابو بكر بن عياش ، عن الاعمش ، عن ابي صالح ، عن ابي هريرة ، عن رسول الله صلى الله عليه وسلم قال: "إذا كانت اول ليلة من رمضان صفدت الشياطين، ومردة الجن، وغلقت ابواب النار، فلم يفتح منها باب، وفتحت ابواب الجنة، فلم يغلق منها باب، ونادى مناد يا باغي الخير اقبل، ويا 
+::ZOR//FICHE_IBNMAJAH_1643::

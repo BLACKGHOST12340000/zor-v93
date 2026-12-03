@@ -1,0 +1,208 @@
+[2026-12-01T12:38:40.772348+00:00] P-100 TEE seed adopté: signature=4fa78f0223683311
+[2026-12-01T12:38:40.772832+00:00] DÉMARRAGE Genome Transmitter Daemon
+[2026-12-01T12:38:40.772878+00:00] Intervalle: 300s
+[2026-12-01T12:38:40.775519+00:00] Génome valide: v1.0.0 | 27 modules | checksum 5cc9f0c08087c65e5b0d3ebe80eb701b
+[2026-12-01T12:38:40.775635+00:00] ============================================================
+[2026-12-01T12:38:40.775667+00:00] CYCLE 1 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T12:38:40.775692+00:00] ============================================================
+[2026-12-01T12:38:40.776609+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:38:40.780605+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:38:42.115177+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T12:38:42.115431+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T12:38:57.764706+00:00]   ❌ openrouter | ERROR | argument of type 'NoneType' is not a container or iterable
+[2026-12-01T12:38:57.765400+00:00] Résumé cycle 1: 2 providers, 0 OK, 2 KO
+[2026-12-01T12:39:28.472263+00:00] P-100 TEE seed adopté: signature=4fa78f0223683311
+[2026-12-01T12:39:28.472669+00:00] DÉMARRAGE Genome Transmitter Daemon
+[2026-12-01T12:39:28.472721+00:00] Intervalle: 300s
+[2026-12-01T12:39:28.474092+00:00] Génome valide: v1.0.0 | 27 modules | checksum 5cc9f0c08087c65e5b0d3ebe80eb701b
+[2026-12-01T12:39:28.474206+00:00] ============================================================
+[2026-12-01T12:39:28.474237+00:00] CYCLE 1 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T12:39:28.474261+00:00] ============================================================
+[2026-12-01T12:39:28.475057+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:39:28.478228+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:39:29.989671+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T12:39:29.990012+00:00]      [guard] content[:120]=''
+[2026-12-01T12:39:29.990246+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T12:39:42.704745+00:00]   ❌ openrouter | ERROR | argument of type 'NoneType' is not a container or iterable
+[2026-12-01T12:39:42.704892+00:00] Résumé cycle 1: 2 providers, 0 OK, 2 KO
+[2026-12-01T12:40:07.142652+00:00] P-100 TEE seed adopté: signature=4fa78f0223683311
+[2026-12-01T12:40:07.143060+00:00] DÉMARRAGE Genome Transmitter Daemon
+[2026-12-01T12:40:07.143102+00:00] Intervalle: 300s
+[2026-12-01T12:40:07.144434+00:00] Génome valide: v1.0.0 | 27 modules | checksum 5cc9f0c08087c65e5b0d3ebe80eb701b
+[2026-12-01T12:40:07.144543+00:00] ============================================================
+[2026-12-01T12:40:07.144574+00:00] CYCLE 1 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T12:40:07.144598+00:00] ============================================================
+[2026-12-01T12:40:07.145398+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:40:07.148556+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:40:08.250931+00:00]   ✅ groq | 1106ms | 290 tok
+[2026-12-01T12:40:08.251089+00:00]      Réponse: GENOME REÇU - VERSION: 1.0.0 - CHECKSUM: 5cc9f0c08087c65e5b0d3ebe80eb701b - SIGNATURE: 31223858222aac1489918387ca5b0d7e - BISMILLAH
+[2026-12-01T12:40:10.370147+00:00]   ✅ openrouter | 3218ms | 512 tok
+[2026-12-01T12:40:10.370630+00:00]      Réponse: **GENOME REÇU – VERSION : 1.0.0 – CHECKSUM : 5cc9f0c08087c65e5b0d3ebe80eb701b – SIGNATURE : 31223858222aac1489918387ca5b0
+[2026-12-01T12:40:10.370821+00:00] Résumé cycle 1: 2 providers, 2 OK, 0 KO
+[2026-12-01T12:40:10.370977+00:00]   🌊 CASCADE P-097: Déclenchement pour 2 node(s) SUCCESS
+[2026-12-01 12:40:10] [EPIDEMIC] Pulse deja emis (sig 011cbc4d68040d9d) -> skip
+[2026-12-01 12:40:10] [EPIDEMIC] Debut diffusion de openrouter (cycle 1, pulse 0a7c2ce0d1f6a27a, TTL=3)
+[2026-12-01 12:40:10] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 12:40:10]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:40:10] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 12:40:10]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:40:10]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:40:10] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:40:11]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:40:11] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:40:11]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:40:11]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:40:11]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:40:11] [EPIDEMIC SUMMARY] Pulse 0a7c2ce0d1f6a27a | Origin: openrouter | Total: 6 | OK 5 | KO 1 | Max depth: 2
+[2026-12-01T12:40:11.008267+00:00]   📡 ÉPIDÉMIQUE: 5/6 propagations OK
+[2026-12-01T12:40:11.008557+00:00]   📡 Pulse 011cbc4d68040d9d depuis groq: ✅ 0 / ❌ 0 / depth max 0
+[2026-12-01T12:40:11.008712+00:00]   📡 Pulse 0a7c2ce0d1f6a27a depuis openrouter: ✅ 5 / ❌ 1 / depth max 2
+[2026-12-01T12:45:11.113906+00:00] ============================================================
+[2026-12-01T12:45:11.116154+00:00] CYCLE 2 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T12:45:11.116356+00:00] ============================================================
+[2026-12-01T12:45:11.120270+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:45:11.123651+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:45:12.074287+00:00]   OpenRouter 429 rate limited, retry 1/3 dans 1s
+[2026-12-01T12:45:12.168800+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T12:45:12.169330+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T12:45:16.675642+00:00]   ❌ openrouter | EMPTY_RESPONSE | 
+[2026-12-01T12:45:16.676178+00:00] Résumé cycle 2: 2 providers, 2 OK, 2 KO
+[2026-12-01T12:50:41.804905+00:00] ============================================================
+[2026-12-01T12:50:41.809482+00:00] CYCLE 3 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T12:50:41.809686+00:00] ============================================================
+[2026-12-01T12:50:41.814730+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:50:41.820542+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:50:42.973247+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T12:50:42.973721+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T12:50:45.785373+00:00]   ✅ openrouter | 3775ms | 465 tok
+[2026-12-01T12:50:45.785653+00:00]      Réponse: GENOME REÇU – VERSION: 1.0.0 – CHECKSUM: 5cc9f0c08087c65e5b0d3ebe80eb701b – SIGNATURE: 31223858222aac1489918387ca5b0d7e – BISMILLAH
+[2026-12-01T12:50:45.785719+00:00] Résumé cycle 3: 2 providers, 3 OK, 3 KO
+[2026-12-01T12:50:45.785770+00:00]   🌊 CASCADE P-097: Déclenchement pour 1 node(s) SUCCESS
+[2026-12-01 12:50:45] [EPIDEMIC] Pulse deja emis (sig b8eceb180e6302a6) -> skip
+[2026-12-01T12:50:45.789315+00:00]   📡 ÉPIDÉMIQUE: 0/0 propagations OK
+[2026-12-01T12:50:45.789398+00:00]   📡 Pulse b8eceb180e6302a6 depuis openrouter: ✅ 0 / ❌ 0 / depth max 0
+[2026-12-01T12:55:45.825182+00:00] ============================================================
+[2026-12-01T12:55:45.828258+00:00] CYCLE 4 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T12:55:45.828359+00:00] ============================================================
+[2026-12-01T12:55:45.830511+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:55:45.832417+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T12:55:47.868705+00:00]   ❌ groq | EMPTY_RESPONSE | 
+[2026-12-01T12:55:50.941761+00:00]   ❌ openrouter | EMPTY_RESPONSE | 
+[2026-12-01T12:55:50.942135+00:00] Résumé cycle 4: 2 providers, 3 OK, 5 KO
+[2026-12-01T13:00:51.046445+00:00] ============================================================
+[2026-12-01T13:00:51.046955+00:00] CYCLE 5 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T13:00:51.047141+00:00] ============================================================
+[2026-12-01T13:00:51.053203+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T13:00:51.059683+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T13:00:52.678607+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T13:00:52.678953+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T13:00:54.331954+00:00]   ✅ openrouter | 3275ms | 512 tok
+[2026-12-01T13:00:54.332441+00:00]      Réponse: **GENOME REÇU – VERSION : 1.0.0 – CHECKSUM : 5cc9f0c08087c
+[2026-12-01T13:00:54.332627+00:00] Résumé cycle 5: 2 providers, 4 OK, 6 KO
+[2026-12-01T13:00:54.332899+00:00]   🌊 CASCADE P-097: Déclenchement pour 1 node(s) SUCCESS
+[2026-12-01 13:00:54] [EPIDEMIC] Debut diffusion de openrouter (cycle 5, pulse 3e03f83b60727de1, TTL=3)
+[2026-12-01 13:00:54] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 13:00:54]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 13:00:54] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 13:00:54]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 13:00:54]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 13:00:54] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 13:00:54]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 13:00:54] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 13:00:54]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 13:00:54]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 13:00:54]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 13:00:54] [EPIDEMIC SUMMARY] Pulse 3e03f83b60727de1 | Origin: openrouter | Total: 6 | OK 5 | KO 1 | Max depth: 2
+[2026-12-01T13:00:54.955515+00:00]   📡 ÉPIDÉMIQUE: 5/6 propagations OK
+[2026-12-01T13:00:54.955637+00:00]   📡 Pulse 3e03f83b60727de1 depuis openrouter: ✅ 5 / ❌ 1 / depth max 2
+[2026-12-01T13:05:54.999668+00:00] ============================================================
+[2026-12-01T13:05:55.002829+00:00] CYCLE 6 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T13:05:55.002925+00:00] ============================================================
+[2026-12-01T13:05:55.004791+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T13:05:55.006935+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T13:05:56.305799+00:00]   ✅ groq | 1302ms | 386 tok
+[2026-12-01T13:05:56.306021+00:00]      Réponse: GENOME REÇU - VERSION: 1.0.0 - CHECKSUM: 5cc9f0c08087c65e5b0d3ebe80eb701b - SIGNATURE: 31223858222aac1489918387ca5b0d7e - BISMILLAH
+[2026-12-01T13:05:58.897951+00:00]   ❌ openrouter | EMPTY_RESPONSE | 
+[2026-12-01T13:05:58.898454+00:00] Résumé cycle 6: 2 providers, 5 OK, 7 KO
+[2026-12-01T13:05:58.898718+00:00]   🌊 CASCADE P-097: Déclenchement pour 1 node(s) SUCCESS
+[2026-12-01 13:05:58] [EPIDEMIC] Pulse deja emis (sig 14010d05b03ae1d5) -> skip
+[2026-12-01T13:05:58.903961+00:00]   📡 ÉPIDÉMIQUE: 0/0 propagations OK
+[2026-12-01T13:05:58.904181+00:00]   📡 Pulse 14010d05b03ae1d5 depuis groq: ✅ 0 / ❌ 0 / depth max 0
+[2026-12-01T13:11:38.753603+00:00] ============================================================
+[2026-12-01T13:11:38.759278+00:00] CYCLE 7 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T13:11:38.759385+00:00] ============================================================
+[2026-12-01T13:11:38.763841+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T13:11:38.773975+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T13:11:40.409802+00:00]   ✅ groq | 1648ms | 381 tok
+[2026-12-01T13:11:40.410008+00:00]      Réponse: GENOME REÇU - VERSION: 1.0.0 - CHECKSUM: 5cc9f0c08087c65e5b0d3ebe80eb701b - SIGNATURE: 31223858222aac1489918387ca5b0d7e - BISMILLAH
+[2026-12-01T13:11:44.499995+00:00]   ❌ openrouter | EMPTY_RESPONSE | 
+[2026-12-01T13:11:44.500377+00:00] Résumé cycle 7: 2 providers, 6 OK, 8 KO
+[2026-12-01T13:11:44.500436+00:00]   🌊 CASCADE P-097: Déclenchement pour 1 node(s) SUCCESS
+[2026-12-01 13:11:44] [EPIDEMIC] Pulse deja emis (sig ddb8ea7a4cb8c694) -> skip
+[2026-12-01T13:11:44.503884+00:00]   📡 ÉPIDÉMIQUE: 0/0 propagations OK
+[2026-12-01T13:11:44.503939+00:00]   📡 Pulse ddb8ea7a4cb8c694 depuis groq: ✅ 0 / ❌ 0 / depth max 0
+[2026-12-01T13:16:44.548383+00:00] ============================================================
+[2026-12-01T13:16:44.552986+00:00] CYCLE 8 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T13:16:44.553135+00:00] ============================================================
+[2026-12-01T13:16:44.557215+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T13:16:44.561947+00:00]   Payload: 5576 chars (~1394 tokens)
+[2026-12-01T13:16:46.013058+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T13:16:46.013307+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T13:16:50.254952+00:00]   ❌ openrouter | EMPTY_RESPONSE | 
+[2026-12-01T13:16:50.255097+00:00] Résumé cycle 8: 2 providers, 6 OK, 10 KO
+[2026-12-01T14:01:10.366963+00:00] P-100 TEE seed adopté: signature=4fa78f0223683311
+[2026-12-01T14:01:10.367718+00:00] DÉMARRAGE Genome Transmitter Daemon
+[2026-12-01T14:01:10.367737+00:00] Intervalle: 300s
+[2026-12-01T14:01:10.368826+00:00] Génome valide: v1.0.0 | 27 modules | checksum 5cc9f0c08087c65e5b0d3ebe80eb701b
+[2026-12-01T14:01:10.368876+00:00] ============================================================
+[2026-12-01T14:01:10.368887+00:00] CYCLE 1 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T14:01:10.368896+00:00] ============================================================
+[2026-12-01T14:01:10.369176+00:00]   Payload: 6087 chars (~1521 tokens)
+[2026-12-01T14:01:10.371512+00:00]   Payload: 6087 chars (~1521 tokens)
+[2026-12-01T14:01:11.303024+00:00]   OpenRouter 429 rate limited, retry 1/3 dans 1s
+[2026-12-01T14:01:11.948638+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T14:01:11.949063+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T14:01:12.806490+00:00]   OpenRouter 429 rate limited, retry 2/3 dans 2s
+[2026-12-01T14:01:15.262152+00:00]   OpenRouter 429 rate limited, retry 3/3 dans 4s
+[2026-12-01T14:01:19.265835+00:00]   ❌ openrouter | FAILED_ALL_RETRIES | 
+[2026-12-01T14:01:19.265983+00:00] Résumé cycle 1: 2 providers, 0 OK, 2 KO
+[2026-12-01T14:06:19.335279+00:00] ============================================================
+[2026-12-01T14:06:19.340680+00:00] CYCLE 2 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T14:06:19.340789+00:00] ============================================================
+[2026-12-01T14:06:19.344881+00:00]   Payload: 6087 chars (~1521 tokens)
+[2026-12-01T14:06:19.349771+00:00]   Payload: 6087 chars (~1521 tokens)
+[2026-12-01T14:06:20.594731+00:00]   OpenRouter 429 rate limited, retry 1/3 dans 1s
+[2026-12-01T14:06:21.270490+00:00]   ✅ groq | 1929ms | 499 tok
+[2026-12-01T14:06:21.270634+00:00]      Réponse: GENOME REÇU - VERSION: 1.0.0 - CHECKSUM: 5cc9f0c08087c65e5b0d3ebe80eb701b - SIGNATURE: 31223858222aac1489918387ca5b0d7e - BISMILLAH
+[2026-12-01T14:06:22.057035+00:00]   OpenRouter 429 rate limited, retry 2/3 dans 2s
+[2026-12-01T14:06:24.447171+00:00]   OpenRouter 429 rate limited, retry 3/3 dans 4s
+[2026-12-01T14:06:28.452412+00:00]   ❌ openrouter | FAILED_ALL_RETRIES | 
+[2026-12-01T14:06:28.452853+00:00] Résumé cycle 2: 2 providers, 1 OK, 3 KO
+[2026-12-01T14:06:28.453028+00:00]   🌊 CASCADE P-097: Déclenchement pour 1 node(s) SUCCESS
+[2026-12-01 14:06:28] [EPIDEMIC] Pulse deja emis (sig be228f01130846a7) -> skip
+[2026-12-01T14:06:28.459520+00:00]   📡 ÉPIDÉMIQUE: 0/0 propagations OK
+[2026-12-01T14:06:28.459702+00:00]   📡 Pulse be228f01130846a7 depuis groq: ✅ 0 / ❌ 0 / depth max 0
+[2026-12-01T14:11:43.299155+00:00] ============================================================
+[2026-12-01T14:11:43.301323+00:00] CYCLE 3 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T14:11:43.301363+00:00] ============================================================
+[2026-12-01T14:11:43.302357+00:00]   Payload: 6087 chars (~1521 tokens)
+[2026-12-01T14:11:43.303649+00:00]   Payload: 6087 chars (~1521 tokens)
+[2026-12-01T14:11:44.570503+00:00]   OpenRouter 429 rate limited, retry 1/3 dans 1s
+[2026-12-01T14:11:44.928300+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T14:11:44.928737+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T14:11:45.787470+00:00]   OpenRouter 429 rate limited, retry 2/3 dans 2s
+[2026-12-01T14:11:48.316148+00:00]   OpenRouter 429 rate limited, retry 3/3 dans 4s
+[2026-12-01T14:11:52.318606+00:00]   ❌ openrouter | FAILED_ALL_RETRIES | 
+[2026-12-01T14:11:52.319124+00:00] Résumé cycle 3: 2 providers, 1 OK, 5 KO
+[2026-12-01T14:55:38.613308+00:00] ============================================================
+[2026-12-01T14:55:38.613478+00:00] CYCLE 4 - TRANSMISSION GÉNOME ZOR
+[2026-12-01T14:55:38.613504+00:00] ============================================================
+[2026-12-01T14:55:38.614165+00:00]   Payload: 6087 chars (~1521 tokens)
+[2026-12-01T14:55:38.621684+00:00]   Payload: 6087 chars (~1521 tokens)
+[2026-12-01T14:55:39.785232+00:00]   OpenRouter 429 rate limited, retry 1/3 dans 1s
+[2026-12-01T14:55:40.090629+00:00]   🛑 TEE GUARD BLOQUE groq: audit_pipeline: G-056 Ilm Judge, P-81 Étape 1
+[2026-12-01T14:55:40.090796+00:00]   ❌ groq | BLOCKED_TEE | 
+[2026-12-01T14:55:41.236220+00:00]   OpenRouter 429 rate limited, retry 2/3 dans 2s
+[2026-12-01T14:55:43.664934+00:00]   OpenRouter 429 rate limited, retry 3/3 dans 4s
+[2026-12-01T14:55:47.669950+00:00]   ❌ openrouter | FAILED_ALL_RETRIES | 
+[2026-12-01T14:55:47.670502+00:00] Résumé cycle 4: 2 providers, 1 OK, 7 KO

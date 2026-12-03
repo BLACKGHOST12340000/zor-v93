@@ -1,0 +1,15 @@
+textid: muslim:4635
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4635
+arabe: وَحَدَّثَنَاهُ عُثْمَانُ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ جَمِيعًا عَنْ جَرِيرٍ، ح وحَدَّثَنِي أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا وَكِيعٌ، كِلَاهُمَا عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، وَفِي حَدِيثِهِمَا إِلَى أَمْرٍ يُفْظِعُنَا
+traduction: The same tradition has been narrated through a different chain of transmitters on the authority of A'mash. This version contains the words: Ila amrin yofzi'una instead of Ila amrin na'rifuhu.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ عُثْمَانُ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ جَمِيعًا عَنْ جَرِيرٍ، ح وحَدَّثَنِي أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا وَكِيعٌ، كِلَاهُمَا عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، وَفِي حَدِيثِهِمَا إِلَى أَمْرٍ يُفْظِعُنَا
+::ZOR//FICHE_MUSLIM_4635::

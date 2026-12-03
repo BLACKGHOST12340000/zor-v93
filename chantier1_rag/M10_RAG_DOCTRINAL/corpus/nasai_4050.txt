@@ -1,0 +1,15 @@
+textid: nasai:4050
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4050
+arabe: أَخْبَرَنَا يُوسُفُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا حَجَّاجٌ، عَنِ ابْنِ جُرَيْجٍ، قَالَ: أَخْبَرَنِي مَعْمَرٌ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلَابَةَ، عَنْأَنَسٍ: أَنَّ رَجُلًا قَتَلَ جَارِيَةً مِنَ الْأَنْصَارِ، عَلَى حُلِيٍّ لَهَا، ثُمَّ أَلْقَاهَا فِي قَلِيبٍ، وَرَضَخَ رَأْسَهَا بِالْحِجَارَةِ، فَأَمَرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يُرْجَمَ حَتَّى يَمُوتَ .
+traduction: It was narrated from Anas that: A man killed an Ansari girl for her jewelry, then he threw her in an empty well, and crushed her head with a rock. The Prophet [SAW] ordered that he be stoned to death.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يُوسُفُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا حَجَّاجٌ، عَنِ ابْنِ جُرَيْجٍ، قَالَ: أَخْبَرَنِي مَعْمَرٌ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلَابَةَ، عَنْأَنَسٍ: أَنَّ رَجُلًا قَتَلَ جَارِيَةً مِنَ الْأَنْصَارِ، عَلَى حُلِيٍّ لَهَا، ثُمَّ أَلْقَاهَا فِي قَلِيبٍ، وَرَضَخَ رَأْسَهَا بِالْحِجَارَةِ، فَأ
+::ZOR//FICHE_NASAI_4050::

@@ -1,0 +1,15 @@
+textid: nasai:3721
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3721
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الْخَلَنْجِيُّ الْمَقْدِسِيُّ، قَالَ: حَدَّثَنَا أَبُو سَعِيدٍ وَهُوَ مَوْلَى بَنِي هَاشِمٍ، عَنْ وُهَيْبٍ، قَالَ: حَدَّثَنَا ابْنُ طَاوُسٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْعَائِدُ فِي هِبَتِهِ كَالْكَلْبِ يَقِيءُ، ثُمَّ يَعُودُ فِي قَيْئِهِ .
+traduction: It was narrated that Ibn 'Abbas said: The Messenger of Allah said: 'The one who takes back his gift is like the dog which vomits then goes back to its vomit.'
+grade: sahih
+chapitre: 33 - The Book of Gifts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الْخَلَنْجِيُّ الْمَقْدِسِيُّ، قَالَ: حَدَّثَنَا أَبُو سَعِيدٍ وَهُوَ مَوْلَى بَنِي هَاشِمٍ، عَنْ وُهَيْبٍ، قَالَ: حَدَّثَنَا ابْنُ طَاوُسٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْعَائِدُ فِي هِب
+::ZOR//FICHE_NASAI_3721::

@@ -1,0 +1,15 @@
+textid: muslim:6178
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6178
+arabe: وحَدَّثَنِي الْحَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، عَنْ أَبِي عُمَيْسٍ، ح وَحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ - وَاللَّفْظُ لَهُ - أَخْبَرَنَا جَعْفَرُ بْنُ عَوْنٍ، أَخْبَرَنَا أَبُو عُمَيْسٍ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، سَمِعْتُ عَائِشَةَ، وَسُئِلَتْ: مَنْ كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مُسْتَخْلِفًا لَوِ اسْتَخْلَفَهُ؟ قَالَتْ: أَبُو بَكْرٍ، فَقِيلَ لَهَا: ثُمَّ مَنْ؟ بَعْدَ أَبِي بَكْرٍ قَالَتْ: عُمَرُ، ثُمَّ قِيلَ لَهَا مَنْ؟ بَعْدَ عُمَر
+traduction: Ibn Abu Mulaika reported: I heard `A'isha as saying and she was asked as to whom Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) would have nominated as his successor if he had to nominate one at all. She said: Abu Bakr. It was said to her: Then whom after Abu Bakr? She said: `Umar. It was said to her. Then whom after `Umar? She said: Abu `Ubaida b. al-Jarrah, and then she kept quiet at this.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي الْحَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، عَنْ أَبِي عُمَيْسٍ، ح وَحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ - وَاللَّفْظُ لَهُ - أَخْبَرَنَا جَعْفَرُ بْنُ عَوْنٍ، أَخْبَرَنَا أَبُو عُمَيْسٍ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، سَمِعْتُ عَائِشَةَ، وَسُئِلَتْ: مَنْ كَانَ رَس
+::ZOR//FICHE_MUSLIM_6178::

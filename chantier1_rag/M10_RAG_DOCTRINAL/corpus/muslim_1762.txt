@@ -1,0 +1,15 @@
+textid: muslim:1762
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1762
+arabe: و حَدَّثَنَا ابْنُ الْمُثَنَّى وَابْنُ بَشَّارٍ قَالَا حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ حَدَّثَنَا شُعْبَةُ عَنْ أَنَسِ بْنِ سِيرِينَ قَالَ سَأَلْتُ ابْنَ عُمَرَ بِمِثْلِهِ وَزَادَ وَيُوتِرُ بِرَكْعَةٍ مِنْ آخِرِ اللَّيْلِ وَفِيهِ فَقَالَ بَهْ بَهْ إِنَّكَ لَضَخْمٌ
+traduction: Anas b. Sirin reported: I asked Ibn 'Umar like this (as recorded in the previous hadith) and he made this addition: And he (the Holy Prophet (PBUH)) made the end of the night prayer as odd number by one rak'ah. And there is also (this addition): Stop, stop, you are bulky.
+grade: sahih
+chapitre: 6 - The Book of Prayer - Travellers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا ابْنُ الْمُثَنَّى وَابْنُ بَشَّارٍ قَالَا حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ حَدَّثَنَا شُعْبَةُ عَنْ أَنَسِ بْنِ سِيرِينَ قَالَ سَأَلْتُ ابْنَ عُمَرَ بِمِثْلِهِ وَزَادَ وَيُوتِرُ بِرَكْعَةٍ مِنْ آخِرِ اللَّيْلِ وَفِيهِ فَقَالَ بَهْ بَهْ إِنَّكَ لَضَخْمٌ
+::ZOR//FICHE_MUSLIM_1762::

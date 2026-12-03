@@ -1,0 +1,15 @@
+textid: nasai:1429
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1429
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، قال: حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قال: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي بَعْدَ الْجُمُعَةِ رَكْعَتَيْنِ فِي بَيْتِهِ .
+traduction: It was narrated from Salim that: His father said: The Messenger of Allah (ﷺ) used to pray two rak'ahs in his house after jumu'ah.
+grade: sahih
+chapitre: 14 - The Book of Jumu`ah (Friday Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، قال: حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قال: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي بَعْدَ الْجُمُعَةِ رَكْعَتَيْنِ فِي بَيْتِهِ .
+::ZOR//FICHE_NASAI_1429::

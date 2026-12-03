@@ -1,0 +1,15 @@
+textid: nasai:631
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:631
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ هَمَّامِ بْنِ يَحْيَى، عَنْ عَامِرِ بْنِ عَبْدِ الْوَاحِدِ، حَدَّثَنَا مَكْحُولٌ، عَنْعَبْدِ اللَّهِ بْنِ مُحَيْرِيزٍ، عَنْ أَبِي مَحْذُورَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الْأَذَانُ تِسْعَ عَشْرَةَ كَلِمَةً، وَالْإِقَامَةُ سَبْعَ عَشْرَةَ كَلِمَةً . ثُمَّ عَدَّهَا أَبُو مَحْذُورَةَ تِسْعَ عَشْرَةَ كَلِمَةً وَسَبْعَ عَشْرَةَ.
+traduction: It was narrated from Abu Mahdhurah that the Messenger of Allah taught him the Adhan with nineteen phrases and the Iqiimah with seventeen phrases, then Abu Mahdhurah counted them as nineteen and seventeen.
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ هَمَّامِ بْنِ يَحْيَى، عَنْ عَامِرِ بْنِ عَبْدِ الْوَاحِدِ، حَدَّثَنَا مَكْحُولٌ، عَنْعَبْدِ اللَّهِ بْنِ مُحَيْرِيزٍ، عَنْ أَبِي مَحْذُورَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الْأَذَانُ تِسْعَ عَشْ
+::ZOR//FICHE_NASAI_631::

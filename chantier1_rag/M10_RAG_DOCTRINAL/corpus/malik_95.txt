@@ -1,0 +1,15 @@
+textid: malik:95
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:95
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، أَنَّهُ قَالَ كُنْتُ مَعَ عَبْدِ اللَّهِ بْنِ عُمَرَ فِي سَفَرٍ فَرَأَيْتُهُ بَعْدَ أَنْ طَلَعَتِ الشَّمْسُ تَوَضَّأَ ثُمَّ صَلَّى قَالَ فَقُلْتُ لَهُ إِنَّ هَذِهِ لَصَلاَةٌ مَا كُنْتَ تُصَلِّيهَا ‏.‏ قَالَ إِنِّي بَعْدَ أَنْ تَوَضَّأْتُ لِصَلاَةِ الصُّبْحِ مَسِسْتُ فَرْجِي ثُمَّ نَسِيتُ أَنْ أَتَوَضَّأَ فَتَوَضَّأْتُ وَعُدْتُ لِصَلاَتِي ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Salim ibn \'Abdullah\nsaid, "I was with Abdullah ibn Umar on a journey and after the sun had\nrisen I saw him do wudu and then pray. So I said to him, \'This isn\'t a\nprayer that you normally do. \'He said, \'After I had done wudu for the\nsubh prayer, I touched my genitals. Then I forgot to do wudu. So I did\nwudu again and repeated my prayer.\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: Purity
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، أَنَّهُ قَالَ كُنْتُ مَعَ عَبْدِ اللَّهِ بْنِ عُمَرَ فِي سَفَرٍ فَرَأَيْتُهُ بَعْدَ أَنْ طَلَعَتِ الشَّمْسُ تَوَضَّأَ ثُمَّ صَلَّى قَالَ فَقُلْتُ لَهُ إِنَّ هَذِهِ لَصَلاَةٌ مَا كُنْتَ تُصَلِّيهَا ‏.‏ قَالَ إِنِّي بَعْدَ أَنْ
+::ZOR//FICHE_MALIK_95::

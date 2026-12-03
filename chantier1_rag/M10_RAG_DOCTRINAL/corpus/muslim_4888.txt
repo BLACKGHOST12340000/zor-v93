@@ -1,0 +1,15 @@
+textid: muslim:4888
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4888
+arabe: وحَدَّثَنَا عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا مُحَمَّدُ بْنُ يُوسُفَ، عَنِ الْأَوْزَاعِيِّ، عَنِ ابْنِ شِهَابٍ، بِهَذَا الْإِسْنَادِ، فَقَالَ: «وَرَجُلٌ فِي شِعْبٍ»، وَلَمْ يَقُلْ: ثُمَّ رَجُلٌ
+traduction: A version of the tradition narrated on the authority of Ibn Shihab has a little differently worded ending. i. e. A man in a mountain valley. but did not mention next to him a man who....
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا مُحَمَّدُ بْنُ يُوسُفَ، عَنِ الْأَوْزَاعِيِّ، عَنِ ابْنِ شِهَابٍ، بِهَذَا الْإِسْنَادِ، فَقَالَ: «وَرَجُلٌ فِي شِعْبٍ»، وَلَمْ يَقُلْ: ثُمَّ رَجُلٌ
+::ZOR//FICHE_MUSLIM_4888::

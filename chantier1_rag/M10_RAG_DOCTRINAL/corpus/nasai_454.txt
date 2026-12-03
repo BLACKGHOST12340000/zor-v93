@@ -1,0 +1,15 @@
+textid: nasai:454
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:454
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا سُفْيَانُ، عَنْ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قالت: أَوَّلَ مَا فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَأُتِمَّتْ صَلَاةُ الْحَضَرِ .
+traduction: It was narrated that 'Aishah said: The first time the Salah was enjoined it was two Rak'ahs, and it remained as such when traveling, but the Salah while resident was made complete.
+grade: sahih
+chapitre: 5 - The Book of Salah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا سُفْيَانُ، عَنْ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قالت: أَوَّلَ مَا فُرِضَتِ الصَّلَاةُ رَكْعَتَيْنِ، فَأُقِرَّتْ صَلَاةُ السَّفَرِ وَأُتِمَّتْ صَلَاةُ الْحَضَرِ .
+::ZOR//FICHE_NASAI_454::

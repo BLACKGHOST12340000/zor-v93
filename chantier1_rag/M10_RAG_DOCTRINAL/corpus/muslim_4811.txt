@@ -1,0 +1,15 @@
+textid: muslim:4811
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4811
+arabe: حَدَّثَنَا سَعِيدُ بْنُ عَمْرٍو الْأَشْعَثِيُّ، وَسُوَيْدُ بْنُ سَعِيدٍ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَأَحْمَدُ بْنُ عَبْدَةَ، وَاللَّفْظُ لِسَعِيدٍ، قَالَ سَعِيدٌ، وَإِسْحَاقُ: أَخْبَرَنَا، وقَالَ الْآخَرَانِ: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ جَابِرٍ، قَالَ: كُنَّا يَوْمَ الْحُدَيْبِيَةِ أَلْفًا وَأَرْبَعَ مِائَةٍ، فَقَالَ لَنَا النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «أَنْتُمُ الْيَوْمَ خَيْرُ أَهْلِ الْأَرْضِ»، وقَالَ جَابِرٌ: «لَوْ كُنْتُ أُبْصِرُ لَأَرَيْتُكُمْ مَوْضِعَ الشَّ
+traduction: It has been narrated (through a different chain of transmitters) on the authority of Jabir who said: We were one thousand and four hundred on the Day of Hudaibiya when the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said to us: Today you are the best people on the earth. And Jabir said: If I had the eyesight, I could show you the place of the tree.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا سَعِيدُ بْنُ عَمْرٍو الْأَشْعَثِيُّ، وَسُوَيْدُ بْنُ سَعِيدٍ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَأَحْمَدُ بْنُ عَبْدَةَ، وَاللَّفْظُ لِسَعِيدٍ، قَالَ سَعِيدٌ، وَإِسْحَاقُ: أَخْبَرَنَا، وقَالَ الْآخَرَانِ: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ جَابِرٍ، قَالَ: كُنَّا يَوْمَ الْحُدَيْبِيَةِ
+::ZOR//FICHE_MUSLIM_4811::

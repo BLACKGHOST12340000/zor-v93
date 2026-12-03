@@ -1,0 +1,15 @@
+textid: ibnmajah:2046
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2046
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاق، عَنْ ثَوْرٍ، عَنْ عُبَيْدِ بْنِ أَبِي صَالِحٍ، عَنْ صَفِيَّةَ بِنْتِ شَيْبَةَ، قَالَتْ: حَدَّثَتْنِي عَائِشَةُ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا طَلَاقَ وَلَا عَتَاقَ فِي إِغْلَاقٍ .
+traduction: It was narrated that Safiyyah bint Shaibah said: Aishah told me that the Messenger of Allah (ﷺ) said: 'There is no divorce and no manumission at the time of coercion.'
+grade: sahih
+chapitre: 12 - The Chapter on Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاق، عَنْ ثَوْرٍ، عَنْ عُبَيْدِ بْنِ أَبِي صَالِحٍ، عَنْ صَفِيَّةَ بِنْتِ شَيْبَةَ، قَالَتْ: حَدَّثَتْنِي عَائِشَةُ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا طَلَاق
+::ZOR//FICHE_IBNMAJAH_2046::

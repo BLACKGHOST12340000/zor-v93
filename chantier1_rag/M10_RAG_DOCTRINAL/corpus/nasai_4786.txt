@@ -1,0 +1,15 @@
+textid: nasai:4786
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4786
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا عَلِيُّ بْنُ حَفْصٍ، قَالَ: حَدَّثَنَا وَرْقَاءُ، عَنْ عَمْرٍو، عَنْ مُجَاهِدٍ، قَالَ: كُتِبَ عَلَيْكُمُ الْقِصَاصُ فِي الْقَتْلَى الْحُرُّ بِالْحُرِّ سورة البقرة آية 178 قَالَ: كَانَ بَنُو إِسْرَائِيلَ عَلَيْهِمُ الْقِصَاصُ، وَلَيْسَ عَلَيْهِمُ الدِّيَةُ، فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ عَلَيْهِمُ الدِّيَةَ فَجَعَلَهَا عَلَى هَذِهِ الْأُمَّةِ تَخْفِيفًا عَلَى مَا كَانَ عَلَى بَنِي إِسْرَائِيلَ .
+traduction: It was narrated that Mujahid said: Al-Qisas (the Law of Equality in punishment) is prescribed for you in case of murder: the free for the free[2] The rule for the Children of Israel was Qisas, and not Diyah. Then Allah, the Mighty and Sublime, revealed the Diyah to them, and He revealed this ruling to this Ummah as an alleviation of the ruling that applied to the Children of Israel.
+grade: sahih
+chapitre: 46 - The Book of Oaths (qasamah), Retaliation and Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا عَلِيُّ بْنُ حَفْصٍ، قَالَ: حَدَّثَنَا وَرْقَاءُ، عَنْ عَمْرٍو، عَنْ مُجَاهِدٍ، قَالَ: كُتِبَ عَلَيْكُمُ الْقِصَاصُ فِي الْقَتْلَى الْحُرُّ بِالْحُرِّ سورة البقرة آية 178 قَالَ: كَانَ بَنُو إِسْرَائِيلَ عَلَيْهِمُ الْقِصَاصُ
+::ZOR//FICHE_NASAI_4786::

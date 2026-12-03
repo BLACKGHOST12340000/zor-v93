@@ -1,0 +1,15 @@
+textid: tirmidhi:3719
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3719
+arabe: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاق، عَنْ حُبْشِيِّ بْنِ جُنَادَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: عَلِيٌّ مِنِّي، وَأَنَا مِنْ عَلِيٍّ، وَلَا يُؤَدِّي عَنِّي إِلَّا أَنَا أَوْ عَلِيٌّ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ صَحِيحٌ غَرِيبٌ.
+traduction: Narrated Hubshi bin Junadah: that the Messenger of Allah (ﷺ) said: 'Ali is from me and I am from 'Ali. And none should represent me except myself or 'Ali.
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاق، عَنْ حُبْشِيِّ بْنِ جُنَادَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: عَلِيٌّ مِنِّي، وَأَنَا مِنْ عَلِيٍّ، وَلَا يُؤَدِّي عَنِّي إِلَّا أَنَا أَوْ عَلِيٌّ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ صَحِيحٌ
+::ZOR//FICHE_TIRMIDHI_3719::

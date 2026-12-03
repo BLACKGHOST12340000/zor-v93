@@ -1,0 +1,15 @@
+textid: nasai:2516
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2516
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ عَجْلَانَ، قَالَ: سَمِعْتُ عِيَاضَ بْنَ عَبْدِ اللَّهِ يُخْبِرُ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: لَمْ نُخْرِجْ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، إِلَّا صَاعًا مِنْ تَمْرٍ، أَوْ صَاعًا مِنْ شَعِيرٍ، أَوْ صَاعًا مِنْ زَبِيبٍ، أَوْ صَاعًا مِنْ دَقِيقٍ، أَوْ صَاعًا مِنْ أَقِطٍ، أَوْ صَاعًا مِنْ سُلْتٍ ، ثُمَّ شَكَّ سُفْيَانُ فَقَالَ: دَقِيقٍ أَوْ سُلْتٍ.
+traduction: It was narrated that Abu Sa'eed Al-Khudri said: At the time of the Messenger of Allah we did not give anything except a Sa' of dates, or a Sa' of barley, or a Sa' of raisins, or a Sa' of flour, or a Sa' of cottage cheese, or a Sa' of rye. Then (one of the narrators) Sufyan was uncertain and said: Flour or rye.
+grade: sahih
+chapitre: 23 - The Book of Zakah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ عَجْلَانَ، قَالَ: سَمِعْتُ عِيَاضَ بْنَ عَبْدِ اللَّهِ يُخْبِرُ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: لَمْ نُخْرِجْ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، إِلَّا صَاعًا مِنْ تَمْرٍ، أَوْ صَاعًا 
+::ZOR//FICHE_NASAI_2516::

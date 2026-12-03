@@ -1,0 +1,15 @@
+textid: malik:186
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:186
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي نُعَيْمٍ، وَهْبِ بْنِ كَيْسَانَ أَنَّهُ سَمِعَ جَابِرَ بْنَ عَبْدِ اللَّهِ، يَقُولُ مَنْ صَلَّى رَكْعَةً لَمْ يَقْرَأْ فِيهَا بِأُمِّ الْقُرْآنِ فَلَمْ يُصَلِّ إِلاَّ وَرَاءَ الإِمَامِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Abu Nuaym Wahb ibn Kaysan\nthat he heard Jabir ibn Abdullah say, "Someone who prays a raka\nwithout reciting the umm al-Qur\'an in it has not done the prayer\nexcept behind an imam."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي نُعَيْمٍ، وَهْبِ بْنِ كَيْسَانَ أَنَّهُ سَمِعَ جَابِرَ بْنَ عَبْدِ اللَّهِ، يَقُولُ مَنْ صَلَّى رَكْعَةً لَمْ يَقْرَأْ فِيهَا بِأُمِّ الْقُرْآنِ فَلَمْ يُصَلِّ إِلاَّ وَرَاءَ الإِمَامِ ‏.‏
+::ZOR//FICHE_MALIK_186::

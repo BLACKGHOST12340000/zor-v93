@@ -1,0 +1,15 @@
+textid: muslim:3001
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3001
+arabe: حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي عَمْرٌو وَهُوَ ابْنُ الْحَارِثِ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّ رَجُلًا مِنْ أَهْلِ الْعِرَاقِ قَالَ لَهُ: سَلْ لِي عُرْوَةَ بْنَ الزُّبَيْرِ عَنْ رَجُلٍ يُهِلُّ بِالْحَجِّ، فَإِذَا طَافَ بِالْبَيْتِ أَيَحِلُّ أَمْ لَا؟ فَإِنْ قَالَ لَكَ: لَا يَحِلُّ، فَقُلْ لَهُ: إِنَّ رَجُلًا يَقُولُ ذَلِكَ، قَالَ فَسَأَلْتُهُ فَقَالَ: لَا يَحِلُّ مَنْ أَهَلَّ بِالْحَجِّ إِلَّا بِالْحَجِّ، قُلْتُ: فَإِنَّ رَجُلًا
+traduction: Muhammad b. 'Abd al-Rahman reported: A person from Iraq said to him to inquire from 'Urwa b. Zubair for him whether a person who puts on Ihram for Hajj is allowed to put it off or not as he circumambulates the House. And if he says: No, it can't be put off, then tell him that there is a person who makes such an assertion. He (Muhammad b. 'Abd al-Rahman) then said: I asked him ( Urwa b. Zubair), where- upon he said: The person who has entered into the state of Ihram for Hajj cannot get out of it 
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي عَمْرٌو وَهُوَ ابْنُ الْحَارِثِ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّ رَجُلًا مِنْ أَهْلِ الْعِرَاقِ قَالَ لَهُ: سَلْ لِي عُرْوَةَ بْنَ الزُّبَيْرِ عَنْ رَجُلٍ يُهِلُّ بِالْحَجِّ، فَإِذَا طَافَ بِالْبَيْتِ أ
+::ZOR//FICHE_MUSLIM_3001::

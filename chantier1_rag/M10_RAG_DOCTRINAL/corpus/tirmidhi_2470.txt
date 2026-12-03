@@ -1,0 +1,15 @@
+textid: tirmidhi:2470
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2470
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي مَيْسَرَةَ، عَنْ عَائِشَةَ، أَنَّهُمْ ذَبَحُوا شَاةً، فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا بَقِيَ مِنْهَا ؟ قَالَتْ: مَا بَقِيَ مِنْهَا إِلَّا كَتِفُهَا، قَالَ: بَقِيَ كُلُّهَا غَيْرَ كَتِفِهَا ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ صَحِيحٌ، وَأَبُو مَيْسَرَةَ هُوَ الْهَمْدَانِيُّ اسْمُهُ: عَمْرُو بْنُ شُرَحْبِيلَ.
+traduction: Abu Maisarah narrated from 'Aishah that they had slaughtered a sheep, so the Prophet (PBUH) (s.a.w) said: What remains of it? She said: Nothing remains of it except its shoulder. He said: All of it remains except its shoulder.
+grade: sahih
+chapitre: 38 - Chapter on the description of the Day of Judgement, Ar-Riqaq, and Al-Wara`
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي مَيْسَرَةَ، عَنْ عَائِشَةَ، أَنَّهُمْ ذَبَحُوا شَاةً، فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا بَقِيَ مِنْهَا ؟ قَالَتْ: مَا بَقِيَ مِنْهَا إِلَّا كَتِفُهَا، قَالَ: ب
+::ZOR//FICHE_TIRMIDHI_2470::

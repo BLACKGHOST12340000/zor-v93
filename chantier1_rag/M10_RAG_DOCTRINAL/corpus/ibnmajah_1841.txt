@@ -1,0 +1,15 @@
+textid: ibnmajah:1841
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1841
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَحِلُّ الصَّدَقَةُ لِغَنِيٍّ، إِلَّا لِخَمْسَةٍ لِعَامِلٍ عَلَيْهَا، أَوْ لِغَازٍ فِي سَبِيلِ اللَّهِ، أَوْ لِغَنِيٍّ اشْتَرَاهَا بِمَالِهِ، أَوْ فَقِيرٍ تُصُدِّقَ عَلَيْهِ فَأَهْدَاهَا لِغَنِيٍّ، أَوْ غَارِمٍ .
+traduction: Abu Sa'eed Al-Khudri narrated that: the Messenger of Allah said: “Charity is not permissible for a rich man except in five cases: One who is appointed to collect it, a warrior fighting in the cause of Allah, a rich man who buys it with his own money, a poor man who receives the charity and gives it as a gift to a rich man, and a debtor.”
+grade: sahih
+chapitre: 10 - The Chapter Regarding Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَحِلُّ الصَّدَقَةُ لِغَنِيٍّ، إِلَّا لِخَمْسَةٍ لِعَامِل
+::ZOR//FICHE_IBNMAJAH_1841::

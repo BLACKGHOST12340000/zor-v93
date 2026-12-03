@@ -1,0 +1,15 @@
+textid: ahmad:1308
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1308
+arabe: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا نَافِعُ بْنُ عُمَرَ، وَعَبْدُ الْجَبَّارِ بْنُ الْوَرْدِ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، قَالَ قَالَ طَلْحَةُ بْنُ عُبَيْدِ اللَّهِ لَا أُحَدِّثُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَيْئًا إِلَّا أَنِّي سَمِعْتُهُ يَقُولُ إِنَّ عَمْرَو بْنَ الْعَاصِ رَضِيَ اللَّهُ عَنْهُ مِنْ صَالِحِي قُرَيْشٍ قَالَ وَزَادَ عَبْدُ الْجَبَّارِ بْنُ وَرْدٍ عَنِ ابْنِ أَبِي مُلَيْكَةَ عَنْ طَلْحَةَ قَالَ نِعْمَ أَهْلُ الْبَيْتِ عَبْدُ اللَّهِ وَأَبُو عَبْد
+traduction: {'narrator': 'It was narrated that Ibn Abi Mulaikah said:', 'text': 'Talhah bin ‘Ubaidullah said: I do not usually narrate anything from the Messenger of Allah (ﷺ), but I heard him say:` `Amr bin al-`As (رضي الله عنه) is one of the righteous of Quraish.” \n“Abdul Jabbar bin Ward added, narrating from Ibn Abi Mulaikah, that Talhah said: “How good are the family: ‘Abdullah, the father of `Abdullah and the mother of `Abdullah.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad of Abu Muhammad Talhah bin 'Ubaidullah
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا نَافِعُ بْنُ عُمَرَ، وَعَبْدُ الْجَبَّارِ بْنُ الْوَرْدِ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، قَالَ قَالَ طَلْحَةُ بْنُ عُبَيْدِ اللَّهِ لَا أُحَدِّثُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَيْئًا إِلَّا أَنِّي سَمِعْتُهُ يَقُولُ إِنَّ عَمْرَو بْنَ
+::ZOR//FICHE_AHMAD_1308::

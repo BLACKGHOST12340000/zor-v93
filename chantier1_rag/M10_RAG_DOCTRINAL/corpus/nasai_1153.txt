@@ -1,0 +1,15 @@
+textid: nasai:1153
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1153
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قال: أَنْبَأَنَا هُشَيْمٌ، عَنْ خَالِدٍ، عَنْ أَبِي قِلَابَةَ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ، قال: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي فَإِذَا كَانَ فِي وَتْرٍ مِنْ صَلَاتِهِ لَمْ يَنْهَضْ حَتَّى يَسْتَوِيَ جَالِسًا .
+traduction: It was narrated that Malik bin Al-Huwairith said: I saw the Messenger of Allah (ﷺ) pray, and when he was in an odd-numbered rak'ah, he did not get up until he had settled in a sitting position.
+grade: sahih
+chapitre: 12 - The Book of The At-Tatbiq (Clasping One's Hands Together)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قال: أَنْبَأَنَا هُشَيْمٌ، عَنْ خَالِدٍ، عَنْ أَبِي قِلَابَةَ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ، قال: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي فَإِذَا كَانَ فِي وَتْرٍ مِنْ صَلَاتِهِ لَمْ يَنْهَضْ حَتَّى يَسْتَوِيَ جَالِسًا .
+::ZOR//FICHE_NASAI_1153::

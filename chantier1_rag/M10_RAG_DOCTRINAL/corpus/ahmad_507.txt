@@ -1,0 +1,15 @@
+textid: ahmad:507
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:507
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي عُبَيْدُ اللَّهِ بْنُ عُمَرَ الْقَوَارِيرِيُّ، حَدَّثَنَا أَبُو الْقَاسِمِ بْنُ أَبِي الزِّنَادِ، حَدَّثَنِي وَاقِدُ بْنُ عَبْدِ اللَّهِ التَّمِيمِيُّ، عَنْ مَنْ، رَأَى عُثْمَانَ بْنَ عَفَّانَ ضَبَّبَ أَسْنَانَهُ بِذَهَبٍ‏.‏
+traduction: {'narrator': '', 'text': 'Waqid bin ‘Abdullah At-Tameemi narrated from someone Who saw ‘Uthman bin ‘Affan (رضي الله عنه) with his teeth covered with gold.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي عُبَيْدُ اللَّهِ بْنُ عُمَرَ الْقَوَارِيرِيُّ، حَدَّثَنَا أَبُو الْقَاسِمِ بْنُ أَبِي الزِّنَادِ، حَدَّثَنِي وَاقِدُ بْنُ عَبْدِ اللَّهِ التَّمِيمِيُّ، عَنْ مَنْ، رَأَى عُثْمَانَ بْنَ عَفَّانَ ضَبَّبَ أَسْنَانَهُ بِذَهَبٍ‏.‏
+::ZOR//FICHE_AHMAD_507::

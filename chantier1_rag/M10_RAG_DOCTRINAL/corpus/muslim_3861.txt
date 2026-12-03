@@ -1,0 +1,15 @@
+textid: muslim:3861
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3861
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، ح وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، كِلَاهُمَا عَنْ عَبْدِ اللهِ بْنِ دِينَارٍ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَلَيْسَ فِي حَدِيثِهِمَا: فَكَانَ إِذَا بَايَعَ يَقُولُ: لَا خِيَابَةَ
+traduction: This hadith has been narrated on the authority of 'Abdullah b. Dinar with the same chain of transmitters but these words are not found in it. When he buys he should say: There should be no attempt to deceive.
+grade: sahih
+chapitre: 22 - The Book of Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، ح وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، كِلَاهُمَا عَنْ عَبْدِ اللهِ بْنِ دِينَارٍ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَلَيْسَ فِي حَدِيثِهِمَا: فَكَانَ إِذَ
+::ZOR//FICHE_MUSLIM_3861::

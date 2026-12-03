@@ -1,0 +1,15 @@
+textid: muslim:6242
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6242
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ، وَحَامِدُ بْنُ عُمَرَ الْبَكْرَاوِيُّ، وَمُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالُوا: حَدَّثَنَا الْمُعْتَمِرُ وَهُوَ ابْنُ سُلَيْمَانَ، قَالَ: سَمِعْتُ أَبِي، عَنْ أَبِي عُثْمَانَ، قَالَ: «لَمْ يَبْقَ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي بَعْضِ تِلْكَ الْأَيَّامِ الَّتِي قَاتَلَ فِيهِنَّ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، غَيْرُ طَلْحَةَ وَسَعْدٍ عَنْ حَدِيثِهِمَا»
+traduction: Abu 'Uthman reported on one of the days when Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was fighting and none remained with him save Talha and Sa'd.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ، وَحَامِدُ بْنُ عُمَرَ الْبَكْرَاوِيُّ، وَمُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالُوا: حَدَّثَنَا الْمُعْتَمِرُ وَهُوَ ابْنُ سُلَيْمَانَ، قَالَ: سَمِعْتُ أَبِي، عَنْ أَبِي عُثْمَانَ، قَالَ: «لَمْ يَبْقَ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَس
+::ZOR//FICHE_MUSLIM_6242::

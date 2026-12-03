@@ -1,0 +1,15 @@
+textid: muslim:4936
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4936
+arabe: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ رُمْحِ بْنِ الْمُهَاجِرِ، وَيَحْيَى بْنُ يَحْيَى، قَالَا: أَخْبَرَنَا اللَّيْثُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنِ ابْنِ حَبَّانَ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ خَالَتِهِ أُمِّ حَرَامٍ بِنْتِ مِلْحَانَ، أَنَّهَا قَالَتْ: نَامَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَوْمًا قَرِيبًا مِنِّي، ثُمَّ اسْتَيْقَظَ يَتَبَسَّمُ، قَالَتْ: فَقُلْتُ يَا رَسُولَ اللهِ، مَا أَضْحَكَكَ؟ قَالَ: نَاسٌ مِنْ أُمَّتِي عُرِضُوا عَلَيَّ، يَرْكَبُونَ ظَهْرَ هَذَا الْبَحْرِ الْأَخْضَ
+traduction: It has been reported on the authority of Umm Haram daughter of Milhan (through another chain of transmitters). She said: One day the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) slept (at a place) near me. He woke up smiling. She said: Messenger of Allah. what made thee laugh? He said: A people from my followers were presented to me. They were sailing on the surface of this green sea... (here follows the tradition that has gone before).
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ رُمْحِ بْنِ الْمُهَاجِرِ، وَيَحْيَى بْنُ يَحْيَى، قَالَا: أَخْبَرَنَا اللَّيْثُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنِ ابْنِ حَبَّانَ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنْ خَالَتِهِ أُمِّ حَرَامٍ بِنْتِ مِلْحَانَ، أَنَّهَا قَالَتْ: نَامَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّم
+::ZOR//FICHE_MUSLIM_4936::

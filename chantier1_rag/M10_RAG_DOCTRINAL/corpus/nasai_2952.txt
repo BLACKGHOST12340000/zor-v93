@@ -1,0 +1,15 @@
+textid: nasai:2952
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2952
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا اللَّيْثُ، عَنْ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ: لَمْ أَرَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْسَحُ مِنَ الْبَيْتِ إِلَّا الرُّكْنَيْنِ الْيَمَانِيَيْنِ .
+traduction: It was narrated from Salim that his father said: I did not see the Messenger of Allah touching any part of the House except the two Yemeni Corners.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا اللَّيْثُ، عَنْ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ: لَمْ أَرَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْسَحُ مِنَ الْبَيْتِ إِلَّا الرُّكْنَيْنِ الْيَمَانِيَيْنِ .
+::ZOR//FICHE_NASAI_2952::

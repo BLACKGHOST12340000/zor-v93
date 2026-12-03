@@ -1,0 +1,15 @@
+textid: nasai:348
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:348
+arabe: أَخْبَرَنَا أَبُو بَكْرِ بْنُ إِسْحَاقَ، قال: حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، قال: حَدَّثَنَا شَيْبَانُ، عَنْ قَتَادَةَ، عَنْ الْحَسَنِ، عَنْ أُمِّهِ، عَنْ عَائِشَةَ، قالت: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَوَضَّأُ بِالْمُدِّ وَيَغْتَسِلُ بِالصَّاعِ .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah (ﷺ) used to perform Ghusl with a Mudd and Ghusl with a Sa'.
+grade: sahih
+chapitre: 2 - The Book of Water
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو بَكْرِ بْنُ إِسْحَاقَ، قال: حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، قال: حَدَّثَنَا شَيْبَانُ، عَنْ قَتَادَةَ، عَنْ الْحَسَنِ، عَنْ أُمِّهِ، عَنْ عَائِشَةَ، قالت: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَوَضَّأُ بِالْمُدِّ وَيَغْتَسِلُ بِالصَّاعِ .
+::ZOR//FICHE_NASAI_348::

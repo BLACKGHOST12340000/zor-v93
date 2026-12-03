@@ -1,0 +1,15 @@
+textid: muslim:4732
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4732
+arabe: وحَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ الْعَمِّيُّ، حَدَّثَنَا يَعْقُوبُ بْنُ إِسْحَاقَ، أَخْبَرَنِي سَوَادَةُ بْنُ أَبِي الْأَسْوَدِ، حَدَّثَنِي أَبِي، أَنَّ مَعْقِلَ بْنَ يَسَارٍ مَرِضَ، فَأَتَاهُ عُبَيْدُ اللهِ بْنُ زِيَادٍ يَعُودُهُ نَحْوَ حَدِيثِ الْحَسَنِ، عَنْ مَعْقِلٍ
+traduction: It has been narrated on the authority of Abu al-Aswad who said: My father related to me that Ma'qil b. Yasir fell ill. 'Ubaidullah b. Ziyad called on him to inquire after his health. Here follows the tradition as narrated by Hasan from Ma'qil.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ الْعَمِّيُّ، حَدَّثَنَا يَعْقُوبُ بْنُ إِسْحَاقَ، أَخْبَرَنِي سَوَادَةُ بْنُ أَبِي الْأَسْوَدِ، حَدَّثَنِي أَبِي، أَنَّ مَعْقِلَ بْنَ يَسَارٍ مَرِضَ، فَأَتَاهُ عُبَيْدُ اللهِ بْنُ زِيَادٍ يَعُودُهُ نَحْوَ حَدِيثِ الْحَسَنِ، عَنْ مَعْقِلٍ
+::ZOR//FICHE_MUSLIM_4732::

@@ -1,0 +1,15 @@
+textid: nasai:3920
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3920
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ أَبِي جَعْفَرٍ الْخَطْمِيِّ وَاسْمُهُ عُمَيْرُ بْنُ يَزِيدَ، قَالَ: أَرْسَلَنِي عَمِّي وَغُلَامًا لَهُ إِلَى سَعِيدِ بْنِ الْمُسَيِّبِ أَسْأَلُهُ عَنِ الْمُزَارَعَةِ ؟ فَقَالَ: كَانَ ابْنُ عُمَرَ لَا يَرَى بِهَا بَأْسًا، حَتَّى بَلَغَهُ عَنْ رَافِعِ بْنِ خَدِيجٍ حَدِيثٌ فَلَقِيَهُ، فَقَالَ رَافِعٌ: أَتَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَنِي حَارِثَةَ فَرَأَى زَرْعًا، فَقَالَ: مَا أَحْسَنَ زَرْعَ ظُهَيْرٍ . فَقَ
+traduction: It was narrated that Abu Ja'far Al-Khatmi - whose name was 'Umair bin Yazid - said: My paternal uncle sent me with a slave of his, to Sa'eed bin Al-Musayyab to ask him about Al-Muzara'ah. He said: 'Ibn 'Umar did not see anything wrong with it, until he heard the Hadith from Rafi' bin Khadij. Then he met him, and Rafi' said: The Prophet came to Banu Harithah and saw some crops. He said: 'How good are the crops of Zubair.' They said: 'It is not Zubair's.' He said: 'Is the land not Zubair's?' They 
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ أَبِي جَعْفَرٍ الْخَطْمِيِّ وَاسْمُهُ عُمَيْرُ بْنُ يَزِيدَ، قَالَ: أَرْسَلَنِي عَمِّي وَغُلَامًا لَهُ إِلَى سَعِيدِ بْنِ الْمُسَيِّبِ أَسْأَلُهُ عَنِ الْمُزَارَعَةِ ؟ فَقَالَ: كَانَ ابْنُ عُمَرَ لَا يَرَى بِهَا بَأْسًا، حَتَّى 
+::ZOR//FICHE_NASAI_3920::

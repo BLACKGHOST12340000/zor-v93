@@ -1,0 +1,15 @@
+textid: muslim:2839
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2839
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، عَنِ الْحَسَنِ بْنِ عُبَيْدِ اللهِ، حَدَّثَنَا إِبْرَاهِيمُ، عَنِ الْأَسْوَدِ، قَالَ: قَالَتْ عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «كَأَنِّي أَنْظُرُ إِلَى وَبِيصِ الْمِسْكِ فِي مَفْرِقِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَهُوَ مُحْرِمٌ»
+traduction: A'isha (Allah be pleased with her) reported: I still seem to see the glistening of musk (in the parting of the head) of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) while he was in the state of Ihram.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، عَنِ الْحَسَنِ بْنِ عُبَيْدِ اللهِ، حَدَّثَنَا إِبْرَاهِيمُ، عَنِ الْأَسْوَدِ، قَالَ: قَالَتْ عَائِشَةُ رَضِيَ اللهُ عَنْهَا: «كَأَنِّي أَنْظُرُ إِلَى وَبِيصِ الْمِسْكِ فِي مَفْرِقِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَهُو
+::ZOR//FICHE_MUSLIM_2839::

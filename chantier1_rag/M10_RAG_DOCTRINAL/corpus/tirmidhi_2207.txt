@@ -1,0 +1,15 @@
+textid: tirmidhi:2207
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2207
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَقُومُ السَّاعَةُ حَتَّى لَا يُقَالَ فِي الْأَرْضِ: اللَّهُ اللَّهُ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ.
+traduction: Anas narrated that the Messenger of Allah(s.a.w) said: The Hour will not be established until 'Allah, Allah is not said on the earth.
+grade: sahih
+chapitre: 34 - Chapter on Al-Fitan
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَقُومُ السَّاعَةُ حَتَّى لَا يُقَالَ فِي الْأَرْضِ: اللَّهُ اللَّهُ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ.
+::ZOR//FICHE_TIRMIDHI_2207::

@@ -1,0 +1,15 @@
+textid: ibnmajah:3000
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3000
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: خَرَجْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي حَجَّةِ الْوَدَاعِ نُوَافِي هِلَالَ ذِي الْحِجَّةِ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ أَرَادَ مِنْكُمْ أَنْ يُهِلَّ بِعُمْرَةٍ فَلْيُهْلِلْ، فَلَوْلَا أَنِّي أَهْدَيْتُ، لَأَهْلَلْتُ بِعُمْرَةٍ ، قَالَتْ: فَكَانَ مِنَ الْقَوْمِ مَنْ أَهَلَّ بِعُمْرَةٍ
+traduction: It was narrated that ‘Aishah said: “We went out with the Messenger of Allah (ﷺ) on the Farewell Pilgrimage, close to the time of the crescent of Dhul-Hijjah. The Messenger of Allah (ﷺ) said: ‘Whoever among you wants to begin the Talbiyah for ‘Umrah, let him do so. If it were not for the fact that I have brought a sacrificial animal with me, I would have began the Talbiyah for ‘Umrah.’” She said: “Some of the people began the Talbiyah for ‘Umrah, and some began the Talbiyah for Hajj. I was one of
+grade: sahih
+chapitre: 27 - The Chapter on Hajj Rituals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: خَرَجْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي حَجَّةِ الْوَدَاعِ نُوَافِي هِلَالَ ذِي الْحِجَّةِ، فَقَالَ رَسُولُ اللَّهِ صَلَّ
+::ZOR//FICHE_IBNMAJAH_3000::

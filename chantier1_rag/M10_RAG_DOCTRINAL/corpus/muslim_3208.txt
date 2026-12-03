@@ -1,0 +1,15 @@
+textid: muslim:3208
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3208
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَأَى رَجُلًا يَسُوقُ بَدَنَةً، فَقَالَ: «ارْكَبْهَا»، قَالَ: يَا رَسُولَ اللهِ، إِنَّهَا بَدَنَةٌ، فَقَالَ: «ارْكَبْهَا، وَيْلَكَ» فِي الثَّانِيَةِ أَوْ فِي الثَّالِثَةِ
+traduction: Abu Huraira (Allah be pleased with him) rerorted that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) saw a person who was driving a sacrificial camel (and told him to ride on it. Thereupon he said: Messenger of Allah, it is a sacrificial camel. He told him again to ride on it; (when he received the same reply) he said: Woe to you, (he uttered these words on the second or the third reply).
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَأَى رَجُلًا يَسُوقُ بَدَنَةً، فَقَالَ: «ارْكَبْهَا»، قَالَ: يَا رَسُولَ اللهِ، إِنَّهَا بَدَنَةٌ، فَقَالَ: «ارْكَبْهَا
+::ZOR//FICHE_MUSLIM_3208::

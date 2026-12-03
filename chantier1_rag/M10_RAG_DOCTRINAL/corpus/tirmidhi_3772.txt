@@ -1,0 +1,15 @@
+textid: tirmidhi:3772
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3772
+arabe: حَدَّثَنَا أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا عُقْبَةُ بْنُ خَالِدٍ، حَدَّثَنِي يُوسُفُ بْنُ إِبْرَاهِيمَ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ يَقُولُ: سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَيُّ أَهْلِ بَيْتِكَ أَحَبُّ إِلَيْكَ ؟ قَالَ: الْحَسَنُ وَالْحُسَيْنُ ، وَكَانَ يَقُولُ لِفَاطِمَةَ: ادْعِي لِيَ ابْنَيَّ ، فَيَشُمُّهُمَا وَيَضُمُّهُمَا إِلَيْهِ. قَالَ: هَذَا غَرِيبٌ هَذَا الْوَجْهِ مِنْ حَدِيثِ أَنَسٍ.
+traduction: Narrated Anas bin Malik: That the Messenger of Allah (ﷺ) was asked: Which of the people of your house are most beloved to you? He said: Al-Hasan and Al-Husain. And he used to say to Fatimah: Call my two sons for me. And he would smell them and hug them.
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا عُقْبَةُ بْنُ خَالِدٍ، حَدَّثَنِي يُوسُفُ بْنُ إِبْرَاهِيمَ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ يَقُولُ: سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَيُّ أَهْلِ بَيْتِكَ أَحَبُّ إِلَيْكَ ؟ قَالَ: الْحَسَنُ وَالْحُسَيْنُ ، وَكَانَ يَقُولُ
+::ZOR//FICHE_TIRMIDHI_3772::

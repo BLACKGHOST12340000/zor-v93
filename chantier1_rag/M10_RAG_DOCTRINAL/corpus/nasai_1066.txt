@@ -1,0 +1,15 @@
+textid: nasai:1066
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1066
+arabe: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا ابْنُ عُلَيَّةَ، قال: أَنْبَأَنَا شُعْبَةُ، عَنْ الْحَكَمِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ رُكُوعُهُ وَإِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ وَسُجُودُهُ وَمَا بَيْنَ السَّجْدَتَيْنِ قَرِيبًا مِنَ السَّوَاءِ .
+traduction: It was narrated from Al-Bara' bin 'Azib that: The bowing of the Messenger of Allah (ﷺ), and when he raised his head from bowing, and his prostration, and the time between the two prostration, were almost equal in length.
+grade: sahih
+chapitre: 12 - The Book of The At-Tatbiq (Clasping One's Hands Together)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا ابْنُ عُلَيَّةَ، قال: أَنْبَأَنَا شُعْبَةُ، عَنْ الْحَكَمِ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ رُكُوعُهُ وَإِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوع
+::ZOR//FICHE_NASAI_1066::

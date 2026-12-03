@@ -1,0 +1,15 @@
+textid: ibnmajah:390
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:390
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا الْهَيْثَمُ بْنُ جَمِيلٍ، حَدَّثَنَا شَرِيكٌ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنْ الرُّبَيِّعِ بِنْتِ مُعَوِّذٍ، قَالَتْ: أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِيضَأَةٍ، فَقَالَ: اسْكُبِي، فَسَكَبْتُ فَغَسَلَ وَجْهَهُ، وَذِرَاعَيْهِ، وَأَخَذَ مَاءً جَدِيدًا فَمَسَحَ بِهِ رَأْسَهُ مُقَدَّمَهُ، وَمُؤَخَّرَهُ، وَغَسَلَ قَدَمَيْهِ ثَلَاثًا ثَلَاثًا .
+traduction: It was narrated that Rubai' bint Mu'awwidh said: I brought a basin of water to the Prophet (PBUH) and he said: 'Pour it,' so I poured it and he washed his face and forearms, then he took fresh water and wiped his head, front and back, and then he washed his feet. He washed each part three times.
+grade: sahih
+chapitre: 2 - The Book of Purification and its Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا الْهَيْثَمُ بْنُ جَمِيلٍ، حَدَّثَنَا شَرِيكٌ، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، عَنْ الرُّبَيِّعِ بِنْتِ مُعَوِّذٍ، قَالَتْ: أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِيضَأَةٍ، فَقَالَ: اسْكُبِي، فَسَكَبْتُ فَغَسَلَ وَجْهَهُ
+::ZOR//FICHE_IBNMAJAH_390::

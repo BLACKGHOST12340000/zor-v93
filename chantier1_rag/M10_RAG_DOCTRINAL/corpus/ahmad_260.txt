@@ -1,0 +1,15 @@
+textid: ahmad:260
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:260
+arabe: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا قَتَادَةُ، حَدَّثَنَا أَبُو الْعَالِيَةِ، عَنِ ابْنِ عَبَّاسٍ، رَضِيَ اللَّهُ عَنْهُ حَدَّثَنِي رِجَالٌ، مَرْضِيُّونَ فِيهِمْ عُمَرُ رَضِيَ اللَّهُ عَنْهُ وَقَالَ عَفَّانُ مَرَّةً شَهِدَ عِنْدِي رِجَالٌ مَرْضِيُّونَ وَأَرْضَاهُمْ عِنْدِي عُمَرُ رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا صَلَاةَ بَعْدَ صَلَاتَيْنِ بَعْدَ الصُّبْحِ حَتَّى تَطْلُعَ الشَّمْسُ وَبَعْدَ الْعَصْرِ حَتَّى تَغْرُبَ الشَّمْسُ
+traduction: {'narrator': 'It was narrated that Ibn `Abbas said:', 'text': 'Good men, among whom was `Umar bin al-Khattab, and the best of thern in my view is `Umar, testified before me that the Messenger of Allah (ﷺ) said: `There is no Prayer after two prayers: after Fajr until the sun has risen, and after ‘Asr until the sun has set.`\n\n\nQatadah narrated a similar report from Abul-`Aliyah from Ibn `Abbas: Good men testified...'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا قَتَادَةُ، حَدَّثَنَا أَبُو الْعَالِيَةِ، عَنِ ابْنِ عَبَّاسٍ، رَضِيَ اللَّهُ عَنْهُ حَدَّثَنِي رِجَالٌ، مَرْضِيُّونَ فِيهِمْ عُمَرُ رَضِيَ اللَّهُ عَنْهُ وَقَالَ عَفَّانُ مَرَّةً شَهِدَ عِنْدِي رِجَالٌ مَرْضِيُّونَ وَأَرْضَاهُمْ عِنْدِي عُمَرُ رَ
+::ZOR//FICHE_AHMAD_260::

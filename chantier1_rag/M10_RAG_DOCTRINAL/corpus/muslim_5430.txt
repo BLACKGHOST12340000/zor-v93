@@ -1,0 +1,15 @@
+textid: muslim:5430
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5430
+arabe: و حَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ حَدَّثَنَا سَعِيدٌ بِهَذَا الْإِسْنَادِ وَلَمْ يَذْكُرْ فِي السَّفَرِ
+traduction: This hadith has been narrated on the authority of Sa'd with the same chain of transmitters but there is no mention of the word journey .
+grade: sahih
+chapitre: 38 - The Book of Clothes and Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ حَدَّثَنَا سَعِيدٌ بِهَذَا الْإِسْنَادِ وَلَمْ يَذْكُرْ فِي السَّفَرِ
+::ZOR//FICHE_MUSLIM_5430::

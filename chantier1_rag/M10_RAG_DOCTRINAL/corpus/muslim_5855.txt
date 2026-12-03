@@ -1,0 +1,15 @@
+textid: muslim:5855
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5855
+arabe: وَحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدَةُ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «عُذِّبَتِ امْرَأَةٌ فِي هِرَّةٍ، لَمْ تُطْعِمْهَا، وَلَمْ تَسْقِهَا، وَلَمْ تَتْرُكْهَا تَأْكُلُ مِنْ خَشَاشِ الْأَرْضِ»
+traduction: Abu Huraira reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: A woman was punished because of a cat. She had neither provided her with food nor drink, nor set her free so that she might eat the insects of the earth.
+grade: sahih
+chapitre: 40 - The Book of Greetings
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدَةُ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «عُذِّبَتِ امْرَأَةٌ فِي هِرَّةٍ، لَمْ تُطْعِمْهَا، وَلَمْ تَسْقِهَا، وَلَمْ تَتْرُكْهَا تَأْكُلُ مِنْ خَشَاشِ الْأَرْضِ»
+::ZOR//FICHE_MUSLIM_5855::

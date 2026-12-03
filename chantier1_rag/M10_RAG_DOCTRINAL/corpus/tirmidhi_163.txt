@@ -1,0 +1,15 @@
+textid: tirmidhi:163
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:163
+arabe: وحَدَّثَنَا بِشْرُ بْنُ مُعَاذٍ الْبَصْرِيُّ، قَالَ: حَدَّثَنَا إِسْمَاعِيل ابْنُ عُلَيَّةَ، عَنْ ابْنِ جُرَيْجٍ بِهَذَا الْإِسْنَادِ نَحْوَهُ وَهَذَا أَصَحُّ.
+traduction: Similar narration is reported by Bishr ibn Mu'adh Al-Bari who said that : Isma'il ibn Ulayyah narrated to him from Ibn Juraij. This latter chain is more correct.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وحَدَّثَنَا بِشْرُ بْنُ مُعَاذٍ الْبَصْرِيُّ، قَالَ: حَدَّثَنَا إِسْمَاعِيل ابْنُ عُلَيَّةَ، عَنْ ابْنِ جُرَيْجٍ بِهَذَا الْإِسْنَادِ نَحْوَهُ وَهَذَا أَصَحُّ.
+::ZOR//FICHE_TIRMIDHI_163::

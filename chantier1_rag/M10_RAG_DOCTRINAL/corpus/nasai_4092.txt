@@ -1,0 +1,15 @@
+textid: nasai:4092
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4092
+arabe: أَخْبَرَنَا جَعْفَرُ بْنُ مُحَمَّدِ بْنِ الْهُذَيْلِ، قَالَ: حَدَّثَنَا عَاصِمُ بْنُ يُوسُفَ، قَالَ: حَدَّثَنَا سُعَيْرُ بْنُ الْخِمْسِ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَسَنِ، عَنْ عِكْرِمَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ .
+traduction: It was narrated that 'Abudllah bin 'Amr said: The Messenger of Allah [SAW] said: 'Whoever is killed defending his wealth, he is a martyr.'
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا جَعْفَرُ بْنُ مُحَمَّدِ بْنِ الْهُذَيْلِ، قَالَ: حَدَّثَنَا عَاصِمُ بْنُ يُوسُفَ، قَالَ: حَدَّثَنَا سُعَيْرُ بْنُ الْخِمْسِ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَسَنِ، عَنْ عِكْرِمَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ قُتِلَ 
+::ZOR//FICHE_NASAI_4092::

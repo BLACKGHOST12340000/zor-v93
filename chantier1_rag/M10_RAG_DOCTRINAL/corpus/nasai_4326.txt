@@ -1,0 +1,15 @@
+textid: nasai:4326
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4326
+arabe: أَخْبَرَنَا عَمْرُو بْنُ يَزِيدَ، قَالَ: حَدَّثَنَا بَهْزُ بْنُ أَسَدٍ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: حَدَّثَنِي عَدِيُّ بْنُ ثَابِتٍ، قَالَ: سَمِعْتُ زَيْدَ بْنَ وَهْبٍ يُحَدِّثُ، عَنْ ثَابِتِ بْنِ وَدِيعَةَ، قَالَ: جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِضَبٍّ، فَجَعَلَ يَنْظُرُ إِلَيْهِ وَيُقَلِّبُهُ، وَقَالَ: إِنَّ أُمَّةً مُسِخَتْ لَا يُدْرَى مَا فَعَلَتْ، وَإِنِّي لَا أَدْرِي لَعَلَّ هَذَا مِنْهَا .
+traduction: It was narrated that Thabit bin Wadi ah said: A man brought a mastigure to the Messenger of Allah and he started looking at it, and turning it over. He said: 'A nation was transformed, it is not known what they did, and I do not know if this is one of them.
+grade: sahih
+chapitre: 43 - The Book of Hunting and Slaughtering
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ يَزِيدَ، قَالَ: حَدَّثَنَا بَهْزُ بْنُ أَسَدٍ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: حَدَّثَنِي عَدِيُّ بْنُ ثَابِتٍ، قَالَ: سَمِعْتُ زَيْدَ بْنَ وَهْبٍ يُحَدِّثُ، عَنْ ثَابِتِ بْنِ وَدِيعَةَ، قَالَ: جَاءَ رَجُلٌ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِضَبٍّ، 
+::ZOR//FICHE_NASAI_4326::

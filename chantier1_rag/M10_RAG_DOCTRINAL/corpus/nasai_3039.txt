@@ -1,0 +1,15 @@
+textid: nasai:3039
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3039
+arabe: أَخْبَرَنَا عَبْدُ الْجَبَّارِ بْنُ الْعَلَاءِ، عَنْ سُفْيَانَ، عَنْ عَمْرٍو، عَنْ سَالِمِ بْنِ شَوَّالٍ، عَنْ أُمِّ حَبِيبَةَ، قَالَتْ: كُنَّا نُغَلِّسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ الْمُزْدَلِفَةِ إِلَى مِنًى .
+traduction: It was narrated that Umm Habibah said: We used to leave Jam Al-Muzdalifah for Mina at the end of the night, during the time of the Messenger of Allah.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ الْجَبَّارِ بْنُ الْعَلَاءِ، عَنْ سُفْيَانَ، عَنْ عَمْرٍو، عَنْ سَالِمِ بْنِ شَوَّالٍ، عَنْ أُمِّ حَبِيبَةَ، قَالَتْ: كُنَّا نُغَلِّسُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ الْمُزْدَلِفَةِ إِلَى مِنًى .
+::ZOR//FICHE_NASAI_3039::

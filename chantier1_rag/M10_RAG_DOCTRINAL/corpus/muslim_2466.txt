@@ -1,0 +1,15 @@
+textid: muslim:2466
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2466
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ عَنْ ابْنِ عَوْنٍ عَنْ مُحَمَّدٍ عَنْ عَبِيدَةَ قَالَ لَا أُحَدِّثُكُمْ إِلَّا مَا سَمِعْتُ مِنْهُ فَذَكَرَ عَنْ عَلِيٍّ نَحْوَ حَدِيثِ أَيُّوبَ مَرْفُوعًا
+traduction: Abida said: I will not narrate to you except what I heard from him (Hadrat 'Ali), and then he narrated from him.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ عَنْ ابْنِ عَوْنٍ عَنْ مُحَمَّدٍ عَنْ عَبِيدَةَ قَالَ لَا أُحَدِّثُكُمْ إِلَّا مَا سَمِعْتُ مِنْهُ فَذَكَرَ عَنْ عَلِيٍّ نَحْوَ حَدِيثِ أَيُّوبَ مَرْفُوعًا
+::ZOR//FICHE_MUSLIM_2466::

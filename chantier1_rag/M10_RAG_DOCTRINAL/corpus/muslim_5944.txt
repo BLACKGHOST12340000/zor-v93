@@ -1,0 +1,15 @@
+textid: muslim:5944
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5944
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ بِالزَّوْرَاءِ فَأُتِيَ بِإِنَاءِ مَاءٍ لَا يَغْمُرُ أَصَابِعَهُ أَوْ قَدْرَ مَا يُوَارِي أَصَابِعَهُ، ثُمَّ ذَكَرَ نَحْوَ حَدِيثِ هِشَامٍ
+traduction: Anas reported Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was at az-Zaura' and a vessel containing water was brought to him in which his finger could not be completely dipped or completely covered; the rest of the hadith is the same.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ بِالزَّوْرَاءِ فَأُتِيَ بِإِنَاءِ مَاءٍ لَا يَغْمُرُ أَصَابِعَهُ أَوْ قَدْرَ مَا يُوَارِي أَصَابِعَهُ، ثُمَّ ذَكَرَ نَحْ
+::ZOR//FICHE_MUSLIM_5944::

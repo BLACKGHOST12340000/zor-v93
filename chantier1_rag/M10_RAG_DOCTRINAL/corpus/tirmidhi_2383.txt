@@ -1,0 +1,15 @@
+textid: tirmidhi:2383
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2383
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنِي الْمُحَارِبِيُّ، عَنْ عَمَّارِ بْنِ سَيْفٍ الضَّبِّيِّ، عَنْ أَبِي مُعَانٍ الْبَصْرِيِّ، عَنِ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: تَعَوَّذُوا بِاللَّهِ مِنْ جُبِّ الْحَزَنِ ، قَالُوا: يَا رَسُولَ اللَّهِ، وَمَا جُبُّ الْحَزَنِ، قَالَ: وَادٍ فِي جَهَنَّمَ تَتَعَوَّذُ مِنْهُ جَهَنَّمُ كُلَّ يَوْمٍ مِائَةَ مَرَّةٍ ، قُلْنَا: يَا رَسُولَ اللَّهِ، وَمَنْ يَدْخُلُهُ، قَالَ: الْقُرَّاءُ الْمُرَاءُون
+traduction: Abu Hurairah narrated that the Messenger of Allah (s.a.w) said: Seek refuge in Allah from the Pit of Sorrows. They said: O Messenger of Allah! What is the Pit of Sorrows? He said: gorge in Hell from which Hell seeks Allah's refuge a Hundred times every day. It was said: O Messenger of Allah! Who shall enter it? He said: The reciters who were showing off with their deeds.
+grade: sahih
+chapitre: 37 - Chapter on Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنِي الْمُحَارِبِيُّ، عَنْ عَمَّارِ بْنِ سَيْفٍ الضَّبِّيِّ، عَنْ أَبِي مُعَانٍ الْبَصْرِيِّ، عَنِ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: تَعَوَّذُوا بِاللَّهِ مِنْ جُبِّ الْحَزَنِ ، قَالُوا: يَا رَسُولَ
+::ZOR//FICHE_TIRMIDHI_2383::

@@ -1,0 +1,15 @@
+textid: tirmidhi:130
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:130
+arabe: حَدَّثَنَا حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيدٍ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلَابَةَ، عَنْ مُعَاذَةَ، أَنَّ امْرَأَةً سَأَلَتْ عَائِشَةَ، قَالَتْ: أَتَقْضِي إِحْدَانَا صَلَاتَهَا أَيَّامَ مَحِيضِهَا ؟ فَقَالَتْ: أَحَرُورِيَّةٌ أَنْتِ، قَدْ كَانَتْ إِحْدَانَا تَحِيضُ فَلَا تُؤْمَرُ بِقَضَاءٍ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ صَحِيحٌ، وَقَدْ رُوِيَ عَنْ عَائِشَةَ مِنْ غَيْرِ وَجْهٍ، أَنَّ الْحَائِضَ لَا تَقْضِي الصَّلَاةَ، وَهُوَ قَوْلُ عَامَّةِ الْفُقَهَاءِ، لَا اخْتِلَافَ بَيْن
+traduction: A woman asked `Aishah: Shouldn't one of us make up her prayers the days of her menstruation? So she said, Are you one of the Haruriyyah? Indeed we would menstruate, and we were not ordered to make up.
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيدٍ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلَابَةَ، عَنْ مُعَاذَةَ، أَنَّ امْرَأَةً سَأَلَتْ عَائِشَةَ، قَالَتْ: أَتَقْضِي إِحْدَانَا صَلَاتَهَا أَيَّامَ مَحِيضِهَا ؟ فَقَالَتْ: أَحَرُورِيَّةٌ أَنْتِ، قَدْ كَانَتْ إِحْدَانَا تَحِيضُ فَلَا تُؤْمَرُ ب
+::ZOR//FICHE_TIRMIDHI_130::

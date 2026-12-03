@@ -1,0 +1,15 @@
+textid: tirmidhi:3865
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3865
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عُثْمَانُ بْنُ نَاجِيَةَ، عَنْ عَبْدِ اللَّهِ بْنِ مُسْلِمٍ أَبِي طَيْبَةَ، عَنْ عَبْدِ اللَّهِ بْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا مِنْ أَحَدٍ مِنْ أَصْحَابِي يَمُوتُ بِأَرْضٍ إِلَّا بُعِثَ قَائِدًا وَنُورًا لَهُمْ يَوْمَ الْقِيَامَةِ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ وَرُوِيَ هَذَا الْحَدِيثُ، عَنْ عَبْدِ اللَّهِ بْنِ مُسْلِمٍ أَبِي طَيْبَةَ، عَنِ ابْنِ بُرَيْدَةَ، عَنِ النَّبِيِّ صَل
+traduction: Narrated 'Abdullah bin Buraidah: from his father, that the Messenger of Allah (ﷺ) said: There is no one among my Companions who dies in a land except that he shall be resurrected as a guide and light for them (people of that land) on the Day of Resurrection.
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عُثْمَانُ بْنُ نَاجِيَةَ، عَنْ عَبْدِ اللَّهِ بْنِ مُسْلِمٍ أَبِي طَيْبَةَ، عَنْ عَبْدِ اللَّهِ بْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا مِنْ أَحَدٍ مِنْ أَصْحَابِي يَمُوتُ بِأَرْضٍ إِلَّا بُعِثَ قَائِدًا
+::ZOR//FICHE_TIRMIDHI_3865::

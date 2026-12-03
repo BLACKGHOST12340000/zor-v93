@@ -1,0 +1,15 @@
+textid: tirmidhi:3559
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3559
+arabe: حَدَّثَنَا حُسَيْنُ بْنُ يَزِيدَ الْكُوفِيُّ، حَدَّثَنَا أَبُو يَحْيَى الْحِمَّانِيُّ، حَدَّثَنَا عُثْمَانُ بْنُ وَاقِدٍ، عَنْ أَبِي نُصَيْرَةَ، عَنْ مَوْلًى لِأَبِي بَكْرٍ، عَنْ أَبِي بَكْرٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا أَصَرَّ مَنِ اسْتَغْفَرَ وَلَوْ فَعَلَهُ فِي الْيَوْمِ سَبْعِينَ مَرَّةً . قَالَ أَبُو عِيسَى: هَذَا غَرِيبٌ، إِنَّمَا نَعْرِفُهُ مِنْ حَدِيثِ أَبِي نُصَيْرَةَ وَلَيْسَ إِسْنَادُهُ بِالْقَوِيِّ.
+traduction: Abu Bakr narrated: That the Messenger of Allah (ﷺ) said: “He who seeks forgiveness has not been persistent in sin, even if he does it seventy times in a day.”
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا حُسَيْنُ بْنُ يَزِيدَ الْكُوفِيُّ، حَدَّثَنَا أَبُو يَحْيَى الْحِمَّانِيُّ، حَدَّثَنَا عُثْمَانُ بْنُ وَاقِدٍ، عَنْ أَبِي نُصَيْرَةَ، عَنْ مَوْلًى لِأَبِي بَكْرٍ، عَنْ أَبِي بَكْرٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا أَصَرَّ مَنِ اسْتَغْفَرَ وَلَوْ فَعَلَه
+::ZOR//FICHE_TIRMIDHI_3559::

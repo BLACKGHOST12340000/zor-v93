@@ -1,0 +1,15 @@
+textid: muslim:7542
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7542
+arabe: و حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى وَابْنُ بَشَّارٍ قَالَا حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ ح و حَدَّثَنَا إِسْحَقُ بْنُ إِبْرَاهِيمَ أَخْبَرَنَا النَّضْرُ قَالَا جَمِيعًا حَدَّثَنَا شُعْبَةُ بِهَذَا الْإِسْنَادِ فِي حَدِيثِ ابْنِ جَعْفَرٍ نَزَلَتْ فِي آخِرِ مَا أُنْزِلَ وَفِي حَدِيثِ النَّضْرِ إِنَّهَا لَمِنْ آخِرِ مَا أُنْزِلَتْ
+traduction: This hadith has been transmitted on the authority of Shu'ba with the same chain of narrators but with a slight variation of wording.
+grade: sahih
+chapitre: 55 - The Book of Commentary on the Qur'an
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى وَابْنُ بَشَّارٍ قَالَا حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ ح و حَدَّثَنَا إِسْحَقُ بْنُ إِبْرَاهِيمَ أَخْبَرَنَا النَّضْرُ قَالَا جَمِيعًا حَدَّثَنَا شُعْبَةُ بِهَذَا الْإِسْنَادِ فِي حَدِيثِ ابْنِ جَعْفَرٍ نَزَلَتْ فِي آخِرِ مَا أُنْزِلَ وَفِي حَدِيثِ النَّضْ
+::ZOR//FICHE_MUSLIM_7542::

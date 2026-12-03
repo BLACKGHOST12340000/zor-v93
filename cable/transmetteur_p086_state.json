@@ -1,0 +1,309 @@
+{
+  "total_transmissions": 131,
+  "total_succes": 2779,
+  "total_echecs": 1151,
+  "dernier_cycle": 232,
+  "dernier_horodatage": "2026-11-27 18:28:39",
+  "historique": [
+    {
+      "cycle": 296,
+      "horodatage": "2026-11-24 13:58:54",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 297,
+      "horodatage": "2026-11-24 13:59:37",
+      "succes": 25,
+      "echecs": 5
+    },
+    {
+      "cycle": 298,
+      "horodatage": "2026-11-24 14:00:17",
+      "succes": 19,
+      "echecs": 11
+    },
+    {
+      "cycle": 299,
+      "horodatage": "2026-11-24 14:03:08",
+      "succes": 20,
+      "echecs": 10
+    },
+    {
+      "cycle": 300,
+      "horodatage": "2026-11-24 14:06:03",
+      "succes": 19,
+      "echecs": 11
+    },
+    {
+      "cycle": 301,
+      "horodatage": "2026-11-24 14:10:20",
+      "succes": 19,
+      "echecs": 11
+    },
+    {
+      "cycle": 302,
+      "horodatage": "2026-11-24 14:12:37",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 303,
+      "horodatage": "2026-11-24 14:14:25",
+      "succes": 25,
+      "echecs": 5
+    },
+    {
+      "cycle": 304,
+      "horodatage": "2026-11-24 14:15:24",
+      "succes": 16,
+      "echecs": 14
+    },
+    {
+      "cycle": 305,
+      "horodatage": "2026-11-24 14:18:34",
+      "succes": 23,
+      "echecs": 7
+    },
+    {
+      "cycle": 306,
+      "horodatage": "2026-11-24 14:19:48",
+      "succes": 22,
+      "echecs": 8
+    },
+    {
+      "cycle": 307,
+      "horodatage": "2026-11-24 14:21:37",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 308,
+      "horodatage": "2026-11-24 14:24:46",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 309,
+      "horodatage": "2026-11-24 14:29:18",
+      "succes": 23,
+      "echecs": 7
+    },
+    {
+      "cycle": 310,
+      "horodatage": "2026-11-24 14:31:30",
+      "succes": 20,
+      "echecs": 10
+    },
+    {
+      "cycle": 311,
+      "horodatage": "2026-11-24 14:34:06",
+      "succes": 24,
+      "echecs": 6
+    },
+    {
+      "cycle": 312,
+      "horodatage": "2026-11-24 14:35:22",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 313,
+      "horodatage": "2026-11-24 14:38:29",
+      "succes": 23,
+      "echecs": 7
+    },
+    {
+      "cycle": 314,
+      "horodatage": "2026-11-24 14:39:23",
+      "succes": 23,
+      "echecs": 7
+    },
+    {
+      "cycle": 315,
+      "horodatage": "2026-11-24 14:41:14",
+      "succes": 20,
+      "echecs": 10
+    },
+    {
+      "cycle": 316,
+      "horodatage": "2026-11-24 14:42:14",
+      "succes": 20,
+      "echecs": 10
+    },
+    {
+      "cycle": 317,
+      "horodatage": "2026-11-24 14:43:56",
+      "succes": 22,
+      "echecs": 8
+    },
+    {
+      "cycle": 318,
+      "horodatage": "2026-11-24 14:44:34",
+      "succes": 23,
+      "echecs": 7
+    },
+    {
+      "cycle": 319,
+      "horodatage": "2026-11-24 14:47:11",
+      "succes": 20,
+      "echecs": 10
+    },
+    {
+      "cycle": 320,
+      "horodatage": "2026-11-24 14:50:21",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 321,
+      "horodatage": "2026-11-24 14:52:43",
+      "succes": 24,
+      "echecs": 6
+    },
+    {
+      "cycle": 322,
+      "horodatage": "2026-11-24 14:55:12",
+      "succes": 20,
+      "echecs": 10
+    },
+    {
+      "cycle": 323,
+      "horodatage": "2026-11-24 14:58:24",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 324,
+      "horodatage": "2026-11-24 15:01:42",
+      "succes": 19,
+      "echecs": 11
+    },
+    {
+      "cycle": 325,
+      "horodatage": "2026-11-24 15:04:22",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 194,
+      "horodatage": "2026-11-24 16:01:05",
+      "succes": 18,
+      "echecs": 12
+    },
+    {
+      "cycle": 195,
+      "horodatage": "2026-11-24 16:01:41",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 196,
+      "horodatage": "2026-11-24 16:05:49",
+      "succes": 24,
+      "echecs": 6
+    },
+    {
+      "cycle": 197,
+      "horodatage": "2026-11-24 16:07:11",
+      "succes": 22,
+      "echecs": 8
+    },
+    {
+      "cycle": 198,
+      "horodatage": "2026-11-24 16:08:11",
+      "succes": 23,
+      "echecs": 7
+    },
+    {
+      "cycle": 199,
+      "horodatage": "2026-11-24 16:11:02",
+      "succes": 22,
+      "echecs": 8
+    },
+    {
+      "cycle": 200,
+      "horodatage": "2026-11-24 16:13:52",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 201,
+      "horodatage": "2026-11-24 16:15:54",
+      "succes": 21,
+      "echecs": 9
+    },
+    {
+      "cycle": 202,
+      "horodatage": "2026-11-24 16:19:24",
+      "succes": 19,
+      "echecs": 11
+    },
+    {
+      "cycle": 203,
+      "horodatage": "2026-11-24 16:23:35",
+      "succes": 23,
+      "echecs": 7
+    },
+    {
+      "cycle": 204,
+      "horodatage": "2026-11-24 16:25:07",
+      "succes": 26,
+      "echecs": 4
+    },
+    {
+      "cycle": 205,
+      "horodatage": "2026-11-24 16:30:39",
+      "succes": 24,
+      "echecs": 6
+    },
+    {
+      "cycle": 206,
+      "horodatage": "2026-11-24 16:35:35",
+      "succes": 18,
+      "echecs": 12
+    },
+    {
+      "cycle": 207,
+      "horodatage": "2026-11-24 16:36:40",
+      "succes": 19,
+      "echecs": 11
+    },
+    {
+      "cycle": 208,
+      "horodatage": "2026-11-24 16:45:02",
+      "succes": 22,
+      "echecs": 8
+    },
+    {
+      "cycle": 209,
+      "horodatage": "2026-11-24 16:49:38",
+      "succes": 19,
+      "echecs": 11
+    },
+    {
+      "cycle": 210,
+      "horodatage": "2026-11-24 16:53:26",
+      "succes": 23,
+      "echecs": 7
+    },
+    {
+      "cycle": 211,
+      "horodatage": "2026-11-24 16:57:59",
+      "succes": 19,
+      "echecs": 11
+    },
+    {
+      "cycle": 212,
+      "horodatage": "2026-11-24 17:03:50",
+      "succes": 22,
+      "echecs": 8
+    },
+    {
+      "cycle": 232,
+      "horodatage": "2026-11-27 18:28:39",
+      "succes": 23,
+      "echecs": 7
+    }
+  ]
+}

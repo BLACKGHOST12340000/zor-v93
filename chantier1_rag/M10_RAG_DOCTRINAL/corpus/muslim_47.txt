@@ -1,0 +1,15 @@
+textid: muslim:47
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:47
+arabe: وحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا أَحْمَدُ يَعْنِي ابْنَ يُونُسَ، حَدَّثَنَا زَائِدَةُ، عَنِ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ، أَنَّ الْحَارِثَ، قَالَ: «تَعَلَّمْتُ الْقُرْآنَ فِي ثَلَاثِ سِنِينَ، وَالْوَحْيَ فِي سَنَتَيْنِ» أَوْ قَالَ «الْوَحْيَ فِي ثَلَاثِ سِنِينَ، والْقُرْآنَ فِي سَنَتَيْنِ»
+traduction: Hajjāj bin ash-Shā’ir narrated to me, Ahmad- meaning Ibn Yūnus- narrated to us, Zā’idah narrated to us, on authority of al-A’mash, on authority of Ibrāhīm that al-Hārith said: ‘I studied the Qur’ān for three years and the revelation for two years’; or he said: ‘…the revelation in three years and the Qur’ān in two years
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا أَحْمَدُ يَعْنِي ابْنَ يُونُسَ، حَدَّثَنَا زَائِدَةُ، عَنِ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ، أَنَّ الْحَارِثَ، قَالَ: «تَعَلَّمْتُ الْقُرْآنَ فِي ثَلَاثِ سِنِينَ، وَالْوَحْيَ فِي سَنَتَيْنِ» أَوْ قَالَ «الْوَحْيَ فِي ثَلَاثِ سِنِينَ، والْقُرْآنَ فِي سَن
+::ZOR//FICHE_MUSLIM_47::

@@ -1,0 +1,15 @@
+textid: nasai:5567
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5567
+arabe: أَخْبَرَنَا سُوَيْدٌ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، قَالَ قَتَادَةُ: كَانَ أَنَسٌ: يَأْمُرُ بِالتَّذْنُوبِ فَيُقْرَضُ .
+traduction: Qatadah said: Anas used to tell us to cut off the extra bits.
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدٌ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، قَالَ قَتَادَةُ: كَانَ أَنَسٌ: يَأْمُرُ بِالتَّذْنُوبِ فَيُقْرَضُ .
+::ZOR//FICHE_NASAI_5567::

@@ -1,0 +1,15 @@
+textid: nasai:2990
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2990
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ ابْنِ جُرَيْجٍ، قَالَ: أَخْبَرَنِي الْحَسَنُ بْنُ مُسْلِمٍ، أَنَّ طَاوُسًا أَخْبَرَهُ، أَنَّ ابْنَ عَبَّاسٍ أَخْبَرَهُ، عَنْ مُعَاوِيَةَ، أَنَّهُ قَصَّرَ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِشْقَصٍ فِي عُمْرَةٍ عَلَى الْمَرْوَةِ .
+traduction: It was narrated from Muawiyah that: he cut the hair of the Prophet with the edge of an arrow during his Umrah at Al-Marwah.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ ابْنِ جُرَيْجٍ، قَالَ: أَخْبَرَنِي الْحَسَنُ بْنُ مُسْلِمٍ، أَنَّ طَاوُسًا أَخْبَرَهُ، أَنَّ ابْنَ عَبَّاسٍ أَخْبَرَهُ، عَنْ مُعَاوِيَةَ، أَنَّهُ قَصَّرَ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِشْقَصٍ فِي عُمْرَةٍ 
+::ZOR//FICHE_NASAI_2990::

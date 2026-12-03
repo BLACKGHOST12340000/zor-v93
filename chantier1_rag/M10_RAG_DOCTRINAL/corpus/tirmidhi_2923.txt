@@ -1,0 +1,15 @@
+textid: tirmidhi:2923
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2923
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدِ اللَّهِ بْنِ أَبِي مُلَيْكَةَ، عَنْ يَعْلَى بْنِ مَمْلَكٍ، أَنَّهُ سَأَلَ أُمَّ سَلَمَةَ زَوْجَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ قِرَاءَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَصَلَاتِهِ، فَقَالَتْ: مَا لَكُمْ وَصَلَاتَهُ،  كَانَ يُصَلِّي ثُمَّ يَنَامُ قَدْرَ مَا صَلَّى، ثُمَّ يُصَلِّي قَدْرَ مَا نَامَ، ثُمَّ يَنَامُ قَدْرَ مَا صَلَّى حَتَّى يُصْبِحَ، ثُمَّ نَعَتَتْ قِرَاءَتَهُ فَإِذَا هِيَ ت
+traduction: Narrated Ya'la bin Mamlak: that he asked Umm Salamah, the wife of the Prophet (PBUH) (ﷺ), about the recitation of the Prophet (PBUH) (ﷺ) and his Salat. She said: What can you do compared to his Salat? He would pray and then sleep as long as he had prayed. Then he would pray as long as he had slept. Then he would pray as long as he had slept. Then he slept as long as he had prayed until the morning.' Then she described his recitation. So she described his recitation as word by word.
+grade: sahih
+chapitre: 46 - Chapter on The Virtues of the Qur`an
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدِ اللَّهِ بْنِ أَبِي مُلَيْكَةَ، عَنْ يَعْلَى بْنِ مَمْلَكٍ، أَنَّهُ سَأَلَ أُمَّ سَلَمَةَ زَوْجَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ قِرَاءَةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَصَلَاتِهِ، فَقَالَ
+::ZOR//FICHE_TIRMIDHI_2923::

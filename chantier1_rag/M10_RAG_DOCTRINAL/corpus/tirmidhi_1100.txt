@@ -1,0 +1,15 @@
+textid: tirmidhi:1100
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1100
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: تَزَوَّجْتُ امْرَأَةً، فَأَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: أَتَزَوَّجْتَ يَا جَابِرُ ؟ فَقُلْتُ: نَعَمْ، فَقَالَ: بِكْرًا أَمْ ثَيِّبًا ؟ فَقُلْتُ: لَا بَلْ ثَيِّبًا، فَقَالَ: هَلَّا جَارِيَةً تُلَاعِبُهَا وَتُلَاعِبُكَ ، فَقُلْتُ: يَا رَسُولَ اللَّهِ إِنَّ عَبْدَ اللَّهِ مَاتَ وَتَرَكَ سَبْعَ بَنَاتٍ أَوْ تِسْعًا، فَجِئْتُ بِمَنْ يَقُومُ عَلَ
+traduction: Jabir bin Abdullah narrated: I married a woman and went to the Prophet (PBUH), he said: 'O Jabir! Have you married?' I said: 'Yes.' He said: 'A virgin or a matron?' I said: 'A matron.' He said: 'Why didn't you marry a young girl, so that you may play with her and she with you?' I said: 'O Messenger of Allah! Abdullah (his father) died and left behind seven - or nine - daughter, so I have brought someone who can look after them.' (He said:) So he supplicated for me.
+grade: sahih
+chapitre: 12 - The Book on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: تَزَوَّجْتُ امْرَأَةً، فَأَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: أَتَزَوَّجْتَ يَا جَابِرُ ؟ فَقُلْتُ: نَعَمْ، فَقَالَ: بِكْرًا أَمْ ثَيِّبًا ؟ فَقُلْت
+::ZOR//FICHE_TIRMIDHI_1100::

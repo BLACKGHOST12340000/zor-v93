@@ -1,0 +1,15 @@
+textid: muslim:7550
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7550
+arabe: حَدَّثَنِي يُونُسُ بْنُ عَبْدِ الْأَعْلَى الصَّدَفِيُّ أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ عَنْ سَعِيدِ بْنِ أَبِي هِلَالٍ عَنْ عَوْنِ بْنِ عَبْدِ اللَّهِ عَنْ أَبِيهِ أَنَّ ابْنَ مَسْعُودٍ قَالَ مَا كَانَ بَيْنَ إِسْلَامِنَا وَبَيْنَ أَنْ عَاتَبَنَا اللَّهُ بِهَذِهِ الْآيَةِ أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَنْ تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ إِلَّا أَرْبَعُ سِنِينَ
+traduction: Ibn Mas'ud said: Since our acceptance of Islam and the revelation of this verse in which Allah has shown annoyance to us: Has not the time yet come for the believers that their hearts should be humble for the remembrance of Allah? (lvii. 16), there was a gap of four years.
+grade: sahih
+chapitre: 55 - The Book of Commentary on the Qur'an
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي يُونُسُ بْنُ عَبْدِ الْأَعْلَى الصَّدَفِيُّ أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ عَنْ سَعِيدِ بْنِ أَبِي هِلَالٍ عَنْ عَوْنِ بْنِ عَبْدِ اللَّهِ عَنْ أَبِيهِ أَنَّ ابْنَ مَسْعُودٍ قَالَ مَا كَانَ بَيْنَ إِسْلَامِنَا وَبَيْنَ أَنْ عَاتَبَنَا اللَّهُ بِ
+::ZOR//FICHE_MUSLIM_7550::

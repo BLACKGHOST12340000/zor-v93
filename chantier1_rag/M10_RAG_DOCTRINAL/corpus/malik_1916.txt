@@ -1,0 +1,17 @@
+textid: malik:1916
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1916
+arabe: وَحَدَّثَنِي مَالِكٌ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ إِنْ كَانَ دَوَاءٌ يَبْلُغُ الدَّاءَ فَإِنَّ الْحِجَامَةَ تَبْلُغُهُ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik related to me that he heard that the Messenger of Allah,\nmay Allah bless him and grant him peace, said, "If there is a remedy\nthat will reach the disease, then cupping will reach it."'}
+grade: Sahih (Muwatta authentique)
+chapitre: General Subjects
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي مَالِكٌ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ إِنْ كَانَ دَوَاءٌ يَبْلُغُ الدَّاءَ فَإِنَّ الْحِجَامَةَ تَبْلُغُهُ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_1916::

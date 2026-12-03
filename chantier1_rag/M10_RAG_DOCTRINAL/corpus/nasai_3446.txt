@@ -1,0 +1,15 @@
+textid: nasai:3446
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3446
+arabe: أَخْبَرَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، قَالَ: حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، قَالَ: حَدَّثَنَا الْأَوْزَاعِيُّ، قَالَ: سَأَلْتُ الزُّهْرِيَّ عَنِ الَّتِي اسْتَعَاذَتْ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: أَخْبَرَنِي عُرْوَةُ، عَنْ عَائِشَةَ: أَنَّ الْكِلَابِيَّةَ لَمَّا دَخَلَتْ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَتْ: أَعُوذُ بِاللَّهِ مِنْكَ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَقَدْ عُذْتِ بِعَظِيمٍ الْحَقِي بِأَهْل
+traduction: It was narrated from 'Aishah that when the Kilabi woman entered upon the Prophet she said: I seek refuge with Allah from you. The Messenger of Allah said: You have sought refuge with One Who is Great. Go back to your family.
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، قَالَ: حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، قَالَ: حَدَّثَنَا الْأَوْزَاعِيُّ، قَالَ: سَأَلْتُ الزُّهْرِيَّ عَنِ الَّتِي اسْتَعَاذَتْ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: أَخْبَرَنِي عُرْوَةُ، عَنْ عَائِشَةَ: أَنَّ الْكِلَابِيَّةَ لَ
+::ZOR//FICHE_NASAI_3446::

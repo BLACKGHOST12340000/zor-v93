@@ -1,0 +1,15 @@
+textid: nasai:272
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:272
+arabe: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، عَنْ عَبِيدَةَ، عَنْ الْأَعْمَشِ، ح وأَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا جَرِيرٌ، عَنْالْأَعْمَشِ، عَنْ ثَابِتِ بْنِ عُبَيْدٍ، عَنْ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قالت: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَاوِلِينِي الْخُمْرَةَ مِنَ الْمَسْجِدِ ، قَالَتْ: إِنِّي حَائِضٌ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَيْسَتْ حَيْضَتُكِ فِي يَدِكِ .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah (ﷺ) said: 'Give me the mat from the Masjid.' She said: I am menstruating. The Messenger of Allah (ﷺ) said: Your menstruation is not in you hand.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، عَنْ عَبِيدَةَ، عَنْ الْأَعْمَشِ، ح وأَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا جَرِيرٌ، عَنْالْأَعْمَشِ، عَنْ ثَابِتِ بْنِ عُبَيْدٍ، عَنْ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قالت: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ ع
+::ZOR//FICHE_NASAI_272::

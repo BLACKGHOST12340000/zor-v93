@@ -1,0 +1,15 @@
+textid: muslim:1711
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1711
+arabe: و حَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ وَحَسَنٌ الْحُلْوَانِيُّ كِلَاهُمَا عَنْ زَيْدٍ قَالَ حَسَنٌ حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ حَدَّثَنِي الضَّحَّاكُ بْنُ عُثْمَانَ حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عُرْوَةَ عَنْ أَبِيهِ عَنْ عَائِشَةَ قَالَتْ لَمَّا بَدَّنَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَثَقُلَ كَانَ أَكْثَرُ صَلَاتِهِ جَالِسًا
+traduction: A'isha reported: When the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) grew bulky and heavy he would observe (most of his Nafl) prayers sitting.
+grade: sahih
+chapitre: 6 - The Book of Prayer - Travellers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ وَحَسَنٌ الْحُلْوَانِيُّ كِلَاهُمَا عَنْ زَيْدٍ قَالَ حَسَنٌ حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ حَدَّثَنِي الضَّحَّاكُ بْنُ عُثْمَانَ حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عُرْوَةَ عَنْ أَبِيهِ عَنْ عَائِشَةَ قَالَتْ لَمَّا بَدَّنَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ 
+::ZOR//FICHE_MUSLIM_1711::

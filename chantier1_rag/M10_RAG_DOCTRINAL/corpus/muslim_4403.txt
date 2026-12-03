@@ -1,0 +1,15 @@
+textid: muslim:4403
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4403
+arabe: ا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، وَإِسْحَاقُ بْنُ مَنْصُورٍ، جَمِيعًا عَنْ أَبِي عَامِرٍ الْعَقَدِيِّ، حَدَّثَنَا عَبْدُ اللهِ بْنُ جَعْفَرٍ، مِنْ وَلَدِ الْمِسْوَرِ بْنِ مَخْرَمَةَ، عَنْ يَزِيدَ بْنِ عَبْدِ اللهِ بْنِ الْهَادِ، بِهَذَا الْإِسْنَادِ مِثْلَهُ
+traduction: A hadith like this has been narrated on the authority of Yazid b. 'Abdullah b. al-Had with the same chain of transmitters.
+grade: sahih
+chapitre: 30 - The Book Of Legal Punishments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: ا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، وَإِسْحَاقُ بْنُ مَنْصُورٍ، جَمِيعًا عَنْ أَبِي عَامِرٍ الْعَقَدِيِّ، حَدَّثَنَا عَبْدُ اللهِ بْنُ جَعْفَرٍ، مِنْ وَلَدِ الْمِسْوَرِ بْنِ مَخْرَمَةَ، عَنْ يَزِيدَ بْنِ عَبْدِ اللهِ بْنِ الْهَادِ، بِهَذَا الْإِسْنَادِ مِثْلَهُ
+::ZOR//FICHE_MUSLIM_4403::

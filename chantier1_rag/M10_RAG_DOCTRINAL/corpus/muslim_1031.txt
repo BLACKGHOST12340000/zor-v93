@@ -1,0 +1,15 @@
+textid: muslim:1031
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1031
+arabe: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنِ التَّيْمِيِّ، عَنْ أَبِي الْمِنْهَالِ، عَنْ أَبِي بَرْزَةَ أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقْرَأُ فِي صَلَاةِ الْغَدَاةِ مِنَ السِّتِّينَ إِلَى الْمِائَةِ
+traduction: Abu Barza reported: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) used to recite in the morning prayer from sixty to one hundred verses.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنِ التَّيْمِيِّ، عَنْ أَبِي الْمِنْهَالِ، عَنْ أَبِي بَرْزَةَ أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقْرَأُ فِي صَلَاةِ الْغَدَاةِ مِنَ السِّتِّينَ إِلَى الْمِائَةِ
+::ZOR//FICHE_MUSLIM_1031::

@@ -1,0 +1,9 @@
+{
+  "groq": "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",
+  "huggingface": "hf_VOTRE_CLE_HF_ICI",
+  "together": "VOTRE_CLE_TOGETHER_ICI",
+  "fireworks": "VOTRE_CLE_FIREWORKS_ICI",
+  "google": "VOTRE_CLE_GOOGLE_ICI",
+  "openrouter": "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",
+  "deepseek": "sk-047a01fa29074f37b5cfec173ed7702c"
+}

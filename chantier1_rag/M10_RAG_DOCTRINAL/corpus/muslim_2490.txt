@@ -1,0 +1,15 @@
+textid: muslim:2490
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2490
+arabe: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، عَنْ خَالِدٍ، عَنْ حَفْصَةَ، عَنْ أُمِّ عَطِيَّةَ، قَالَتْ: بَعَثَ إِلَيَّ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِشَاةٍ مِنَ الصَّدَقَةِ، فَبَعَثْتُ إِلَى عَائِشَةَ مِنْهَا بِشَيْءٍ، فَلَمَّا جَاءَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى عَائِشَةَ قَالَ: «هَلْ عِنْدَكُمْ شَيْءٌ؟» قَالَتْ: لَا، إِلَّا أَنَّ نُسَيْبَةَ، بَعَثَتْ إِلَيْنَا مِنَ الشَّاةِ الَّتِي بَعَثْتُمْ بِهَا إِلَيْهَا قَالَ: «إِنَّهَ
+traduction: Umm 'Atiyya, said: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) sent me some mutton of sadaqa. I sent a piece out of that to 'A'isha. When the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) came to 'A'isha, he said: Have you anything with you (to eat)? She said: Nothing, except only that mutton sent to us by Nusaiba (the kunya of Umm 'Atiyya) which you had sent to her. Whereupon he said: It has reached its proper place.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، عَنْ خَالِدٍ، عَنْ حَفْصَةَ، عَنْ أُمِّ عَطِيَّةَ، قَالَتْ: بَعَثَ إِلَيَّ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِشَاةٍ مِنَ الصَّدَقَةِ، فَبَعَثْتُ إِلَى عَائِشَةَ مِنْهَا بِشَيْءٍ، فَلَمَّا جَاءَ رَسُولُ اللهِ صَل
+::ZOR//FICHE_MUSLIM_2490::

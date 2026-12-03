@@ -1,0 +1,15 @@
+textid: nasai:5368
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5368
+arabe: أَخْبَرَنَا الْحَسَنُ بْنُ قَزْعَةَ، عَنْ سُفْيَانَ بْنِ حَبِيبٍ، وَمُعْتَمِرِ بْنِ سُلَيْمَانَ، عَنْ أَشْعَثَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يُصَلِّي فِي لُحُفِنَا ، قَالَ سُفْيَانُ: مَلَاحِفِنَا .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah [SAW] would not pray in our blankets.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْحَسَنُ بْنُ قَزْعَةَ، عَنْ سُفْيَانَ بْنِ حَبِيبٍ، وَمُعْتَمِرِ بْنِ سُلَيْمَانَ، عَنْ أَشْعَثَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يُصَلِّي فِي لُحُفِنَا ، قَالَ سُفْيَان
+::ZOR//FICHE_NASAI_5368::

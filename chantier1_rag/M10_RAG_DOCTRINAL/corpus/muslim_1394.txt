@@ -1,0 +1,15 @@
+textid: muslim:1394
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1394
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ بَدْرِ بْنُ عُثْمَانَ، عَنْ أَبِي بَكْرِ بْنِ أَبِي مُوسَى، سَمِعَهُ مِنْهُ عَنْ، أَبِيهِ، أَنَّ سَائِلًا أَتَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَسَأَلَهُ عَنْ مَوَاقِيتِ الصَّلَاةِ بِمِثْلِ حَدِيثِ ابْنِ نُمَيْرٍ، غَيْرَ أَنَّهُ قَالَ: فَصَلَّى الْمَغْرِبَ قَبْلَ أَنَّ يَغِيبَ الشَّفَقُ فِي الْيَوْمِ الثَّانِي
+traduction: Abu Musa reported on the authority of his father that an Inquirer came to the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and asked him about the times of prayers, and the rest of the hadith is the same (as narrated above) but for these words: On the second day he (the Holy Prophet (PBUH)) observed the evening prayer before the disappearance of the twilight.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ بَدْرِ بْنُ عُثْمَانَ، عَنْ أَبِي بَكْرِ بْنِ أَبِي مُوسَى، سَمِعَهُ مِنْهُ عَنْ، أَبِيهِ، أَنَّ سَائِلًا أَتَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَسَأَلَهُ عَنْ مَوَاقِيتِ الصَّلَاةِ بِمِثْلِ حَدِيثِ ابْنِ نُمَيْرٍ، غَي
+::ZOR//FICHE_MUSLIM_1394::

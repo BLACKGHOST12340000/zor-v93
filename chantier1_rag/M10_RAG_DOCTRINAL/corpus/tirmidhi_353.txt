@@ -1,0 +1,15 @@
+textid: tirmidhi:353
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:353
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ الزُّهْرِيِّ، عَنْ أَنَسٍ يَبْلُغُ بِهِ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِذَا حَضَرَ الْعَشَاءُ وَأُقِيمَتِ الصَّلَاةُ فَابْدَءُوا بِالْعَشَاءِ قَالَ: وَفِي الْبَاب عَنْ عَائِشَةَ وَابْنِ عُمَرَ، وَسَلَمَةَ بْنِ الْأَكْوَعِ وَأُمِّ سَلَمَةَ، قَالَ أَبُو عِيسَى: حَدِيثُ أَنَسٍ حَدِيثٌ حَسَنٌ صَحِيحٌ، وَعَلَيْهِ الْعَمَلُ عِنْدَ بَعْضِ أَهْلِ الْعِلْمِ مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، 
+traduction: Anas conveyed that : the Prophet (PBUH) said: When supper is present and the Iqamah for Salat has been called, then begin with supper.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ الزُّهْرِيِّ، عَنْ أَنَسٍ يَبْلُغُ بِهِ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِذَا حَضَرَ الْعَشَاءُ وَأُقِيمَتِ الصَّلَاةُ فَابْدَءُوا بِالْعَشَاءِ قَالَ: وَفِي الْبَاب عَنْ عَائِشَةَ وَابْنِ عُمَرَ، وَسَلَمَةَ بْنِ ال
+::ZOR//FICHE_TIRMIDHI_353::

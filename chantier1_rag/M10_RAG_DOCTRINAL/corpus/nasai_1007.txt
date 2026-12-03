@@ -1,0 +1,15 @@
+textid: nasai:1007
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1007
+arabe: أَخْبَرَنَا عَمْرُو بْنُ مَنْصُورٍ، قال: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ، قال: أَنْبَأَنَا إِسْرَائِيلُ، عَنْ أَبِي حَصِينٍ، عَنْ يَحْيَى بْنِ وَثَّابٍ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، وَأَتَاهُ رَجُلٌ فَقَالَ: إِنِّي قَرَأْتُ اللَّيْلَةَ الْمُفَصَّلَ فِي رَكْعَةٍ، فَقَالَ: هَذًّا كَهَذِّ الشِّعْرِ لَكِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقْرَأُ النَّظَائِرَ عِشْرِينَ سُورَةً مِنَ الْمُفَصَّلِ مِنْ آلِ حم .
+traduction: It was narrated from 'Abdullah that: A man came to him and said: Last night I recited Al-Mufassal in one rak'ah. He said: That is like reciting poetry. But the Messenger of Allah (ﷺ) used to recite similar surahs, twenty surahs from Al-Mufassal, those that start with Ha-Mim.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ مَنْصُورٍ، قال: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ، قال: أَنْبَأَنَا إِسْرَائِيلُ، عَنْ أَبِي حَصِينٍ، عَنْ يَحْيَى بْنِ وَثَّابٍ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللَّهِ، وَأَتَاهُ رَجُلٌ فَقَالَ: إِنِّي قَرَأْتُ اللَّيْلَةَ الْمُفَصَّلَ فِي رَكْعَةٍ، فَقَالَ: هَذًّا كَهَذّ
+::ZOR//FICHE_NASAI_1007::

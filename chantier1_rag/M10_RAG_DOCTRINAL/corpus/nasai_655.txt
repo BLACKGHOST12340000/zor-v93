@@ -1,0 +1,15 @@
+textid: nasai:655
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:655
+arabe: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ ابْنَ عُمَرَ أَذَّنَ بِالصَّلَاةِ فِي لَيْلَةٍ ذَاتِ بَرْدٍ وَرِيحٍ، فَقَالَ: أَلَا صَلُّوا فِي الرِّحَالِ، فَإِنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَأْمُرُ الْمُؤَذِّنَ إِذَا كَانَتْ لَيْلَةٌ بَارِدَةٌ ذَاتُ مَطَرٍ، يَقُولُ: أَلَا صَلُّوا فِي الرِّحَالِ .
+traduction: It was narrated from Nafi' that Ibn 'Umar gave a call to prayer on a cold and windy night, and he said: Pray where you are, for the Prophet (ﷺ) used to order the Mu'adhdhin, if it was a cold and rainy night, to say: 'Pray in your dwellings.'
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ ابْنَ عُمَرَ أَذَّنَ بِالصَّلَاةِ فِي لَيْلَةٍ ذَاتِ بَرْدٍ وَرِيحٍ، فَقَالَ: أَلَا صَلُّوا فِي الرِّحَالِ، فَإِنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَأْمُرُ الْمُؤَذِّنَ إِذَا كَانَتْ لَيْلَةٌ بَارِدَةٌ ذَاتُ مَطَرٍ، يَ
+::ZOR//FICHE_NASAI_655::

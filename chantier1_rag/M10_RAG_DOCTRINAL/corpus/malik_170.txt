@@ -1,0 +1,15 @@
+textid: malik:170
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:170
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ مُحَمَّدِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ أَبِيهِ، أَنَّهُ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم قَرَأَ بِالطُّورِ فِي الْمَغْرِبِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ibn Shihab from Muhammad ibn\nJubayr ibn Mutim that his father said, "I heard the Messenger of\nAllah, may Allah bless him and grant him peace, recite at-Tur (Sura\n52) in the maghrib prayer."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ مُحَمَّدِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ أَبِيهِ، أَنَّهُ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم قَرَأَ بِالطُّورِ فِي الْمَغْرِبِ ‏.‏
+::ZOR//FICHE_MALIK_170::

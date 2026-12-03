@@ -1,0 +1,15 @@
+textid: nasai:2512
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2512
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ أَبِي رَجَاءٍ، قَالَ: سَمِعْتُ ابْنَ عَبَّاسٍ يَخْطُبُ عَلَى مِنْبَرِكُمْ يَعْنِي: مِنْبَرَ الْبَصْرَةِ يَقُولُ: صَدَقَةُ الْفِطْرِ صَاعٌ مِنْ طَعَامٍ ، قَالَ أَبُو عَبْد الرَّحْمَنِ: هَذَا أَثْبَتُ الثَّلَاثَةِ 10.
+traduction: It was narrated that Abu Raja' said: I heard Ibn 'Abbas deliver a Khutbah from your Minbar - meaning the Minbar in Al-Basrah - saying: 'Sadaqatul Fitr is a Sa' of food. (Sahih) Abu 'Abdur-Rahman (An-Nasa'i) said: This is the most reliable of the three.
+grade: sahih
+chapitre: 23 - The Book of Zakah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ أَبِي رَجَاءٍ، قَالَ: سَمِعْتُ ابْنَ عَبَّاسٍ يَخْطُبُ عَلَى مِنْبَرِكُمْ يَعْنِي: مِنْبَرَ الْبَصْرَةِ يَقُولُ: صَدَقَةُ الْفِطْرِ صَاعٌ مِنْ طَعَامٍ ، قَالَ أَبُو عَبْد الرَّحْمَنِ: هَذَا أَثْبَتُ الثَّلَاثَةِ 10.
+::ZOR//FICHE_NASAI_2512::

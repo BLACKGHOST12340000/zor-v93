@@ -1,0 +1,15 @@
+textid: ahmad:819
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:819
+arabe: حَدَّثَنَا أَسْوَدُ بْنُ عَامِرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي التَّيَّاحِ، سَمِعْتُ عَبْدَ اللَّهِ بْنَ أَبِي الْهُذَيْلِ الْعَنَزَيَّ، يُحَدِّثُ عَنْ رَجُلٍ، مِنْ بَنِي أَسَدٍ قَالَ خَرَجَ عَلَيْنَا عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ فَذَكَرَ نَحْوَ حَدِيثِ سُوَيْدِ بْنِ سَعِيدٍ كُنْتُ عِنْدَ عُمَرَ رَضِيَ اللَّهُ عَنْهُ وَهُوَ مُسَجًّى فِي ثَوْبِهِ‏.‏
+traduction: {'narrator': 'It was narrated that a man from  Banu Asad said:', 'text': '`Ali (رضي الله عنه) came out to us... and he mentioned a Hadeeth similar to that of Suwaid bin Sa’eed: I was with ‘Umar (رضي الله عنه) when he was covered with his garment.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا أَسْوَدُ بْنُ عَامِرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي التَّيَّاحِ، سَمِعْتُ عَبْدَ اللَّهِ بْنَ أَبِي الْهُذَيْلِ الْعَنَزَيَّ، يُحَدِّثُ عَنْ رَجُلٍ، مِنْ بَنِي أَسَدٍ قَالَ خَرَجَ عَلَيْنَا عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ فَذَكَرَ نَحْوَ حَدِيثِ سُوَيْدِ بْنِ سَعِيدٍ كُنْتُ عِنْدَ عُمَرَ
+::ZOR//FICHE_AHMAD_819::

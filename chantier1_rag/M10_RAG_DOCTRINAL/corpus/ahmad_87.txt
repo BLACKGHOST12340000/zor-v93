@@ -1,0 +1,15 @@
+textid: ahmad:87
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:87
+arabe: حَدَّثَنَا حَسَنُ بْنُ مُوسَى، وَحُسَيْنُ بْنُ مُحَمَّدٍ، قَالَا حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ بَيْنَا هُوَ يَخْطُبُ يَوْمَ الْجُمُعَةِ إِذْ جَاءَ رَجُلٌ فَقَالَ عُمَرُ لِمَ تَحْتَبِسُونَ عَنْ الصَّلَاةِ فَقَالَ الرَّجُلُ مَا هُوَ إِلَّا أَنْ سَمِعْتُ النِّدَاءَ فَتَوَضَّأْتُ فَقَالَ أَيْضًا أَوَلَمْ تَسْمَعُوا أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ إِذَا رَاحَ أَحَدُكُ
+traduction: {'narrator': "It was narrated from Abu Hurairah that whilst 'Umar bin al-Khattab was delivering the khutbah on Friday, a man came and ‘Umar said:", 'text': "Why are you coming late to the prayer? The man said: As soon as I heard the call, I did wudoo’. He said: Did you not also hear that the Messenger of Allah ﷺ said: `Before one of you goes to Jumu'ah, let him do ghusl?`"}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا حَسَنُ بْنُ مُوسَى، وَحُسَيْنُ بْنُ مُحَمَّدٍ، قَالَا حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ بَيْنَا هُوَ يَخْطُبُ يَوْمَ الْجُمُعَةِ إِذْ جَاءَ رَجُلٌ فَقَالَ عُمَرُ لِمَ تَحْتَبِسُونَ عَنْ الصّ
+::ZOR//FICHE_AHMAD_87::

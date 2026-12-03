@@ -1,0 +1,15 @@
+textid: muslim:4597
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4597
+arabe: وحَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، وَقَالَ فِي حَدِيثِهِ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَقَدْ حَكَمْتَ فِيهِمْ بِحُكْمِ اللهِ»، وَقَالَ مَرَّةً: «لَقَدْ حَكَمْتَ بِحُكْمِ الْمَلِكِ
+traduction: Through the same chain of transmitters Shu'ba has narrated the same tradition in which he says that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said (to Sa'd): You have adjudged according to the command of God. And once he said: you have adjudged by the decision of a king.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، وَقَالَ فِي حَدِيثِهِ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَقَدْ حَكَمْتَ فِيهِمْ بِحُكْمِ اللهِ»، وَقَالَ مَرَّةً: «لَقَدْ حَكَمْتَ بِحُكْمِ الْمَلِكِ
+::ZOR//FICHE_MUSLIM_4597::

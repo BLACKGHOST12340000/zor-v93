@@ -1,0 +1,15 @@
+textid: ibnmajah:3866
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3866
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا عَائِذُ بْنُ حَبِيبٍ، عَنْ صَالِحِ بْنِ حَسَّانَ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ الْقُرَظِيِّ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا دَعَوْتَ اللَّهَ، فَادْعُ بِبُطُونِ كَفَّيْكَ، وَلَا تَدْعُ بِظُهُورِهِمَا، فَإِذَا فَرَغْتَ، فَامْسَحْ بِهِمَا وَجْهَكَ .
+traduction: It was narrated from Ibn 'Abbas that : the Messenger of Allah (saas) said: When you supplicate to Allah, supplicate with your palms uppermost, not with the backs of your hands uppermost, and when you finish, wipe your face with them.
+grade: sahih
+chapitre: 36 - Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، حَدَّثَنَا عَائِذُ بْنُ حَبِيبٍ، عَنْ صَالِحِ بْنِ حَسَّانَ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ الْقُرَظِيِّ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا دَعَوْتَ اللَّهَ، فَادْعُ بِبُطُونِ كَفَّيْكَ، وَلَا تَدْعُ بِظُهُور
+::ZOR//FICHE_IBNMAJAH_3866::

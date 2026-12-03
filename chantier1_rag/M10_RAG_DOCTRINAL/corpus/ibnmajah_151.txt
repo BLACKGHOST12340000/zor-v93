@@ -1,0 +1,15 @@
+textid: ibnmajah:151
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:151
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَقَدْ أُوذِيتُ فِي اللَّهِ، وَمَا يُؤْذَى أَحَدٌ، وَلَقَدْ أُخِفْتُ فِي اللَّهِ، وَمَا يُخَافُ أَحَدٌ، وَلَقَدْ أَتَتْ عَلَيَّ ثَالِثَةٌ، وَمَا لِي وَلِبِلَالٍ طَعَامٌ يَأْكُلُهُ ذُو كَبِدٍ إِلَّا مَا وَارَى إِبِطُ بِلَالٍ .
+traduction: It was narrated that Anas bin Malik said: The Messenger of Allah said: 'I have been tortured for the sake of Allah as no one else has, and I have suffered fear for the sake of Allah as no one else has. I have spent three days when Bilal and I had no food that any living being could eat but that which could be concealed in the armpit of Bilal.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَقَدْ أُوذِيتُ فِي اللَّهِ، وَمَا يُؤْذَى أَحَدٌ، وَلَقَدْ أُخِفْتُ فِي اللَّهِ، وَمَا يُخَافُ أَحَدٌ، وَلَقَدْ
+::ZOR//FICHE_IBNMAJAH_151::

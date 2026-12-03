@@ -1,0 +1,15 @@
+textid: muslim:2966
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2966
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ، عَنْ عَيَّاشٍ الْعَامِرِيِّ، عَنْ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ أَبِيهِ، عَنْ أَبِي ذَرٍّ رَضِيَ اللهُ عَنْهُ، قَالَ: «كَانَتْ لَنَا رُخْصَةً» يَعْنِي الْمُتْعَةَ فِي الْحَجِّ
+traduction: Abu Dharr (Allah be pleased with him) reported: Tamattu' in Hajj was a special concession for us.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ سُفْيَانَ، عَنْ عَيَّاشٍ الْعَامِرِيِّ، عَنْ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ أَبِيهِ، عَنْ أَبِي ذَرٍّ رَضِيَ اللهُ عَنْهُ، قَالَ: «كَانَتْ لَنَا رُخْصَةً» يَعْنِي الْمُتْعَةَ فِي الْحَجِّ
+::ZOR//FICHE_MUSLIM_2966::

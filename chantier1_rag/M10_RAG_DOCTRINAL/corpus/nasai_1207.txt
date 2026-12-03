@@ -1,0 +1,15 @@
+textid: nasai:1207
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1207
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا حَاتِمُ بْنُ وَرْدَانَ، قَالَ: حَدَّثَنَا بُرْدُ بْنُ سِنَانٍ أَبُو الْعَلَاءِ، عَنِ الزُّهْرِيِّ، عَنْعُرْوَةَ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ: اسْتَفْتَحْتُ الْبَابَ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي تَطَوُّعًا وَالْبَابُ عَلَى الْقِبْلَةِ، فَمَشَى عَنْ يَمِينِهِ أَوْ عَنْ يَسَارِهِ فَفَتَحَ الْبَابَ، ثُمَّ رَجَعَ إِلَى مُصَلَّاهُ .
+traduction: It was narrated that 'Aishah, may Allah (SWT) be pleased with her, said: I knocked at the door when the Messenger of Allah (ﷺ) was offering a voluntary prayer. The door was in the direction of the Qiblah so he took a few steps to his right or left and opened the door, then he went back to where he was praying.
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا حَاتِمُ بْنُ وَرْدَانَ، قَالَ: حَدَّثَنَا بُرْدُ بْنُ سِنَانٍ أَبُو الْعَلَاءِ، عَنِ الزُّهْرِيِّ، عَنْعُرْوَةَ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ: اسْتَفْتَحْتُ الْبَابَ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَل
+::ZOR//FICHE_NASAI_1207::

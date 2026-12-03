@@ -1,0 +1,15 @@
+textid: ibnmajah:162
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:162
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ،  وَعَمْرُو بْنُ عَبْدِ اللَّهِ، قَالَا: حَدَّثَنَا وَكِيعٌ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ نُسَيْرِ بْنِ ذُعْلُوقٍ، قَالَ: كَانَ ابْنُ عُمَرَ، يَقُولُ: لَا تَسُبُّوا أَصْحَابَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمُقَامُ أَحَدِهِمْ سَاعَةً خَيْرٌ مِنْ عَمَلِ أَحَدِكُمْ عُمْرَهُ .
+traduction: It was narrated that Nusair bin Dhu'luq said: Ibn 'Umar used to say: 'Do not revile the Companions of Muhammed, for the stay of anyone of them for a brief period (with the Prophet (PBUH)) is better than all the good deeds that anyone of you does in his lifetime.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ،  وَعَمْرُو بْنُ عَبْدِ اللَّهِ، قَالَا: حَدَّثَنَا وَكِيعٌ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ نُسَيْرِ بْنِ ذُعْلُوقٍ، قَالَ: كَانَ ابْنُ عُمَرَ، يَقُولُ: لَا تَسُبُّوا أَصْحَابَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمُقَامُ أَحَدِهِمْ سَاعَةً خَيْرٌ مِنْ
+::ZOR//FICHE_IBNMAJAH_162::

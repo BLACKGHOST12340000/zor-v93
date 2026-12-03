@@ -1,0 +1,15 @@
+textid: tirmidhi:3840
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3840
+arabe: حَدَّثَنَا حَدَّثَنَا أَحْمَدُ بْنُ سَعِيدٍ الْمُرَابِطِيُّ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا أُسَامَةُ بْنُ زَيْدٍ، عَنْ عَبْدِ اللَّهِ بْنِ رَافِعٍ، قَالَ: قُلْتُ لِأَبِي هُرَيْرَةَ: لِمَ كُنِّيتَ أَبَا هُرَيْرَةَ ؟ قَالَ: أَمَا تَفْرَقُ مِنِّي ؟ قُلْتُ: بَلَى وَاللَّهِ إِنِّي لَأَهَابُكَ، قَالَ: كُنْتُ أَرْعَى غَنَمَ أَهْلِي وَكَانَتْ لِي هُرَيْرَةٌ صَغِيرَةٌ، فَكُنْتُ أَضَعُهَا بِاللَّيْلِ فِي شَجَرَةٍ، فَإِذَا كَانَ النَّهَارُ ذَهَبْتُ بِهَا مَعِي، فَلَعِبْتُ بِهَا، فَكَنَّوْنِي
+traduction: Narrated 'Abdullah bin Rafi': I said to Abu Hurairah: 'Why were you given the Kunyah Abu Hurairah?' He said: 'Do you not fear me?' He said: Indeed, I am in awe of you.' He said: 'I used to tend the sheep of my people, and I had a small kitten; so I used to place it in a tree at night, and during the day I would take it and play with it. So they named me Abu Hurairah.'
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا حَدَّثَنَا أَحْمَدُ بْنُ سَعِيدٍ الْمُرَابِطِيُّ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا أُسَامَةُ بْنُ زَيْدٍ، عَنْ عَبْدِ اللَّهِ بْنِ رَافِعٍ، قَالَ: قُلْتُ لِأَبِي هُرَيْرَةَ: لِمَ كُنِّيتَ أَبَا هُرَيْرَةَ ؟ قَالَ: أَمَا تَفْرَقُ مِنِّي ؟ قُلْتُ: بَلَى وَاللَّهِ إِنِّي لَأَهَاب
+::ZOR//FICHE_TIRMIDHI_3840::

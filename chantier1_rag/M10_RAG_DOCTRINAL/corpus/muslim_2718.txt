@@ -1,0 +1,15 @@
+textid: muslim:2718
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2718
+arabe: وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا كَهْمَسٌ، عَنْ عَبْدِ اللهِ بْنِ شَقِيقٍ، قَالَ: قُلْتُ لِعَائِشَةَ رَضِيَ اللهُ عَنْهَا: أَكَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَصُومُ شَهْرًا كُلَّهُ؟ قَالَتْ: «مَا عَلِمْتُهُ صَامَ شَهْرًا كُلَّهُ إِلَّا رَمَضَانَ، وَلَا أَفْطَرَهُ كُلَّهُ حَتَّى يَصُومَ مِنْهُ، حَتَّى مَضَى لِسَبِيلِهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ»
+traduction: Abdullah b. Shaqiq reported: I said to 'A'isha (Allah be pleased with her): Did the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) observe fast during a month? She said, I do not know of any month in which he fasted throughout except Ramadan and (the month) in which he did not fast at all till he ran the course of his life. May peace be upon him.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا كَهْمَسٌ، عَنْ عَبْدِ اللهِ بْنِ شَقِيقٍ، قَالَ: قُلْتُ لِعَائِشَةَ رَضِيَ اللهُ عَنْهَا: أَكَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَصُومُ شَهْرًا كُلَّهُ؟ قَالَتْ: «مَا عَلِمْتُهُ صَامَ شَهْرًا كُلَّهُ إِلَّا رَمَضَا
+::ZOR//FICHE_MUSLIM_2718::

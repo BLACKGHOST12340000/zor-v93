@@ -1,0 +1,15 @@
+textid: ibnmajah:954
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:954
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ ابْنِ عَجْلَانَ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا صَلَّى أَحَدُكُمْ فَلْيُصَلِّ إِلَى سُتْرَةٍ، وَلْيَدْنُ مِنْهَا، وَلَا يَدَعْ أَحَدًا يَمُرُّ بَيْنَ يَدَيْهِ، فَإِنْ جَاءَ أَحَدٌ يَمُرُّ، فَلْيُقَاتِلْهُ، فَإِنَّهُ شَيْطَانٌ .
+traduction: It was narrated from ‘Abdur-Rahman bin Abu Sa’eed that his father said: “The Messenger of Allah (ﷺ) said: ‘When anyone of you performs prayer, let him pray facing towards a Sutrah, and let him get close to it, and not let anyone pass in front of him. If someone comes and wants to pass in front of him, let him fight him, for he is a Shaitan (satan).’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ ابْنِ عَجْلَانَ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا صَلَّى أَحَدُكُمْ فَلْيُصَلِّ إِلَى سُتْرَةٍ، وَلْيَدْنُ م
+::ZOR//FICHE_IBNMAJAH_954::

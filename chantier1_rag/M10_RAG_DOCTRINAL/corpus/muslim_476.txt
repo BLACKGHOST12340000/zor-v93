@@ -1,0 +1,15 @@
+textid: muslim:476
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:476
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَمُحَمَّدُ بْنُ بَشَّارٍ، قَالَا: حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «يَجْتَمِعُ الْمُؤْمِنُونَ يَوْمَ الْقِيَامَةِ فَيَهْتَمُّونَ بِذَلِكَ» - أَوْ يُلْهَمُونَ ذَلِكَ - بِمِثْلِ حَدِيثِ أَبِي عَوَانَةَ، وَقَالَ فِي الْحَدِيثِ: ثُمَّ آتِيهِ الرَّابِعَةَ - أَوْ أَعُودُ الرَّابِعَةَ - فَأَقُولُ: يَا رَبِّ، مَا بَقِيَ إِلَّا مَنْ حَبَسَهُ الْقُرْآنُ
+traduction: Anas reported: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: The believers would gather on the Day of Resurrection, and they would be concerned about it, or would be made mindful of it (i. e. the trjuble for it), (and the remaining part of the hadith w, ) uld be narrated) like the one transmitted by Abu Uwana, and he said in the hadith: Then I would come for the fourth time, or I would return the fourth time, and would say: O my Lord, no one has been left but he whom the Holy Qur'an 
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَمُحَمَّدُ بْنُ بَشَّارٍ، قَالَا: حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «يَجْتَمِعُ الْمُؤْمِنُونَ يَوْمَ الْقِيَامَةِ فَيَهْتَمُّونَ بِذَلِكَ» - أَوْ يُلْهَمُون
+::ZOR//FICHE_MUSLIM_476::

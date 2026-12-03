@@ -1,0 +1,17 @@
+textid: malik:1259
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1259
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ لِكُلِّ مُطَلَّقَةٍ مُتْعَةٌ ‏.‏ 
+ قَالَ مَالِكٌ وَبَلَغَنِي عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، مِثْلُ ذَلِكَ ‏.‏ قَالَ مَالِكٌ لَيْسَ لِلْمُتْعَةِ عِنْدَنَا حَدٌّ مَعْرُوفٌ فِي قَلِيلِهَا وَلاَ كَثِيرِهَا ‏.
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Ibn Shihab said, "Every\ndivorced woman has compensation." \n\n\nMalik said, "I have also\nheard the same as that from al-Qasim ibn Muhammad."\n\n\nMalik\nsaid, "There is no fixed limit among us as to how small or large the\ncompensation is."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ لِكُلِّ مُطَلَّقَةٍ مُتْعَةٌ ‏.‏ 
+ قَالَ مَالِكٌ وَبَلَغَنِي عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، مِثْلُ ذَلِكَ ‏.‏ قَالَ مَالِكٌ لَيْسَ لِلْمُتْعَةِ عِنْدَنَا حَدٌّ مَعْرُوفٌ فِي قَلِيلِهَا وَلاَ كَثِيرِهَا ‏.
+::ZOR//FICHE_MALIK_1259::

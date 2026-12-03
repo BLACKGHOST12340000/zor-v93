@@ -1,0 +1,15 @@
+textid: nasai:2239
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2239
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا يَعْقُوبُ، عَنْ أَبِي حَازِمٍ، قَالَ: حَدَّثَنِي سَهْلٌ،  أَنَّ فِي الْجَنَّةِ بَابًا، يُقَالُ لَهُ: الرَّيَّانُ يُقَالُ يَوْمَ الْقِيَامَةِ أَيْنَ الصَّائِمُونَ هَلْ لَكُمْ إِلَى الرَّيَّانِ مَنْ دَخَلَهُ لَمْ يَظْمَأْ أَبَدًا، فَإِذَا دَخَلُوا أُغْلِقَ عَلَيْهِمْ فَلَمْ يَدْخُلْ فِيهِ أَحَدٌ غَيْرُهُمْ .
+traduction: Sahi narrated that: in Paradise there is a gate called Ar'Rayyan, it will be said on the Day of Resurrection: Where are those who used to fast? Would you like to enter through Ar-Rayyan? whoever enters through it will never thirst again. Then when they have entered it will be closed behind them, and no one but they will enter through it.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا يَعْقُوبُ، عَنْ أَبِي حَازِمٍ، قَالَ: حَدَّثَنِي سَهْلٌ،  أَنَّ فِي الْجَنَّةِ بَابًا، يُقَالُ لَهُ: الرَّيَّانُ يُقَالُ يَوْمَ الْقِيَامَةِ أَيْنَ الصَّائِمُونَ هَلْ لَكُمْ إِلَى الرَّيَّانِ مَنْ دَخَلَهُ لَمْ يَظْمَأْ أَبَدًا، فَإِذَا دَخَلُوا أُغْلِقَ عَل
+::ZOR//FICHE_NASAI_2239::

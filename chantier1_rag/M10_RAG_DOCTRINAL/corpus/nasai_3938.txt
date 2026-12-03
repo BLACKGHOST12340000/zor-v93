@@ -1,0 +1,15 @@
+textid: nasai:3938
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3938
+arabe: قَالَ الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ: عَنِ ابْنِ وَهْبٍ، قَالَ: أَخْبَرَنِي أَبُو خُزَيْمَةَ عَبْدُ اللَّهِ بْنُ طَرِيفٍ، عَنْعَبْدِ الْكَرِيمِ بْنِ الْحَارِثِ، عَنِ ابْنِ شِهَابٍ، أَنَّ رَافِعَ بْنَ خَدِيجٍ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ كِرَاءِ الْأَرْضِ ابْنُ شِهَابٍ: فَسُئِلَ رَافِعٌ بَعْدَ ذَلِكَ: كَيْفَ كَانُوا يُكْرُونَ الْأَرْضَ ؟، قَالَ: بِشَيْءٍ مِنَ الطَّعَامِ مُسَمًّى، وَيُشْتَرَطُ أَنَّ لَنَا مَا تُنْبِتُ مَاذِيَان
+traduction: It was narrated from Ibn Shihab that Rafi bin Khadij said: The Messenger of Allah forbade leasing land. Ibn Shihab said: Rafi was asked after that: 'How did they lease land?' He said: 'In return for a set amount of food (produce), and it was stipulated that we would have whatever grew on the banks of the streams and springs.'
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: قَالَ الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ: عَنِ ابْنِ وَهْبٍ، قَالَ: أَخْبَرَنِي أَبُو خُزَيْمَةَ عَبْدُ اللَّهِ بْنُ طَرِيفٍ، عَنْعَبْدِ الْكَرِيمِ بْنِ الْحَارِثِ، عَنِ ابْنِ شِهَابٍ، أَنَّ رَافِعَ بْنَ خَدِيجٍ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّ
+::ZOR//FICHE_NASAI_3938::

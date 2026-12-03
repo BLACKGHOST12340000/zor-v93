@@ -1,0 +1,15 @@
+textid: tirmidhi:1826
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1826
+arabe: حَدَّثَنَا زَيْدُ بْنُ أَخْزَمَ الطَّائِيُّ، حَدَّثَنَا أَبُو قُتَيْبَةَ، عَنْ أَبِي الْعَوَّامِ، عَنْ قَتَادَةَ، عَنْ زَهْدَمٍ الْجَرْمِيِّ، قَالَ: دَخَلْتُ عَلَى أَبِي مُوسَى وَهُوَ يَأْكُلُ دَجَاجَةً، فَقَالَ: ادْنُ فَكُلْ فَإِنِّي رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَأْكُلُهُ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ وَقَدْ رُوِيَ هَذَا الْحَدِيثُ مِنْ غَيْرِ وَجْهٍ عَنْ زَهْدَمٍ وَلَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ زَهْدَمٍ، وَأَبُو الْعَوَّامِ هُوَ عِمْرَانُ الْقَط
+traduction: Narrated Zahdam Al-Jarmi: I entered upon Abu Musa while he was eating chicken, and he said: 'Sit and eat, for indeed I saw the Messenger of Allah (ﷺ) eating it.' [Abu 'Eisa said:] This Hadith is Hasan. This Hadith has been reported through other routes from Zahdam, and we do not know of it except as the narration of Zahdam. (One of the narrators) Abu Al-'Awwam is 'Imran Al-Qattan.
+grade: sahih
+chapitre: 26 - The Book on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا زَيْدُ بْنُ أَخْزَمَ الطَّائِيُّ، حَدَّثَنَا أَبُو قُتَيْبَةَ، عَنْ أَبِي الْعَوَّامِ، عَنْ قَتَادَةَ، عَنْ زَهْدَمٍ الْجَرْمِيِّ، قَالَ: دَخَلْتُ عَلَى أَبِي مُوسَى وَهُوَ يَأْكُلُ دَجَاجَةً، فَقَالَ: ادْنُ فَكُلْ فَإِنِّي رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَأْكُ
+::ZOR//FICHE_TIRMIDHI_1826::

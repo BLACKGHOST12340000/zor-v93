@@ -1,0 +1,15 @@
+textid: tirmidhi:229
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:229
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ يَحْيَى بْنِ هَانِئِ بْنِ عُرْوَةَ الْمُرَادِيِّ، عَنْ عَبْدِ الْحَمِيدِ بْنِ مَحْمُودٍ، قَالَ: صَلَّيْنَا خَلْفَ أَمِيرٍ مِنَ الْأُمَرَاءِ فَاضْطَرَّنَا النَّاسُ فَصَلَّيْنَا بَيْنَ السَّارِيَتَيْنِ، فَلَمَّا صَلَّيْنَا، قَالَ أَنَسُ بْنُ مَالِكٍ: كُنَّا نَتَّقِي هَذَا عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ، وَفِي الْبَاب عَنْ قُرَّةَ بْنِ إِيَاسٍ الْمُزَنِيِّ، قَالَ أَبُو عِيسَى: حَدِيثُ أَنَسٍ حَدِيثٌ حَسَن
+traduction: Abdul-Hamid bin Mahmud said: We prayed behind one of the Amirs, the people compelled us such that we prayed between two columns. When we had prayed, Anas bin Malik said: 'We would be prevented from this during the time of Allah's Messenger.'
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ يَحْيَى بْنِ هَانِئِ بْنِ عُرْوَةَ الْمُرَادِيِّ، عَنْ عَبْدِ الْحَمِيدِ بْنِ مَحْمُودٍ، قَالَ: صَلَّيْنَا خَلْفَ أَمِيرٍ مِنَ الْأُمَرَاءِ فَاضْطَرَّنَا النَّاسُ فَصَلَّيْنَا بَيْنَ السَّارِيَتَيْنِ، فَلَمَّا صَلَّيْنَا، قَالَ أَنَسُ بْن
+::ZOR//FICHE_TIRMIDHI_229::

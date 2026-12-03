@@ -1,0 +1,15 @@
+textid: nasai:883
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:883
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ رَافِعٍ، قال: حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، قال: حَدَّثَنَا فِطْرُ بْنُ خَلِيفَةَ، عَنْ عَبْدِ الْجَبَّارِ بْنِ وَائِلٍ، عَنْ أَبِيهِ، أَنَّهُ رَأَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا افْتَتَحَ الصَّلَاةَ رَفَعَ يَدَيْهِ حَتَّى تَكَادَ إِبْهَامَاهُ تُحَاذِي شَحْمَةَ أُذُنَيْهِ .
+traduction: It was narrated from Abdul-Jabbar bin Wa'il, from his father, that: He saw the Prophet (ﷺ), when he started to pray, raise his hands until his thumbs were almost level with his earlobes.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ رَافِعٍ، قال: حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، قال: حَدَّثَنَا فِطْرُ بْنُ خَلِيفَةَ، عَنْ عَبْدِ الْجَبَّارِ بْنِ وَائِلٍ، عَنْ أَبِيهِ، أَنَّهُ رَأَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا افْتَتَحَ الصَّلَاةَ رَفَعَ يَدَيْهِ حَتَّى تَكَادَ إِبْهَامَاهُ تُحَ
+::ZOR//FICHE_NASAI_883::

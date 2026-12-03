@@ -1,0 +1,15 @@
+textid: muslim:1893
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1893
+arabe: و حَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا وَكِيعٌ ح و حَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ حَدَّثَنَا أَبُو أُسَامَةَ كِلَاهُمَا عَنْ إِسْمَعِيلَ بِهَذَا الْإِسْنَادِ مِثْلَهُ وَفِي رِوَايَةِ أَبِي أُسَامَةَ عَنْ عُقْبَةَ بْنِ عَامِرٍ الْجُهَنِيِّ وَكَانَ مِنْ رُفَعَاءِ أَصْحَابِ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ
+traduction: This hadith has been narrated through another chain of transmitters directly from the Companions of Muhammad ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ).
+grade: sahih
+chapitre: 7 - The Book Of the Merit Of The Holy Quran
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا وَكِيعٌ ح و حَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ حَدَّثَنَا أَبُو أُسَامَةَ كِلَاهُمَا عَنْ إِسْمَعِيلَ بِهَذَا الْإِسْنَادِ مِثْلَهُ وَفِي رِوَايَةِ أَبِي أُسَامَةَ عَنْ عُقْبَةَ بْنِ عَامِرٍ الْجُهَنِيِّ وَكَانَ مِنْ رُفَعَاءِ أَصْحَابِ مُحَمّ
+::ZOR//FICHE_MUSLIM_1893::

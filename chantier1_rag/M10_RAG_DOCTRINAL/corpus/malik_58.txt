@@ -1,0 +1,17 @@
+textid: malik:58
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:58
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم سُئِلَ عَنْ الاِسْتِطَابَةِ فَقَالَ ‏
+"‏ أَوَلاَ يَجِدُ أَحَدُكُمْ ثَلاَثَةَ أَحْجَارٍ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Hisham ibn Urwa from his\nfather that the Messenger of Allah, may Allah bless him and grant him\npeace, was asked about cleaning after excretion. He replied, "Are any\nof you unable to find three stones?"'}
+grade: Sahih (Muwatta authentique)
+chapitre: Purity
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم سُئِلَ عَنْ الاِسْتِطَابَةِ فَقَالَ ‏
+"‏ أَوَلاَ يَجِدُ أَحَدُكُمْ ثَلاَثَةَ أَحْجَارٍ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_58::

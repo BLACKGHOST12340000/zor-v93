@@ -1,0 +1,15 @@
+textid: muslim:5308
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5308
+arabe: و حَدَّثَنِيهِ أَبُو بَكْرِ بْنُ نَافِعٍ حَدَّثَنَا عَبْدُ الرَّحْمَنِ يَعْنِي ابْنَ مَهْدِيٍّ قَالَا حَدَّثَنَا حَمَّادٌ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ وَلْيَسْلُتْ أَحَدُكُمْ الصَّحْفَةَ وَقَالَ فِي أَيِّ طَعَامِكُمْ الْبَرَكَةُ أَوْ يُبَارَكُ لَكُمْ
+traduction: This hadith has been reported on the authority of Hammad with the same chain of transmitters, but with a slight variation of wording.
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِيهِ أَبُو بَكْرِ بْنُ نَافِعٍ حَدَّثَنَا عَبْدُ الرَّحْمَنِ يَعْنِي ابْنَ مَهْدِيٍّ قَالَا حَدَّثَنَا حَمَّادٌ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ وَلْيَسْلُتْ أَحَدُكُمْ الصَّحْفَةَ وَقَالَ فِي أَيِّ طَعَامِكُمْ الْبَرَكَةُ أَوْ يُبَارَكُ لَكُمْ
+::ZOR//FICHE_MUSLIM_5308::

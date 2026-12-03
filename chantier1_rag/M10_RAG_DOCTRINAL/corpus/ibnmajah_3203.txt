@@ -1,0 +1,15 @@
+textid: ibnmajah:3203
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3203
+arabe: حَدَّثَنَا أَبُو طَاهِرٍ، حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنْ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَافِعًا صَوْتَهُ: يَأْمُرُ بِقَتْلِ الْكِلَابِ، وَكَانَتِ الْكِلَابُ تُقْتَلُ، إِلَّا كَلْبَ صَيْدٍ أَوْ مَاشِيَةٍ .
+traduction: It was narrated from Salim that his father said: “I heard the Messenger of Allah (ﷺ) raising his voice and commanding that dogs be killed, and dogs were killed, except for hunting dogs or dogs kept for herding livestock.”
+grade: sahih
+chapitre: 30 - The Chapter on Hunting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو طَاهِرٍ، حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنْ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَافِعًا صَوْتَهُ: يَأْمُرُ بِقَتْلِ الْكِلَابِ، وَكَانَتِ الْكِلَابُ تُقْتَلُ، إِلَّا كَلْبَ صَيْدٍ أَوْ مَاشِيَة
+::ZOR//FICHE_IBNMAJAH_3203::

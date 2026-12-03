@@ -1,0 +1,15 @@
+textid: muslim:2356
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2356
+arabe: و حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنِي سَعِيدُ بْنُ الرَّبِيعِ ح و حَدَّثَنِيهِ إِسْحَقُ بْنُ مَنْصُورٍ أَخْبَرَنَا أَبُو دَاوُدَ كِلَاهُمَا عَنْ شُعْبَةَ بِهَذَا الْإِسْنَادِ وَفِي حَدِيثِ سَعِيدِ بْنِ الرَّبِيعِ قَالَ كُنَّا نُحَامِلُ عَلَى ظُهُورِنَا
+traduction: This hadith has been narrated by Shu'ba with the same chain of transmitters and in the hadith transmitted by Sa'id b. al Rabi (the words are): We used to carry loads on our backs.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنِي سَعِيدُ بْنُ الرَّبِيعِ ح و حَدَّثَنِيهِ إِسْحَقُ بْنُ مَنْصُورٍ أَخْبَرَنَا أَبُو دَاوُدَ كِلَاهُمَا عَنْ شُعْبَةَ بِهَذَا الْإِسْنَادِ وَفِي حَدِيثِ سَعِيدِ بْنِ الرَّبِيعِ قَالَ كُنَّا نُحَامِلُ عَلَى ظُهُورِنَا
+::ZOR//FICHE_MUSLIM_2356::

@@ -1,0 +1,15 @@
+textid: muslim:717
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:717
+arabe: وَحَدَّثَنِيهِ عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا يَحْيَى بْنُ حَسَّانَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ سَلَّامٍ فِي هَذَا الْإِسْنَادِ، بِمِثْلِهِ غَيْرَ أَنَّهُ، قَالَ: كُنْتُ قَاعِدًا عِنْدَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَقَالَ: زَائِدَةُ كَبِدِ النُّونِ، وَقَالَ: أَذْكَرَ وَآنَثَ وَلَمْ يَقُلْ أَذْكَرَا وَآنَثَا
+traduction: This tradition has been narrated by Mu'awyia b. Salim with the same chain of transmitters except for the words: I was sitting beside the Messenger of Allah and some other minor alterations.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِيهِ عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا يَحْيَى بْنُ حَسَّانَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ سَلَّامٍ فِي هَذَا الْإِسْنَادِ، بِمِثْلِهِ غَيْرَ أَنَّهُ، قَالَ: كُنْتُ قَاعِدًا عِنْدَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَقَالَ: زَائِدَةُ كَبِدِ النُّونِ
+::ZOR//FICHE_MUSLIM_717::

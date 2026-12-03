@@ -1,0 +1,15 @@
+textid: nasai:2551
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2551
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ آدَمَ، عَنْ عَبْدَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ فَاطِمَةَ، عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَهَا: لَا تُحْصِي، فَيُحْصِيَ اللَّهُ عَزَّ وَجَلَّ عَلَيْكِ .
+traduction: It was narrated from Asma' bint Abi Bakr that the Prophet said to her: Do not count what you give, otherwise Allah, the Mighty and Sublime, will count what He gives to you.
+grade: sahih
+chapitre: 23 - The Book of Zakah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ آدَمَ، عَنْ عَبْدَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ فَاطِمَةَ، عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَهَا: لَا تُحْصِي، فَيُحْصِيَ اللَّهُ عَزَّ وَجَلَّ عَلَيْكِ .
+::ZOR//FICHE_NASAI_2551::

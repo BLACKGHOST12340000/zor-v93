@@ -1,0 +1,15 @@
+textid: nasai:692
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:692
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ اللَّهِ بْنِ مَعْبَدِ بْنِ عَبَّاسٍ، أَنَّ مَيْمُونَةَ زَوْجَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَتْ: مَنْ صَلَّى فِي مَسْجِدِ رَسُولِ اللَّهِ ؟ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: الصَّلَاةُ فِيهِ أَفْضَلُ مِنْ أَلْفِ صَلَاةٍ فِيمَا سِوَاهُ، إِلَّا مَسْجِدَ الْكَعْبَةِ .
+traduction: It was narrated from Ibn 'Abbas that Maimunah the wife of the Prophet (ﷺ) said: Whoever prays in the Masjid of the Messenger of Allah (ﷺ) (that is good), for I heard the Messenger of Allah (ﷺ) say: ' One prayer offered there is better than a thousand prayers offered elsewhere, except the Masjid of the Ka'bah.'
+grade: sahih
+chapitre: 8 - The Book of the Masjids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ اللَّهِ بْنِ مَعْبَدِ بْنِ عَبَّاسٍ، أَنَّ مَيْمُونَةَ زَوْجَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَتْ: مَنْ صَلَّى فِي مَسْجِدِ رَسُولِ اللَّهِ ؟ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللّ
+::ZOR//FICHE_NASAI_692::

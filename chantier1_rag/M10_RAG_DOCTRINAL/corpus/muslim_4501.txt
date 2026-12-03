@@ -1,0 +1,15 @@
+textid: muslim:4501
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4501
+arabe: وحَدَّثَنِي أَحْمَدُ بْنُ عُثْمَانَ بْنِ حَكِيمٍ الْأَوْدِيُّ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنِي سُلَيْمَانُ وَهُوَ ابْنُ بِلَالٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ يَزِيدَ، مَوْلَى الْمُنْبَعِثِ، قَالَ: سَمِعْتُ زَيْدَ بْنَ خَالِدٍ الْجُهَنِيَّ، يَقُولُ: أَتَى رَجُلٌ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرَ نَحْوَ حَدِيثِ إِسْمَاعِيلَ بْنِ جَعْفَرٍ، غَيْرَ أَنَّهُ قَالَ: فَاحْمَارَّ وَجْهُهُ وَجَبِينُهُ، وَغَضِبَ، وَزَادَ بَعْدَ قَوْلِهِ، ثُمَّ عَرِّفْ
+traduction: Zaid b. Khalid al-Juhani reported. There came to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) a person, the rest of the hadith is the same but with the variation (of these words): His face became red, his forehead too, and he felt annoyed; and made an addition after the words: He should make announcement of that for a year, and if its owner does not turn up, then it is a trust with you.
+grade: sahih
+chapitre: 32 - The Book Of Lost Property
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَحْمَدُ بْنُ عُثْمَانَ بْنِ حَكِيمٍ الْأَوْدِيُّ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، حَدَّثَنِي سُلَيْمَانُ وَهُوَ ابْنُ بِلَالٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ يَزِيدَ، مَوْلَى الْمُنْبَعِثِ، قَالَ: سَمِعْتُ زَيْدَ بْنَ خَالِدٍ الْجُهَنِيَّ، يَقُولُ: أَتَى رَجُلٌ رَس
+::ZOR//FICHE_MUSLIM_4501::

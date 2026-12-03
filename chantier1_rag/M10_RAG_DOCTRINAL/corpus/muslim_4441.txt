@@ -1,0 +1,15 @@
+textid: muslim:4441
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4441
+arabe: حَدَّثَنَا ابْنُ نُمَيْرٍ، وَأَبُو سَعِيدٍ الْأَشَجُّ، قَالَا: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ بِهَذَا الْإِسْنَادِ نَحْوَهُ، إِلَى قَوْلِهِ: فَأَمَرَ بِهِ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَرُجِمَ، وَلَمْ يَذْكُرْ مَا بَعْدَهُ مِنْ نُزُولِ الْآيَةِ
+traduction: This hadith has been narrated on the authority of A'mash up to the words: Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) pronounced judgment and he was stoned (to death) And he mentioned nothing subsequent to that pertaining to the revelation of verses.
+grade: sahih
+chapitre: 30 - The Book Of Legal Punishments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا ابْنُ نُمَيْرٍ، وَأَبُو سَعِيدٍ الْأَشَجُّ، قَالَا: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ بِهَذَا الْإِسْنَادِ نَحْوَهُ، إِلَى قَوْلِهِ: فَأَمَرَ بِهِ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَرُجِمَ، وَلَمْ يَذْكُرْ مَا بَعْدَهُ مِنْ نُزُولِ الْآيَةِ
+::ZOR//FICHE_MUSLIM_4441::

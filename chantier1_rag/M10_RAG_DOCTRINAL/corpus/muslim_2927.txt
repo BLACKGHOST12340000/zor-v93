@@ -1,0 +1,15 @@
+textid: muslim:2927
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2927
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ عُلَيَّةَ، عَنِ ابْنِ عَوْنٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، عَنْ أُمِّ الْمُؤْمِنِينَ، ح وَعَنِ الْقَاسِمِ، عَنْ أُمِّ الْمُؤْمِنِينَ، قَالَتْ: قُلْتُ: يَا رَسُولَ اللهِ، يَصْدُرُ النَّاسُ بِنُسُكَيْنِ وَأَصْدُرُ بِنُسُكٍ وَاحِدٍ؟ قَالَ: «انْتَظِرِي، فَإِذَا طَهَرْتِ فَاخْرُجِي إِلَى التَّنْعِيمِ، فَأَهِلِّي مِنْهُ، ثُمَّ الْقَيْنَا عِنْدَ كَذَا وَكَذَا - قَالَ أَظُنُّهُ قَالَ غَدًا - وَلَكِنَّهَا عَلَى قَدْرِ نَصَبِكِ أَوْ - 
+traduction: AI-Qasim narrated from the Mother of the Believers (Hadrat 'A'isha) that she said: Messenger of Allah. the people return (from Mecca) having done two worships (both Hajj and Umra), but I am coming back with one (only). whereupon he said: You should wait and when the period of menses is over, you should go to Tan'im and put on lhram and then meet us at such and such time (and I think he said tomorrow) ; and (the reward of this Umra) is for you equal to your hardship or your spending.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا ابْنُ عُلَيَّةَ، عَنِ ابْنِ عَوْنٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، عَنْ أُمِّ الْمُؤْمِنِينَ، ح وَعَنِ الْقَاسِمِ، عَنْ أُمِّ الْمُؤْمِنِينَ، قَالَتْ: قُلْتُ: يَا رَسُولَ اللهِ، يَصْدُرُ النَّاسُ بِنُسُكَيْنِ وَأَصْدُرُ بِنُسُكٍ وَاحِدٍ؟
+::ZOR//FICHE_MUSLIM_2927::

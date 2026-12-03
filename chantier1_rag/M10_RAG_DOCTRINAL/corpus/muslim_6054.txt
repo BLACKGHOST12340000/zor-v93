@@ -1,0 +1,15 @@
+textid: muslim:6054
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6054
+arabe: وحَدَّثَنِي أَحْمَدُ بْنُ سَعِيدِ بْنِ صَخْرٍ الدَّارِمِيُّ، حَدَّثَنَا حَبَّانُ، حَدَّثَنَا حَمَّادٌ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، قَالَ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَزْهَرَ اللَّوْنِ، كَأَنَّ عَرَقَهُ اللُّؤْلُؤُ، إِذَا مَشَى تَكَفَّأَ، وَلَا مَسِسْتُ دِيبَاجَةً، وَلَا حَرِيرَةً أَلْيَنَ مِنْ كَفِّ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَلَا شَمِمْتُ مِسْكَةً وَلَا عَنْبَرَةً أَطْيَبَ مِنْ رَائِحَةِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ»
+traduction: Anas reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had a very fair complexion and (the drops) of his perspiration shone like pearls, and when he walked he walked inclining forward, and I never touched brocade and silk (and found it) as soft as the softness of the palm of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and I never smelt musk or ambergris and found its fragrance as sweet as the fragrance of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ).
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَحْمَدُ بْنُ سَعِيدِ بْنِ صَخْرٍ الدَّارِمِيُّ، حَدَّثَنَا حَبَّانُ، حَدَّثَنَا حَمَّادٌ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، قَالَ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَزْهَرَ اللَّوْنِ، كَأَنَّ عَرَقَهُ اللُّؤْلُؤُ، إِذَا مَشَى تَكَفَّأَ، وَلَا مَسِسْتُ دِيبَاجَةً، وَلَ
+::ZOR//FICHE_MUSLIM_6054::

@@ -1,0 +1,15 @@
+textid: muslim:7300
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7300
+arabe: و حَدَّثَنَاه مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا أَبُو بَكْرٍ وَهُوَ الْحَنَفِيُّ حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ جَعْفَرٍ بِهَذَا الْإِسْنَادِ نَحْوَهُ
+traduction: This hadith has been narrated on the authority of Ibn Ja'far with the same chain of transmitters.
+grade: sahih
+chapitre: 53 - The Book of Tribulations and Portents of the Last Hour
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا أَبُو بَكْرٍ وَهُوَ الْحَنَفِيُّ حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ جَعْفَرٍ بِهَذَا الْإِسْنَادِ نَحْوَهُ
+::ZOR//FICHE_MUSLIM_7300::

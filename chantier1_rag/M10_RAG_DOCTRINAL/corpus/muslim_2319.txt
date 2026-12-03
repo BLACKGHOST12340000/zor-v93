@@ -1,0 +1,15 @@
+textid: muslim:2319
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2319
+arabe: حَدَّثَنِي أَحْمَدُ بْنُ يُوسُفَ الْأَزْدِيُّ حَدَّثَنَا عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ حَدَّثَنَا أَبِي حَدَّثَنَا الْأَعْمَشُ حَدَّثَنِي شَقِيقٌ عَنْ عَمْرِو بْنِ الْحَارِثِ عَنْ زَيْنَبَ امْرَأَةِ عَبْدِ اللَّهِ قَالَ فَذَكَرْتُ لِإِبْرَاهِيمَ فَحَدَّثَنِي عَنْ أَبِي عُبَيْدَةَ عَنْ عَمْرِو بْنِ الْحَارِثِ عَنْ زَيْنَبَ امْرَأَةِ عَبْدِ اللَّهِ بِمِثْلِهِ سَوَاءً قَالَ قَالَتْ كُنْتُ فِي الْمَسْجِدِ فَرَآنِي النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ تَصَدَّقْنَ وَلَوْ مِنْ حُلِيِّ
+traduction: A hadith like this has been narrated on the authority of Zainab the wife of 'Abdullah, and she said: I was in the mosque and the Prophet (PBUH) of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) saw me and said: Give Sadaqa even though it is out of your jewellery. The rest of the hadith is the same.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَحْمَدُ بْنُ يُوسُفَ الْأَزْدِيُّ حَدَّثَنَا عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ حَدَّثَنَا أَبِي حَدَّثَنَا الْأَعْمَشُ حَدَّثَنِي شَقِيقٌ عَنْ عَمْرِو بْنِ الْحَارِثِ عَنْ زَيْنَبَ امْرَأَةِ عَبْدِ اللَّهِ قَالَ فَذَكَرْتُ لِإِبْرَاهِيمَ فَحَدَّثَنِي عَنْ أَبِي عُبَيْدَةَ عَنْ عَمْرِو بْنِ
+::ZOR//FICHE_MUSLIM_2319::

@@ -1,0 +1,15 @@
+textid: tirmidhi:3031
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3031
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ: لَمَّا نَزَلَتْ لا يَسْتَوِي الْقَاعِدُونَ مِنَ الْمُؤْمِنِينَ سورة النساء آية 95، جَاءَ عَمْرُو ابْنُ أُمِّ مَكْتُومٍ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: وَكَانَ ضَرِيرَ الْبَصَرِ، فَقَالَ: يَا رَسُولَ اللَّهِ، مَا تَأْمُرُنِي إِنِّي ضَرِيرُ الْبَصَرِ، فَأَنْزَلَ اللَّهُ تَعَالَى هَذِهِ الْآيَةَ: غَيْرُ أُولِي الضَّرَرِ سورة النساء آية 9
+traduction: Narrated Al-Bara bin 'Azib: When the following was revealed: 'Not equal are those of the believers who sit (4:95)' 'Amr bin Umm Maktum came to the Prophet (PBUH) (ﷺ). He said: He was blind, so he said: 'O Messenger of Allah! What do you order me with? Indeed my vision is disabled.' So Allah [Most High] revealed this Ayah: 'Except those who are disabled.' So the Prophet (PBUH) (ﷺ) said: 'Bring me a shoulder bone and inkwell' - or 'Bring me a tablet and an inkwell.'
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنِ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ: لَمَّا نَزَلَتْ لا يَسْتَوِي الْقَاعِدُونَ مِنَ الْمُؤْمِنِينَ سورة النساء آية 95، جَاءَ عَمْرُو ابْنُ أُمِّ مَكْتُومٍ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَس
+::ZOR//FICHE_TIRMIDHI_3031::

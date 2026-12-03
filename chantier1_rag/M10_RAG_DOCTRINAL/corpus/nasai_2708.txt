@@ -1,0 +1,15 @@
+textid: nasai:2708
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2708
+arabe: أَخْبَرَنِي كَثِيرُ بْنُ عُبَيْدٍ، عَنْ بَقَيَّةَ، عَنْ شُعْبَةَ، قَالَ: حَدَّثَنِي إِسْمَاعِيل بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنِي عَبْدُ الْعَزِيزِ بْنُ صُهَيْبٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ التَّزَعْفُرِ .
+traduction: It was narrated that Anas bin Malik said: The Messenger of Allah forbade perfuming oneself with saffron.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي كَثِيرُ بْنُ عُبَيْدٍ، عَنْ بَقَيَّةَ، عَنْ شُعْبَةَ، قَالَ: حَدَّثَنِي إِسْمَاعِيل بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنِي عَبْدُ الْعَزِيزِ بْنُ صُهَيْبٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ التَّزَعْفُرِ .
+::ZOR//FICHE_NASAI_2708::

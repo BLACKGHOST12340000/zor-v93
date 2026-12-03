@@ -1,0 +1,15 @@
+textid: muslim:3355
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3355
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، أَنَّ أَعْرَابِيًّا بَايَعَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَأَصَابَ الْأَعْرَابِيَّ وَعْكٌ بِالْمَدِينَةِ، فَأَتَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: يَا مُحَمَّدُ، أَقِلْنِي بَيْعَتِي، فَأَبَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، ثُمَّ جَاءَهُ، فَقَالَ: أَقِلْنِي بَيْعَتِي، فَأَبَى، ثُمَّ جَاءَهُ، فَقَالَ: أَقِلْنِي بَيْع
+traduction: Jabir b. `Abdullah (Allah be pleased with them) reported that a desert Arab swore allegiance to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). He suffered from a severe fever in Medina (and) so he came to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) saying: Muhammad, cancel my oath of allegiance. But Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) refused it. He again came and said: Cancel my oath of allegiance. But he (the Holy Prophet (PBUH)) refused it. He again came to him and said: Cancel
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، أَنَّ أَعْرَابِيًّا بَايَعَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَأَصَابَ الْأَعْرَابِيَّ وَعْكٌ بِالْمَدِينَةِ، فَأَتَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَ
+::ZOR//FICHE_MUSLIM_3355::

@@ -1,0 +1,15 @@
+textid: muslim:6286
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6286
+arabe: وَحَدَّثَنَاهُ ابْنُ نُمَيْرٍ، حَدَّثَنَا عَبْدَةُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، بِهَذَا الْإِسْنَادِ، إِلَى قَوْلِهِ: لَا وَرَبِّ إِبْرَاهِيمَ، وَلَمْ يَذْكُرْ مَا بَعْدَهُ
+traduction: This hadith has been reported on the authority of Hishim b. 'Urwa with the same chain of transmitters up to the words: No, by the Lord of Ibrahim, and he did not make mention of what follows subsequently.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ ابْنُ نُمَيْرٍ، حَدَّثَنَا عَبْدَةُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، بِهَذَا الْإِسْنَادِ، إِلَى قَوْلِهِ: لَا وَرَبِّ إِبْرَاهِيمَ، وَلَمْ يَذْكُرْ مَا بَعْدَهُ
+::ZOR//FICHE_MUSLIM_6286::

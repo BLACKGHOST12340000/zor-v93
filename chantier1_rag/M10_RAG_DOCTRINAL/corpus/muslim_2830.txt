@@ -1,0 +1,15 @@
+textid: muslim:2830
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2830
+arabe: وحَدَّثَنَاه أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ عُثْمَانَ بْنِ عُرْوَةَ، قَالَ: سَمِعْتُ عُرْوَةَ، يُحَدِّثُ عَنْ عَائِشَةَ رَضِيَ اللهُ عَنْهَا، قَالَتْ: «كُنْتُ أُطَيِّبُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِأَطْيَبِ مَا أَقْدِرُ عَلَيْهِ، قَبْلَ أَنْ يُحْرِمَ، ثُمَّ يُحْرِمُ»
+traduction: A'isha (Allah be pleased with her) reported: I applied the best perfume, which I could get, to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) before entering upon the state of Ihram (and after this) he put on the Ihram.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ عُثْمَانَ بْنِ عُرْوَةَ، قَالَ: سَمِعْتُ عُرْوَةَ، يُحَدِّثُ عَنْ عَائِشَةَ رَضِيَ اللهُ عَنْهَا، قَالَتْ: «كُنْتُ أُطَيِّبُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِأَطْيَبِ مَا أَقْدِرُ عَلَيْهِ، قَبْلَ أَنْ يُحْرِم
+::ZOR//FICHE_MUSLIM_2830::

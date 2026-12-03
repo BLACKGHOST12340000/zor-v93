@@ -1,0 +1,15 @@
+textid: muslim:5033
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5033
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ تَوْبَةَ الْعَنْبَرِيِّ، قَالَ: قَالَ لِي الشَّعْبِيُّ: أَرَأَيْتَ حَدِيثَ الْحَسَنِ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ وَقَاعَدْتُ ابْنَ عُمَرَ قَرِيبًا مِنْ سَنَتَيْنِ، أَوْ سَنَةٍ وَنِصْفٍ، فَلَمْ أَسْمَعْهُ رَوَى عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ غَيْرَ هَذَا، قَالَ: كَانَ نَاسٌ مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِيهِمْ سَعْدٌ بِمِثْلِ حَد
+traduction: Taubat Al-'Anbari reported: Al-Sha'bi (one of the narrators) asked me if I had heard the hadith transmitted on the authority of Hasan from the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). He said: I sat in the company if Ibn 'Umar for two years or a year and a half but I did not hear narrated from Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) but this one (pertaining to the flesh of the lizard) as narrated by Mu'adh.
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ تَوْبَةَ الْعَنْبَرِيِّ، قَالَ: قَالَ لِي الشَّعْبِيُّ: أَرَأَيْتَ حَدِيثَ الْحَسَنِ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ وَقَاعَدْتُ ابْنَ عُمَرَ قَرِيبًا مِنْ سَنَتَيْنِ، أَوْ سَنَةٍ 
+::ZOR//FICHE_MUSLIM_5033::

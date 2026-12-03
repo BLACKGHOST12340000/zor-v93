@@ -1,0 +1,15 @@
+textid: ibnmajah:3628
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3628
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا زُهَيْرٌ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي جُحَيْفَةَ، قَالَ: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ هَذِهِ مِنْهُ بَيْضَاءُ ، يَعْنِي عَنْفَقَتَهُ.
+traduction: It was narrated that Abu Juhaifah said: “I saw the Messenger of Allah (ﷺ), and this part of his hair was white” – meaning the tuft of hair between the lower lip and the chin.
+grade: sahih
+chapitre: 34 - The Chapter on Dress
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا زُهَيْرٌ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي جُحَيْفَةَ، قَالَ: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ هَذِهِ مِنْهُ بَيْضَاءُ ، يَعْنِي عَنْفَقَتَهُ.
+::ZOR//FICHE_IBNMAJAH_3628::

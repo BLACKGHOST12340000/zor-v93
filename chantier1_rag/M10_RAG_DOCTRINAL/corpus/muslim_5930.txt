@@ -1,0 +1,15 @@
+textid: muslim:5930
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5930
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ عُتْبَةَ، عَنِ ابْنِ عَبَّاسٍ، أَوْ أَبِي هُرَيْرَةَ قَالَ: عَبْدُ الرَّزَّاقِ، كَانَ مَعْمَرٌ، أَحْيَانًا يَقُولُ: عَنِ ابْنِ عَبَّاسٍ وَأَحْيَانًا يَقُولُ: عَنْ أَبِي هُرَيْرَةَ أَنَّ رَجُلًا أَتَى رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ إِنِّي أَرَى اللَّيْلَةَ ظُلَّةً بِمَعْنَى حَدِيثِهِمْ.
+traduction: It is reported either on the authority of Ibn 'Abbas or on that of Abu Huraira that a person came to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and said: Verily I saw during the night a canopy; the rest of the hadith is the same.
+grade: sahih
+chapitre: 43 - The Book of Dreams
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ عُتْبَةَ، عَنِ ابْنِ عَبَّاسٍ، أَوْ أَبِي هُرَيْرَةَ قَالَ: عَبْدُ الرَّزَّاقِ، كَانَ مَعْمَرٌ، أَحْيَانًا يَقُولُ: عَنِ ابْنِ عَبَّاسٍ وَأَحْيَانًا
+::ZOR//FICHE_MUSLIM_5930::

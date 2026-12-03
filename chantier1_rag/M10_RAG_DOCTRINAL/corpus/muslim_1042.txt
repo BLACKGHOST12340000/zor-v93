@@ -1,0 +1,15 @@
+textid: muslim:1042
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1042
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا هُشَيْمٌ، عَنْ مَنْصُورٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ: «أَنَّ مُعَاذَ بْنَ جَبَلٍ كَانَ يُصَلِّي مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْعِشَاءَ الْآخِرَةَ، ثُمَّ يَرْجِعُ إِلَى قَوْمِهِ، فَيُصَلِّي بِهِمْ تِلْكَ الصَّلَاةَ»
+traduction: Jabir b. 'Abdullah reported: Mu'adh b. Jabal said the night prayer with the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and then returned to his people and then led them in this prayer.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا هُشَيْمٌ، عَنْ مَنْصُورٍ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ: «أَنَّ مُعَاذَ بْنَ جَبَلٍ كَانَ يُصَلِّي مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْعِشَاءَ الْآخِرَةَ، ثُمَّ يَرْجِعُ إِلَى قَوْمِهِ، فَيُصَلِّي بِهِمْ تِلْ
+::ZOR//FICHE_MUSLIM_1042::

@@ -1,0 +1,15 @@
+textid: tirmidhi:250
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:250
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا زَيْدُ بْنُ حُبَابٍ، حَدَّثَنِي مَالِكُ بْنُ أَنَسٍ، حَدَّثَنَا الزُّهْرِيُّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ وَأَبى سلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا أَمَّنَ الْإِمَامُ فَأَمِّنُوا، فَإِنَّهُ مَنْ وَافَقَ تَأْمِينُهُ تَأْمِينَ الْمَلَائِكَةِ، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ . قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Abu Hurairah narrated that : the Prophet (PBUH) said When the Imam says 'Amin' then (all of you) say 'Amin.' For whoever's 'Amin' concurs with the 'Amin' of the angels, then his past sins will be forgiven.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا زَيْدُ بْنُ حُبَابٍ، حَدَّثَنِي مَالِكُ بْنُ أَنَسٍ، حَدَّثَنَا الزُّهْرِيُّ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ وَأَبى سلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا أَمَّنَ الْإِمَامُ فَأَم
+::ZOR//FICHE_TIRMIDHI_250::

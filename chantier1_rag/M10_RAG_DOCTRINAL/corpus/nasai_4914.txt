@@ -1,0 +1,15 @@
+textid: nasai:4914
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4914
+arabe: أَخْبَرَنِي مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا أَبُو نُعَيْمٍ، عَنْ سُفْيَانَ، عَنْ أَيُّوبَ، وَإِسْمَاعِيل بْنُ أُمَيَّةَ، وَعَبْدُ اللَّهِ، وَمُوسَى بْنُ عُقْبَةَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قَطَعَ فِي مِجَنٍّ قِيمَتُهُ ثَلَاثَةُ دَرَاهِمَ .
+traduction: It was narrated from Ibn 'Umar that: the Messenger of Allah cut off (a thief's hand) for a shield that was worth three Dirhams.
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا أَبُو نُعَيْمٍ، عَنْ سُفْيَانَ، عَنْ أَيُّوبَ، وَإِسْمَاعِيل بْنُ أُمَيَّةَ، وَعَبْدُ اللَّهِ، وَمُوسَى بْنُ عُقْبَةَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قَطَعَ فِي مِجَنٍّ ق
+::ZOR//FICHE_NASAI_4914::

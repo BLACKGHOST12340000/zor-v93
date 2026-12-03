@@ -1,0 +1,15 @@
+textid: ibnmajah:135
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:135
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ . ح وحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، جَمِيعًا، عَنْ أَبِي إِسْحَاق، عَنْ صِلَةَ بْنِ زُفَرَ، عَنْ حُذَيْفَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لِأَهْلِ نَجْرَانَ: سَأَبْعَثُ مَعَكُمْ رَجُلًا أَمِينًا حَقَّ أَمِينٍ ، قَالَ: فَتَشَوَّفَ لَهَا النَّاسُ،  فَبَعَثَ أَبَا عُبَيْدَةَ بْنَ الْجَرَّاحِ .
+traduction: It was narrated from Hudhaifah that: The Messenger of Allah said to the people of Najran: I will send you a trustworthy man with you, who is indeed trustworthy. The people craned their necks to see, and he sent Abu 'Ubaidah bin Jarrah.
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ . ح وحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، جَمِيعًا، عَنْ أَبِي إِسْحَاق، عَنْ صِلَةَ بْنِ زُفَرَ، عَنْ حُذَيْفَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَال
+::ZOR//FICHE_IBNMAJAH_135::

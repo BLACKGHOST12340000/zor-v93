@@ -1,0 +1,15 @@
+textid: muslim:594
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:594
+arabe: دَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا جَرِيرٌ، عَنْ مَنْصُورٍ ح، وَحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، وَأَبُو مُعَاوِيَةَ، عَنِ الْأَعْمَشِ، كِلَاهُمَا عَنْ أَبِي وَائِلٍ، عَنْ حُذَيْفَةَ قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ «إِذَا قَامَ مِنَ اللَّيْلِ» بِمِثْلِهِ وَلَمْ يَقُولُوا لِيَتَهَجَّدَ
+traduction: This hadith is reported from Hudaifa by another chain of transmitters. Whenever he (the Holy Prophet (PBUH)) got up in the night, they (the transmitters) have not mentioned the words: for offering Tahajjud prayer.
+grade: sahih
+chapitre: 2 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: دَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا جَرِيرٌ، عَنْ مَنْصُورٍ ح، وَحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، وَأَبُو مُعَاوِيَةَ، عَنِ الْأَعْمَشِ، كِلَاهُمَا عَنْ أَبِي وَائِلٍ، عَنْ حُذَيْفَةَ قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ «إِذَا قَامَ مِنَ اللَّيْلِ» بِ
+::ZOR//FICHE_MUSLIM_594::

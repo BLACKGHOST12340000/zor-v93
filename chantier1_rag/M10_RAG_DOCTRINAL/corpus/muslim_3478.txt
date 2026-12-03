@@ -1,0 +1,15 @@
+textid: muslim:3478
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3478
+arabe: وحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «الثَّيِّبُ أَحَقُّ بِنَفْسِهَا مِنْ وَلِيِّهَا، وَالْبِكْرُ يَسْتَأْذِنُهَا أَبُوهَا فِي نَفْسِهَا، وَإِذْنُهَا صُمَاتُهَا»، وَرُبَّمَا قَالَ: «وَصَمْتُهَا إِقْرَارُهَا
+traduction: Sufyan reported on the basis of the same chain of transmitters (and the words are): A woman who has been previously married (Thayyib) has more right to her person than her guardian; and a virgin's father must ask her consent from her, her consent being her silence, At times he said: Her silence is her affirmation.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «الثَّيِّبُ أَحَقُّ بِنَفْسِهَا مِنْ وَلِيِّهَا، وَالْبِكْرُ يَسْتَأْذِنُهَا أَبُوهَا فِي نَفْسِهَا، وَإِذْنُهَا صُمَاتُهَا»، وَرُبَّمَا قَالَ: «وَصَمْتُهَا إِقْرَارُهَا
+::ZOR//FICHE_MUSLIM_3478::

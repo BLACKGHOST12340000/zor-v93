@@ -1,0 +1,15 @@
+textid: tirmidhi:271
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:271
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ الْحَجَّاجِ، عَنْ أَبِي إِسْحَاق، قَالَ: قُلْتُ لِلْبَرَاءِ بْنِ عَازِبٍ: أَيْنَ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَضَعُ وَجْهَهُ إِذَا سَجَدَ ؟ فَقَالَ: بَيْنَ كَفَّيْهِ . وَفِي الْبَاب عَنْ وَائِلِ بْنِ حُجْرٍ، وَأَبِي حُمَيْدٍ، قَالَ أَبُو عِيسَى: حَدِيثُ الْبَرَاءِ حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ، وَهُوَ الَّذِي اخْتَارَهُ بَعْضُ أَهْلِ الْعِلْمِ أَنْ تَكُونَ يَدَاهُ قَرِيبًا مِنْ أُذُنَيْهِ.
+traduction: Abu Ishaq narrated: I said to Al-Bara bin Azib: 'Where would the Prophet (PBUH) place his face when he prostrated?' He said: 'Between his hands.'
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ الْحَجَّاجِ، عَنْ أَبِي إِسْحَاق، قَالَ: قُلْتُ لِلْبَرَاءِ بْنِ عَازِبٍ: أَيْنَ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَضَعُ وَجْهَهُ إِذَا سَجَدَ ؟ فَقَالَ: بَيْنَ كَفَّيْهِ . وَفِي الْبَاب عَنْ وَائِلِ بْنِ حُجْرٍ، وَأَبِي ح
+::ZOR//FICHE_TIRMIDHI_271::

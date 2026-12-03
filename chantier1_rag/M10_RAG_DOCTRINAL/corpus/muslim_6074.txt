@@ -1,0 +1,15 @@
+textid: muslim:6074
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6074
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَكَّارِ بْنِ الرَّيَّانِ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ زَكَرِيَّاءَ، عَنْ عَاصِمٍ الْأَحْوَلِ، عَنِ ابْنِ سِيرِينَ، قَالَ: سَأَلْتُ أَنَسَ بْنَ مَالِكٍ هَلْ كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَضَبَ؟ فَقَالَ: «لَمْ يَبْلُغِ الْخِضَابَ كَانَ فِي لِحْيَتِهِ شَعَرَاتٌ بِيضٌ» قَالَ قُلْتُ لَهُ: أَكَانَ أَبُو بَكْرٍ يَخْضِبُ؟ قَالَ فَقَالَ: نَعَمْ، بِالْحِنَّاءِ وَالْكَتَمِ
+traduction: Ibn Sirin reported: I asked Anas b. Malik whether Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) dyed his hair. He said: He had not reached the stage when (he needed) dyeing (of his white hair). He had a few white hair in his beard. I said to him: Did Abu Bakr dye his hair? He said: Yes, with hina' (henna).
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَكَّارِ بْنِ الرَّيَّانِ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ زَكَرِيَّاءَ، عَنْ عَاصِمٍ الْأَحْوَلِ، عَنِ ابْنِ سِيرِينَ، قَالَ: سَأَلْتُ أَنَسَ بْنَ مَالِكٍ هَلْ كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خَضَبَ؟ فَقَالَ: «لَمْ يَبْلُغِ الْخِضَابَ كَانَ فِي لِحْيَتِهِ 
+::ZOR//FICHE_MUSLIM_6074::

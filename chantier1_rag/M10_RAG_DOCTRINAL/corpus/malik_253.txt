@@ -1,0 +1,15 @@
+textid: malik:253
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:253
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، أَنَّهُ سَمِعَ الأَعْرَجَ، يَقُولُ مَا أَدْرَكْتُ النَّاسَ إِلاَّ وَهُمْ يَلْعَنُونَ الْكَفَرَةَ فِي رَمَضَانَ ‏.‏ قَالَ وَكَانَ الْقَارِئُ يَقْرَأُ سُورَةَ الْبَقَرَةِ فِي ثَمَانِ رَكَعَاتٍ فَإِذَا قَامَ بِهَا فِي اثْنَتَىْ عَشْرَةَ رَكْعَةً رَأَى النَّاسُ أَنَّهُ قَدْ خَفَّفَ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Da\'ud ibn al-Husayn that he\nheard al-Araj say, "I never saw the people in Ramadan, but that they\nwere cursing the disbelievers." He added, "The reciter of Qur\'an used\nto recite surat al-Baqara in eight rakas and if he did it in twelve\nrakas the people would think that he had made it easy."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer in Ramadan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، أَنَّهُ سَمِعَ الأَعْرَجَ، يَقُولُ مَا أَدْرَكْتُ النَّاسَ إِلاَّ وَهُمْ يَلْعَنُونَ الْكَفَرَةَ فِي رَمَضَانَ ‏.‏ قَالَ وَكَانَ الْقَارِئُ يَقْرَأُ سُورَةَ الْبَقَرَةِ فِي ثَمَانِ رَكَعَاتٍ فَإِذَا قَامَ بِهَا فِي اثْنَتَىْ عَشْرَةَ رَكْعَةً
+::ZOR//FICHE_MALIK_253::

@@ -1,0 +1,15 @@
+textid: nasai:3955
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3955
+arabe: أَخْبَرَنَا هِشَامُ بْنُ عَمَّارٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، قَالَ: حَدَّثَنِي الْأَوْزَاعِيُّ، عَنْ أَبِي النَّجَاشِيِّ، عَنْ رَافِعٍ، قَالَ: أَتَانَاظُهَيْرُ بْنُ رَافِعٍ، فَقَالَ: نَهَانِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، عَنْ أَمْرٍ كَانَ لَنَا رَافِقًا، قُلْتُ: وَمَا ذَاكَ ؟ قَالَ: أَمْرُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ حَقٌّ، سَأَلَنِي: كَيْفَ تَصْنَعُونَ فِي مَحَاقِلِكُمْ ؟ . قُلْتُ: نُؤَاجِرُهَا عَلَى الرُّبُعِ وَالْأَوْسَاقِ مِنَ
+traduction: It was narrated that Rafi' said: Zuhair bin Rafi' came to us and said: 'The Messenger of Allah forbade me to do something that was convenient for us.' I said: 'What was that?' He said: 'The command of the Messenger of Allah is true. He asked me: What do you do with your land? I said: We rent it out in return for one-quarter (of the yield) and a number of Wasqs of dates or barley. He said: Do not do that. Cultivate it, give it to someone else to cultivate, or keep it.'
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هِشَامُ بْنُ عَمَّارٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، قَالَ: حَدَّثَنِي الْأَوْزَاعِيُّ، عَنْ أَبِي النَّجَاشِيِّ، عَنْ رَافِعٍ، قَالَ: أَتَانَاظُهَيْرُ بْنُ رَافِعٍ، فَقَالَ: نَهَانِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، عَنْ أَمْرٍ كَانَ لَنَا رَافِقًا، قُلْتُ: 
+::ZOR//FICHE_NASAI_3955::

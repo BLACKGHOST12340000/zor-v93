@@ -1,0 +1,15 @@
+textid: nasai:3824
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3824
+arabe: أَخْبَرَنِي أَحْمَدُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا حَبَّانُ قَالَ: حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ: حَدَّثَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ حَلَفَ فَاسْتَثْنَى، فَإِنْ شَاءَ مَضَى، وَإِنْ شَاءَ تَرَكَ غَيْرَ حَنِثٍ .
+traduction: It was narrated from Ibn 'Umar that the Prophet said: Whoever swears an oath and says: 'If Allah wills', then if he wishes he may go ahead, and if he wishes he may not, without having broken his oath.
+grade: sahih
+chapitre: 36 - The Book of Oaths and Vows
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي أَحْمَدُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا حَبَّانُ قَالَ: حَدَّثَنَا عَبْدُ الْوَارِثِ، قَالَ: حَدَّثَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ حَلَفَ فَاسْتَثْنَى، فَإِنْ شَاءَ مَضَى، وَإِنْ شَاءَ تَرَكَ غَيْرَ حَنِثٍ .
+::ZOR//FICHE_NASAI_3824::

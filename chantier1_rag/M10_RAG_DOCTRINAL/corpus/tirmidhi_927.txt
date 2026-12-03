@@ -1,0 +1,15 @@
+textid: tirmidhi:927
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:927
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل الْوَاسِطِيُّ، قَال: سَمِعْتُ ابْنَ نُمَيْرٍ، عَنْ أَشْعَثَ بْنِ سَوَّارٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: كُنَّا إِذَا حَجَجْنَا مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَكُنَّا نُلَبِّي عَنِ النِّسَاءِ وَنَرْمِي عَنِ الصِّبْيَانِ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ، لَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ، وَقَدْ أَجْمَعَ أَهْلُ الْعِلْمِ عَلَى أَنَّ الْمَرْأَةَ لَا يُلَبِّي عَنْهَا غَيْرُهَا بَلْ هِيَ تُلَبِّي عَنْ نَفْسِ
+traduction: Jabir narrated: When we performed our Hajj with the Prophet (PBUH) we would say the Talbiyah for the women and we would stone for the boys.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل الْوَاسِطِيُّ، قَال: سَمِعْتُ ابْنَ نُمَيْرٍ، عَنْ أَشْعَثَ بْنِ سَوَّارٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: كُنَّا إِذَا حَجَجْنَا مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَكُنَّا نُلَبِّي عَنِ النِّسَاءِ وَنَرْمِي عَنِ الصِّبْيَانِ . قَالَ
+::ZOR//FICHE_TIRMIDHI_927::

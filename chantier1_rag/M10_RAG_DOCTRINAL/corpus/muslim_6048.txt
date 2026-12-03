@@ -1,0 +1,15 @@
+textid: muslim:6048
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6048
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: «مَا خُيِّرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَيْنَ أَمْرَيْنِ، أَحَدُهُمَا أَيْسَرُ مِنَ الْآخَرِ، إِلَّا اخْتَارَ أَيْسَرَهُمَا، مَا لَمْ يَكُنْ إِثْمًا، فَإِنْ كَانَ إِثْمًا، كَانَ أَبْعَدَ النَّاسِ مِنْهُ»
+traduction: A'isha reported: Never did Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) make a choice between two things but adopting the easier one as compared to the difficult one, but his choice for the easier one was only in case it did not involve any sin, but if it involved sin he was the one who was the farthest from it amongst the people.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: «مَا خُيِّرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَيْنَ أَمْرَيْنِ، أَحَدُهُمَا أَيْسَرُ مِنَ الْآخَرِ، إِلَّا اخْتَارَ أَيْسَرَهُمَا، مَا لَمْ يَكُنْ إِثْمًا، فَإِنْ كَانَ إِثْمًا، 
+::ZOR//FICHE_MUSLIM_6048::

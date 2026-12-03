@@ -1,0 +1,15 @@
+textid: nasai:1014
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1014
+arabe: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، عَنْ وَكِيعٍ، قال: حَدَّثَنَا مِسْعَرٌ، عَنْ أَبِي الْعَلَاءِ، عَنْ يَحْيَى بْنِ جَعْدَةَ، عَنْ أُمِّ هَانِئٍ، قالت: كُنْتُ أَسْمَعُ قِرَاءَةَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَنَا عَلَى عَرِيشِي .
+traduction: Umm Hani said: I used to listen to the Prophet (ﷺ) reciting Quran when I was on my roof.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، عَنْ وَكِيعٍ، قال: حَدَّثَنَا مِسْعَرٌ، عَنْ أَبِي الْعَلَاءِ، عَنْ يَحْيَى بْنِ جَعْدَةَ، عَنْ أُمِّ هَانِئٍ، قالت: كُنْتُ أَسْمَعُ قِرَاءَةَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَنَا عَلَى عَرِيشِي .
+::ZOR//FICHE_NASAI_1014::

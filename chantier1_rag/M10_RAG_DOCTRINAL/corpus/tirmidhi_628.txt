@@ -1,0 +1,15 @@
+textid: tirmidhi:628
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:628
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، وَمَحْمُودُ بْنُ غَيْلَانَ، قَالَا: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، وَشُعْبَةُ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنْ عِرَاكِ بْنِ مَالِكٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَيْسَ عَلَى الْمُسْلِمِ فِي فَرَسِهِ وَلَا فِي عَبْدِهِ صَدَقَةٌ . وَفِي الْبَاب عَنْ عَلِيٍّ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو. قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ حَدِيثٌ حَس
+traduction: Abu Hurairah narrated that : the Messenger of Allah said: There is no charity due from a Muslim for his horse nor his slave.
+grade: sahih
+chapitre: 8 - The Book on Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، وَمَحْمُودُ بْنُ غَيْلَانَ، قَالَا: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، وَشُعْبَةُ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنْ عِرَاكِ بْنِ مَالِكٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَل
+::ZOR//FICHE_TIRMIDHI_628::

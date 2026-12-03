@@ -1,0 +1,15 @@
+textid: nasai:3672
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3672
+arabe: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا سَعِيدٌ، قَالَ: حَدَّثَنَا قَتَادَةُ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، أَنَّ ابْنَ غُنْمٍ ذَكَرَ، أَنَّ ابْنَ خَارِجَةَ ذَكَرَ لَهُ، أَنَّهُ شَهِدَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَخْطُبُ النَّاسَ عَلَى رَاحِلَتِهِ، وَإِنَّهَا لَتَقْصَعُ بِجَرَّتِهَا، وَإِنَّ لُعَابَهَا لَيَسِيلُ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي خُطْبَتِهِ: إِنَّ اللَّهَ قَدْ قَسَّمَ لِكُلِّ إِنْسَانٍ 
+traduction: It was narrated from Shahr bin Hawshab that Ibn Ghanm mentioned that Ibn Kharijah told him that he saw the Messenger of Allah addressing the people from atop his mount, which was chewing its cud and its saliva was dripping down. The Messenger of Allah said in his Khutbah: Allah has given each person a share of the inheritance, and it is not permissible to give bequests to an heir.
+grade: sahih
+chapitre: 31 - The Book of Wills
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا سَعِيدٌ، قَالَ: حَدَّثَنَا قَتَادَةُ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، أَنَّ ابْنَ غُنْمٍ ذَكَرَ، أَنَّ ابْنَ خَارِجَةَ ذَكَرَ لَهُ، أَنَّهُ شَهِدَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَخْطُبُ النَّاسَ عَلَ
+::ZOR//FICHE_NASAI_3672::

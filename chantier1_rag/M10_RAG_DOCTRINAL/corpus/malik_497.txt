@@ -1,0 +1,15 @@
+textid: malik:497
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:497
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، أَنَّهُ أَخْبَرَهُ أَنَّ ‏{‏قُلْ هُوَ اللَّهُ أَحَدٌ‏}‏ تَعْدِلُ ثُلُثَ الْقُرْآنِ وَأَنَّ ‏{‏تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ‏}‏ تُجَادِلُ عَنْ صَاحِبِهَا ‏.‏
+traduction: {'narrator': '', 'text': "Yahya related to me from Malik from Ibn Shihab that Humayd ibn\nAbd ar-Rahman ibn Awf had told him that Surat al-Ikhlas (Sura 112) was\nequal to a third of the Qur'an, and that Surat al-Mulk (Sura 67)\npleaded for its owner."}
+grade: Sahih (Muwatta authentique)
+chapitre: The Qur'an
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ، أَنَّهُ أَخْبَرَهُ أَنَّ ‏{‏قُلْ هُوَ اللَّهُ أَحَدٌ‏}‏ تَعْدِلُ ثُلُثَ الْقُرْآنِ وَأَنَّ ‏{‏تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ‏}‏ تُجَادِلُ عَنْ صَاحِبِهَا ‏.‏
+::ZOR//FICHE_MALIK_497::

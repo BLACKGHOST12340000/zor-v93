@@ -1,0 +1,15 @@
+textid: tirmidhi:1590
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1590
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، حَدَّثَنَا زِيَادُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا مَنْصُورُ بْنُ الْمُعْتَمِرِ، عَنْ مُجَاهِدٍ، عَنْ طَاوُسٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَوْمَ فَتْحِ مَكَّةَ لَا هِجْرَةَ بَعْدَ الْفَتْحِ، وَلَكِنْ جِهَادٌ وَنِيَّةٌ، وَإِذَا اسْتُنْفِرْتُمْ فَانْفِرُوا ، قَالَ: وَفِي الْبَاب، عَنْ أَبِي سَعِيدٍ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو، وَعَبْدِ اللَّهِ بْنِ حُبْشِيٍّ، قَالَ أَبُو عِيسَى: هَذَا حَدِيث
+traduction: Narrated Ibn 'Abbas: That on the day of Conquest of Makkah, the Messenger of Allah (ﷺ) said: There is no Hijrah after the conquest, there is only Jihad and intention, and when you are called to go forth (for battle), then go. [He said:] There are narrations on this topic from Abu Sa'eed, 'Abdullah bin 'Amr, and 'Abdullah bin Hubshi. [Abu 'Eisa said:] This Hadith is Hasan Sahih. Sufyan Ath-Thawri reported it similarly from Mansur bin Al-Mu'tamir.
+grade: sahih
+chapitre: 22 - The Book on Military Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، حَدَّثَنَا زِيَادُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا مَنْصُورُ بْنُ الْمُعْتَمِرِ، عَنْ مُجَاهِدٍ، عَنْ طَاوُسٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَوْمَ فَتْحِ مَكَّةَ لَا هِجْرَةَ بَعْدَ الْفَتْحِ، وَلَ
+::ZOR//FICHE_TIRMIDHI_1590::

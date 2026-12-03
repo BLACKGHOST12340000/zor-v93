@@ -1,0 +1,15 @@
+textid: ahmad:99
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:99
+arabe: حَدَّثَنَا عَبِيدَةُ بْنُ حُمَيْدٍ، عَنْ دَاوُدَ بْنِ أَبِي هِنْدٍ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ، قَالَ خَطَبَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ النَّاسَ فَقَالَ إِنَّ اللَّهَ عَزَّ وَجَلَّ رَخَّصَ لِنَبِيِّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا شَاءَ وَإِنَّ نَبِيَّ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ مَضَى لِسَبِيلِهِ فَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ كَمَا أَمَرَكُمْ اللَّهُ عَزَّ وَجَلَّ وَحَصِّنُوا فُرُوجَ هَذِهِ النِّسَاءِ‏.‏
+traduction: {'narrator': "It was narrated that Abu Sa'eed said:", 'text': "‘Umar addressed the people and said: Allah, may He be glorified and exalted, granted whatever concessions. He willed to His Prophet ﷺ, and the Prophet of Allah ﷺ has passed away, so complete Hajj and 'Umrah as Allah has commanded you, and guard the chastity of these women."}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبِيدَةُ بْنُ حُمَيْدٍ، عَنْ دَاوُدَ بْنِ أَبِي هِنْدٍ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ، قَالَ خَطَبَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ النَّاسَ فَقَالَ إِنَّ اللَّهَ عَزَّ وَجَلَّ رَخَّصَ لِنَبِيِّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا شَاءَ وَإِنَّ نَبِيَّ اللَّهِ صَلَّى اللَّهُ ع
+::ZOR//FICHE_AHMAD_99::

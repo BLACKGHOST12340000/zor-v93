@@ -1,0 +1,15 @@
+textid: ahmad:555
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:555
+arabe: حَدَّثَنَا أَبُو يُوسُفَ الْمُؤَدِّبُ، يَعْقُوبُ جَارُنَا حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ عَبْدِ الْعَزِيزِ بْنِ الْمُطَّلِبِ، عَنِ عَبْدِ الرَّحْمَنِ بْنِ الْحَارِثِ، عَنْ زَيْدِ بْنِ عَلِيِّ بْنِ الْحُسَيْنِ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ‏.‏
+traduction: {'narrator': 'It was narrated from Zaid bin `Ali bin al-Husain from his father that his grandfather said Messenger of Allah (ﷺ) said:', 'text': '`whoever is killed defending his wealth is a martyr.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا أَبُو يُوسُفَ الْمُؤَدِّبُ، يَعْقُوبُ جَارُنَا حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنْ عَبْدِ الْعَزِيزِ بْنِ الْمُطَّلِبِ، عَنِ عَبْدِ الرَّحْمَنِ بْنِ الْحَارِثِ، عَنْ زَيْدِ بْنِ عَلِيِّ بْنِ الْحُسَيْنِ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ
+::ZOR//FICHE_AHMAD_555::

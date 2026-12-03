@@ -1,0 +1,17 @@
+textid: malik:1050
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1050
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رُئِيَ وَهُوَ يَمْسَحُ وَجْهَ فَرَسِهِ بِرِدَائِهِ فَسُئِلَ عَنْ ذَلِكَ فَقَالَ ‏
+"‏ إِنِّي عُوتِبْتُ اللَّيْلَةَ فِي الْخَيْلِ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Yahya ibn Said that the\nMessenger of Allah, may Allah bless him and grant him peace, was seen\nwiping the face of his horse with his cloak. He was questioned about\nit and said, "I was reproached in the night about horses." i.e. not\ntaking care of them.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Jihad
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رُئِيَ وَهُوَ يَمْسَحُ وَجْهَ فَرَسِهِ بِرِدَائِهِ فَسُئِلَ عَنْ ذَلِكَ فَقَالَ ‏
+"‏ إِنِّي عُوتِبْتُ اللَّيْلَةَ فِي الْخَيْلِ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_1050::

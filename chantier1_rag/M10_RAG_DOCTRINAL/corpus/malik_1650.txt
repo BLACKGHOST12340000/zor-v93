@@ -1,0 +1,15 @@
+textid: malik:1650
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1650
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ مَرْوَانَ بْنَ الْحَكَمِ، أُتِيَ بِإِنْسَانٍ قَدِ اخْتَلَسَ مَتَاعًا فَأَرَادَ قَطْعَ يَدِهِ فَأَرْسَلَ إِلَى زَيْدِ بْنِ ثَابِتٍ يَسْأَلُهُ عَنْ ذَلِكَ فَقَالَ زَيْدُ بْنُ ثَابِتٍ لَيْسَ فِي الْخُلْسَةِ قَطْعٌ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ibn Shihab that Marwan ibn\nal-Hakam was brought a man who had snatched some goods and he wanted\nto cut off his hand. He sent to Zayd ibn Thabit to ask him about it.\nZayd ibn Thabit said to him, "The hand is not cut off for what is\nstolen by chance, openly, in haste."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hudud
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ مَرْوَانَ بْنَ الْحَكَمِ، أُتِيَ بِإِنْسَانٍ قَدِ اخْتَلَسَ مَتَاعًا فَأَرَادَ قَطْعَ يَدِهِ فَأَرْسَلَ إِلَى زَيْدِ بْنِ ثَابِتٍ يَسْأَلُهُ عَنْ ذَلِكَ فَقَالَ زَيْدُ بْنُ ثَابِتٍ لَيْسَ فِي الْخُلْسَةِ قَطْعٌ ‏.‏
+::ZOR//FICHE_MALIK_1650::

@@ -1,0 +1,15 @@
+textid: malik:1218
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1218
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَجُلاً، جَاءَ إِلَى عَبْدِ اللَّهِ بْنِ عُمَرَ فَقَالَ يَا أَبَا عَبْدِ الرَّحْمَنِ إِنِّي جَعَلْتُ أَمْرَ امْرَأَتِي فِي يَدِهَا فَطَلَّقَتْ نَفْسَهَا فَمَاذَا تَرَى فَقَالَ عَبْدُ اللَّهِ بْنُ عُمَرَ أُرَاهُ كَمَا قَالَتْ ‏.‏ فَقَالَ الرَّجُلُ لاَ تَفْعَلْ يَا أَبَا عَبْدِ الرَّحْمَنِ ‏.‏ فَقَالَ ابْنُ عُمَرَ أَنَا أَفْعَلُ أَنْتَ فَعَلْتَهُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that a man came\nto Abdullah ibn Umar, and said, "Abu Abd ar-Rahman! I placed the\ncommand of my wife in her hand, and she divorced herself, what do you\nthink?" Abdullah ibn Umar said, "I think that it is as she said." The\nman said, "Don\'t do it, Abu Abd ar-Rahman!" Ibn Umar said, "You did\nit, it has nothing to do with me."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَجُلاً، جَاءَ إِلَى عَبْدِ اللَّهِ بْنِ عُمَرَ فَقَالَ يَا أَبَا عَبْدِ الرَّحْمَنِ إِنِّي جَعَلْتُ أَمْرَ امْرَأَتِي فِي يَدِهَا فَطَلَّقَتْ نَفْسَهَا فَمَاذَا تَرَى فَقَالَ عَبْدُ اللَّهِ بْنُ عُمَرَ أُرَاهُ كَمَا قَالَتْ ‏.‏ فَقَالَ الرَّج
+::ZOR//FICHE_MALIK_1218::

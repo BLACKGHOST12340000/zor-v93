@@ -1,0 +1,15 @@
+textid: nasai:4897
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4897
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا عَبْدُ الصَّمَدِ، قَالَ: حَدَّثَنَا هَمَّامٌ، قَالَ: حَدَّثَنَا قَتَادَةُ، عَنْ دَاوُدَ بْنِ أَبِي عَاصِمٍ، أَنَّ: سَعِيدَ بْنَ الْمُسَيِّبِ حَدَّثَهُ نَحْوَهُ.
+traduction: It was narrated from Dawud bin Abi Asim that: Saeed bin Al-Musayyb narrated something similar to that.
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا عَبْدُ الصَّمَدِ، قَالَ: حَدَّثَنَا هَمَّامٌ، قَالَ: حَدَّثَنَا قَتَادَةُ، عَنْ دَاوُدَ بْنِ أَبِي عَاصِمٍ، أَنَّ: سَعِيدَ بْنَ الْمُسَيِّبِ حَدَّثَهُ نَحْوَهُ.
+::ZOR//FICHE_NASAI_4897::

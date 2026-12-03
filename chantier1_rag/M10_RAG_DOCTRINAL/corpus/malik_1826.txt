@@ -1,0 +1,15 @@
+textid: malik:1826
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1826
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ سُئِلَ عُمَرُ بْنُ الْخَطَّابِ عَنِ الْجَرَادِ، فَقَالَ وَدِدْتُ أَنَّ عِنْدِي، قَفْعَةً نَأْكُلُ مِنْهُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from\nAbdullah ibn Dinar that Abdullah ibn Umar said, \'\'Umar ibn al-Khattab\nwas asked about locusts. He said, \'I would like to have a basket of\nthem, from which we could eat.\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Description of the Prophet, may Allah Bless Him and Grant Him Peace
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ سُئِلَ عُمَرُ بْنُ الْخَطَّابِ عَنِ الْجَرَادِ، فَقَالَ وَدِدْتُ أَنَّ عِنْدِي، قَفْعَةً نَأْكُلُ مِنْهُ ‏.‏
+::ZOR//FICHE_MALIK_1826::

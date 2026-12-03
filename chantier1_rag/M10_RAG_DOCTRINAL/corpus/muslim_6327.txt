@@ -1,0 +1,15 @@
+textid: muslim:6327
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6327
+arabe: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ يُوسُفَ، عَنْ أَبِيهِ، عَنْ أَبِي إِسْحَاقَ، أَنَّهُ سَمِعَ الْأَسْوَدَ، يَقُولُ: سَمِعْتُ أَبَا مُوسَى، يَقُولُ: لَقَدْ قَدِمْتُ أَنَا وَأَخِي مِنَ الْيَمَنِ فَذَكَرَ بِمِثْلِهِ.
+traduction: The above hadith is narrated likewise through another chain of transmitters.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ يُوسُفَ، عَنْ أَبِيهِ، عَنْ أَبِي إِسْحَاقَ، أَنَّهُ سَمِعَ الْأَسْوَدَ، يَقُولُ: سَمِعْتُ أَبَا مُوسَى، يَقُولُ: لَقَدْ قَدِمْتُ أَنَا وَأَخِي مِنَ الْيَمَنِ فَذَكَرَ بِمِثْلِهِ.
+::ZOR//FICHE_MUSLIM_6327::

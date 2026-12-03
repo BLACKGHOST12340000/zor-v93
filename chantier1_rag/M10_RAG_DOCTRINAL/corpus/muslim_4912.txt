@@ -1,0 +1,15 @@
+textid: muslim:4912
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4912
+arabe: وحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا ابْنُ بِشْرٍ، عَنْ مِسْعَرٍ، حَدَّثَنِي أَبُو إِسْحَاقَ، عَنِ الْبَرَاءِ، قَالَ: لَمَّا نَزَلَتْ {لَا يَسْتَوِي الْقَاعِدُونَ مِنَ الْمُؤْمِنِينَ} [النساء: 95] كَلَّمَهُ ابْنُ أُمِّ مَكْتُومٍ، فَنَزَلَتْ {غَيْرُ أُولِي الضَّرَرِ} [النساء: 95]
+traduction: It has been narrated on the authority of Bara' who said: When the Qur'anic verse: Those who sit (at home) from among mu'min (iv. 94) was revealed, the son of Umm Maktum spoke to him (the Holy Prophet (PBUH)). (At this). the words: other than those who have a trouble (illness) were revealed.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا ابْنُ بِشْرٍ، عَنْ مِسْعَرٍ، حَدَّثَنِي أَبُو إِسْحَاقَ، عَنِ الْبَرَاءِ، قَالَ: لَمَّا نَزَلَتْ {لَا يَسْتَوِي الْقَاعِدُونَ مِنَ الْمُؤْمِنِينَ} [النساء: 95] كَلَّمَهُ ابْنُ أُمِّ مَكْتُومٍ، فَنَزَلَتْ {غَيْرُ أُولِي الضَّرَرِ} [النساء: 95]
+::ZOR//FICHE_MUSLIM_4912::

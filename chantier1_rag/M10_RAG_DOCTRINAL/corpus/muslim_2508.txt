@@ -1,0 +1,15 @@
+textid: muslim:2508
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2508
+arabe: وحَدَّثَنَا سَهْلُ بْنُ عُثْمَانَ، حَدَّثَنَا زِيَادُ بْنُ عَبْدِ اللهِ الْبَكَّائِيُّ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنْ عَبْدِ اللهِ بْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «الشَّهْرُ هَكَذَا، وَهَكَذَا وَهَكَذَا، عَشْرًا، وَعَشْرًا، وَتِسْعًا»
+traduction: Abdullah b. 'Umar (Allah be pleased with both of them) reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: The month (of Ramadan) is thus and thus, and thus. i.e. ten, ten and nine.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا سَهْلُ بْنُ عُثْمَانَ، حَدَّثَنَا زِيَادُ بْنُ عَبْدِ اللهِ الْبَكَّائِيُّ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنْ عَبْدِ اللهِ بْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «الشَّهْرُ هَكَذَا، وَهَكَذَا وَهَكَذَا
+::ZOR//FICHE_MUSLIM_2508::

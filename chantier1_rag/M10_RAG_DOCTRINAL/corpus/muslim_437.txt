@@ -1,0 +1,15 @@
+textid: muslim:437
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:437
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو سَعِيدٍ الْأَشَجُّ، جَمِيعًا عَنْ وَكِيعٍ، قَالَ الْأَشَجُّ: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ، عَنْ زِيَادِ بْنِ الْحُصَيْنِ أَبِي جَهْمَةَ، عَنْ أَبِي الْعَالِيَةِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: {مَا كَذَبَ الْفُؤَادُ مَا رَأَى} [النجم: 11] {وَلَقَدْ رَآهُ نَزْلَةً أُخْرَى} [النجم: 13]، قَالَ: «رَآهُ بِفُؤَادِهِ مَرَّتَيْنِ»،
+traduction: It is narrated on the authority of Ibn Abbas that the words: The heart belied not what he saw (al-Qur'an, Iiii. 11) and Certainly he saw Him in another descent (al-Qur'an, Iiii. 13) imply that he saw him twice with his heart.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو سَعِيدٍ الْأَشَجُّ، جَمِيعًا عَنْ وَكِيعٍ، قَالَ الْأَشَجُّ: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ، عَنْ زِيَادِ بْنِ الْحُصَيْنِ أَبِي جَهْمَةَ، عَنْ أَبِي الْعَالِيَةِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: {مَا كَذَبَ الْفُؤَادُ مَا رَأَى} [النجم: 1
+::ZOR//FICHE_MUSLIM_437::

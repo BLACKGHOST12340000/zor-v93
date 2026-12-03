@@ -1,0 +1,15 @@
+textid: muslim:4593
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4593
+arabe: وحَدَّثَنِي أَبُو الطَّاهِرِ، حَدَّثَنَا عَبْدُ اللهِ بْنُ وَهْبٍ، أَخْبَرَنِي حَفْصُ بْنُ مَيْسَرَةَ، عَنْ مُوسَى، بِهَذَا الْإِسْنَادِ هَذَا الْحَدِيثَ. وَحَدِيثُ ابْنِ جُرَيْجٍ أَكْثَرُ وَأَتَمُّ
+traduction: It has been narrated on the authority of Ibn Umar that the Jews of Banu Nadir and Banu Quraiza fought against the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) who expelled Banu Nadir, and allowed Quraiza to stay on, and granted favour to them until they too fought against him Then he killed their men, and distributed their women, children and properties among the Muslims, except that some of them had joined the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) who granted them security. They em
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو الطَّاهِرِ، حَدَّثَنَا عَبْدُ اللهِ بْنُ وَهْبٍ، أَخْبَرَنِي حَفْصُ بْنُ مَيْسَرَةَ، عَنْ مُوسَى، بِهَذَا الْإِسْنَادِ هَذَا الْحَدِيثَ. وَحَدِيثُ ابْنِ جُرَيْجٍ أَكْثَرُ وَأَتَمُّ
+::ZOR//FICHE_MUSLIM_4593::

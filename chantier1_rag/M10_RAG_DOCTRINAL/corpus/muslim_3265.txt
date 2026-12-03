@@ -1,0 +1,15 @@
+textid: muslim:3265
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3265
+arabe: وَحَدَّثَنَاهُ ابْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «أَكْثَرَ مِنْ ثَلَاثٍ إِلَّا مَعَ ذِي مَحْرَمٍ»
+traduction: This hadith has been narrated on the authority of Qatada with the same chain of transmitters and he said: More than three (days) except in the company of a Mahram.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ ابْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «أَكْثَرَ مِنْ ثَلَاثٍ إِلَّا مَعَ ذِي مَحْرَمٍ»
+::ZOR//FICHE_MUSLIM_3265::

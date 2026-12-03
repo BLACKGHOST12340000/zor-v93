@@ -1,0 +1,17 @@
+textid: malik:1495
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1495
+arabe: قَالَ يَحْيَى حَدَّثَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ لاَ يَغْلَقُ الرَّهْنُ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya said, "Malik related to us from Ibn Shihab from Sa\'id ibn\nal-Musayyab that the Messenger of Allah, may Allah bless him and grant\nhim peace, said, \'The pledge given as security is not forfeited.\' "\n\n\nMalik said, "The explanation of that according to what we\nthink - and Allah knows best - is that a man gives a pledge to\nsomebody in security for something. The pledge is superior to that for\nwhich he pawned it. The pledger says to the pawn-broker, \'I will 
+grade: Sahih (Muwatta authentique)
+chapitre: Judgements
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: قَالَ يَحْيَى حَدَّثَنَا مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ لاَ يَغْلَقُ الرَّهْنُ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_1495::

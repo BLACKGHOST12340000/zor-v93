@@ -1,0 +1,15 @@
+textid: ahmad:510
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:510
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي سُرَيْجُ بْنُ يُونُسَ، حَدَّثَنَا مَحْبُوبُ بْنُ مُحْرِزٍ، بَيَّاعُ الْقَوَارِيرِ كُوفِيٌّ ثِقَةٌ كَذَا قَالَ سُرَيْجٌ عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ اللَّهِ يَعْنِي ابْنَ فَرُّوخَ عَنْ أَبِيهِ قَالَ صَلَّيْتُ خَلْفَ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ الْعِيدَ فَكَبَّرَ سَبْعًا وَخَمْسًا‏.‏
+traduction: {'narrator': 'It was narrated from Ibraheem bin ‘Abdullah - i.e. Ibn Farrookh - that his father said:', 'text': 'I offered the Eid prayer behind `Uthman (رضي الله عنه) and he said the takbeer seven times and five times (i.e., in the first and second rak’ahs, respectively).'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي سُرَيْجُ بْنُ يُونُسَ، حَدَّثَنَا مَحْبُوبُ بْنُ مُحْرِزٍ، بَيَّاعُ الْقَوَارِيرِ كُوفِيٌّ ثِقَةٌ كَذَا قَالَ سُرَيْجٌ عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ اللَّهِ يَعْنِي ابْنَ فَرُّوخَ عَنْ أَبِيهِ قَالَ صَلَّيْتُ خَلْفَ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ الْعِيدَ فَكَبّ
+::ZOR//FICHE_AHMAD_510::

@@ -1,0 +1,15 @@
+textid: muslim:7434
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7434
+arabe: و حَدَّثَنَاه يَحْيَى بْنُ يَحْيَى أَخْبَرَنَا وَكِيعٌ عَنْ إِسْمَعِيلَ بْنِ أَبِي خَالِدٍ بِهَذَا الْإِسْنَادِ وَقَالَ حَتَّى إِنْ كَانَ أَحَدُنَا لَيَضَعُ كَمَا تَضَعُ الْعَنْزُ مَا يَخْلِطُهُ بِشَيْءٍ
+traduction: This hadith has been narrated on the authority of Isma'il b. Khalid with the same chain of transmitters and the words are: One amongst us would relieve himself as the goats do without anything mixing with its excrement.
+grade: sahih
+chapitre: 54 - The Book of Zuhd and Softening of Hearts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه يَحْيَى بْنُ يَحْيَى أَخْبَرَنَا وَكِيعٌ عَنْ إِسْمَعِيلَ بْنِ أَبِي خَالِدٍ بِهَذَا الْإِسْنَادِ وَقَالَ حَتَّى إِنْ كَانَ أَحَدُنَا لَيَضَعُ كَمَا تَضَعُ الْعَنْزُ مَا يَخْلِطُهُ بِشَيْءٍ
+::ZOR//FICHE_MUSLIM_7434::

@@ -1,0 +1,15 @@
+textid: muslim:4651
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4651
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، أَخْبَرَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، بِهَذَا الْإِسْنَادِ نَحْوَهُ، وَزَادَ وَكَانَ يَسْتَحِبُّ ثَلَاثًا يَقُولُ: «اللهُمَّ، عَلَيْكَ بِقُرَيْشٍ، اللهُمَّ، عَلَيْكَ بِقُرَيْشٍ، اللهُمَّ، عَلَيْكَ بِقُرَيْشٍ» ثَلَاثًا، وَذَكَرَ فِيهِمُ الْوَلِيدَ بْنَ عُتْبَةَ، وَأُمَيَّةَ بْنَ خَلَفٍ، وَلَمْ يَشُكَّ، قَالَ أَبُو إِسْحَاقَ: وَنَسِيتُ السَّابِعَ
+traduction: Abu Ishiq has narrated a similar tradition through a different chain of transmitters and has added: He (the Messenger of Allah) loved to repeat the supplication thrice. He was saying: O Allah, it is for Thee to deal with the Quraish (repeating these words thrice). And among the Quraish, he mentioned (the names of) al-Walid b. 'Utba and Umayya b. Khalaf. (The narrator says there is no doubt about the names of these persons but he has forgotten the name of the seventh man).
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، أَخْبَرَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، بِهَذَا الْإِسْنَادِ نَحْوَهُ، وَزَادَ وَكَانَ يَسْتَحِبُّ ثَلَاثًا يَقُولُ: «اللهُمَّ، عَلَيْكَ بِقُرَيْشٍ، اللهُمَّ، عَلَيْكَ بِقُرَيْشٍ، اللهُمَّ، عَلَيْكَ بِقُرَيْشٍ» ثَلَا
+::ZOR//FICHE_MUSLIM_4651::

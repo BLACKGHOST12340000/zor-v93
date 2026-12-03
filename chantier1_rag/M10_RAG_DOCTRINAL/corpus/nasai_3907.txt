@@ -1,0 +1,15 @@
+textid: nasai:3907
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3907
+arabe: أَخْبَرَنَا هِشَامُ بْنُ عَمَّارٍ، عَنْ يَحْيَى بْنِ حَمْزَةَ، قَالَ: حَدَّثَنَا الْأَوْزَاعِيُّ، عَنْ عَطَاءٍ، عَنْ جَابِرٍ، قَالَ: كَانَ لِأُنَاسٍ فُضُولُ أَرَضِينَ يُكْرُونَهَا بِالنِّصْفِ وَالثُّلُثِ وَالرُّبُعِ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ كَانَتْ لَهُ أَرْضٌ فَلْيَزْرَعْهَا، أَوْ يُزْرِعْهَا، أَوْ يُمْسِكْهَا . وَافَقَهُ مَطَرُ بْنُ طَهْمَانَ.
+traduction: It was narrated that Jabir said: Some people had some extra land which they leased out in return for half of the yield, or one-third, or one-quarter. The Messenger of Allah said: 'Whoever has land, let him cultivate it, or give it to his brother to cultivate or keep it (without cultivating it).'
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هِشَامُ بْنُ عَمَّارٍ، عَنْ يَحْيَى بْنِ حَمْزَةَ، قَالَ: حَدَّثَنَا الْأَوْزَاعِيُّ، عَنْ عَطَاءٍ، عَنْ جَابِرٍ، قَالَ: كَانَ لِأُنَاسٍ فُضُولُ أَرَضِينَ يُكْرُونَهَا بِالنِّصْفِ وَالثُّلُثِ وَالرُّبُعِ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ كَانَتْ لَهُ أَرْضٌ
+::ZOR//FICHE_NASAI_3907::

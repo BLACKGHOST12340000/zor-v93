@@ -1,0 +1,15 @@
+textid: muslim:4614
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4614
+arabe: وَحَدَّثَنَاهُ ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، قَالَ: أَخْبَرَنِي كَثِيرُ بْنُ الْعَبَّاسِ، عَنْ أَبِيهِ، قَالَ: كُنْتُ مَعَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَوْمَ حُنَيْنٍ وَسَاقَ الْحَدِيثَ، غَيْرَ أَنَّ حَدِيثَ يُونُسَ، وَحَدِيثَ مَعْمَرٍ أَكْثَرُ مِنْهُ وَأَتَمُّ
+traduction: Abbas reported: I was with Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) on the Day of Hunain. The rest of the hadith is the same but with this variation that the hadith transmitted by Yonus and Ma'mar is more detailed and complete.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، قَالَ: أَخْبَرَنِي كَثِيرُ بْنُ الْعَبَّاسِ، عَنْ أَبِيهِ، قَالَ: كُنْتُ مَعَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَوْمَ حُنَيْنٍ وَسَاقَ الْحَدِيثَ، غَيْرَ أَنَّ حَدِيثَ يُونُسَ، وَحَدِيثَ مَعْمَرٍ أَ
+::ZOR//FICHE_MUSLIM_4614::

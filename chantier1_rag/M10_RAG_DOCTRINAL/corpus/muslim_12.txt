@@ -1,0 +1,15 @@
+textid: muslim:12
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:12
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ مَهْدِيٍّ، يَقُولُ: «لَا يَكُونُ الرَّجُلُ إِمَامًا يُقْتَدَى بِهِ حَتَّى يُمْسِكَ عَنْ بَعْضِ مَا سَمِعَ»
+traduction: He said I heard Abd ar-Rahman bin Mahdī saying: "A man cannot be an Imām whose example is followed until he withholds from some of what he hears".
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ مَهْدِيٍّ، يَقُولُ: «لَا يَكُونُ الرَّجُلُ إِمَامًا يُقْتَدَى بِهِ حَتَّى يُمْسِكَ عَنْ بَعْضِ مَا سَمِعَ»
+::ZOR//FICHE_MUSLIM_12::

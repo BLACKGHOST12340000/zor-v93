@@ -1,0 +1,15 @@
+textid: nasai:1332
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1332
+arabe: أَخْبَرَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ، قَالَ: حَدَّثَنَا حَمَّادٌ، قَالَ: حَدَّثَنَا خَالِدٌ، عَنْ أَبِي قِلَابَةَ، عَنْ أَبِي الْمُهَلَّبِ، عَنْعِمْرَانَ بْنِ حُصَيْنٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: صَلَّى ثَلَاثًا، ثُمَّ سَلَّمَ فَقَالَ الْخِرْبَاقُ: إِنَّكَ صَلَّيْتَ ثَلَاثًا فَصَلَّى بِهِمُ الرَّكْعَةَ الْبَاقِيَةَ، ثُمَّ سَلَّمَ، ثُمَّ سَجَدَ سَجْدَتَيِ السَّهْوِ، ثُمَّ سَلَّمَ .
+traduction: It was narrated from 'Imran bin Husain that: The Prophet (ﷺ) prayed three (rak'ahs) then said the taslim. Al-Khirbaq said: You prayed three. So he led them in praying the remaining rak'ah, then he said the taslim, then he did the two prostrations of forgetfulness, then he said the taslim (again).
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ، قَالَ: حَدَّثَنَا حَمَّادٌ، قَالَ: حَدَّثَنَا خَالِدٌ، عَنْ أَبِي قِلَابَةَ، عَنْ أَبِي الْمُهَلَّبِ، عَنْعِمْرَانَ بْنِ حُصَيْنٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: صَلَّى ثَلَاثًا، ثُمَّ سَلَّمَ فَقَالَ الْخِرْبَاقُ: إِنَّكَ صَلَّيْت
+::ZOR//FICHE_NASAI_1332::

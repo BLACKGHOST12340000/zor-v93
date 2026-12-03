@@ -1,0 +1,15 @@
+textid: ibnmajah:1768
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1768
+arabe: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ الزُّهْرِيُّ، حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ عُبَيْدِ بْنِ نِسْطَاسٍ، عَنْ أَبِي الضُّحَى، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا دَخَلَتِ الْعَشْرُ أَحْيَا اللَّيْلَ، وَشَدَّ الْمِئْزَرَ، وَأَيْقَظَ أَهْلَهُ .
+traduction: It was narrated that ‘Aishah said: “When the last ten days of Ramadan began, the Prophet (PBUH) (ﷺ) used to stay up at night, tighten his waist- wrap, and wake up his family (to pray).”
+grade: sahih
+chapitre: 9 - Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ الزُّهْرِيُّ، حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ عُبَيْدِ بْنِ نِسْطَاسٍ، عَنْ أَبِي الضُّحَى، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا دَخَلَتِ الْعَشْرُ أَحْيَا اللَّيْلَ، وَشَدَّ الْمِئْزَرَ، وَأَيْقَظ
+::ZOR//FICHE_IBNMAJAH_1768::

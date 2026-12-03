@@ -1,0 +1,15 @@
+textid: muslim:6417
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6417
+arabe: حَدَّثَنِي أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، جَمِيعًا عَنِ ابْنِ عُلَيَّةَ - وَاللَّفْظُ لِزُهَيْرٍ -، حَدَّثَنَا إِسْمَاعِيلُ، عَنْ عَبْدِ الْعَزِيزِ وَهُوَ ابْنُ صُهَيْبٍ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، رَأَى صِبْيَانًا وَنِسَاءً مُقْبِلِينَ مِنْ عُرْسٍ، فَقَامَ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مُمْثِلًا، فَقَالَ: «اللهُمَّ أَنْتُمْ مِنْ أَحَبِّ النَّاسِ إِلَيَّ، اللهُمَّ أَنْتُمْ مِنْ أَحَبِّ النَّاسِ إِلَيَّ يَعْنِي الْأَنْ
+traduction: Anas reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) saw children and women of the Ansar coming back from a wedding feast. Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) stood up motionless (as a mark of respect) and said: O Allah, (bear witness) (and addressing the Ansar), said: You are dearest to me amongst people, (and said: O Allah (bear witness) (and addressing the Ansar), said: You are dearest to me amongst people. And he meant Ansar.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، جَمِيعًا عَنِ ابْنِ عُلَيَّةَ - وَاللَّفْظُ لِزُهَيْرٍ -، حَدَّثَنَا إِسْمَاعِيلُ، عَنْ عَبْدِ الْعَزِيزِ وَهُوَ ابْنُ صُهَيْبٍ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، رَأَى صِبْيَانًا وَنِسَاءً مُقْبِلِينَ 
+::ZOR//FICHE_MUSLIM_6417::

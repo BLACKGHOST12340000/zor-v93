@@ -1,0 +1,15 @@
+textid: nasai:568
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:568
+arabe: أَخْبَرَنَا عَبْدُ الْحَمِيدِ بْنُ مُحَمَّدٍ، قال: حَدَّثَنَا مَخْلَدٌ، عَنْ ابْنِ جُرَيْجٍ، عَنْ ابْنِ شِهَابٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ، أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: لَا صَلَاةَ بَعْدَ الْفَجْرِ حَتَّى تَبْزُغَ الشَّمْسُ، وَلَا صَلَاةَ بَعْدَ الْعَصْرِ حَتَّى تَغْرُبَ الشَّمْسُ .
+traduction: It was narrated from 'Ata' bin Yazid that he heard Abu Sa'eed Al-Khudri say: I heard the Messenger of Allah (ﷺ) say: 'There is no prayer after Fajr until the sun has clearly risen, and no prayer after 'Asr until the sun has fully set.'
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ الْحَمِيدِ بْنُ مُحَمَّدٍ، قال: حَدَّثَنَا مَخْلَدٌ، عَنْ ابْنِ جُرَيْجٍ، عَنْ ابْنِ شِهَابٍ، عَنْ عَطَاءِ بْنِ يَزِيدَ، أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: لَا صَلَاةَ بَعْدَ الْفَجْرِ حَتَّى تَب
+::ZOR//FICHE_NASAI_568::

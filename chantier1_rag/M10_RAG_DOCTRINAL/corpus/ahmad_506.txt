@@ -1,0 +1,15 @@
+textid: ahmad:506
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:506
+arabe: حَدَّثَنَا وَكِيعٌ، حَدَّثَتْنِي أُمُّ غُرَابٍ، عَنْ بُنَانَةَ، قَالَتْ مَا خَضَبَ عُثْمَانُ قَطُّ‏.‏
+traduction: {'narrator': 'Umm Ghurab narrated that Bunanah said:', 'text': '’Uthman never dyed his hair.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، حَدَّثَتْنِي أُمُّ غُرَابٍ، عَنْ بُنَانَةَ، قَالَتْ مَا خَضَبَ عُثْمَانُ قَطُّ‏.‏
+::ZOR//FICHE_AHMAD_506::

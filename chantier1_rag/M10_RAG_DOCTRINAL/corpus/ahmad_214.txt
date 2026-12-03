@@ -1,0 +1,15 @@
+textid: ahmad:214
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:214
+arabe: حَدَّثَنَا عَتَّابُ بْنُ زِيَادٍ، حَدَّثَنَا عَبْدُ اللَّهِ يَعْنِي ابْنَ الْمُبَارَكِ، أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، عَنِ السَّائِبِ بْنِ يَزِيدَ، وَعُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ قَالَ عَبْد اللَّهِ وَقَدْ بَلَغَ بِهِ أَبِي إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ مَنْ فَاتَهُ شَيْءٌ مِنْ وِرْدِهِ أَوْ قَالَ مِنْ جُزْئِهِ مِنْ اللَّيْلِ فَقَرَأَهُ مَا بَيْنَ ص
+traduction: {'narrator': "lt was narrated from 'Umar bin al-Khattab (رضي الله عنه) and ʻAbdullah said:", 'text': "My father attributed it to the Prophet (ﷺ) - that he said: `Whoever misses any part of his regular portion of Qur'an or prayer at night, and recites it between Fajr and Zuhr, it will be as if he recited it that night.”"}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَتَّابُ بْنُ زِيَادٍ، حَدَّثَنَا عَبْدُ اللَّهِ يَعْنِي ابْنَ الْمُبَارَكِ، أَخْبَرَنَا يُونُسُ، عَنِ الزُّهْرِيِّ، عَنِ السَّائِبِ بْنِ يَزِيدَ، وَعُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدٍ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ
+::ZOR//FICHE_AHMAD_214::

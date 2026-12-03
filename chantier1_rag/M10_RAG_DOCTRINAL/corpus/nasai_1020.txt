@@ -1,0 +1,15 @@
+textid: nasai:1020
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1020
+arabe: أَخْبَرَنَا سُلَيْمَانُ بْنُ دَاوُدَ، عَنِ ابْنِ وَهْبٍ، قال: أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، أَنَّ ابْنَ شِهَابٍ أَخْبَرَهُ، أَنَّ أَبَا سَلَمَةَ أَخْبَرَهُ، أَنَّ أَبَا هُرَيْرَةَ حَدَّثَهُ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سَمِعَ قِرَاءَةَ أَبِي مُوسَى فَقَالَ: لَقَدْ أُوتِيَ مِزْمَارًا مِنْ مَزَامِيرِ آلِ دَاوُدَ عَلَيْهِ السَّلَام .
+traduction: Abu Hurairah narrated that: The Messenger of Allah (ﷺ) heard the recitation of Abu Musa and said: He has been given a Mizmar among the Mazamir of the family of Dawud, peace be upon him.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُلَيْمَانُ بْنُ دَاوُدَ، عَنِ ابْنِ وَهْبٍ، قال: أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، أَنَّ ابْنَ شِهَابٍ أَخْبَرَهُ، أَنَّ أَبَا سَلَمَةَ أَخْبَرَهُ، أَنَّ أَبَا هُرَيْرَةَ حَدَّثَهُ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سَمِعَ قِرَاءَةَ أَبِي مُوسَى فَقَالَ: لَقَدْ 
+::ZOR//FICHE_NASAI_1020::

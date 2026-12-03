@@ -1,0 +1,15 @@
+textid: tirmidhi:2146
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2146
+arabe: حَدَّثَنَا بُنْدَارٌ، حَدَّثَنَا مُؤَمَّلٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنْ مَطَرِ بْنِ عُكَامِسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا قَضَى اللَّهُ لِعَبْدٍ أَنْ يَمُوتَ بِأَرْضٍ، جَعَلَ لَهُ إِلَيْهَا حَاجَةً ، قَالَ أَبُو عِيسَى: وَفِي الْبَابِ عَنْ أَبِي عَزَّةَ، وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ، وَلَا يُعْرَفُ لِمَطَرِ بْنِ عُكَامِسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ غَيْرُ هَذَا الْحَدِيثِ.
+traduction: Matar bin 'Ukamis narrated that the Messenger of Allah (s.a.w) said: When Allah decrees that a slave (of His) is to die in a land, He makes him have some need from it.
+grade: sahih
+chapitre: 33 - Chapter on Al-Qadar
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بُنْدَارٌ، حَدَّثَنَا مُؤَمَّلٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنْ مَطَرِ بْنِ عُكَامِسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا قَضَى اللَّهُ لِعَبْدٍ أَنْ يَمُوتَ بِأَرْضٍ، جَعَلَ لَهُ إِلَيْهَا حَاجَةً ، قَالَ أَبُو عِيسَى: وَفِي الْبَابِ عَ
+::ZOR//FICHE_TIRMIDHI_2146::

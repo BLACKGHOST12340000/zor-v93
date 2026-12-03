@@ -1,0 +1,15 @@
+textid: muslim:5586
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5586
+arabe: حَدَّثَنِي أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ وَابْنُ أَبِي عُمَرَ قَالَ أَبُو كُرَيْبٍ أَخْبَرَنَا و قَالَ ابْنُ أَبِي عُمَرَ حَدَّثَنَا وَاللَّفْظُ لَهُ قَالَا حَدَّثَنَا مَرْوَانُ يَعْنِيَانِ الْفَزَارِيَّ عَنْ حُمَيْدٍ عَنْ أَنَسٍ قَالَ نَادَى رَجُلٌ رَجُلًا بِالْبَقِيعِ يَا أَبَا الْقَاسِمِ فَالْتَفَتَ إِلَيْهِ رَسُولُ اللَّهِ فَقَالَ يَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِنِّي لَمْ أَعْنِكَ إِنَّمَا دَعَوْتُ فُلَانًا فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَ
+traduction: Anas reported that person at Baqi' called another person as Abu'l- Qasim, and Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) turned towards him. He (the person who had uttered these words) said: Messenger of Allah, I did not mean you, but I called such and such (person), whereupon Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: You may call yourself by my name, but not by my kunya.
+grade: sahih
+chapitre: 39 - The Book of Manners and Etiquette
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ وَابْنُ أَبِي عُمَرَ قَالَ أَبُو كُرَيْبٍ أَخْبَرَنَا و قَالَ ابْنُ أَبِي عُمَرَ حَدَّثَنَا وَاللَّفْظُ لَهُ قَالَا حَدَّثَنَا مَرْوَانُ يَعْنِيَانِ الْفَزَارِيَّ عَنْ حُمَيْدٍ عَنْ أَنَسٍ قَالَ نَادَى رَجُلٌ رَجُلًا بِالْبَقِيعِ يَا أَبَا الْقَاسِ
+::ZOR//FICHE_MUSLIM_5586::

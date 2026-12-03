@@ -1,0 +1,15 @@
+textid: ibnmajah:4249
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4249
+arabe: حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا أَبِي، عَنْ فُضَيْلِ بْنِ مَرْزُوقٍ، عَنْ عَطِيَّةَ، عَنْ أَبِي سَعِيدٍ، قَالَ: قَال رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَلَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ رَجُلٍ أَضَلَّ رَاحِلَتَهُ بِفَلَاةٍ مِنَ الْأَرْضِ، فَالْتَمَسَهَا، حَتَّى إِذَا أَعْيَى تَسَجَّى بِثَوْبِهِ، فَبَيْنَا هُوَ كَذَلِكَ إِذْ سَمِعَ وَجْبَةَ الرَّاحِلَةِ حَيْثُ فَقَدَهَا، فَكَشَفَ الثَّوْبَ عَنْ وَجْهِهِ، فَإِذَا هُوَ بِرَاحِلَتِهِ .
+traduction: It was narrated from Abu Sa’eed that the Messenger of Allah (ﷺ) said: “Allah rejoices more over the repentance of His slave, than a man who loses his mount in a barren land, and he searches for it until he gets tired and covers his face with his garment, and while he is like that, he heard the footsteps of his mount where he lost it, so he lifts the garment from his face and there is his mount.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا أَبِي، عَنْ فُضَيْلِ بْنِ مَرْزُوقٍ، عَنْ عَطِيَّةَ، عَنْ أَبِي سَعِيدٍ، قَالَ: قَال رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَلَّهُ أَفْرَحُ بِتَوْبَةِ عَبْدِهِ مِنْ رَجُلٍ أَضَلَّ رَاحِلَتَهُ بِفَلَاةٍ مِنَ الْأَرْضِ، فَالْتَمَسَهَا، حَتَّى 
+::ZOR//FICHE_IBNMAJAH_4249::

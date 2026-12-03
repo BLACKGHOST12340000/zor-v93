@@ -1,0 +1,15 @@
+textid: muslim:7001
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7001
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ وَأَبُو كَامِلٍ فُضَيْلُ بْنُ حُسَيْنٍ الْجَحْدَرِيُّ كِلَاهُمَا عَنْ يَزِيدَ بْنِ زُرَيْعٍ وَاللَّفْظُ لِأَبِي كَامِلٍ حَدَّثَنَا يَزِيدُ حَدَّثَنَا التَّيْمِيُّ عَنْ أَبِي عُثْمَانَ عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ أَنَّ رَجُلًا أَصَابَ مِنْ امْرَأَةٍ قُبْلَةً فَأَتَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَذَكَرَ ذَلِكَ لَهُ قَالَ فَنَزَلَتْ أَقِمْ الصَّلَاةَ طَرَفَيْ النَّهَارِ وَزُلَفًا مِنْ اللَّيْلِ إِنَّ الْحَسَنَاتِ يُذْهِبْنَ السَّيِّئَاتِ ذَ
+traduction: Abdullah b. Mas'ud reported that a person kissed a woman and he came to Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and made a mention of that to him. It was (on this occasion) that this verse was revealed: And observe prayer at the (two) ends of the day and in the first hours of the night. Surely, good deeds take away evil deeds. That is a reminder for the mindful (xi. 115). That person said: Allah's Messenger, does it concern me only? He (the Holy Prophet (PBUH)) said: It concerns every one o
+grade: sahih
+chapitre: 50 - The Book of Repentance
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ وَأَبُو كَامِلٍ فُضَيْلُ بْنُ حُسَيْنٍ الْجَحْدَرِيُّ كِلَاهُمَا عَنْ يَزِيدَ بْنِ زُرَيْعٍ وَاللَّفْظُ لِأَبِي كَامِلٍ حَدَّثَنَا يَزِيدُ حَدَّثَنَا التَّيْمِيُّ عَنْ أَبِي عُثْمَانَ عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ أَنَّ رَجُلًا أَصَابَ مِنْ امْرَأَةٍ قُبْلَةً 
+::ZOR//FICHE_MUSLIM_7001::

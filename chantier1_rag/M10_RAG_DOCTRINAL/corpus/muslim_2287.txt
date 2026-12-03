@@ -1,0 +1,15 @@
+textid: muslim:2287
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2287
+arabe: و حَدَّثَنِي عَمْرٌو النَّاقِدُ حَدَّثَنَا حَاتِمُ بْنُ إِسْمَعِيلَ عَنْ ابْنِ عَجْلَانَ عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي سَرْحٍ عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ أَنَّ مُعَاوِيَةَ لَمَّا جَعَلَ نِصْفَ الصَّاعِ مِنْ الْحِنْطَةِ عَدْلَ صَاعٍ مِنْ تَمْرٍ أَنْكَرَ ذَلِكَ أَبُو سَعِيدٍ وَقَالَ لَا أُخْرِجُ فِيهَا إِلَّا الَّذِي كُنْتُ أُخْرِجُ فِي عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ صَاعًا مِنْ تَمْرٍ أَوْ صَاعًا مِنْ زَبِيبٍ أَوْ صَاعًا مِنْ شَعِيرٍ أَوْ صَاعًا مِنْ أَ
+traduction: Abu Sa'id al-Khudri reported that when Mu'awiya prescribed half a sa' of wheat equal to one sa' of dates, he (Abu Sa'id al-Khudri) objected to it, and said: I would take out (Sadaqat-ul-Fitr) but that which I used to bring forth during the lifetime of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) one sa' of dates, or one sa' of raisins, or one sa' of barley, or one sa' of cheese.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي عَمْرٌو النَّاقِدُ حَدَّثَنَا حَاتِمُ بْنُ إِسْمَعِيلَ عَنْ ابْنِ عَجْلَانَ عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي سَرْحٍ عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ أَنَّ مُعَاوِيَةَ لَمَّا جَعَلَ نِصْفَ الصَّاعِ مِنْ الْحِنْطَةِ عَدْلَ صَاعٍ مِنْ تَمْرٍ أَنْكَرَ ذَلِكَ أَبُو سَعِيدٍ وَقَالَ 
+::ZOR//FICHE_MUSLIM_2287::

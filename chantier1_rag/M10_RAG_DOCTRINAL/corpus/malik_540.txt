@@ -1,0 +1,15 @@
+textid: malik:540
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:540
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ الْمَشْىُ خَلْفَ الْجَنَازَةِ مِنْ خَطَإِ السُّنَّةِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Ibn Shihab said, "Walking\nbehind the bier is in contradiction to the sunna."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Burials
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ الْمَشْىُ خَلْفَ الْجَنَازَةِ مِنْ خَطَإِ السُّنَّةِ ‏.‏
+::ZOR//FICHE_MALIK_540::

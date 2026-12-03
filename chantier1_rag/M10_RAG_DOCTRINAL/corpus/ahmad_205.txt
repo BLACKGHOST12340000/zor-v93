@@ -1,0 +1,15 @@
+textid: ahmad:205
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:205
+arabe: حَدَّثَنَا أَبُو النَّضْرِ، حَدَّثَنَا أَبُو عَقِيلٍ، حَدَّثَنَا مُجَالِدُ بْنُ سَعِيدٍ، أَخْبَرَنَا عَامِرٌ، عَنْ مَسْرُوقِ بْنِ الْأَجْدَعِ، قَالَ لَقِيتُ عُمَرَ بْنَ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ فَقَالَ لِي مَنْ أَنْتَ قُلْتُ مَسْرُوقُ بْنُ الْأَجْدَعِ فَقَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ الْأَجْدَعُ شَيْطَانٌ وَلَكِنَّكَ مَسْرُوقُ بْنُ عَبْدِ الرَّحْمَنِ قَالَ عَامِرٌ فَرَأَيْتُهُ فِي الدِّيوَانِ مَكْتُوبًا مَسْرُوقُ بْن
+traduction: {'narrator': "It was narrated that Masrooq bin al-\xadAjda' said:", 'text': "I met 'Umar bin al\xad-Khattab and he said: Who are you? I said: Masrooq bin al\xad-Ajda'. 'Umar said: I heard the Messenger of Allah (ﷺ)  saying, `Al-\nAjda' is a devil ; rather you are Masrooq bin ‘Abdur-Rahman. 'Amir said: I saw his name written in the Deewan; Masrooq bin ‘Abdur-\xadRahman. I said: What is this? He said. This is what ‘Umar رضي الله عنه  called me."}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا أَبُو النَّضْرِ، حَدَّثَنَا أَبُو عَقِيلٍ، حَدَّثَنَا مُجَالِدُ بْنُ سَعِيدٍ، أَخْبَرَنَا عَامِرٌ، عَنْ مَسْرُوقِ بْنِ الْأَجْدَعِ، قَالَ لَقِيتُ عُمَرَ بْنَ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ فَقَالَ لِي مَنْ أَنْتَ قُلْتُ مَسْرُوقُ بْنُ الْأَجْدَعِ فَقَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ سَ
+::ZOR//FICHE_AHMAD_205::

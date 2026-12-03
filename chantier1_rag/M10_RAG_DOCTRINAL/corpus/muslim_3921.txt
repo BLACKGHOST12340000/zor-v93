@@ -1,0 +1,15 @@
+textid: muslim:3921
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3921
+arabe: وحَدَّثَنَا شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا هَمَّامٌ، قَالَ: سَأَلَ سُلَيْمَانُ بْنُ مُوسَى، عَطَاءً، فَقَالَ: أَحَدَّثَكَ جَابِرُ بْنُ عَبْدِ اللهِ، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «مَنْ كَانَتْ لَهُ أَرْضٌ فَلْيَزْرَعْهَا، أَوْ لِيُزْرِعْهَا أَخَاهُ، وَلَا يُكْرِهَا»، قَالَ: نَعَمْ
+traduction: Sulaiman b. Musa asked Ata': Did Jabir b. 'Abdullah (Allah be pleased with them) reported Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: He who has land should cultivate it himself, or let his brother cultivate it, and should not give on rent ? He said: Yes.
+grade: sahih
+chapitre: 22 - The Book of Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا هَمَّامٌ، قَالَ: سَأَلَ سُلَيْمَانُ بْنُ مُوسَى، عَطَاءً، فَقَالَ: أَحَدَّثَكَ جَابِرُ بْنُ عَبْدِ اللهِ، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «مَنْ كَانَتْ لَهُ أَرْضٌ فَلْيَزْرَعْهَا، أَوْ لِيُزْرِعْهَا أَخَاهُ، وَلَا يُكْرِهَا»، ق
+::ZOR//FICHE_MUSLIM_3921::

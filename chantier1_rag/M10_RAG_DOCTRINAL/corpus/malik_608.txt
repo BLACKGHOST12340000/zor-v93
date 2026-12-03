@@ -1,0 +1,15 @@
+textid: malik:608
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:608
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَزِيدَ بْنِ خُصَيْفَةَ، أَنَّهُ سَأَلَ سُلَيْمَانَ بْنَ يَسَارٍ عَنْ رَجُلٍ، لَهُ مَالٌ وَعَلَيْهِ دَيْنٌ مِثْلُهُ أَعَلَيْهِ زَكَاةٌ فَقَالَ لاَ ‏.‏ قَالَ مَالِكٌ الأَمْرُ الَّذِي لاَ اخْتِلاَفَ فِيهِ عِنْدَنَا فِي الدَّيْنِ أَنَّ صَاحِبَهُ لاَ يُزَكِّيهِ حَتَّى يَقْبِضَهُ وَإِنْ أَقَامَ عِنْدَ الَّذِي هُوَ عَلَيْهِ سِنِينَ ذَوَاتِ عَدَدٍ ثُمَّ قَبَضَهُ صَاحِبُهُ لَمْ تَجِبْ عَلَيْهِ إِلاَّ زَكَاةٌ وَاحِدَةٌ فَإِنْ قَبَضَ مِنْهُ شَيْئًا لاَ تَجِبُ فِيهِ الزَّكَا
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Yazid ibn Khusayfa that he\nhad asked Sulayman ibn Yasar whether zakat was due from a man who had\nwealth in hand but also owed a debt for the same amount, and he\nreplied, "No."\n\n\nMalik said, "The position that we are agreed\nupon concerning a debt is that the lender of it does not pay zakat on\nit until he gets it back. Even if it stays with the borrower for a\nnumber of years before the lender collects it, the lender only has to
+grade: Sahih (Muwatta authentique)
+chapitre: Zakat
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَزِيدَ بْنِ خُصَيْفَةَ، أَنَّهُ سَأَلَ سُلَيْمَانَ بْنَ يَسَارٍ عَنْ رَجُلٍ، لَهُ مَالٌ وَعَلَيْهِ دَيْنٌ مِثْلُهُ أَعَلَيْهِ زَكَاةٌ فَقَالَ لاَ ‏.‏ قَالَ مَالِكٌ الأَمْرُ الَّذِي لاَ اخْتِلاَفَ فِيهِ عِنْدَنَا فِي الدَّيْنِ أَنَّ صَاحِبَهُ لاَ يُزَكِّيهِ حَتَّى يَق
+::ZOR//FICHE_MALIK_608::

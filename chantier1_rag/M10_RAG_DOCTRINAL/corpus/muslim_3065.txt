@@ -1,0 +1,15 @@
+textid: muslim:3065
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3065
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ نُمَيْرٍ جَمِيعًا عَنْ أَبِي خَالِدٍ، قَالَ أَبُو بَكْرٍ: حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ عُبَيْدِ اللهِ، عَنْ نَافِعٍ، قَالَ: رَأَيْتُ ابْنَ عُمَرَ يَسْتَلِمُ الْحَجَرَ بِيَدِهِ، ثُمَّ قَبَّلَ يَدَهُ، وَقَالَ: مَا تَرَكْتُهُ مُنْذُ رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَفْعَلُهُ
+traduction: NAfi' (Allah be pleased with him) reported: I saw'lbn 'Umar (Allah be pleased with them) touching the Stone with his hand and then kissing his hand. and he said: I have never abandoned it since I saw Allah's Messenger (way peace be upon him) doing It.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ نُمَيْرٍ جَمِيعًا عَنْ أَبِي خَالِدٍ، قَالَ أَبُو بَكْرٍ: حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ عُبَيْدِ اللهِ، عَنْ نَافِعٍ، قَالَ: رَأَيْتُ ابْنَ عُمَرَ يَسْتَلِمُ الْحَجَرَ بِيَدِهِ، ثُمَّ قَبَّلَ يَدَهُ، وَقَالَ: مَا تَرَكْتُهُ مُنْذُ رَأ
+::ZOR//FICHE_MUSLIM_3065::

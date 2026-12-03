@@ -1,0 +1,15 @@
+textid: nasai:572
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:572
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، قال: أَخْبَرَنِي أَبِي، قال: أَخْبَرَنِي ابْنُ عُمَرَ، قال: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا طَلَعَ حَاجِبُ الشَّمْسِ فَأَخِّرُوا الصَّلَاةَ حَتَّى تُشْرِقَ، وَإِذَا غَابَ حَاجِبُ الشَّمْسِ فَأَخِّرُوا الصَّلَاةَ حَتَّى تَغْرُبَ .
+traduction: Ibn 'Umar said: The Messenger of Allah (ﷺ) said: 'When the edge of the sun rises, then delay prayer until it has fully risen, and when the edge of the sun starts to set, delay prayer until it has fully set.'
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، قال: أَخْبَرَنِي أَبِي، قال: أَخْبَرَنِي ابْنُ عُمَرَ، قال: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا طَلَعَ حَاجِبُ الشَّمْسِ فَأَخِّرُوا الصَّلَاةَ حَتَّى تُشْرِقَ، و
+::ZOR//FICHE_NASAI_572::

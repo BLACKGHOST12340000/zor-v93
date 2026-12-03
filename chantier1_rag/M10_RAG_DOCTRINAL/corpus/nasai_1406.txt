@@ -1,0 +1,15 @@
+textid: nasai:1406
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1406
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قال: حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قال: خَطَبَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: إِذَا رَاحَ أَحَدُكُمْ إِلَى الْجُمُعَةِ فَلْيَغْتَسِلْ .
+traduction: It was narrated that Ibn 'Umar said: The Messenger of Allah (ﷺ) delivered a khutbah and said: 'When any one of you wants to go to Jumu'ah, let him perform ghusl.'
+grade: sahih
+chapitre: 14 - The Book of Jumu`ah (Friday Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قال: حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قال: خَطَبَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: إِذَا رَاحَ أَحَدُكُمْ إِلَى الْجُمُعَةِ فَلْيَغْتَسِلْ .
+::ZOR//FICHE_NASAI_1406::

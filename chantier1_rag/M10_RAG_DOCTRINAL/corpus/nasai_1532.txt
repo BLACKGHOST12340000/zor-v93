@@ -1,0 +1,15 @@
+textid: nasai:1532
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1532
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا سُفْيَانُ، قال: حَدَّثَنِي الرُّكَيْنُ بْنُ الرَّبِيعِ، عَنِ الْقَاسِمِ بْنِ حَسَّانَ، عَنْ زَيْدِ بْنِ ثَابِتٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِثْلَ صَلَاةِ حُذَيْفَةَ.
+traduction: Narrated from Zaid bin Thabit: A prayer like that of Hudhaifah was narrated from Zaid bin Thabit from the Prophet (ﷺ).
+grade: sahih
+chapitre: 18 - The Book of the Fear Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا سُفْيَانُ، قال: حَدَّثَنِي الرُّكَيْنُ بْنُ الرَّبِيعِ، عَنِ الْقَاسِمِ بْنِ حَسَّانَ، عَنْ زَيْدِ بْنِ ثَابِتٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِثْلَ صَلَاةِ حُذَيْفَةَ.
+::ZOR//FICHE_NASAI_1532::

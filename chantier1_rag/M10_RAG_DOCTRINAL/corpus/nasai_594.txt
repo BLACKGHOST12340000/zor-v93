@@ -1,0 +1,15 @@
+textid: nasai:594
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:594
+arabe: أَخْبَرَنَا الْمُؤَمَّلُ بْنُ إِهَابٍ، قال: حَدَّثَنِي يَحْيَى بْنُ مُحَمَّدٍ الْجَارِيُّ، قال: حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قال: غَابَتِ الشَّمْسُ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمَكَّةَ، فَجَمَعَ بَيْنَ الصَّلَاتَيْنِ بِسَرِفَ .
+traduction: It was narrated that Jabir said: The sun set when the Messenger of Allah (ﷺ) was in Makkah, and he joined the two prayers in Sarif.: [1] [1] A valley about 12 km northeast of Makkah on the way to Al-Madinah.
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْمُؤَمَّلُ بْنُ إِهَابٍ، قال: حَدَّثَنِي يَحْيَى بْنُ مُحَمَّدٍ الْجَارِيُّ، قال: حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قال: غَابَتِ الشَّمْسُ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمَكَّةَ، فَجَمَعَ 
+::ZOR//FICHE_NASAI_594::

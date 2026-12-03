@@ -1,0 +1,15 @@
+textid: ibnmajah:3208
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3208
+arabe: حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا بَيَانُ بْنُ بِشْرٍ، عَنْ الشَّعْبِيِّ، عَنْ عَدِيِّ بْنِ حَاتِمٍ، قَالَ: سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقُلْتُ: إِنَّا قَوْمٌ نَصِيدُ بِهَذِهِ الْكِلَابِ، قَالَ: إِذَا أَرْسَلْتَ كِلَابَكَ الْمُعَلَّمَةَ وَذَكَرْتَ اسْمَ اللَّهِ عَلَيْهَا فَكُلْ، مَا أَمْسَكْنَ عَلَيْكَ إِنْ قَتَلْنَ إِلَّا أَنْ يَأْكُلَ الْكَلْبُ، فَإِنْ أَكَلَ الْكَلْبُ فَلَا تَأْكُلْ فَإِنِّي أَخَافُ أَنْ يَكُون
+traduction: It was narrated that ‘Adi bin Hatim said: “I asked the Messenger of Allah (ﷺ): ‘We are people who hunt with these dogs.’ He said: ‘If you send out your trained dogs and mention the Name of Allah over them, then eat whatever they catch even if they kill it, unless the dog has eaten any of it. If the dog has eaten any of it then do not eat it, for I fear that it will have caught it for itself. And if another dog joins it, then do not eat it.’”
+grade: sahih
+chapitre: 30 - The Chapter on Hunting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا بَيَانُ بْنُ بِشْرٍ، عَنْ الشَّعْبِيِّ، عَنْ عَدِيِّ بْنِ حَاتِمٍ، قَالَ: سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقُلْتُ: إِنَّا قَوْمٌ نَصِيدُ بِهَذِهِ الْكِلَابِ، قَالَ: إِذَا أَرْسَلْتَ كِلَا
+::ZOR//FICHE_IBNMAJAH_3208::

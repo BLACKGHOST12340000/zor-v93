@@ -1,0 +1,25 @@
+{
+  "working": [],
+  "tested": [
+    "inclusionai/lingsante-3.1-air-vl",
+    "upstage/solar-mini-4-5",
+    "upstage/solar-pro-4-contributor",
+    "xiaomi/mimo-v2.6-flash-mopd",
+    "thinkingmachines/inkling-2-mini",
+    "radixark/daisyrose-27b",
+    "perplexity/pplx-embed-v2-context-0.6b",
+    "perplexity/pplx-embed-v2-context-9b",
+    "google/gemini-4-neon",
+    "google/gemini-4-neon:batch",
+    "openai/gpt-6.2-astra-pro:batch",
+    "openai/gpt-6.2-astra:batch",
+    "openai/gpt-6.2-sol-pro:batch",
+    "openai/gpt-6.2-sol:batch",
+    "tencent/hy4-flash",
+    "qwen/qwen4-max",
+    "inclusionai/ling-3.2-flash",
+    "google/gemini-4-hydrogen",
+    "google/gemini-4-hydrogen:batch",
+    "baidu/ernie-light-dt-1.0-intl"
+  ]
+}

@@ -1,0 +1,15 @@
+textid: nasai:4532
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4532
+arabe: أَخْبَرَنَا هِشَامُ بْنُ عَمَّارٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، قَالَ: حَدَّثَنَا ثَوْرُ بْنُ يَزِيدَ، أَنَّهُ سَمِعَ ابْنَ جُرَيْجٍ يُحَدِّثُ، عَنْ أَبِي الزُّبَيْرِ الْمَكِّيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ بَاعَ ثَمَرًا فَأَصَابَتْهُ جَائِحَةٌ، فَلَا يَأْخُذْ مِنْ أَخِيهِ، وَذَكَرَ شَيْئًا عَلَى مَا يَأْكُلُ أَحَدُكُمْ مَالَ أَخِيهِ الْمُسْلِمِ .
+traduction: It was narrated from Jabir bin 'Abdullah that the Messenger of Allah said: Whoever sells fruit then his crop fails, he should not take (anything) from his brother. (And he said something along the lines of) Why would anyone of you consume the wealth of his Muslim brother?
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هِشَامُ بْنُ عَمَّارٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ حَمْزَةَ، قَالَ: حَدَّثَنَا ثَوْرُ بْنُ يَزِيدَ، أَنَّهُ سَمِعَ ابْنَ جُرَيْجٍ يُحَدِّثُ، عَنْ أَبِي الزُّبَيْرِ الْمَكِّيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ بَاعَ 
+::ZOR//FICHE_NASAI_4532::

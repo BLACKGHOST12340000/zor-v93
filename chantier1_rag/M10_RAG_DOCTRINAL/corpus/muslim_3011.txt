@@ -1,0 +1,15 @@
+textid: muslim:3011
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3011
+arabe: وحَدَّثَنَاه إِبْرَاهِيمُ بْنُ دِينَارٍ، حَدَّثَنَا رَوْحٌ، ح وحَدَّثَنَا أَبُو دَاوُدَ الْمُبَارَكِيُّ، حَدَّثَنَا أَبُو شِهَابٍ، ح وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ، كُلُّهُمْ عَنْ شُعْبَةَ، فِي هَذَا الْإِسْنَادِ أَمَّا رَوْحٌ، وَيَحْيَى بْنُ كَثِيرٍ، فَقَالَا: كَمَا، قَالَ نَصْرٌ: أَهَلَّ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِالْحَجِّ، وَأَمَّا أَبُو شِهَابٍ فَفِي رِوَايَتِهِ: خَرَجْنَا مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نُهِلُّ
+traduction: Rauh and Yahya b. Kathir narrated as Nasr reported that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) entered into the state of Ihram for Hajj. And in the narration of Abu Shihab (the words are): We went out with the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) pronouncing Talbiya for Hajj, And in an the ahadith (narrated in this connection the words are): He led the morning prayer at al-Batha', except al- jahdami who did not make mention of it.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه إِبْرَاهِيمُ بْنُ دِينَارٍ، حَدَّثَنَا رَوْحٌ، ح وحَدَّثَنَا أَبُو دَاوُدَ الْمُبَارَكِيُّ، حَدَّثَنَا أَبُو شِهَابٍ، ح وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ، كُلُّهُمْ عَنْ شُعْبَةَ، فِي هَذَا الْإِسْنَادِ أَمَّا رَوْحٌ، وَيَحْيَى بْنُ كَثِيرٍ، فَقَالَ
+::ZOR//FICHE_MUSLIM_3011::

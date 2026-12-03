@@ -1,0 +1,15 @@
+textid: muslim:2700
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2700
+arabe: وحَدَّثَنِيهِ إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا عُبَيْدُ اللهِ بْنُ مُوسَى، عَنْ سُفْيَانَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: صَوْمُ شَهْرَيْنِ.
+traduction: This hadith has been narrated on the authority of Sufyan with the same chain of transmitters in which it is said: Fasting of two months.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا عُبَيْدُ اللهِ بْنُ مُوسَى، عَنْ سُفْيَانَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: صَوْمُ شَهْرَيْنِ.
+::ZOR//FICHE_MUSLIM_2700::

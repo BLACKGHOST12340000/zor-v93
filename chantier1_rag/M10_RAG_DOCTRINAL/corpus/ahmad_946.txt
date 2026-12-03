@@ -1,0 +1,15 @@
+textid: ahmad:946
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:946
+arabe: حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، عَنْ مُحَمَّدٍ، عَنْ عَبِيدَةَ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ يَوْمَ الْخَنْدَقِ شَغَلُونَا عَنْ الصَّلَاةِ الْوُسْطَى حَتَّى غَرَبَتْ الشَّمْسُ أَوْ كَادَتْ الشَّمْسُ أَنْ تَغْرُبَ مَلَأَ اللَّهُ أَجْوَافَهُمْ أَوْ قُبُورَهُمْ نَارًا‏.‏
+traduction: {'narrator': 'It was narrated from ‘Ali (رضي الله عنه) that The Prophet (ﷺ) said on the day of al-Khandaq:', 'text': '`They distracted us from the middle prayer until the sun set - or until the sun was about to set, May Allah fill their stomachs - or their graves - with fire.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، عَنْ مُحَمَّدٍ، عَنْ عَبِيدَةَ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ يَوْمَ الْخَنْدَقِ شَغَلُونَا عَنْ الصَّلَاةِ الْوُسْطَى حَتَّى غَرَبَتْ الشَّمْسُ أَوْ كَادَتْ الشَّمْسُ أَنْ تَغْرُبَ مَلَأَ اللَّهُ أَجْوَ
+::ZOR//FICHE_AHMAD_946::

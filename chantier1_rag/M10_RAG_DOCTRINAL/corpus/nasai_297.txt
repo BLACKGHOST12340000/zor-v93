@@ -1,0 +1,15 @@
+textid: nasai:297
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:297
+arabe: أخبرنا قتيبة قال حدثنا حماد عن أبي هاشم عن أبي مجلز عن الحرث بن نوفل عن عائشة قالت: كنت أفرك الجنابة وقالت مرة أخرى المني من ثوب رسول الله صلى الله عليه وسلم .
+traduction: It was narrated that 'Aishah said: I used to scrape the Janabah. On another occasion she said: The semen from the garment of the Messenger of Allah (ﷺ).
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا قتيبة قال حدثنا حماد عن أبي هاشم عن أبي مجلز عن الحرث بن نوفل عن عائشة قالت: كنت أفرك الجنابة وقالت مرة أخرى المني من ثوب رسول الله صلى الله عليه وسلم .
+::ZOR//FICHE_NASAI_297::

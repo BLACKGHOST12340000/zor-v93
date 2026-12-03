@@ -1,0 +1,15 @@
+textid: malik:707
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:707
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ أَنَسَ بْنَ مَالِكٍ، كَبِرَ حَتَّى كَانَ لاَ يَقْدِرُ عَلَى الصِّيَامِ فَكَانَ يَفْتَدِي ‏.‏ قَالَ مَالِكٌ وَلاَ أَرَى ذَلِكَ وَاجِبًا وَأَحَبُّ إِلَىَّ أَنْ يَفْعَلَهُ إِذَا كَانَ قَوِيًّا عَلَيْهِ فَمَنْ فَدَى فَإِنَّمَا يُطْعِمُ مَكَانَ كُلِّ يَوْمٍ مُدًّا بِمُدِّ النَّبِيِّ صلى الله عليه وسلم ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that Anas ibn\nMalik used to pay fidya when he had grown old and could no longer\nmanage to do the fast.\n\n\nMalik said, "I do not consider that to\ndo so is obligatory, but what I like most is that a man does the fast\nwhen he is strong enough. Whoever pays compensation gives one mudd of\nfood in place of every day, using the mudd of the Prophet, may Allah\nbless him and grant him peace."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Fasting
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ أَنَسَ بْنَ مَالِكٍ، كَبِرَ حَتَّى كَانَ لاَ يَقْدِرُ عَلَى الصِّيَامِ فَكَانَ يَفْتَدِي ‏.‏ قَالَ مَالِكٌ وَلاَ أَرَى ذَلِكَ وَاجِبًا وَأَحَبُّ إِلَىَّ أَنْ يَفْعَلَهُ إِذَا كَانَ قَوِيًّا عَلَيْهِ فَمَنْ فَدَى فَإِنَّمَا يُطْعِمُ مَكَانَ كُل
+::ZOR//FICHE_MALIK_707::

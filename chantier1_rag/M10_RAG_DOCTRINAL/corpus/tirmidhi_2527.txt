@@ -1,0 +1,15 @@
+textid: tirmidhi:2527
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2527
+arabe: حدثنا علي بن حجر حدثنا علي بن مسهر عن عبد الرحمن بن إسحاق عن النعمان بن سعد عن علي قال: قال رسول الله صلى الله عليه وسلم: إن في الجنة لغرفا يرى ظهورها من بطونها وبطونها من ظهورها فقام إليه اعرابي فقال: لمن هي يا رسول الله؟ قال: هي لمن اطاب الكلام واطعم الطعام وادام الصيام وصلى لله بالليل والناس نيام ، قال ابو عيسى: هذا حديث غريب وقد تكلم بعض اهل العلم في عبد الرحمن بن إسحاق هذا من قبل حفظه وهو كوفي وعبد الرحمن بن إسحاق القرشي مدني وهو اثبت من هذا.
+traduction: Ali narrated that the Messenger of Allah (s.a.w) said: Indeed in Paradise there are chambers whose outside can be seen from their inside, and their inside can be seen fom their outside. A Bedouin stood and said: Who are they for O Prophet (PBUH) of Allah? he said: For those who speak well, feed others, fast regularly, and perform Salat for Allah during the night while the people sleep.
+grade: sahih
+chapitre: 39 - Chapter on the description of Paradise
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا علي بن حجر حدثنا علي بن مسهر عن عبد الرحمن بن إسحاق عن النعمان بن سعد عن علي قال: قال رسول الله صلى الله عليه وسلم: إن في الجنة لغرفا يرى ظهورها من بطونها وبطونها من ظهورها فقام إليه اعرابي فقال: لمن هي يا رسول الله؟ قال: هي لمن اطاب الكلام واطعم الطعام وادام الصيام وصلى لله بالليل والناس نيام
+::ZOR//FICHE_TIRMIDHI_2527::

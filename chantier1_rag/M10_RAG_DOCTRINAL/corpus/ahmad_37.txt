@@ -1,0 +1,15 @@
+textid: ahmad:37
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:37
+arabe: حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، أَنَّ أَبَا بَكْرٍ، رَضِيَ اللَّهُ عَنْهُ خَطَبَ النَّاسَ فَقَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَا أَيُّهَا النَّاسُ إِنَّ النَّاسَ لَمْ يُعْطَوْا فِي الدُّنْيَا خَيْرًا مِنْ الْيَقِينِ وَالْمُعَافَاةِ فَسَلُوهُمَا اللَّهَ عَزَّ وَجَلَّ‏.‏
+traduction: {'narrator': 'It was narrated from al-Hasan that Abu Bakr addressed the people and said:', 'text': 'The Messenger of Allah (ﷺ) said: `O people, the people are not given anything better in this world than certainty of faith and well-being, so ask Allah, may He be glorified and exalted, for them.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Abu Bakr as-Siddiq (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، أَنَّ أَبَا بَكْرٍ، رَضِيَ اللَّهُ عَنْهُ خَطَبَ النَّاسَ فَقَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَا أَيُّهَا النَّاسُ إِنَّ النَّاسَ لَمْ يُعْطَوْا فِي الدُّنْيَا خَيْرًا مِنْ الْيَقِينِ وَالْمُعَافَاة
+::ZOR//FICHE_AHMAD_37::

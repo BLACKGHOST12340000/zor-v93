@@ -1,0 +1,15 @@
+textid: muslim:43
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:43
+arabe: حَدَّثَنِي ابْنُ قُهْزَاذَ، قَالَ: سَمِعْتُ وَهْبًا، يَقُولُ: عَنْ سُفْيَانَ، عَنْ ابْنِ الْمُبَارَكِ، قَالَ: بَقِيَّةُ صَدُوقُ اللِّسَانِ، وَلَكِنَّهُ يَأْخُذُ عَمَّنْ أَقْبَلَ وَأَدْبَرَ
+traduction: Ibn Quhzādh narrated to me, he said, I heard Wahb [bin Zam’ah] saying, on authority of Sufyān [bin Abd il-Mālik], on authority of Ibn al-Mubārak, he said: ‘Baqiyyah [bin al-Walīd] is truthful of tongue however he transmits [Ḥadīth] from those who approach [the Muhaddithīn, i.e. are trustworthy] and from those who turn their backs on [the Muhaddithīn, i.e. and are weak]’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي ابْنُ قُهْزَاذَ، قَالَ: سَمِعْتُ وَهْبًا، يَقُولُ: عَنْ سُفْيَانَ، عَنْ ابْنِ الْمُبَارَكِ، قَالَ: بَقِيَّةُ صَدُوقُ اللِّسَانِ، وَلَكِنَّهُ يَأْخُذُ عَمَّنْ أَقْبَلَ وَأَدْبَرَ
+::ZOR//FICHE_MUSLIM_43::

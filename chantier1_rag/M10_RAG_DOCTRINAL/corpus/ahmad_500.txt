@@ -1,0 +1,15 @@
+textid: ahmad:500
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:500
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي أَبُو يَحْيَى الْبَزَّازُ، مُحَمَّدُ بْنُ عَبْدِ الرَّحِيمِ حَدَّثَنَا الْحَسَنُ بْنُ بِشْرِ بْنِ سَلْمٍ الْكُوفِيُّ، حَدَّثَنَا الْعَبَّاسُ بْنُ الْفَضْلِ الْأَنْصَارِيُّ، عَنْ هِشَامِ بْنِ زِيَادٍ الْقُرَشِيِّ، عَنْ أَبِيهِ، عَنْ مِحْجَنٍ، مَوْلَى عُثْمَانَ عَنْ عُثْمَانَ، قَالَ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ أَظَلَّ اللَّهُ عَبْدًا فِي ظِلِّهِ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّهُ أَنْظَرَ مُعْسِرًا أَوْ تَرَكَ لِغَارِمٍ‏.‏
+traduction: {'narrator': 'It was narrated from Mihjan the freed slave of `Uthman, that `Uthman  said:', 'text': 'I heard the Messenger of Allah (ﷺ) say: “Allah will shade with His shade on the Day when there is no shade but His a person who gave more time to a debtor who was in difficulty or waived a debt for one who had a lot of debts.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي أَبُو يَحْيَى الْبَزَّازُ، مُحَمَّدُ بْنُ عَبْدِ الرَّحِيمِ حَدَّثَنَا الْحَسَنُ بْنُ بِشْرِ بْنِ سَلْمٍ الْكُوفِيُّ، حَدَّثَنَا الْعَبَّاسُ بْنُ الْفَضْلِ الْأَنْصَارِيُّ، عَنْ هِشَامِ بْنِ زِيَادٍ الْقُرَشِيِّ، عَنْ أَبِيهِ، عَنْ مِحْجَنٍ، مَوْلَى عُثْمَانَ عَن
+::ZOR//FICHE_AHMAD_500::

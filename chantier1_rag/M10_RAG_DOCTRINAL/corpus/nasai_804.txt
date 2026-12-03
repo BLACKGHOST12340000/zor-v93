@@ -1,0 +1,15 @@
+textid: nasai:804
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:804
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا مُحَمَّدٌ، قال: حَدَّثَنَا شُعْبَةُ، قال: سَمِعْتُ عَبْدَ اللَّهِ بْنَ مُخْتَارٍ يُحَدِّثُ، عَنْ مُوسَى بْنِ أَنَسٍ، عَنْ أَنَسٍ أَنَّهُ كَانَ هُوَ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأُمُّهُ وَخَالَتُهُ فَصَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَجَعَلَ أَنَسًا عَنْ يَمِينِهِ وَأُمَّهُ وَخَالَتَهُ خَلْفَهُمَا .
+traduction: It was narrated from Anas that he and the Messenger of Allah (ﷺ) and his mother, and his maternal aunt (were together). The Messenger of Allah (ﷺ) prayed, and he told Anas to stand on his right and his mother and maternal aunt behind them.
+grade: sahih
+chapitre: 10 - The Book of Leading the Prayer (Al-Imamah)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا مُحَمَّدٌ، قال: حَدَّثَنَا شُعْبَةُ، قال: سَمِعْتُ عَبْدَ اللَّهِ بْنَ مُخْتَارٍ يُحَدِّثُ، عَنْ مُوسَى بْنِ أَنَسٍ، عَنْ أَنَسٍ أَنَّهُ كَانَ هُوَ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأُمُّهُ وَخَالَتُهُ فَصَلَّى رَسُولُ اللَّهِ 
+::ZOR//FICHE_NASAI_804::

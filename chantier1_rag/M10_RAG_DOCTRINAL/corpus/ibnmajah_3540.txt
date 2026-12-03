@@ -1,0 +1,15 @@
+textid: ibnmajah:3540
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3540
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ أَبِي جَنَابٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا عَدْوَى، وَلَا طِيَرَةَ، وَلَا هَامَةَ ، فَقَامَ إِلَيْهِ رَجُلٌ، فَقَالَ: يَا رَسُولَ اللَّهِ، الْبَعِيرُ يَكُونُ بِهِ الْجَرَبُ، فَتَجْرَبُ بِهِ الْإِبِلُ، قَالَ: ذَلِكَ الْقَدَرُ فَمَنْ أَجْرَبَ الْأَوَّلَ .
+traduction: Ibn ‘Umar said: “The Messenger of Allah (ﷺ) said: ‘There is no ‘Adwa, no omen, and no Hamah.’ A man stood up and said: ‘O Messenger of Allah, what if a camel has mange and another camel gets mange from it?’ He said: ‘That is the Divine decree. Who causes the mange in the first one?’”
+grade: sahih
+chapitre: 33 - The Chapter on Medicine
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ أَبِي جَنَابٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا عَدْوَى، وَلَا طِيَرَةَ، وَلَا هَامَةَ ، فَقَامَ إِلَيْهِ رَجُلٌ، فَقَالَ: يَا رَسُولَ اللَّهِ، الْبَعِيرُ يَكُونُ
+::ZOR//FICHE_IBNMAJAH_3540::

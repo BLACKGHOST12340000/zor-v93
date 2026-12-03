@@ -1,0 +1,15 @@
+textid: ahmad:136
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:136
+arabe: حَدَّثَنَا حَسَنُ بْنُ مُوسَى، حَدَّثَنَا ابْنُ لَهِيعَةَ، قَالَ حَدَّثَنَا يَزِيدُ بْنُ أَبِي حَبِيبٍ، عَنْ مَعْمَرٍ، أَنَّهُ سَأَلَ سَعِيدَ بْنَ الْمُسَيَّبِ عَنْ الصِّيَامِ، فِي السَّفَرِ فَحَدَّثَهُ عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ أَنَّهُ قَالَ غَزَوْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ غَزْوَتَيْنِ فِي شَهْرِ رَمَضَانَ يَوْمَ بَدْرٍ وَيَوْمَ الْفَتْحِ فَأَفْطَرْنَا فِيهِمَا‏.‏
+traduction: {'narrator': 'It was narrated from ‘Umar bin al-Khattab رضي الله عنه  that he said:', 'text': 'We went out on two campaigns with the Messenger of Allah ﷺ during the month of Ramadan, the day of Badr and the conquest (of Makkah), and we broke the fast in both cases.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا حَسَنُ بْنُ مُوسَى، حَدَّثَنَا ابْنُ لَهِيعَةَ، قَالَ حَدَّثَنَا يَزِيدُ بْنُ أَبِي حَبِيبٍ، عَنْ مَعْمَرٍ، أَنَّهُ سَأَلَ سَعِيدَ بْنَ الْمُسَيَّبِ عَنْ الصِّيَامِ، فِي السَّفَرِ فَحَدَّثَهُ عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ أَنَّهُ قَالَ غَزَوْنَا مَعَ رَسُولِ اللَّهِ 
+::ZOR//FICHE_AHMAD_136::

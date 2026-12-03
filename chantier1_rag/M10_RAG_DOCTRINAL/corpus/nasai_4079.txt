@@ -1,0 +1,15 @@
+textid: nasai:4079
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4079
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ يَحْيَى بْنِ حَمَّادٍ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ سُلَيْمَانَ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي الْبَخْتَرِيِّ، عَنْ أَبِي بَرْزَةَ، قَالَ: تَغَيَّظَ أَبُو بَكْرٍ عَلَى رَجُلٍ، فَقَالَ: لَوْ أَمَرْتَنِي لَفَعَلْتُ، قَالَ: أَمَا وَاللَّهِ، مَا كَانَتْ لِبَشَرٍ بَعْدَ مُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ .
+traduction: It was narrated that Abu Barzah said: Abu Bakr became infuriated with a man. He said: If you tell me to, I will do it. He said: By Allah, that is not for any human being after Muhammad [SAW].
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ يَحْيَى بْنِ حَمَّادٍ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ سُلَيْمَانَ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي الْبَخْتَرِيِّ، عَنْ أَبِي بَرْزَةَ، قَالَ: تَغَيَّظَ أَبُو بَكْرٍ عَلَى رَجُلٍ، فَقَالَ: لَوْ أَمَرْتَنِي لَفَعَلْتُ، قَالَ: أَمَا وَاللَّهِ
+::ZOR//FICHE_NASAI_4079::

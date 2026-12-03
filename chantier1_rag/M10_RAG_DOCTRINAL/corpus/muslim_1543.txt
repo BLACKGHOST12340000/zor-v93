@@ -1,0 +1,15 @@
+textid: muslim:1543
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1543
+arabe: وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا حُسَيْنُ بْنُ مُحَمَّدٍ، حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، أَنَّ أَبَا هُرَيْرَةَ، أَخْبَرَهُ أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَيْنَمَا هُوَ يُصَلِّي الْعِشَاءَ، إِذْ قَالَ: «سَمِعَ اللهُ لِمَنْ حَمِدَهُ»، ثُمَّ قَالَ قَبْلَ أَنَّ يَسْجُدَ: «اللهُمَّ نَجِّ عَيَّاشَ بْنَ أَبِي رَبِيعَةَ»، ثُمَّ ذَكَرَ بِمِثْلِ حَدِيثِ الْأَوْزَاعِيِّ إِلَى قَوْلِهِ كَسِنِي يُوسُفَ، وَلَمْ يَذْكُرْ مَا بَعْدَهُ
+traduction: Abu Salama narrated that Abu Huraira told him that when the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) pronounced: Allah listened to him who praised Him. and before prostration, he would recite this in the 'Isya' prayer: O Allah! rescue 'Ayyash b. Abu Rabi'a, and the rest of the hadith is the same as narrated by Auza'i to the words: Like the famine (at the time) if Joseph. but he made no mention of that which follows afterwards.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا حُسَيْنُ بْنُ مُحَمَّدٍ، حَدَّثَنَا شَيْبَانُ، عَنْ يَحْيَى، عَنْ أَبِي سَلَمَةَ، أَنَّ أَبَا هُرَيْرَةَ، أَخْبَرَهُ أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَيْنَمَا هُوَ يُصَلِّي الْعِشَاءَ، إِذْ قَالَ: «سَمِعَ اللهُ لِمَنْ حَمِدَهُ»، ثُمَّ
+::ZOR//FICHE_MUSLIM_1543::

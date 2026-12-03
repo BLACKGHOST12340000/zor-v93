@@ -1,0 +1,15 @@
+textid: tirmidhi:151
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:151
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ لِلصَّلَاةِ أَوَّلًا وَآخِرًا، وَإِنَّ أَوَّلَ وَقْتِ صَلَاةِ الظُّهْرِ حِينَ تَزُولُ الشَّمْسُ، وَآخِرَ وَقْتِهَا حِينَ يَدْخُلُ وَقْتُ الْعَصْرِ، وَإِنَّ أَوَّلَ وَقْتِ صَلَاةِ الْعَصْرِ حِينَ يَدْخُلُ وَقْتُهَا، وَإِنَّ آخِرَ وَقْتِهَا حِينَ تَصْفَرُّ الشَّمْسُ، وَإِنَّ أَوَّلَ وَقْتِ الْمَغْرِبِ حِينَ تَغْر
+traduction: Allah's Messenger said: Indeed for (the time of) Salat (there is a) beginning and an end. The beginning of the time for the Zuhr prayer is when the sun passes the zenith, and the end of its time is when the time for Asr enters. The beginning of the time for the Asr [prayer] is when its time enters, and the end of its time is when the sun yellows (turns pale). The beginning of the time of Maghrib is when the sun as set, and the end of its time is when the twilight has vanished (i.e., the horizon 
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ لِلصَّلَاةِ أَوَّلًا وَآخِرًا، وَإِنَّ أَوَّلَ وَقْتِ صَلَاةِ الظُّهْرِ حِينَ تَزُولُ الشَّمْسُ، وَآخِرَ وَقْتِه
+::ZOR//FICHE_TIRMIDHI_151::

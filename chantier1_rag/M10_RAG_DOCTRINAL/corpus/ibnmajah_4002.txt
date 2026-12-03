@@ -1,0 +1,15 @@
+textid: ibnmajah:4002
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4002
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَاصِمٍ، عَنْ مَوْلَى أَبِي رُهْمٍ وَاسْمُهُ عُبَيْدٌ، أَنَّ أَبَا هُرَيْرَةَ، لَقِيَ امْرَأَةً مُتَطَيِّبَةً تُرِيدُ الْمَسْجِدَ، فَقَالَ: يَا أَمَةَ الْجَبَّارِ أَيْنَ تُرِيدِينَ؟ قَالَتْ: الْمَسْجِدَ، قَالَ: وَلَهُ تَطَيَّبْتِ؟ قَالَتْ: نَعَمْ، قَالَ: فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: وأَيُّمَا امْرَأَةٍ تَطَيَّبَتْ، ثُمَّ خَرَجَتْ إِلَى الْمَسْجِدِ، لَمْ تُقْبَل
+traduction: It was narrated that Abu Hurairah met a woman who was wearing perfume and heading for the mosque. He said: “O slavewoman of the Compeller, where are you headed?” She said: “To the mosque.” He said: “And have you put on perfume for that?” She said: “Yes.” He said: “I heard the Messenger of Allah (ﷺ) say: ‘Any woman who puts on perfume then goes out to the mosque, no prayer will be accepted from her until she takes a bath.’”
+grade: sahih
+chapitre: 38 - Tribulations
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَاصِمٍ، عَنْ مَوْلَى أَبِي رُهْمٍ وَاسْمُهُ عُبَيْدٌ، أَنَّ أَبَا هُرَيْرَةَ، لَقِيَ امْرَأَةً مُتَطَيِّبَةً تُرِيدُ الْمَسْجِدَ، فَقَالَ: يَا أَمَةَ الْجَبَّارِ أَيْنَ تُرِيدِينَ؟ قَالَتْ: الْمَسْجِدَ، قَالَ: و
+::ZOR//FICHE_IBNMAJAH_4002::

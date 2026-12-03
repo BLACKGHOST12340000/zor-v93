@@ -1,0 +1,15 @@
+textid: ahmad:373
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:373
+arabe: حَدَّثَنَا إِسْحَاقُ بْنُ عِيسَى، أَنْبَأَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ كُنَّا نَتَبَايَعُ الطَّعَامَ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَيَبْعَثُ عَلَيْنَا مَنْ يَأْمُرُنَا بِنَقْلِهِ مِنْ الْمَكَانِ الَّذِي ابْتَعْنَاهُ فِيهِ إِلَى مَكَانٍ سِوَاهُ قَبْلَ أَنْ نَبِيعَهُ‏.‏
+traduction: {'narrator': 'It was narrated that Ibn `Umar (رضي الله عنه) said:', 'text': 'We used to buy and sell foodstuff at the time of the Messenger of Allah (ﷺ), and he would send someone to tell us to transfer the food from the place we have bought it to another place before selling it.'}
+grade: Sahih (Musnad authentique)
+chapitre: The Hadeeth of Saqeefah
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا إِسْحَاقُ بْنُ عِيسَى، أَنْبَأَنَا مَالِكٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ كُنَّا نَتَبَايَعُ الطَّعَامَ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَيَبْعَثُ عَلَيْنَا مَنْ يَأْمُرُنَا بِنَقْلِهِ مِنْ الْمَكَانِ الَّذِي ابْتَعْنَاهُ فِيهِ
+::ZOR//FICHE_AHMAD_373::

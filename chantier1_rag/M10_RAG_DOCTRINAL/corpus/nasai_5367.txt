@@ -1,0 +1,15 @@
+textid: nasai:5367
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5367
+arabe: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ أَبِي بَكْرٍ، عَنْ أَبِي إِسْحَاق، عَنْ مُجَاهِدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: اسْتَأْذَنَ جِبْرِيلُ عَلَيْهِ السَّلَام، عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: ادْخُلْ، فَقَالَ: كَيْفَ أَدْخُلُ وَفِي بَيْتِكَ سِتْرٌ فِيهِ تَصَاوِيرُ، فَإِمَّا أَنْ تُقْطَعَ رُءُوسُهَا، أَوْ تُجْعَلَ بِسَاطًا يُوطَأُ، فَإِنَّا مَعْشَرَ الْمَلَائِكَةِ لَا نَدْخُلُ بَيْتًا فِيهِ تَصَاوِيرُ .
+traduction: It was narrated that Abu Hurairah said: Jibril, peace be upon him, asked permission to enter upon the Prophet [SAW] and he said: 'Come in.' He said: 'How can I come in when there is a curtain in your house on which there are images? You should either cut off their heads or make it into a rug to be stepped on, for we Angels do not enter a house in which there are images.'
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ أَبِي بَكْرٍ، عَنْ أَبِي إِسْحَاق، عَنْ مُجَاهِدٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: اسْتَأْذَنَ جِبْرِيلُ عَلَيْهِ السَّلَام، عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: ادْخُلْ، فَقَالَ: كَيْفَ أَدْخُلُ وَفِي بَيْتِكَ سِتْرٌ فِيهِ تَصَاوِيرُ،
+::ZOR//FICHE_NASAI_5367::

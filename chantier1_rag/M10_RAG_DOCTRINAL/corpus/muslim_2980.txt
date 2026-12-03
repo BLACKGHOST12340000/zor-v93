@@ -1,0 +1,15 @@
+textid: muslim:2980
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2980
+arabe: حَدَّثَنَا حَامِدُ بْنُ عُمَرَ الْبَكْرَاوِيُّ، وَمُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ، قَالَا: حَدَّثَنَا بِشْرُ بْنُ الْمُفَضَّلِ، حَدَّثَنَا عِمْرَانُ بْنُ مُسْلِمٍ، عَنْ أَبِي رَجَاءٍ، قَالَ: قَالَ عِمْرَانُ بْنُ حُصَيْنٍ: «نَزَلَتْ آيَةُ الْمُتْعَةِ، فِي كِتَابِ اللهِ - يَعْنِي مُتْعَةَ الْحَجِّ - وَأَمَرَنَا بِهَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، ثُمَّ لَمْ تَنْزِلْ آيَةٌ تَنْسَخُ آيَةَ مُتْعَةِ الْحَجِّ، وَلَمْ يَنْهَ عَنْهَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلّ
+traduction: Imran b. Husain said: There was revealed the verse of Tamattu' in Hajj in the Book of Allah and the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) commanded us to perform it. and then no verse was revealed abrogating the Tamattu' (form of Hajj), and the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) did not forbid to do it till he died. So whatever a person said was his personal opinion.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا حَامِدُ بْنُ عُمَرَ الْبَكْرَاوِيُّ، وَمُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ، قَالَا: حَدَّثَنَا بِشْرُ بْنُ الْمُفَضَّلِ، حَدَّثَنَا عِمْرَانُ بْنُ مُسْلِمٍ، عَنْ أَبِي رَجَاءٍ، قَالَ: قَالَ عِمْرَانُ بْنُ حُصَيْنٍ: «نَزَلَتْ آيَةُ الْمُتْعَةِ، فِي كِتَابِ اللهِ - يَعْنِي مُتْعَةَ 
+::ZOR//FICHE_MUSLIM_2980::

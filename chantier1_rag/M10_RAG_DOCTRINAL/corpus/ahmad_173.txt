@@ -1,0 +1,15 @@
+textid: ahmad:173
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:173
+arabe: حَدَّثَنَا إِسْمَاعِيلُ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ مَعْدَانَ بْنِ أَبِي طَلْحَةَ، قَالَ قَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ مَا سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ شَيْءٍ أَكْثَرَ مِمَّا سَأَلْتُهُ عَنْ الْكَلَالَةِ حَتَّى طَعَنَ بِإِصْبَعِهِ فِي صَدْرِي وَقَالَ تَكْفِيكَ آيَةُ الصَّيْفِ الَّتِي فِي آخِرِ سُورَةِ النِّسَاءِ‏.‏
+traduction: {'narrator': "It was narrated that Ma'dan bin Abi Talhah said:", 'text': "'Umar said: I never asked the Messenger of Allah ﷺ about anything more than I asked him about kalalah, until he poked me in the chest with his finger and said: `Is not ayatus-saif (the verse of summer, i.e., it was revealed in summer), which appears at the end of Sooratan-Nisa', sufficient for you?”"}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا إِسْمَاعِيلُ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ مَعْدَانَ بْنِ أَبِي طَلْحَةَ، قَالَ قَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ مَا سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ شَيْءٍ أَكْثَرَ مِمَّا سَأَلْتُهُ عَنْ الْكَ
+::ZOR//FICHE_AHMAD_173::

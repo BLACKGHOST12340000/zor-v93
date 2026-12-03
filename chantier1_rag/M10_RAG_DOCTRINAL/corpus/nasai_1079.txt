@@ -1,0 +1,15 @@
+textid: nasai:1079
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1079
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، قال: حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّهُ سَمِعَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِينَ رَفَعَ رَأْسَهُ مِنْ صَلَاةِ الصُّبْحِ مِنَ الرَّكْعَةِ الْآخِرَةِ قَالَ: اللَّهُمَّ الْعَنْ فُلَانًا وَفُلَانًا يَدْعُو عَلَى أُنَاسٍ مِنَ الْمُنَافِقِينَ فَأَنْزَلَ اللَّهُ عَزَّ وَجَلَّ لَيْسَ لَكَ مِنَ الْأَمْرِ شَيْءٌ أَوْ يَتُوبَ عَلَيْهِمْ أَوْ يُعَذِّبَهُمْ فَإِنَّهُمْ ظَالِ
+traduction: It was narrated from Salim, from his father, that: He heard the Prophet (ﷺ), when he raised his head in the last rak'ah of the subh prayer, say: O Allah, curse so-and-so and so-and-so, supplicating against some of the hypocrites. Then Allah revealed the words: Not for you is the decision; whether He turns in mercy to (pardon) them or punishes them; verily, they are the wrongdoers.
+grade: sahih
+chapitre: 12 - The Book of The At-Tatbiq (Clasping One's Hands Together)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، قال: حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّهُ سَمِعَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِينَ رَفَعَ رَأْسَهُ مِنْ صَلَاةِ الصُّبْحِ مِنَ الرَّكْعَةِ الْآخِرَةِ قَالَ: اللَّهُمّ
+::ZOR//FICHE_NASAI_1079::

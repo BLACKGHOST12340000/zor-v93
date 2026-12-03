@@ -1,0 +1,15 @@
+textid: nasai:4751
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4751
+arabe: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ، عَنْ عُيَيْنَةَ، قَالَ: أَخْبَرَنِي أَبِي، قَالَ: قَالَ أَبُو بَكْرَةَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ قَتَلَ مُعَاهِدًا فِي غَيْرِ كُنْهِهِ حَرَّمَ اللَّهُ عَلَيْهِ الْجَنَّةَ .
+traduction: Abu Bakrah said: The Messenger of Allah said: 'Whoever kills a Mu'ahad with no justification, Allah will forbid Paradise to him.
+grade: sahih
+chapitre: 46 - The Book of Oaths (qasamah), Retaliation and Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ، عَنْ عُيَيْنَةَ، قَالَ: أَخْبَرَنِي أَبِي، قَالَ: قَالَ أَبُو بَكْرَةَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ قَتَلَ مُعَاهِدًا فِي غَيْرِ كُنْهِهِ حَرَّمَ اللَّهُ عَلَيْهِ الْجَنَّةَ .
+::ZOR//FICHE_NASAI_4751::

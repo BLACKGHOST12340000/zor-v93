@@ -1,0 +1,15 @@
+textid: tirmidhi:3831
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3831
+arabe: حَدَّثَنَا حَدَّثَنَا إِبْرَاهِيمُ بْنُ يَعْقُوبَ، حَدَّثَنَا زَيْدُ بْنُ حُبَابٍ، حَدَّثَنَا مَيْمُونٌ أَبُو عَبْدِ اللَّهِ، حَدَّثَنَا ثَابِتٌ الْبُنَانِيُّ، قَالَ: قَالَ لِي أَنَسُ بْنُ مَالِكٍ: يَا ثَابِتُ خُذْ عَنِّي، فَإِنَّكَ لَنْ تَأْخُذَ عَنْ أَحَدٍ أَوْثَقَ مِنِّي، إِنِّي أَخَذْتُهُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ جِبْرِيلَ، وَأَخَذَهُ جِبْرِيلُ عَنِ اللَّهِ تَعَالَى . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ، لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ زَيْد
+traduction: Narrated Thabit Al-Bunani: Anas bin Malik said to me: 'O Thabit, take from me, for indeed you shall not take from one more trustworthy than me. Verily, I took it from the Messenger of Allah (ﷺ), and the Messenger of Allah (ﷺ) took it from Jibra'il, and Jibra'il took it from Allah the Mighty and Sublime.'
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا حَدَّثَنَا إِبْرَاهِيمُ بْنُ يَعْقُوبَ، حَدَّثَنَا زَيْدُ بْنُ حُبَابٍ، حَدَّثَنَا مَيْمُونٌ أَبُو عَبْدِ اللَّهِ، حَدَّثَنَا ثَابِتٌ الْبُنَانِيُّ، قَالَ: قَالَ لِي أَنَسُ بْنُ مَالِكٍ: يَا ثَابِتُ خُذْ عَنِّي، فَإِنَّكَ لَنْ تَأْخُذَ عَنْ أَحَدٍ أَوْثَقَ مِنِّي، إِنِّي أَخَذْتُهُ عَنْ ر
+::ZOR//FICHE_TIRMIDHI_3831::

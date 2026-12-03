@@ -1,0 +1,15 @@
+textid: muslim:2244
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2244
+arabe: و حَدَّثَنِيهِ أَبُو بَكْرِ بْنُ خَلَّادٍ الْبَاهِلِيُّ حَدَّثَنَا يَحْيَى وَهُوَ الْقَطَّانُ حَدَّثَنَا سُفْيَانُ حَدَّثَنِي حَبِيبٌ بِهَذَا الْإِسْنَادِ وَقَالَ وَلَا صُورَةً إِلَّا طَمَسْتَهَا
+traduction: Same as Hadees 2243
+grade: sahih
+chapitre: 12 - The Book of Prayer - Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِيهِ أَبُو بَكْرِ بْنُ خَلَّادٍ الْبَاهِلِيُّ حَدَّثَنَا يَحْيَى وَهُوَ الْقَطَّانُ حَدَّثَنَا سُفْيَانُ حَدَّثَنِي حَبِيبٌ بِهَذَا الْإِسْنَادِ وَقَالَ وَلَا صُورَةً إِلَّا طَمَسْتَهَا
+::ZOR//FICHE_MUSLIM_2244::

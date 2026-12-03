@@ -1,0 +1,15 @@
+textid: muslim:2981
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2981
+arabe: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عِمْرَانَ الْقَصِيرِ، حَدَّثَنَا أَبُو رَجَاءٍ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ، بِمِثْلِهِ، غَيْرَ أَنَّهُ قَالَ: وَفَعَلْنَاهَا مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَلَمْ يَقُلْ: وَأَمَرَنَا بِهَا
+traduction: A hadith like this is transmitted on the authority of Imran b. Husain, but with this variation that he ('Imran) said: We did that (Tamattu') in the company of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and he did not say anything but he (the Holy Prophet (PBUH)) commanded us to do it.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عِمْرَانَ الْقَصِيرِ، حَدَّثَنَا أَبُو رَجَاءٍ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ، بِمِثْلِهِ، غَيْرَ أَنَّهُ قَالَ: وَفَعَلْنَاهَا مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَلَمْ يَقُلْ: وَأَمَرَنَا بِهَا
+::ZOR//FICHE_MUSLIM_2981::

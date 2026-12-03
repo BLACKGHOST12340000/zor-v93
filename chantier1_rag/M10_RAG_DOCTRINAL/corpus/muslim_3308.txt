@@ -1,0 +1,15 @@
+textid: muslim:3308
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3308
+arabe: حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ الْقَعْنَبِيُّ، وَيَحْيَى بْنُ يَحْيَى، وَقُتَيْبَةُ بْنُ سَعِيدٍ، أَمَّا الْقَعْنَبِيُّ، فَقَالَ: قَرَأْتُ عَلَى مَالِكِ بْنِ أَنَسٍ، وَأَمَّا قُتَيْبَةُ، فَقَالَ حَدَّثَنَا مَالِكٌ، وقَالَ يَحْيَى: وَاللَّفْظُ لَهُ، قُلْتُ لِمَالِكٍ: أَحَدَّثَكَ ابْنُ شِهَابٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ دَخَلَ مَكَّةَ عَامَ الْفَتْحِ وَعَلَى رَأْسِهِ مِغْفَرٌ، فَلَمَّا نَزَعَهُ جَاءَهُ رَجُلٌ، فَقَالَ: ابْنُ خَطَلٍ مُتَعَلّ
+traduction: Anas b. Malik (Allah be pleased with them) reported that Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) entered Mecca in the Year of Victory with a helmet on his head; and when he took it off, a man came to him and said: Ibn Khatal is hanging on to the curtains of the Ka'ba, whereupon he said: Kill him. Malik (one of the narrators) attested this statement having been made.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ الْقَعْنَبِيُّ، وَيَحْيَى بْنُ يَحْيَى، وَقُتَيْبَةُ بْنُ سَعِيدٍ، أَمَّا الْقَعْنَبِيُّ، فَقَالَ: قَرَأْتُ عَلَى مَالِكِ بْنِ أَنَسٍ، وَأَمَّا قُتَيْبَةُ، فَقَالَ حَدَّثَنَا مَالِكٌ، وقَالَ يَحْيَى: وَاللَّفْظُ لَهُ، قُلْتُ لِمَالِكٍ: أَحَدَّثَكَ ابْنُ شِهَاب
+::ZOR//FICHE_MUSLIM_3308::

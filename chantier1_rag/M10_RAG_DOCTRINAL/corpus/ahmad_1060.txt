@@ -1,0 +1,15 @@
+textid: ahmad:1060
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1060
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي عَلِيُّ بْنُ حَكِيمٍ الْأَوْدِيُّ، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، عَنْ هُبَيْرَةَ بْنِ يَرِيمَ، قَالَ كُنَّا مَعَ عَلِيٍّ فَدَعَا ابْنًا لَهُ يُقَالُ لَهُ عُثْمَانُ لَهُ ذُؤَابَةٌ‏.‏
+traduction: {'narrator': 'It was narrated that Hubairah bin Yareem said:', 'text': 'We were with ‘Ali and he called a son of his who was called ‘Uthman and he had a lock of hair.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي عَلِيُّ بْنُ حَكِيمٍ الْأَوْدِيُّ، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، عَنْ هُبَيْرَةَ بْنِ يَرِيمَ، قَالَ كُنَّا مَعَ عَلِيٍّ فَدَعَا ابْنًا لَهُ يُقَالُ لَهُ عُثْمَانُ لَهُ ذُؤَابَةٌ‏.‏
+::ZOR//FICHE_AHMAD_1060::

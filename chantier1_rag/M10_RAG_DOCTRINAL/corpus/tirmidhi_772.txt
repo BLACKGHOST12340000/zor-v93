@@ -1,0 +1,15 @@
+textid: tirmidhi:772
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:772
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ عَمْرِو بْنِ يَحْيَى، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ صِيَامَيْنِ يَوْمِ الْأَضْحَى وَيَوْمِ الْفِطْرِ . قَالَ: وَفِي الْبَاب عَنْ عُمَرَ، وَعَلِيٍّ، وَعَائِشَةَ، وَأَبِي هُرَيْرَةَ، وَعُقْبَةَ بْنِ عَامِرٍ، وَأَنَسٍ. قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي سَعِيدٍ حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالْعَمَلُ عَلَيْهِ عِنْدَ أَهْلِ الْعِلْمِ، قَالَ: وَعَمْر
+traduction: Abu Sa'eed Al-Khudri narrated: The Messenger of Allah prohibited two fasts: Fasting the Day of Adha and the Day of Fitr.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ عَمْرِو بْنِ يَحْيَى، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ صِيَامَيْنِ يَوْمِ الْأَضْحَى وَيَوْمِ الْفِطْرِ . قَالَ: وَفِي الْبَاب عَنْ عُمَرَ، وَعَل
+::ZOR//FICHE_TIRMIDHI_772::

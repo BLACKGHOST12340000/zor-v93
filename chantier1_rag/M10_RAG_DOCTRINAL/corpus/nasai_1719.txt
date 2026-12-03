@@ -1,0 +1,15 @@
+textid: nasai:1719
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1719
+arabe: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ سَعْدِ بْنِ هِشَامٍ، عَنْ عَائِشَةَ، قَالَتْ: لَمَّا أَسَنَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَخَذَ اللَّحْمَ صَلَّى سَبْعَ رَكَعَاتٍ لَا يَقْعُدُ إِلَّا فِي آخِرِهِنَّ، وَصَلَّى رَكْعَتَيْنِ وَهُوَ قَاعِدٌ بَعْدَ مَا يُسَلِّمُ، فَتِلْكَ تِسْعٌ يَا بُنَيَّ. (حديث موقوف) (حديث مرفوع) وَكَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلّ
+traduction: Shu'bah narrated from Qatadah, from Zurarahbin Awfa, from Sa'd bin Hisham, that: Aishah said: When the Messenger of Allah (ﷺ) grew old and put on weight, he prayed seven rak'ahs and only sat in the last of them, and he prayed two rak'ahs while sitting after saying the taslim, and that was nine, O my son! And when the Messenger of Allah (ﷺ) offered any prayer he liked to persist in doing so.
+grade: sahih
+chapitre: 20 - The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ بْنِ أَوْفَى، عَنْ سَعْدِ بْنِ هِشَامٍ، عَنْ عَائِشَةَ، قَالَتْ: لَمَّا أَسَنَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَخَذَ اللَّحْمَ صَلَّى سَبْعَ رَكَعَاتٍ لَا 
+::ZOR//FICHE_NASAI_1719::

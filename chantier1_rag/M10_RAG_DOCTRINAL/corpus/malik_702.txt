@@ -1,0 +1,15 @@
+textid: malik:702
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:702
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ مَنِ اسْتَقَاءَ وَهُوَ صَائِمٌ فَعَلَيْهِ الْقَضَاءُ وَمَنْ ذَرَعَهُ الْقَىْءُ فَلَيْسَ عَلَيْهِ الْقَضَاءُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Abdullah ibn Umar\nused to say, "If some one makes himself vomit while he is fasting he\nhas to make up a day, but if he cannot help vomiting he does not have\nto make up anything."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Fasting
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ مَنِ اسْتَقَاءَ وَهُوَ صَائِمٌ فَعَلَيْهِ الْقَضَاءُ وَمَنْ ذَرَعَهُ الْقَىْءُ فَلَيْسَ عَلَيْهِ الْقَضَاءُ ‏.‏
+::ZOR//FICHE_MALIK_702::

@@ -1,0 +1,15 @@
+textid: tirmidhi:1249
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1249
+arabe: حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ الشَّيْبَانِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، عَنْ ابْنِ جُرَيْجٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: خَيَّرَ أَعْرَابِيَّا بَعْدَ الْبَيْعِ . وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ.
+traduction: Narrated Jabir: The Prophet (PBUH) (ﷺ) gave a Bedouin the option after a sale. This Hadith is Hasan Gharib.
+grade: sahih
+chapitre: 15 - The Book on Business
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عُمَرُ بْنُ حَفْصٍ الشَّيْبَانِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، عَنْ ابْنِ جُرَيْجٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: خَيَّرَ أَعْرَابِيَّا بَعْدَ الْبَيْعِ . وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ.
+::ZOR//FICHE_TIRMIDHI_1249::

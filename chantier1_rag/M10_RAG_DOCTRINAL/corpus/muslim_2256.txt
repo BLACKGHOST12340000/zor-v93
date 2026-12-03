@@ -1,0 +1,15 @@
+textid: muslim:2256
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2256
+arabe: و حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ أَخْبَرَنَا ابْنُ جُرَيْجٍ عَنْ عَبْدِ اللَّهِ بْنِ كَثِيرِ بْنِ الْمُطَّلِبِ أَنَّهُ سَمِعَ مُحَمَّدَ بْنَ قَيْسٍ يَقُولُ سَمِعْتُ عَائِشَةَ تُحَدِّثُ فَقَالَتْ أَلَا أُحَدِّثُكُمْ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَعَنِّي قُلْنَا بَلَى ح و حَدَّثَنِي مَنْ سَمِعَ حَجَّاجًا الْأَعْوَرَ وَاللَّفْظُ لَهُ قَالَ حَدَّثَنَا حَجَّاجُ بْنُ مُحَمَّدٍ حَدَّثَنَا ابْنُ جُرَيْجٍ أَخْبَرَنِي عَبْدُ اللَّهِ
+traduction: Muhammad b. Qais said (to the people): Should I not narrate to you (a hadith of the Holy Prophet (PBUH)) on my authority and on the authority of my mother? We thought that he meant the mother who had given him birth. He (Muhammad b. Qais) then reported that it was 'A'isha who had narrated this: Should I not narrate to you about myself and about the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ )? We said: Yes. She said: When it was my turn for Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) to sp
+grade: sahih
+chapitre: 12 - The Book of Prayer - Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ أَخْبَرَنَا ابْنُ جُرَيْجٍ عَنْ عَبْدِ اللَّهِ بْنِ كَثِيرِ بْنِ الْمُطَّلِبِ أَنَّهُ سَمِعَ مُحَمَّدَ بْنَ قَيْسٍ يَقُولُ سَمِعْتُ عَائِشَةَ تُحَدِّثُ فَقَالَتْ أَلَا أُحَدِّثُكُمْ عَنْ النَّبِيِّ صَلَّى اللَّهُ ع
+::ZOR//FICHE_MUSLIM_2256::

@@ -1,0 +1,15 @@
+textid: muslim:996
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:996
+arabe: حَدَّثَنَا هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي مَخْرَمَةُ، عَنْ أَبِيهِ، عَنْ بُسْرِ بْنِ سَعِيدٍ، أَنَّ زَيْنَبَ الثَّقَفِيَّةَ، كَانَتْ تُحَدِّثُ عَنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ: «إِذَا شَهِدَتْ إِحْدَاكُنَّ الْعِشَاءَ فَلَا تَطَيَّبْ تِلْكَ اللَّيْلَةَ»
+traduction: Zainab Thaqafiya reported: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: When any one of you (women) participates in the 'Isha' prayer, she should not perfume herself that night.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي مَخْرَمَةُ، عَنْ أَبِيهِ، عَنْ بُسْرِ بْنِ سَعِيدٍ، أَنَّ زَيْنَبَ الثَّقَفِيَّةَ، كَانَتْ تُحَدِّثُ عَنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ: «إِذَا شَهِدَتْ إِحْدَاكُنَّ الْعِشَاءَ فَلَا تَط
+::ZOR//FICHE_MUSLIM_996::

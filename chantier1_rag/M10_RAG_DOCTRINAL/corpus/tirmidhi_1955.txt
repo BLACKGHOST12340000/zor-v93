@@ -1,0 +1,15 @@
+textid: tirmidhi:1955
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1955
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ ابْنِ أَبِي لَيْلَى. ح وَحَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا حُمَيْدُ بْنُ عَبْدِ الرَّحْمَنِ الرُّوَاسِيُّ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ عَطِيَّةَ، عَنْ أَبِي سَعِيدٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ لَمْ يَشْكُرِ النَّاسَ، لَمْ يَشْكُرِ اللَّهَ ، وَفِي الْبَابِ عَنْ أَبِي هُرَيْرَةَ، وَالْأَشْعَثِ بْنِ قَيْسٍ، وَالنُّعْمَانِ بْنِ بَشِيرٍ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Abu Sa'eed narrated that the Messenger of Allah said : Whoever is not grateful to the people, he is not grateful to Allah.
+grade: sahih
+chapitre: 28 - Chapter on Righteousness And Maintaining Good Relations With Relatives
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ ابْنِ أَبِي لَيْلَى. ح وَحَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا حُمَيْدُ بْنُ عَبْدِ الرَّحْمَنِ الرُّوَاسِيُّ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ عَطِيَّةَ، عَنْ أَبِي سَعِيدٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ:
+::ZOR//FICHE_TIRMIDHI_1955::

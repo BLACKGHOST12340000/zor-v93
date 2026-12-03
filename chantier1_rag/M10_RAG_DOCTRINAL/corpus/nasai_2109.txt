@@ -1,0 +1,15 @@
+textid: nasai:2109
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2109
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ عَرْفَجَةَ، قَالَ: عُدْنَا عُتْبَةَ بْنَ فَرْقَدٍ فَتَذَاكَرْنَا شَهْرَ رَمَضَانَ، فَقَالَ: مَا تَذْكُرُونَ، قُلْنَا: شَهْرَ رَمَضَانَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: تُفْتَحُ فِيهِ أَبْوَابُ الْجَنَّةِ، وَتُغْلَقُ فِيهِ أَبْوَابُ النَّارِ، وَتُغَلُّ فِيهِ الشَّيَاطِينُ، وَيُنَادِي مُنَادٍ كُلَّ لَيْلَةٍ يَا بَاغِيَ الْخَيْرِ هَلُمَّ، وَيَا بَاغِيَ الش
+traduction: It was narrated that 'Arfajah said; 'We visited 'Utbah bin Farqad (when he was ill) and we talked about the month of Ramadan. He said; 'What are you talking about?' We said: 'The month of Ramadan. He said: I heard the Messenger of Allah say: In it the gates of Paradise are opened and the gates of the Fire are closed, and the devils are chained up, and a caller calls out every night: O doer of good, proceed; O doer of evil, desist! '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ عَرْفَجَةَ، قَالَ: عُدْنَا عُتْبَةَ بْنَ فَرْقَدٍ فَتَذَاكَرْنَا شَهْرَ رَمَضَانَ، فَقَالَ: مَا تَذْكُرُونَ، قُلْنَا: شَهْرَ رَمَضَانَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلّ
+::ZOR//FICHE_NASAI_2109::

@@ -1,0 +1,15 @@
+textid: tirmidhi:2478
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2478
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ حُمَيْدٍ الرَّازِيُّ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ الْقُرَشِيُّ، حَدَّثَنَا يَحْيَى الْبَكَّاءُ، عَنِ ابْنِ عُمَرَ، قَالَ: تَجَشَّأَ رَجُلٌ عِنْدَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: كُفَّ عَنَّا جُشَاءَكَ فَإِنَّ أَكْثَرَهُمْ شِبَعًا فِي الدُّنْيَا أَطْوَلُهُمْ جُوعًا يَوْمَ الْقِيَامَةِ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ، وفي الباب عن أَبِي جُحَيْفَةَ.
+traduction: Yahya Al-Bakka' narrated from Ibn 'Umar who said: A man belched in the presence of the Prophet (PBUH)(s.a.w), so he said: 'Restain your belching from us. For indeed those who are filled most in the world will be the hungriest on the Day of Judgement.'
+grade: sahih
+chapitre: 38 - Chapter on the description of the Day of Judgement, Ar-Riqaq, and Al-Wara`
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ حُمَيْدٍ الرَّازِيُّ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ عَبْدِ اللَّهِ الْقُرَشِيُّ، حَدَّثَنَا يَحْيَى الْبَكَّاءُ، عَنِ ابْنِ عُمَرَ، قَالَ: تَجَشَّأَ رَجُلٌ عِنْدَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: كُفَّ عَنَّا جُشَاءَكَ فَإِنَّ أَكْثَرَهُمْ شِبَعًا 
+::ZOR//FICHE_TIRMIDHI_2478::

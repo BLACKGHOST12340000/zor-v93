@@ -1,0 +1,15 @@
+textid: muslim:6349
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6349
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، أَنْبَأَنِي أَبُو إِسْحَاقَ، قَالَ: سَمِعْتُ الْبَرَاءَ بْنَ عَازِبٍ، يَقُولُ: أُتِيَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِثَوْبِ حَرِيرٍ، فَذَكَرَ الْحَدِيثَ، ثُمَّ قَالَ ابْنُ عَبْدَةَ، أَخْبَرَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنِي قَتَادَةُ، عَنْ أَنَسِ بْنِ مَالِكٍ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِنَحْوِ هَذَا، أَوْ بِمِثْلِهِ.
+traduction: This hadith has been narrated on the authority of Anas b. Malik through another chain of transmitters.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، أَنْبَأَنِي أَبُو إِسْحَاقَ، قَالَ: سَمِعْتُ الْبَرَاءَ بْنَ عَازِبٍ، يَقُولُ: أُتِيَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِثَوْبِ حَرِيرٍ، فَذَكَرَ الْحَدِيثَ، ثُمَّ قَالَ ابْنُ عَبْدَةَ، أَخْبَر
+::ZOR//FICHE_MUSLIM_6349::

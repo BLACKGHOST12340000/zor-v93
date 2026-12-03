@@ -1,0 +1,15 @@
+textid: nasai:4808
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4808
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَيْمُونٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ عِكْرِمَةَ سَمِعْنَاهُ مَرَّةً، يَقُولُ: عَنِ ابْنِ عَبَّاسٍ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَضَى بِاثْنَيْ عَشَرَ أَلْفًا يَعْنِي فِي الدِّيَةِ .
+traduction: It was narrated from Ibn 'Abbas that: the Prophet ruled that twelve thousand (should be given) as Diyah. (Hahan)
+grade: sahih
+chapitre: 46 - The Book of Oaths (qasamah), Retaliation and Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَيْمُونٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ عِكْرِمَةَ سَمِعْنَاهُ مَرَّةً، يَقُولُ: عَنِ ابْنِ عَبَّاسٍ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَضَى بِاثْنَيْ عَشَرَ أَلْفًا يَعْنِي فِي الدِّيَةِ .
+::ZOR//FICHE_NASAI_4808::

@@ -1,0 +1,15 @@
+textid: tirmidhi:1512
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1512
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ الزُّهْرِيِّ، عَنْ ابْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا فَرَعَ وَلَا عَتِيرَةَ، وَالْفَرَعُ: أَوَّلُ النِّتَاجِ كَانَ يُنْتَجُ لَهُمْ فَيَذْبَحُونَهُ ، قَالَ: وَفِي الْبَاب، عَنْ نُبَيْشَةَ، وَمِخْنَفِ بْنِ سُلَيْمٍ، وَأَبِي الْعُشَرَاءِ، عَنْ أَبِيهِ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالْعَتِيرَةُ: ذَبِيحَةٌ كَ
+traduction: Narrated Abu Hurairah: That the Messenger of Allah (ﷺ) said: There is no Fara' or 'Atirah. The Fara' is the first of the offspring that would be born to them, so they would slaughter it. The 'Atirah was an animal that they would slaughter during Rajab to honor the month of Rajab, since it was the first of the sacred months.
+grade: sahih
+chapitre: 20 - The Book on Sacrifices
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ الزُّهْرِيِّ، عَنْ ابْنِ الْمُسَيَّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا فَرَعَ وَلَا عَتِيرَةَ، وَالْفَرَعُ: أَوَّلُ النِّتَاجِ كَانَ يُنْتَجُ لَهُ
+::ZOR//FICHE_TIRMIDHI_1512::

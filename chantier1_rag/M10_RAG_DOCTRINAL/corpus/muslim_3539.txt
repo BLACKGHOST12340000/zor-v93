@@ -1,0 +1,15 @@
+textid: muslim:3539
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3539
+arabe: وحَدَّثَنِيهِ يَحْيَى بْنُ حَبِيبٍ، حَدَّثَنَا خَالِدٌ يَعْنِي ابْنَ الْحَارِثِ، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «حَتَّى تَرْجِعَ»
+traduction: This hadith has been narrated through the same chain of transmitters (with a slight variation): He said: Until she comes back.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ يَحْيَى بْنُ حَبِيبٍ، حَدَّثَنَا خَالِدٌ يَعْنِي ابْنَ الْحَارِثِ، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «حَتَّى تَرْجِعَ»
+::ZOR//FICHE_MUSLIM_3539::

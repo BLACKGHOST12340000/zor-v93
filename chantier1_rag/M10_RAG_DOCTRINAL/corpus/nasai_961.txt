@@ -1,0 +1,15 @@
+textid: nasai:961
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:961
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قال: أَنْبَأَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ جَعْفَرٍ، عَنْ يَزِيدَ بْنِ خُصَيْفَةَ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ قُسَيْطٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، أَنَّهُ سَأَلَ زَيْدَ بْنَ ثَابِتٍ عَنِ الْقِرَاءَةِ مَعَ الْإِمَامِ. فَقَالَ: لَا قِرَاءَةَ مَعَ الْإِمَامِ فِي شَيْءٍ وَزَعَمَ أَنَّهُ قَرَأَ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَالنَّجْمِ إِذَا هَوَى فَلَمْ يَسْجُدْ .
+traduction: It was narrated from Ata' bin Yasar that: He asked Zaid bin Thabit about reciting with the Imam. He said: There is no recitation with the Imam in anything. And he claimed that he had recited: By the star when it goes down (or vanishes) to the Messenger of Allah (ﷺ) and he did not prostrate.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قال: أَنْبَأَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ جَعْفَرٍ، عَنْ يَزِيدَ بْنِ خُصَيْفَةَ، عَنْ يَزِيدَ بْنِ عَبْدِ اللَّهِ بْنِ قُسَيْطٍ، عَنْ عَطَاءِ بْنِ يَسَارٍ، أَنَّهُ سَأَلَ زَيْدَ بْنَ ثَابِتٍ عَنِ الْقِرَاءَةِ مَعَ الْإِمَامِ. فَقَالَ: لَا قِرَاءَةَ مَعَ الْإِمَامِ 
+::ZOR//FICHE_NASAI_961::

@@ -1,0 +1,15 @@
+textid: ibnmajah:764
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:764
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: حَكَّ بُزَاقًا فِي قِبْلَةِ الْمَسْجِدِ .
+traduction: It was narrated from 'Aishah that: The Prophet (PBUH) scratched some spittle from the prayer direction of the mosque
+grade: sahih
+chapitre: 6 - The Book on the Mosques and the Congregations
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: حَكَّ بُزَاقًا فِي قِبْلَةِ الْمَسْجِدِ .
+::ZOR//FICHE_IBNMAJAH_764::

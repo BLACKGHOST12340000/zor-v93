@@ -1,0 +1,15 @@
+textid: nasai:3561
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3561
+arabe: أَخْبَرَنِي مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا يَزِيدُ، قَالَ: حَدَّثَنَا وَرْقَاءُ، عَنْ ابْنِ أَبِي نَجِيحٍ، قَالَ عَطَاءٌ، عَنِ ابْنِ عَبَّاسٍ: نَسَخَتْ هَذِهِ الْآيَةُ: عِدَّتَهَا فِي أَهْلِهَا فَتَعْتَدُّ حَيْثُ شَاءَتْ ، وَهُوَ قَوْلُ اللَّهِ عَزَّ وَجَلَّ: غَيْرَ إِخْرَاجٍ سورة البقرة آية 240 .
+traduction: It was narrated from Ibn 'Abbas that this Verse abrogated the woman's 'Iddah among her family, and she may observe her 'Iddah wherever she wants. That is the saying of Allah, the Mighty and Sublime: without turning them out.
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا يَزِيدُ، قَالَ: حَدَّثَنَا وَرْقَاءُ، عَنْ ابْنِ أَبِي نَجِيحٍ، قَالَ عَطَاءٌ، عَنِ ابْنِ عَبَّاسٍ: نَسَخَتْ هَذِهِ الْآيَةُ: عِدَّتَهَا فِي أَهْلِهَا فَتَعْتَدُّ حَيْثُ شَاءَتْ ، وَهُوَ قَوْلُ اللَّهِ عَزَّ وَجَلَّ: غَيْرَ 
+::ZOR//FICHE_NASAI_3561::

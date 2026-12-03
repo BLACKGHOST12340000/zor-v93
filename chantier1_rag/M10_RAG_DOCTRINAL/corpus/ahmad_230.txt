@@ -1,0 +1,15 @@
+textid: ahmad:230
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:230
+arabe: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، أَخْبَرَنِي مَالِكُ بْنُ أَوْسِ بْنِ الْحَدَثَانِ، قَالَ صَرَفْتُ عِنْدَ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ وَرِقًا بِذَهَبٍ فَقَالَ أَنْظِرْنِي حَتَّى يَأْتِيَنَا خَازِنُنَا مِنْ الْغَابَةِ قَالَ فَسَمِعَهَا عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ فَقَالَ لَا وَاللَّهِ لَا تُفَارِقُهُ حَتَّى تَسْتَوْفِيَ مِنْهُ صَرْفَهُ فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ الذَّهَبُ بِالْوَرِقِ رِبًا
+traduction: {'narrator': 'Malik bin Aws bin al-Hadathan said:', 'text': 'I exchanged some silver for gold with Talhah bin ‘Ubaidullah, and he said: Wait for me until our storekeeper comes from al-Ghabah, `Umar bin al-Khattab heard that and said: No, by Allah! Do not leave him until you take your exchange from him, for I heard the Messenger of  Allah (ﷺ) say: `Gold for silver is riba unless it is `here, take this` and `here, take this` .”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، أَخْبَرَنِي مَالِكُ بْنُ أَوْسِ بْنِ الْحَدَثَانِ، قَالَ صَرَفْتُ عِنْدَ طَلْحَةَ بْنِ عُبَيْدِ اللَّهِ وَرِقًا بِذَهَبٍ فَقَالَ أَنْظِرْنِي حَتَّى يَأْتِيَنَا خَازِنُنَا مِنْ الْغَابَةِ قَالَ فَسَمِعَهَا عُمَرُ بْنُ الْخَطَّابِ
+::ZOR//FICHE_AHMAD_230::

@@ -1,0 +1,15 @@
+textid: muslim:1863
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1863
+arabe: و حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ عَنْ سَعِيدٍ ح و حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا وَكِيعٌ عَنْ هِشَامٍ الدَّسْتَوَائِيِّ كِلَاهُمَا عَنْ قَتَادَةَ بِهَذَا الْإِسْنَادِ و قَالَ فِي حَدِيثِ وَكِيعٍ وَالَّذِي يَقْرَأُ وَهُوَ يَشْتَدُّ عَلَيْهِ لَهُ أَجْرَانِ
+traduction: This hadith has been reported with the same chain of transmitters by Qatada except with this change: He who finds it hard (to recite the Qur'an) will have a double reward.
+grade: sahih
+chapitre: 7 - The Book Of the Merit Of The Holy Quran
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ عَنْ سَعِيدٍ ح و حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا وَكِيعٌ عَنْ هِشَامٍ الدَّسْتَوَائِيِّ كِلَاهُمَا عَنْ قَتَادَةَ بِهَذَا الْإِسْنَادِ و قَالَ فِي حَدِيثِ وَكِيعٍ وَالَّذِي يَقْرَأُ وَهُوَ يَشْتَدُّ عَلَيْه
+::ZOR//FICHE_MUSLIM_1863::

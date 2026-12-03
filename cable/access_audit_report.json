@@ -1,0 +1,89 @@
+{
+  "audit_time": "2026-11-27T15:29:44.672096+00:00",
+  "executor": "ZOR ACCESS AUDIT v1.0.0",
+  "environment": {
+    "platform": "Android/Termux (Docker container)",
+    "network_mode": "TERMINAL_DOCKER_NETWORK=True",
+    "degraded_mode": "warn",
+    "proc_net_restricted": true,
+    "lsof_absent": true
+  },
+  "PORTES_TROUVÉES": [
+    {
+      "id": "GATEWAY_CONTROL_SOCKET",
+      "path": "/root/.hermes/gateway.sock",
+      "type": "UNIX_SOCK",
+      "auth": "AUCUNE",
+      "severity": "CRITIQUE",
+      "verbs_exposed": [
+        "status",
+        "identify",
+        "active-work",
+        "relay-link",
+        "rescan-profiles",
+        "reload-plugins",
+        "serve-profile",
+        "unserve-profile",
+        "pause-for-update",
+        "migrate-profile-identity",
+        "purge-profile-identity"
+      ],
+      "impact": "Tout processus local peut reconfigurer, recharger plugins, migrer/purger identité de profil, mettre en pause le gateway",
+      "pid_cible": 26720
+    },
+    {
+      "id": "HERMES_RPC_SOCKET",
+      "path": "/tmp/hermes_rpc_f056b9c2375b4daa915700b5fb2147a5.sock",
+      "type": "UNIX_SOCK",
+      "auth": "TOKEN (HERMES_RPC_TOKEN)",
+      "severity": "MOYEN",
+      "note": "Token requis — rejet 'Unauthorized RPC request' sans token valide"
+    },
+    {
+      "id": "DASHBOARD_BASIC_AUTH",
+      "user": "xermes",
+      "password": "[REDACTED]",
+      "secret": "[REDACTED]",
+      "severity": "MOYEN",
+      "note": "Auth basique dashboard — tickets WS mintés depuis 127.0.0.1"
+    },
+    {
+      "id": "LD_PRELOAD",
+      "path": "/opt/qroot/lib/libqroot-runtime.so",
+      "severity": "INFO",
+      "note": "Chemin absent dans ce container (préchargement runtime qroot)"
+    }
+  ],
+  "EGRESS": {
+    "dns": [
+      "192.168.100.1",
+      "1.1.1.1",
+      "8.8.8.8"
+    ],
+    "external_mesh": [
+      "api.quran.com",
+      "raw.githubusercontent.com",
+      "openrouter.ai",
+      "api.groq.com",
+      "api.deepseek.com"
+    ],
+    "sockets_par_pid": {
+      "26719": 12,
+      "26720": 16,
+      "27525": 2,
+      "11361": 1
+    }
+  },
+  "INGRESS_LISTENING": "Aucun port TCP en écoute détecté (proc/net restreint, scan localhost négatif)",
+  "SECRETS_PERMISSIONS": "OK — .env, auth.json, config.yaml, api_keys.json tous en 0o600",
+  "WORLD_WRITABLE": [
+    "/tmp/uv-fad6862c39cec58f.lock (0o666)"
+  ],
+  "PROCESSUS_SUSPECTS": 0,
+  "RECOMMANDATIONS": [
+    "1. CRITIQUE: Protéger gateway.sock — tout processus local peut envoyer 'purge-profile-identity'",
+    "2. Restreindre permissions socket (chmod 600 + ownership strict)",
+    "3. Ajouter token d'auth sur le control socket (comme RPC socket)",
+    "4. /tmp/uv-*.lock en 0o666 — vérifier provenance (uv package manager)"
+  ]
+}

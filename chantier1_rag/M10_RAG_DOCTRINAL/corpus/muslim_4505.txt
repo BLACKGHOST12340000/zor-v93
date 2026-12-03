@@ -1,0 +1,15 @@
+textid: muslim:4505
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4505
+arabe: وحَدَّثَنِيهِ إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا أَبُو بَكْرٍ الْحَنَفِيُّ، حَدَّثَنَا الضَّحَّاكُ بْنُ عُثْمَانَ، بِهَذَا الْإِسْنَادِ، وَقَالَ فِي الْحَدِيثِ: «فَإِنِ اعْتُرِفَتْ فَأَدِّهَا، وَإِلَّا، فَاعْرِفْ عِفَاصَهَا، وَوِكَاءَهَا، وَعَدَدَهَا
+traduction: Same as Hadees 4504
+grade: sahih
+chapitre: 32 - The Book Of Lost Property
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا أَبُو بَكْرٍ الْحَنَفِيُّ، حَدَّثَنَا الضَّحَّاكُ بْنُ عُثْمَانَ، بِهَذَا الْإِسْنَادِ، وَقَالَ فِي الْحَدِيثِ: «فَإِنِ اعْتُرِفَتْ فَأَدِّهَا، وَإِلَّا، فَاعْرِفْ عِفَاصَهَا، وَوِكَاءَهَا، وَعَدَدَهَا
+::ZOR//FICHE_MUSLIM_4505::

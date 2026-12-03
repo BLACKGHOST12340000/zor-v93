@@ -1,0 +1,15 @@
+textid: ibnmajah:2122
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2122
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ مَنْصُورٍ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ النَّذْرِ، وَقَالَ: إِنَّمَا يُسْتَخْرَجُ بِهِ مِنَ اللَّئِيمِ .
+traduction: It was narrated that 'Abdullah bin 'Umar said: The Messenger of Allah (ﷺ) forbade vows and said: 'They are just a means of taking wealth from the miserly. '
+grade: sahih
+chapitre: 13 - The Chapter on Expiation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ مَنْصُورٍ، عَنْ عَبْدِ اللَّهِ بْنِ مُرَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ النَّذْرِ، وَقَالَ: إِنَّمَا يُسْتَخْرَجُ بِهِ مِنَ اللَّئِيمِ .
+::ZOR//FICHE_IBNMAJAH_2122::

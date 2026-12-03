@@ -1,0 +1,15 @@
+textid: tirmidhi:354
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:354
+arabe: وَرُوِي عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ: إِذَا وُضِعَ الْعَشَاءُ وَأُقِيمَتِ الصَّلَاةُ فَابْدَءُوا بِالْعَشَاءِ قَالَ: وَتَعَشَّى ابْنُ عُمَرَ وَهُوَ يَسْمَعُ قِرَاءَةَ الْإِمَامِ، قَالَ: حَدَّثَنَا بِذَلِكَ هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ.
+traduction: Ibn Umar narrated that: the Prophet (PBUH) said: When the supper is presented and the Iqamah is called for Salat, then begin with the supper.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وَرُوِي عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ: إِذَا وُضِعَ الْعَشَاءُ وَأُقِيمَتِ الصَّلَاةُ فَابْدَءُوا بِالْعَشَاءِ قَالَ: وَتَعَشَّى ابْنُ عُمَرَ وَهُوَ يَسْمَعُ قِرَاءَةَ الْإِمَامِ، قَالَ: حَدَّثَنَا بِذَلِكَ هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، عَنْ عُبَ
+::ZOR//FICHE_TIRMIDHI_354::

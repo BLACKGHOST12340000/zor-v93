@@ -1,0 +1,15 @@
+textid: ahmad:509
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:509
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنِ السَّائِبِ بْنِ يَزِيدَ، أَنَّ عُثْمَانَ، رَضِيَ اللَّهُ عَنْهُ سَجَدَ فِي ص‏.‏
+traduction: {'narrator': '', 'text': 'It was narrated from as-Sa’ib bin Yazeed that ’Uthman (رضي الله عنه) Prostrated in Soorat Sad'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، عَنِ السَّائِبِ بْنِ يَزِيدَ، أَنَّ عُثْمَانَ، رَضِيَ اللَّهُ عَنْهُ سَجَدَ فِي ص‏.‏
+::ZOR//FICHE_AHMAD_509::

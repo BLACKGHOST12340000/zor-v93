@@ -1,0 +1,15 @@
+textid: muslim:6542
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6542
+arabe: حَدَّثَنِي أَبُو الطَّاهِرِ أَحْمَدُ بْنُ عَمْرِو بْنِ سَرْحٍ، حَدَّثَنَا ابْنُ وَهْبٍ، عَنْ أُسَامَةَ وَهُوَ ابْنُ زَيْدٍ، أَنَّهُ سَمِعَ أَبَا سَعِيدٍ، مَوْلَى عَبْدِ اللهِ بْنِ عَامِرِ بْنِ كُرَيْزٍ يَقُولُ: سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: فَذَكَرَ نَحْوَ حَدِيثِ دَاوُدَ، وَزَادَ، وَنَقَصَ وَمِمَّا زَادَ فِيهِ «إِنَّ اللهَ لَا يَنْظُرُ إِلَى أَجْسَادِكُمْ، وَلَا إِلَى صُوَرِكُمْ، وَلَكِنْ يَنْظُرُ إِلَى قُلُوبِكُمْ» وَأَشَارَ بِأَصَابِع
+traduction: This hadith has been transmitted on the authority of Abu Huraira with some addition (and it is this): Verily Allah does not look to your bodies nor to your faces but He looks to your hearts, and he pointed towards the heart with his fingers.
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَبُو الطَّاهِرِ أَحْمَدُ بْنُ عَمْرِو بْنِ سَرْحٍ، حَدَّثَنَا ابْنُ وَهْبٍ، عَنْ أُسَامَةَ وَهُوَ ابْنُ زَيْدٍ، أَنَّهُ سَمِعَ أَبَا سَعِيدٍ، مَوْلَى عَبْدِ اللهِ بْنِ عَامِرِ بْنِ كُرَيْزٍ يَقُولُ: سَمِعْتُ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: 
+::ZOR//FICHE_MUSLIM_6542::

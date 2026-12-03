@@ -1,0 +1,15 @@
+textid: muslim:3397
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3397
+arabe: وحَدَّثَنِيهِ عَبْدُ اللهِ بْنُ هَاشِمٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنِ ابْنِ دِينَارٍ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ كُلَّ سَبْتٍ
+traduction: This hadlth has been narrated on the authority of Ibn Dinar, but he made no mention of: Every Saturday.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ عَبْدُ اللهِ بْنُ هَاشِمٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنِ ابْنِ دِينَارٍ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ كُلَّ سَبْتٍ
+::ZOR//FICHE_MUSLIM_3397::

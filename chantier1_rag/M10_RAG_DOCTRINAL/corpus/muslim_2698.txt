@@ -1,0 +1,15 @@
+textid: muslim:2698
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2698
+arabe: وحَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ نُمَيْرٍ، عَنْ عَبْدِ اللهِ بْنِ عَطَاءٍ، عَنْ عَبْدِ اللهِ بْنِ بُرَيْدَةَ، عَنْ أَبِيهِ رَضِيَ اللهُ عَنْهُ، قَالَ: كُنْتُ جَالِسًا عِنْدَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، بِمِثْلِ حَدِيثِ ابْنِ مُسْهِرٍ غَيْرَ أَنَّهُ قَالَ: صَوْمُ شَهْرَيْنِ.
+traduction: Abdullah b. Buraida (Allah be pleased with him) reported on the authority of his father: I was sitting with the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) ; the rest of the hadith is the same but with this variation that the (the narrator) said: Fasts of two months.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ نُمَيْرٍ، عَنْ عَبْدِ اللهِ بْنِ عَطَاءٍ، عَنْ عَبْدِ اللهِ بْنِ بُرَيْدَةَ، عَنْ أَبِيهِ رَضِيَ اللهُ عَنْهُ، قَالَ: كُنْتُ جَالِسًا عِنْدَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، بِمِثْلِ حَدِيثِ ابْنِ مُسْهِرٍ غَيْرَ 
+::ZOR//FICHE_MUSLIM_2698::

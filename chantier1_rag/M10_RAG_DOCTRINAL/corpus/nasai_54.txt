@@ -1,0 +1,15 @@
+textid: nasai:54
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:54
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا عَبِيدَةُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَنَسٍ، قال: بَالَ أَعْرَابِيُّ فِي الْمَسْجِدِ،  فَأَمَرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِدَلْوٍ مِنْ مَاءٍ فَصُبَّ عَلَيْهِ .
+traduction: It was narrated that Anas bin Malik said: A Bedouin urinated in the Masjid, and the Prophet (ﷺ) ordered that a bucket (be brought) and poured over it.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا عَبِيدَةُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ أَنَسٍ، قال: بَالَ أَعْرَابِيُّ فِي الْمَسْجِدِ،  فَأَمَرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِدَلْوٍ مِنْ مَاءٍ فَصُبَّ عَلَيْهِ .
+::ZOR//FICHE_NASAI_54::

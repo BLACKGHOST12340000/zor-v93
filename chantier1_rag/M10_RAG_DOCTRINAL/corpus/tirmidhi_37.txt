@@ -1,0 +1,15 @@
+textid: tirmidhi:37
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:37
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ سِنَانِ بْنِ رَبِيعَةَ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَبِي أُمَامَةَ، قَالَ: تَوَضَّأَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَغَسَلَ وَجْهَهُ ثَلَاثًا وَيَدَيْهِ ثَلَاثًا وَمَسَحَ بِرَأْسِهِ، وَقَالَ: الْأُذُنَانِ مِنَ الرَّأْسِ . قَالَ أَبُو عِيسَى: قَالَ قُتَيْبَةُ: قَالَ حَمَّادٌ: لَا أَدْرِي هَذَا مِنْ قَوْلِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَوْ مِنْ قَوْلِ أَبِي أُمَامَةَ، قَالَ: وَفِي الْبَاب عَنْ أَنَسٍ.
+traduction: The Prophet (PBUH) performed Wudu; so he washed his face three times, and his hands three times, and wiped his head, and he said: The ears are part of the head.
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ سِنَانِ بْنِ رَبِيعَةَ، عَنْ شَهْرِ بْنِ حَوْشَبٍ، عَنْ أَبِي أُمَامَةَ، قَالَ: تَوَضَّأَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَغَسَلَ وَجْهَهُ ثَلَاثًا وَيَدَيْهِ ثَلَاثًا وَمَسَحَ بِرَأْسِهِ، وَقَالَ: الْأُذُنَانِ مِنَ الرَّأْس
+::ZOR//FICHE_TIRMIDHI_37::

@@ -1,0 +1,15 @@
+textid: nasai:481
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:481
+arabe: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعْدِ بْنِ إِبْرَاهِيمَ بْنِ سَعْدٍ، قال: حَدَّثَنِي عَمِّي، قال: حَدَّثَنَا أَبِي، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، قال: حَدَّثَنِي يَزِيدُ بْنُ أَبِي حَبِيبٍ، عَنْ عِرَاكِ بْنِ مَالِكٍ، قال: سَمِعْتُ نَوْفَلَ بْنَ مُعَاوِيَةَ، يَقُولُ: صَلَاةٌ مَنْ فَاتَتْهُ فَكَأَنَّمَا وُتِرَ أَهْلَهُ وَمَالَهُ، قَالَ ابْنُ عُمَرَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: هِيَ صَلَاةُ الْعَصْرِ .
+traduction: It was narrated that 'Irak bin Malik said: I heard Nawfal bin Mu'awiyah say: 'There is a prayer which if a person misses it, it is as of he has been robbed of his family and his wealth.' Ibn 'Umar said: The Messenger of Allah (ﷺ) said: 'It is 'Asr prayer.'
+grade: sahih
+chapitre: 5 - The Book of Salah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعْدِ بْنِ إِبْرَاهِيمَ بْنِ سَعْدٍ، قال: حَدَّثَنِي عَمِّي، قال: حَدَّثَنَا أَبِي، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، قال: حَدَّثَنِي يَزِيدُ بْنُ أَبِي حَبِيبٍ، عَنْ عِرَاكِ بْنِ مَالِكٍ، قال: سَمِعْتُ نَوْفَلَ بْنَ مُعَاوِيَةَ، يَقُولُ: صَلَاةٌ مَنْ فَاتَتْهُ فَكَأَ
+::ZOR//FICHE_NASAI_481::

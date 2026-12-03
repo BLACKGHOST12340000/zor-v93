@@ -1,0 +1,15 @@
+textid: tirmidhi:107
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:107
+arabe: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاق، عَنْ الْأَسْوَدِ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ لَا يَتَوَضَّأُ بَعْدَ الْغُسْلِ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ صَحِيحٌ. قَالَ أَبُو عِيسَى: وَهَذَا قَوْلُ غَيْرِ وَاحِدٍ مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَالتَّابِعِينَ أَنْ لَا يَتَوَضَّأَ بَعْدَ الْغُسْلِ.
+traduction: The Prophet (PBUH) would not perform Wudu after the Ghusl.
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى، حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاق، عَنْ الْأَسْوَدِ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ لَا يَتَوَضَّأُ بَعْدَ الْغُسْلِ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ صَحِيحٌ. قَالَ أَبُو عِيسَى: وَهَذَا قَوْلُ غَيْرِ وَاحِدٍ مِنْ أ
+::ZOR//FICHE_TIRMIDHI_107::

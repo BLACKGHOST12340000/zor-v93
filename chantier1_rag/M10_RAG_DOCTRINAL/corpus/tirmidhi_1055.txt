@@ -1,0 +1,15 @@
+textid: tirmidhi:1055
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1055
+arabe: حَدَّثَنَا حَدَّثَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنْ ابْنِ جُرَيْجٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي مُلَيْكَةَ، قَالَ: تُوُفِّيَ عَبْدُ الرَّحْمَنِ بْنُ أَبِي بَكْرٍ بالحبْشِيَّ، قَالَ: فَحُمِلَ إِلَى مَكَّةَ، فَدُفِنَ فِيهَا، فَلَمَّا قَدِمَتْ عَائِشَةُ، أَتَتْ قَبْرَ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ، فَقَالَتْ: وَكُنَّا كَنَدْمَانَيْ جَذِيمَةَ حِقْبَةً مِنَ الدَّهْرِ حَتَّى قِيلَ لَنْ يَتَصَدَّعَا فَلَمَّا تَفَرَّقْنَا كَأَنِّي وَمَالِكًا لِطُولِ اجْتِمَاعٍ
+traduction: Abdullah bin Abi Mulaikah said: Abdur-Rahman bin Abi Bakr died in Al-Hubshi He said: He was carried to Makkah to be buried there. So when Aishah arrived she went to the grave of Abdur-Rahman bin Abi Bakr and she said: We were like two drinking companions of Jadhimah for such a long time that they would say: 'They will never part.' So when we were separated it was as if I and Malik - due to the length of unity - never spent a night together.
+grade: sahih
+chapitre: 11 - The Book on Jana`iz (Funerals)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا حَدَّثَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنْ ابْنِ جُرَيْجٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي مُلَيْكَةَ، قَالَ: تُوُفِّيَ عَبْدُ الرَّحْمَنِ بْنُ أَبِي بَكْرٍ بالحبْشِيَّ، قَالَ: فَحُمِلَ إِلَى مَكَّةَ، فَدُفِنَ فِيهَا، فَلَمَّا قَدِمَتْ عَائِشَةُ، أَتَتْ قَبْ
+::ZOR//FICHE_TIRMIDHI_1055::

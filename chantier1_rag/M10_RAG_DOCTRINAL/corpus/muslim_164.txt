@@ -1,0 +1,15 @@
+textid: muslim:164
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:164
+arabe: وَحَدَّثَنِيهِ إِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ، حَدَّثَنَا أَبُو أُسَامَةَ، قَالَ: حَدَّثَنِي بُرَيْدُ بْنُ عَبْدِ اللهِ، بِهَذَا الْإِسْنَادِ قَالَ: سُئِلَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَيُّ الْمُسْلِمِينَ أَفْضَلُ؟ فَذَكَرَ مِثْلَهُ
+traduction: Ibrahim b. Sa'id al-Jauhari has narrated this hadith with the same words in addition to these. The Messenger of Allah (may peace and blessings be upon him) was asked as to who amongst the Muslims is better, and the rest of the hadith was narrated like this.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِيهِ إِبْرَاهِيمُ بْنُ سَعِيدٍ الْجَوْهَرِيُّ، حَدَّثَنَا أَبُو أُسَامَةَ، قَالَ: حَدَّثَنِي بُرَيْدُ بْنُ عَبْدِ اللهِ، بِهَذَا الْإِسْنَادِ قَالَ: سُئِلَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَيُّ الْمُسْلِمِينَ أَفْضَلُ؟ فَذَكَرَ مِثْلَهُ
+::ZOR//FICHE_MUSLIM_164::

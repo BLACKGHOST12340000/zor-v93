@@ -1,0 +1,15 @@
+textid: malik:600
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:600
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يُحَلِّي بَنَاتِهُ وَجَوَارِيَهُ الذَّهَبَ ثُمَّ لاَ يُخْرِجُ مِنْ حُلِيِّهِنَّ الزَّكَاةَ ‏.‏ قَالَ مَالِكٌ مَنْ كَانَ عِنْدَهُ تِبْرٌ أَوْ حَلْىٌ مِنْ ذَهَبٍ أَوْ فِضَّةٍ لاَ يُنْتَفَعُ بِهِ لِلُبْسٍ فَإِنَّ عَلَيْهِ فِيهِ الزَّكَاةَ فِي كُلِّ عَامٍ يُوزَنُ فَيُؤْخَذُ رُبُعُ عُشْرِهِ إِلاَّ أَنْ يَنْقُصَ مِنْ وَزْنِ عِشْرِينَ دِينَارًا عَيْنًا أَوْ مِائَتَىْ دِرْهَمٍ فَإِنْ نَقَصَ مِنْ ذَلِكَ فَلَيْسَ فِيهِ زَكَاة
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Abdullah ibn Umar\nused to adorn his daughters and slave-girls with gold jewellery and he\ndid not take any zakat from their jewellery.\n\n\nMalik said,\n"Anyone who has unminted gold or silver, or gold and silver jewellery\nwhich is not used for wearing, must pay zakat on it every year. It is\nweighed and one-fortieth is taken, unless it falls short of twenty\ndinars of gold or two hundred dirhams of silver, in which case t
+grade: Sahih (Muwatta authentique)
+chapitre: Zakat
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يُحَلِّي بَنَاتِهُ وَجَوَارِيَهُ الذَّهَبَ ثُمَّ لاَ يُخْرِجُ مِنْ حُلِيِّهِنَّ الزَّكَاةَ ‏.‏ قَالَ مَالِكٌ مَنْ كَانَ عِنْدَهُ تِبْرٌ أَوْ حَلْىٌ مِنْ ذَهَبٍ أَوْ فِضَّةٍ لاَ يُنْتَفَعُ بِهِ لِلُبْسٍ فَإِنَّ عَلَيْهِ 
+::ZOR//FICHE_MALIK_600::

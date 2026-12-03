@@ -1,0 +1,15 @@
+textid: muslim:5838
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5838
+arabe: وَحَدَّثَنَا عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا الْأَعْمَشُ، حَدَّثَنِي إِبْرَاهِيمُ، عَنِ الْأَسْوَدِ، عَنْ عَبْدِ اللهِ، قَالَ: بَيْنَمَا نَحْنُ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي غَارٍ بِمِثْلِ حَدِيثِ جَرِيرٍ وَأَبِي مُعَاوِيَةَ
+traduction: Abdullah reported: While we were with the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) in the cave, the rest of the hadith is the same as the one narrated above.
+grade: sahih
+chapitre: 40 - The Book of Greetings
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا الْأَعْمَشُ، حَدَّثَنِي إِبْرَاهِيمُ، عَنِ الْأَسْوَدِ، عَنْ عَبْدِ اللهِ، قَالَ: بَيْنَمَا نَحْنُ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي غَارٍ بِمِثْلِ حَدِيثِ جَرِيرٍ وَأَبِي مُعَاوِيَةَ
+::ZOR//FICHE_MUSLIM_5838::

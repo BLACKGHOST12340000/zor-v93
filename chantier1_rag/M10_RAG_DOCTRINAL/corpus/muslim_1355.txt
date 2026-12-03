@@ -1,0 +1,15 @@
+textid: muslim:1355
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1355
+arabe: دَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ نُمَيْرٍ، قَالَا: حَدَّثَنَا ابْنُ فُضَيْلٍ، ح وَحَدَّثَنَا أَبُو كَامِلٍ، حَدَّثَنَا عَبْدُ الْوَاحِدِ يَعْنِي ابْنَ زِيَادٍ، كِلَاهُمَا عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ جَرِيرٍ
+traduction: Same as Hadees 1354
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: دَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ نُمَيْرٍ، قَالَا: حَدَّثَنَا ابْنُ فُضَيْلٍ، ح وَحَدَّثَنَا أَبُو كَامِلٍ، حَدَّثَنَا عَبْدُ الْوَاحِدِ يَعْنِي ابْنَ زِيَادٍ، كِلَاهُمَا عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ جَرِيرٍ
+::ZOR//FICHE_MUSLIM_1355::

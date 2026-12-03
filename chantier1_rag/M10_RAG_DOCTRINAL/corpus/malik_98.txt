@@ -1,0 +1,15 @@
+textid: malik:98
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:98
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ كَانَ يَقُولُ مِنْ قُبْلَةِ الرَّجُلِ امْرَأَتَهُ الْوُضُوءُ ‏.‏ قَالَ ‏{‏ ابْنُ ‏}‏ نَافِعٍ قَالَ مَالِكٌ وَذَلِكَ أَحَبُّ مَا سَمِعْتُ إِلَىَّ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Ibn Shihab used to say, "Wudu\nis necessary if a man kisses his wife." Nafi said that Malik said,\n"That is what I like most out of what I have heard."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Purity
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ كَانَ يَقُولُ مِنْ قُبْلَةِ الرَّجُلِ امْرَأَتَهُ الْوُضُوءُ ‏.‏ قَالَ ‏{‏ ابْنُ ‏}‏ نَافِعٍ قَالَ مَالِكٌ وَذَلِكَ أَحَبُّ مَا سَمِعْتُ إِلَىَّ ‏.‏
+::ZOR//FICHE_MALIK_98::

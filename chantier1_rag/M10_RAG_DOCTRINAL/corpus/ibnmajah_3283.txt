@@ -1,0 +1,15 @@
+textid: ibnmajah:3283
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3283
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ حَجَّاجٍ، عَنْ رِيَاحِ بْنِ عَبِيدَةَ، عَنْ مَوْلًى لِأَبِي سَعِيدٍ، عَنْ أَبِي سَعِيدٍ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أَكَلَ طَعَامًا، قَالَ: الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا وَجَعَلَنَا مُسْلِمِينَ .
+traduction: It was narrated that Abu Sa’eed said: “Whenever the Prophet (PBUH) (ﷺ) ate, he would say: Al-hamdu lillahil-ladhi at’amana wa saqana wa ja’alana Muslimin (Praise is to Allah Who has fed us, given us to drink, and made us Muslims).”
+grade: sahih
+chapitre: 31 - The Chapter on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ حَجَّاجٍ، عَنْ رِيَاحِ بْنِ عَبِيدَةَ، عَنْ مَوْلًى لِأَبِي سَعِيدٍ، عَنْ أَبِي سَعِيدٍ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أَكَلَ طَعَامًا، قَالَ: الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَن
+::ZOR//FICHE_IBNMAJAH_3283::

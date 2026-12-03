@@ -1,0 +1,15 @@
+textid: ibnmajah:4146
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4146
+arabe: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا بِشْرُ بْنُ عُمَرَ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكٍ، عَنْ النُّعْمَانِ بْنِ بَشِيرٍ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَلْتَوِي فِي الْيَوْمِ مِنَ الْجُوعِ، مَا يَجِدُ مِنَ الدَّقَلِ مَا يَمْلَأُ بِهِ بَطْنَهُ .
+traduction: It was narrated that Nu’man bin Bashir said: “I heard ‘Umar bin Khattab say: ‘I saw the Messenger of Allah (ﷺ) writhing with hunger during the day, and he could not even find the worst of dates with which to fill his stomach.’”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا بِشْرُ بْنُ عُمَرَ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكٍ، عَنْ النُّعْمَانِ بْنِ بَشِيرٍ، قَالَ: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَلْتَوِي فِي الْيَوْمِ مِنَ الْجُوعِ، مَا يَجِدُ مِنَ الدَّ
+::ZOR//FICHE_IBNMAJAH_4146::

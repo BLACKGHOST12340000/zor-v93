@@ -1,0 +1,15 @@
+textid: tirmidhi:7
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:7
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل، حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيل، عَنْ إِسْرَائِيلَ بْنِ يُونُسَ، عَنْ يُوسُفَ بْنِ أَبِي بُرْدَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا خَرَجَ مِنَ الْخَلَاءِ، قَالَ: غُفْرَانَكَ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ، لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ إِسْرَائِيلَ، عَنْ يُوسُفَ بْنِ أَبِي بُرْدَةَ، وَأَبُو بُرْدَةَ بْنُ أَبِي مُوسَى اسْمُهُ: عَامِرُ بْنُ عَبْ
+traduction: When the Prophet (PBUH) would exit the toilet he would say: 'Ghufranak.'
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل، حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيل، عَنْ إِسْرَائِيلَ بْنِ يُونُسَ، عَنْ يُوسُفَ بْنِ أَبِي بُرْدَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قَالَتْ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا خَرَجَ مِنَ الْخَلَاءِ، قَالَ: غُفْرَان
+::ZOR//FICHE_TIRMIDHI_7::

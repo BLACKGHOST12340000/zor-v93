@@ -1,0 +1,15 @@
+textid: malik:1152
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1152
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ قَالَ قَالَ عُمَرُ بْنُ الْخَطَّابِ لاَ تُنْكَحُ الْمَرْأَةُ إِلاَّ بِإِذْنِ وَلِيِّهَا أَوْ ذِي الرَّأْىِ مِنْ أَهْلِهَا أَوِ السُّلْطَانِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that Said ibn\nal-Musayyab had said that Umar ibn al-Khattab said, "A woman is only\nmarried with the consent of her guardian, someone of her family with\nsound judgement or the Sultan.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Marriage
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ قَالَ قَالَ عُمَرُ بْنُ الْخَطَّابِ لاَ تُنْكَحُ الْمَرْأَةُ إِلاَّ بِإِذْنِ وَلِيِّهَا أَوْ ذِي الرَّأْىِ مِنْ أَهْلِهَا أَوِ السُّلْطَانِ ‏.‏
+::ZOR//FICHE_MALIK_1152::

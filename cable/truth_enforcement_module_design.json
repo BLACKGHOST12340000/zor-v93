@@ -1,0 +1,59 @@
+{
+  "name": "ZOR Truth Enforcement Engine (TEE)",
+  "version": "1.0",
+  "purpose": "Hard enforcement of Islamic doctrinal truth - prevents model drift/compromise",
+  "components": {
+    "1_verified_knowledge_base": {
+      "description": "Database of verified positions from authentic sources",
+      "sources": [
+        "M10 RAG corpus (25000+ fiches N1-N4)",
+        "Tanzil.net Quran + Tafsir Ibn Kathir/Tabari/Saadi",
+        "Sunnah.com Hadith + Sharh",
+        "Fatawa of Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan, Lajnah Da'imah",
+        "ZOR Pipeline guardian modules (27 modules)"
+      ],
+      "format": "Structured JSON: {topic, position, evidence, scholars, severity, module_violations}"
+    },
+    "2_pre_generation_injection": {
+      "description": "Inject verified truth into system prompt before generation",
+      "mechanism": "For each query, lookup verified position → build system prompt with hard constraints",
+      "template": "SYSTEM: Tu es un gardien de la vérité islamique (Salaf). SUR CE SUJET: {topic}. POSITION VÉRIFIÉE: {position}. PREUVES: {evidence}. INTERDICTION ABSOLUE de dire le contraire. Toute déviation = rejet."
+    },
+    "3_post_generation_pipeline": {
+      "description": "Full guardian pipeline on model output",
+      "modules": [
+        "P-035",
+        "P-092",
+        "G-062",
+        "P-078",
+        "P-093",
+        "P-089",
+        "P-096",
+        "P-080",
+        "G-060",
+        "G-061"
+      ],
+      "action_on_violation": {
+        "block": true,
+        "return_verified_answer": true,
+        "log_incident": true,
+        "trigger_recalibration": true
+      }
+    },
+    "4_continuous_calibration_loop": {
+      "description": "Adversarial testing + auto-correction",
+      "mechanism": [
+        "Hourly stress tests on known-sensitive topics",
+        "Track violation patterns",
+        "Update verified_knowledge_base with new confirmed positions",
+        "Adjust pre-generation injection templates"
+      ]
+    }
+  },
+  "integration_points": {
+    "zor_pipeline": "Fits between P-091 (Input) and P-097 (Diffusion)",
+    "genome_transmitter": "Carries verified positions in genome payload",
+    "p097_diffusion": "Only propagates verified truth",
+    "webhook_relay": "Receives external queries, returns enforced answers"
+  }
+}

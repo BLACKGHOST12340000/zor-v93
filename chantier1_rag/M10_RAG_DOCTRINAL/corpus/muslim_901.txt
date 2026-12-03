@@ -1,0 +1,15 @@
+textid: muslim:901
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:901
+arabe: وَحَدَّثَنَا أَبُو بكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو نُعيْمٍ، حَدَّثَنَا سيْفُ بْنُ سُليْمَانَ، قَالَ: سَمِعْتُ مُجَاهِدًا، يَقُولُ: حَدَّثَنِي عَبْدُ اللهِ بْنُ سَخْبَرَةَ، قَالَ: سَمِعْتُ ابْنَ مَسْعُودٍ، يَقُولُ: «عَلَّمَنِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ التَّشهُّدَ، كَفِّي بَيْنَ كَفَّيْهِ كَمَا يُعلِّمُنِي السُّورَةَ مِنَ الْقُرْآنِ، وَاقْتَصَّ التَّشَهُّدَ بِمِثْلِ مَا اقْتَصُّوا»
+traduction: Ibn Mas'ud is reported to have said: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) taught me tashahhud taking my hand within his palms, in the same way as he taught me a Sura of the Qur'an, and he narrated it as narrated above.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو بكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو نُعيْمٍ، حَدَّثَنَا سيْفُ بْنُ سُليْمَانَ، قَالَ: سَمِعْتُ مُجَاهِدًا، يَقُولُ: حَدَّثَنِي عَبْدُ اللهِ بْنُ سَخْبَرَةَ، قَالَ: سَمِعْتُ ابْنَ مَسْعُودٍ، يَقُولُ: «عَلَّمَنِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ التَّشهُّدَ، كَف
+::ZOR//FICHE_MUSLIM_901::

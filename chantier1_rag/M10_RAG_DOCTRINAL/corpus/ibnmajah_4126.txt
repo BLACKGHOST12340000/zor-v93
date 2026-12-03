@@ -1,0 +1,15 @@
+textid: ibnmajah:4126
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4126
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَبْدُ اللَّهِ بْنُ سَعِيدٍ، قَالَا: حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ يَزِيدَ بْنِ سِنَانٍ، عَنْ أَبِي الْمُبَارَكِ، عَنْ عَطَاءٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: أَحِبُّوا الْمَسَاكِينَ، فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ فِي دُعَائِهِ: اللَّهُمَّ أَحْيِنِي مِسْكِينًا، وَأَمِتْنِي مِسْكِينًا، وَاحْشُرْنِي فِي زُمْرَةِ الْمَسَاكِينِ .
+traduction: It was narrated that Abu Sa’eed Al-Khudri said: “Love the poor, for I heard the Messenger of Allah (ﷺ) say in his supplication: ‘O Allah, cause me to live poor and cause me to die poor, and gather me among the poor (on the Day of Resurrection).’”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَبْدُ اللَّهِ بْنُ سَعِيدٍ، قَالَا: حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ يَزِيدَ بْنِ سِنَانٍ، عَنْ أَبِي الْمُبَارَكِ، عَنْ عَطَاءٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: أَحِبُّوا الْمَسَاكِينَ، فَإِنِّي سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّه
+::ZOR//FICHE_IBNMAJAH_4126::

@@ -1,0 +1,15 @@
+textid: nasai:755
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:755
+arabe: أَخْبَرَنَا أَبُو الْأَشْعَثِ، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، أَنَّ الْحَكَمَ أَخْبَرَهُ، قال: سَمِعْتُ يَحْيَى بْنَ الْجَزَّارِ يُحَدِّثُ، عَنْ صُهَيْبٍ، قال: سَمِعْتُ ابْنَ عَبَّاسٍ، يُحَدِّثُ أَنَّهُ مَرَّ بَيْنَ يَدَيْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ هُوَ وَغُلَامٌ مِنْ بَنِي هَاشِمٍ عَلَى حِمَارٍ بَيْنَ يَدَيْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ يُصَلِّي، فَنَزَلُوا وَدَخَلُوا مَعَهُ فَصَلَّوْا وَلَمْ يَنْصَرِفْ، فَجَاءَتْ جَارِيَتَ
+traduction: It was narrated that Suhaib said: I heard Ibn Abbas narrate that he passed in front of the Messenger of Allah (ﷺ), he and a young boy of Banu Hashim, riding a donkey in front of the Messenger of Allah(ﷺ) when he was praying. Then they dismounted and joined the prayer, and he did not stop praying. Then two young girls of Banu Abdul-Muttalib started running around and grabbing him by the knees. He separated them but he did not stop praying.
+grade: sahih
+chapitre: 9 - The Book of the Qiblah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو الْأَشْعَثِ، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، أَنَّ الْحَكَمَ أَخْبَرَهُ، قال: سَمِعْتُ يَحْيَى بْنَ الْجَزَّارِ يُحَدِّثُ، عَنْ صُهَيْبٍ، قال: سَمِعْتُ ابْنَ عَبَّاسٍ، يُحَدِّثُ أَنَّهُ مَرَّ بَيْنَ يَدَيْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ هُوَ وَ
+::ZOR//FICHE_NASAI_755::

@@ -1,0 +1,15 @@
+textid: muslim:260
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:260
+arabe: وَحَدَّثَنِي يَحْيَى بْنُ حَبِيبٍ الْحَارِثِيُّ، حَدَّثَنَا خَالِدٌ وَهُوَ ابْنُ الْحَارِثِ، حَدَّثَنَا شُعْبَةُ، أَخْبَرَنَا عُبَيْدُ اللهِ بْنُ أَبِي بَكْرٍ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الْكَبَائِرِ، قَالَ: «الشِّرْكُ بِاللهِ، وَعُقُوقُ الْوَالِدَيْنِ، وَقَتْلُ النَّفْسِ، وَقَوْلُ الزُّورِ»
+traduction: Anas narrated from the Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) about the major sins. He (the Holy Prophet (PBUH)) observed: Associating anyone with Allah, disobedience to parents, killing a person and false utterance.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي يَحْيَى بْنُ حَبِيبٍ الْحَارِثِيُّ، حَدَّثَنَا خَالِدٌ وَهُوَ ابْنُ الْحَارِثِ، حَدَّثَنَا شُعْبَةُ، أَخْبَرَنَا عُبَيْدُ اللهِ بْنُ أَبِي بَكْرٍ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الْكَبَائِرِ، قَالَ: «الشِّرْكُ بِاللهِ، وَعُقُوقُ الْوَالِدَيْنِ، وَقَتْلُ
+::ZOR//FICHE_MUSLIM_260::

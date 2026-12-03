@@ -1,0 +1,15 @@
+textid: muslim:5979
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5979
+arabe: وَحَدَّثَنَاهُ عُثْمَانُ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، عَنْ جَرِيرٍ، عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ» أَصْحَابِي، أَصْحَابِي
+traduction: The hadith has been narrated on the authority ot al-A'mash with the same chain of transmitters but no mention is made of: They are my companions; they are my companions.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ عُثْمَانُ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، عَنْ جَرِيرٍ، عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ» أَصْحَابِي، أَصْحَابِي
+::ZOR//FICHE_MUSLIM_5979::

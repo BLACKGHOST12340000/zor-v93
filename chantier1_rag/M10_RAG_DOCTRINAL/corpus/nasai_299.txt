@@ -1,0 +1,15 @@
+textid: nasai:299
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:299
+arabe: أخبرنا الحسين بن حريث أنبأنا سفيان عن منصور عن إبراهيم عن همام عن عائشة قالت: كنت أفركه من ثوب النبي صلى الله عليه وسلم.
+traduction: It was narrated that 'Aishah said: I used to rub it off from the garment of the Messenger of Allah (ﷺ).
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا الحسين بن حريث أنبأنا سفيان عن منصور عن إبراهيم عن همام عن عائشة قالت: كنت أفركه من ثوب النبي صلى الله عليه وسلم.
+::ZOR//FICHE_NASAI_299::

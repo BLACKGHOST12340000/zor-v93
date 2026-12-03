@@ -1,0 +1,15 @@
+textid: nasai:2211
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2211
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا النَّضْرُ بْنُ شُمَيْلٍ، قَالَ: أَنْبَأَنَا الْقَاسِمُ بْنُ الْفَضْلِ، قَالَ: حَدَّثَنَا النَّضْرُ بْنُ شَيْبَانَ، عَنْ أَبِي سَلَمَةَ، فَذَكَرَ مِثْلَهُ، وَقَالَ: مَنْ صَامَهُ وَقَامَهُ إِيمَانًا وَاحْتِسَابًا.
+traduction: A similar report was narrated from Abu Salamah and he said: Whoever fasts it and spends its nights in prayer out of faith and in the hope of reward. (Daif)
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا النَّضْرُ بْنُ شُمَيْلٍ، قَالَ: أَنْبَأَنَا الْقَاسِمُ بْنُ الْفَضْلِ، قَالَ: حَدَّثَنَا النَّضْرُ بْنُ شَيْبَانَ، عَنْ أَبِي سَلَمَةَ، فَذَكَرَ مِثْلَهُ، وَقَالَ: مَنْ صَامَهُ وَقَامَهُ إِيمَانًا وَاحْتِسَابًا.
+::ZOR//FICHE_NASAI_2211::

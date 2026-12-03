@@ -1,0 +1,15 @@
+textid: tirmidhi:1601
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1601
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنِ انْتَهَبَ فَلَيْسَ مِنَّا ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ، مِنْ حَدِيثِ أَنَسٍ.
+traduction: Narrated Anas: That the Messenger of Allah (ﷺ) said: Whoever plunders then he is not of us. [Abu 'Eisa said:] This Hadith is Hasan Sahih Gharib as a Hadith of Anas.
+grade: sahih
+chapitre: 22 - The Book on Military Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنِ انْتَهَبَ فَلَيْسَ مِنَّا ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ، مِنْ حَدِيثِ أَنَسٍ.
+::ZOR//FICHE_TIRMIDHI_1601::

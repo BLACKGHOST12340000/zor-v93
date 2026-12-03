@@ -1,0 +1,15 @@
+textid: nasai:1399
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1399
+arabe: أَخْبَرَنَا مَحْمُودُ بْنُ خَالِدٍ، قال: حَدَّثَنِي عُمَرُ بْنُ عَبْدِ الْوَاحِدِ، قال: سَمِعْتُ يَحْيَى بْنَ الْحَارِثِ يُحَدِّثُ، عَنْ أَبِي الْأَشْعَثِ الصَّنْعَانِيِّ، عَنْ أَوْسِ بْنِ أَوْسٍ الثَّقَفِيِّ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ غَسَّلَ وَاغْتَسَلَ وَابْتَكَرَ وَغَدَا وَدَنَا مِنَ الْإِمَامِ وَأَنْصَتَ ثُمَّ لَمْ يَلْغُ، كَانَ لَهُ بِكُلِّ خُطْوَةٍ كَأَجْرِ سَنَةٍ صِيَامِهَا وَقِيَامِهَا .
+traduction: It was narrated from Aws bin Aws Ath-Thaqafi that : The Messenger of Allah (ﷺ) said: Whoever washes (ghassala) and performs ghusl, and comes early to the masjid and sits near the imam, is attentive and does not engage in idle talk, for every step he takes he will have (the reward of) a year's worth of good deeds, its fasting and Qiyam prayer.
+grade: sahih
+chapitre: 14 - The Book of Jumu`ah (Friday Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مَحْمُودُ بْنُ خَالِدٍ، قال: حَدَّثَنِي عُمَرُ بْنُ عَبْدِ الْوَاحِدِ، قال: سَمِعْتُ يَحْيَى بْنَ الْحَارِثِ يُحَدِّثُ، عَنْ أَبِي الْأَشْعَثِ الصَّنْعَانِيِّ، عَنْ أَوْسِ بْنِ أَوْسٍ الثَّقَفِيِّ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ غَسَّلَ وَاغْتَسَلَ وَا
+::ZOR//FICHE_NASAI_1399::

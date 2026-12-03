@@ -1,0 +1,15 @@
+textid: nasai:3984
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3984
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، قَالَ: حَدَّثَنَا الْأَسْوَدُ بْنُ عَامِرٍ، قَالَ: حَدَّثَنَا إِسْرَائِيلُ، عَنْ سِمَاكٍ، عَنِالنُّعْمَانِ بْنِ بَشِيرٍ، قَالَ: كُنَّا مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَجَاءَ رَجُلٌ فَسَارَّهُ، فَقَالَ: اقْتُلُوهُ ، ثُمَّ قَالَ: أَيَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ . قَالَ: نَعَمْ، وَلَكِنَّمَا يَقُولُهَا تَعَوُّذًا. فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَقْتُلُوهُ، فَإِنَّمَا أُمِرْتُ 
+traduction: It was narrated that An-Nu'man bin Bashir said: We were with the Messenger of Allah [SAW] and a man came and whispered to him. He said: 'Kill him.' Then he said: 'Does he bear witness to La ilaha illallah (there is none worthy of worship except Allah)?' He said: 'Yes, but he is only saying it to protect himself.' The Messenger of Allah [SAW] said: 'Do not kill him, for I have been commanded to fight the people until they say La ilaha illallah, and if they say it, their blood and their wealth are
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، قَالَ: حَدَّثَنَا الْأَسْوَدُ بْنُ عَامِرٍ، قَالَ: حَدَّثَنَا إِسْرَائِيلُ، عَنْ سِمَاكٍ، عَنِالنُّعْمَانِ بْنِ بَشِيرٍ، قَالَ: كُنَّا مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَجَاءَ رَجُلٌ فَسَارَّهُ، فَقَالَ: اقْتُلُوهُ ، ثُمّ
+::ZOR//FICHE_NASAI_3984::

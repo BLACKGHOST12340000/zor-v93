@@ -1,0 +1,15 @@
+textid: muslim:6251
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6251
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا إِسْمَاعِيلُ، عَنِ الْبَهِيِّ، عَنْ عُرْوَةَ، قَالَ: قَالَتْ لِي عَائِشَةُ: «كَانَ أَبَوَاكَ مِنَ الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِنْ بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ»
+traduction: Urwa reported: 'Aisha said to me: Your fathers (Zubair and Abu Bakr) were amongst those about whom (it has been revealed): Those who responded to the call of Allah and His Messenger after the misfortune had fallen upon them.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا إِسْمَاعِيلُ، عَنِ الْبَهِيِّ، عَنْ عُرْوَةَ، قَالَ: قَالَتْ لِي عَائِشَةُ: «كَانَ أَبَوَاكَ مِنَ الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِنْ بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ»
+::ZOR//FICHE_MUSLIM_6251::

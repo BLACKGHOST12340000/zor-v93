@@ -1,0 +1,15 @@
+textid: tirmidhi:3302
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3302
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا، قَالَ: حَرَّقَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَخْلَ بَنِي النَّضِيرِ، وَقَطَّعَ وَهِيَ الْبُوَيْرَةُ، فَأَنْزَلَ اللَّهُ: مَا قَطَعْتُمْ مِنْ لِينَةٍ أَوْ تَرَكْتُمُوهَا قَائِمَةً عَلَى أُصُولِهَا فَبِإِذْنِ اللَّهِ وَلِيُخْزِيَ الْفَاسِقِينَ سورة الحشر آية 5 . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Ibn Umar [may Allah be pleased with him] said: “The Messenger of Allah ordered burning and cutting down the date palms of Banu An-Nadir, and that (place was called Al-Buwairah. So Allah revealed: What you cut down of the Linah, or you left of them standing on their trunks, it was by the leave of Allah, and in order that He might disgrace the rebellious.”
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا، قَالَ: حَرَّقَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَخْلَ بَنِي النَّضِيرِ، وَقَطَّعَ وَهِيَ الْبُوَيْرَةُ، فَأَنْزَلَ اللَّهُ: مَا قَطَعْتُمْ مِنْ لِينَةٍ أَوْ تَرَكْتُمُوهَا قَائِمَ
+::ZOR//FICHE_TIRMIDHI_3302::

@@ -1,0 +1,15 @@
+textid: nasai:2166
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2166
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ بَقِيَّةَ بْنِ الْوَلِيدِ، قَالَ: أَخْبَرَنِي بَحِيرُ بْنُ سَعْدٍ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنِ الْمِقْدَامِ بْنِ مَعْدِ يكَرِبَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: عَلَيْكُمْ بِغَدَاءِ السُّحُورِ، فَإِنَّهُ هُوَ الْغَدَاءُ الْمُبَارَكُ .
+traduction: It was narrated from Al-Miqdam bin Madikarib that the Prophet said: You should take Sahur for it is the blessed breakfast.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ بَقِيَّةَ بْنِ الْوَلِيدِ، قَالَ: أَخْبَرَنِي بَحِيرُ بْنُ سَعْدٍ، عَنْ خَالِدِ بْنِ مَعْدَانَ، عَنِ الْمِقْدَامِ بْنِ مَعْدِ يكَرِبَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: عَلَيْكُمْ بِغَدَاءِ السُّحُورِ، ف
+::ZOR//FICHE_NASAI_2166::

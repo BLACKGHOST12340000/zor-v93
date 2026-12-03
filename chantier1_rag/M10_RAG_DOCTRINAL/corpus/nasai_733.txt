@@ -1,0 +1,15 @@
+textid: nasai:733
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:733
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الْحَكَمِ بْنِ أَعَيْنَ، قال: حَدَّثَنَا شُعَيْبٌ، قال: حَدَّثَنَا اللَّيْثُ، قال: حَدَّثَنَا خَالِدٌ، عَنْ ابْنِ أَبِي هِلَالٍ، قال: أَخْبَرَنِي مَرْوَانُ بْنُ عُثْمَانَ، أَنَّ عُبَيْدَ بْنَ حُنَيْنٍ أَخْبَرَهُ عَنْ أَبِي سَعِيدِ بْنِ الْمُعَلَّى، قال: كُنَّا نَغْدُو إِلَى السُّوقِ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَنَمُرُّ عَلَى الْمَسْجِدِ فَنُصَلِّي فِيهِ .
+traduction: It was narrated that Abu Sa'eed bin Al-Mu'alla said: We used to go to the marketplace in the morning at the time of the Messenger of Allah (ﷺ), and we would pass through the Masjid and pray there.
+grade: sahih
+chapitre: 8 - The Book of the Masjids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الْحَكَمِ بْنِ أَعَيْنَ، قال: حَدَّثَنَا شُعَيْبٌ، قال: حَدَّثَنَا اللَّيْثُ، قال: حَدَّثَنَا خَالِدٌ، عَنْ ابْنِ أَبِي هِلَالٍ، قال: أَخْبَرَنِي مَرْوَانُ بْنُ عُثْمَانَ، أَنَّ عُبَيْدَ بْنَ حُنَيْنٍ أَخْبَرَهُ عَنْ أَبِي سَعِيدِ بْنِ الْمُعَلَّ
+::ZOR//FICHE_NASAI_733::

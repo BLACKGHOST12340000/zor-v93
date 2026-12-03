@@ -1,0 +1,15 @@
+textid: muslim:3064
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3064
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَزُهَيْرُ بْنُ حَرْبٍ، وَعُبَيْدُ اللهِ بْنُ سَعِيدٍ، جَمِيعًا عَنْ يَحْيَى الْقَطَّانِ، قَالَ ابْنُ الْمُثَنَّى: حَدَّثَنَا يَحْيَى، عَنْ عُبَيْدِ اللهِ، حَدَّثَنِي نَافِعٌ، عَنِ ابْنِ عُمَرَ، قَالَ: «مَا تَرَكْتُ اسْتِلَامَ هَذَيْنِ الرُّكْنَيْنِ الْيَمَانِيَ، وَالْحَجَرَ، مُذْ رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَسْتَلِمُهُمَا، فِي شِدَّةٍ وَلَا رَخَاءٍ»
+traduction: Ibn 'Umar (Allah be pleased with them) reported: I have not abandoned touching of Yamani corners (and kissing of) the Stone since I saw Allah's messneger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) touching them both In hardship and ease.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَزُهَيْرُ بْنُ حَرْبٍ، وَعُبَيْدُ اللهِ بْنُ سَعِيدٍ، جَمِيعًا عَنْ يَحْيَى الْقَطَّانِ، قَالَ ابْنُ الْمُثَنَّى: حَدَّثَنَا يَحْيَى، عَنْ عُبَيْدِ اللهِ، حَدَّثَنِي نَافِعٌ، عَنِ ابْنِ عُمَرَ، قَالَ: «مَا تَرَكْتُ اسْتِلَامَ هَذَيْنِ الرُّكْنَيْنِ الْيَمَانِ
+::ZOR//FICHE_MUSLIM_3064::

@@ -1,0 +1,15 @@
+textid: ahmad:199
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:199
+arabe: حَدَّثَنَا أَبُو عَبْدِ الرَّحْمَنِ، حَدَّثَنَا حَيْوَةُ، أَخْبَرَنِي بَكْرُ بْنُ عَمْرٍو، أَنَّهُ سَمِعَ عَبْدَ اللَّهِ بْنَ هُبَيْرَةَ، يَقُولُ إِنَّهُ سَمِعَ أَبَا تَمِيمٍ الْجَيْشَانِيَّ، يَقُولُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ يَقُولُ إِنَّهُ سَمِعَ نَبِيَّ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ لَوْ أَنَّكُمْ تَتَوَكَّلُونَ عَلَى اللَّهِ حَقَّ تَوَكُّلِهِ لَرَزَقَكُمْ كَمَا يَرْزُقُ الطَّيْرَ تَغْدُو خِمَاصًا وَتَرُوحُ بِطَانًا‏.‏
+traduction: {'narrator': 'Abu Tameem al\xad-Jaishani said:', 'text': 'Umar bin al Khattab heard the Messenger of Allah (ﷺ) say: `If you were to put your trust in Allah as you should, you would be given provision like the birds: they go out hungry in the morning and come back with full bellies in the evening.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا أَبُو عَبْدِ الرَّحْمَنِ، حَدَّثَنَا حَيْوَةُ، أَخْبَرَنِي بَكْرُ بْنُ عَمْرٍو، أَنَّهُ سَمِعَ عَبْدَ اللَّهِ بْنَ هُبَيْرَةَ، يَقُولُ إِنَّهُ سَمِعَ أَبَا تَمِيمٍ الْجَيْشَانِيَّ، يَقُولُ سَمِعَ عُمَرَ بْنَ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ يَقُولُ إِنَّهُ سَمِعَ نَبِيَّ اللَّهِ صَلَّى 
+::ZOR//FICHE_AHMAD_199::

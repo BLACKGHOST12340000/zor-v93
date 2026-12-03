@@ -1,0 +1,15 @@
+textid: tirmidhi:3584
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3584
+arabe: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، أَخْبَرَنِي أَبِي، عَنِ الْمُثَنَّى بْنِ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا غَزَا قَالَ: اللَّهُمَّ أَنْتَ عَضُدِي، وَأَنْتَ نَصِيرِي، وَبِكَ أُقَاتِلُ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ غَرِيبٌ، وَمَعْنَى قَوْلِهِ: عَضُدِي يَعْنِي عَوْنِي.
+traduction: Anas narrated that when the Prophet (PBUH) (ﷺ) would go out for an expedition, he would say: “O Allah, You are my `Aḍud and You are my Helper, and by You do I fight (Allāhumma anta `aḍudī, wa anta naṣīrī, wa bika uqātil).”
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، أَخْبَرَنِي أَبِي، عَنِ الْمُثَنَّى بْنِ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا غَزَا قَالَ: اللَّهُمَّ أَنْتَ عَضُدِي، وَأَنْتَ نَصِيرِي، وَبِكَ أُقَاتِلُ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ
+::ZOR//FICHE_TIRMIDHI_3584::

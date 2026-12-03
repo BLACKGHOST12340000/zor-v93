@@ -1,0 +1,15 @@
+textid: muslim:2745
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2745
+arabe: وحَدَّثَنِي عَبْدُ اللهِ بْنُ مُحَمَّدِ بْنِ أَسْمَاءَ الضُّبَعِيُّ، حَدَّثَنَا مَهْدِيٌّ وَهُوَ ابْنُ مَيْمُونٍ، حَدَّثَنَا غَيْلَانُ بْنُ جَرِيرٍ، عَنْ مُطَرِّفٍ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ رَضِيَ اللهُ عَنْهُمَا، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ لَهُ: - أَوْ قَالَ لِرَجُلٍ وَهُوَ يَسْمَعُ - «يَا فُلَانُ، أَصُمْتَ مِنْ سُرَّةِ هَذَا الشَّهْرِ؟» قَالَ: لَا، قَالَ: «فَإِذَا أَفْطَرْتَ، فَصُمْ يَوْمَيْنِ»
+traduction: Imran b. Husain (Allah be pleased with them) reported that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said to him (or he said to another person and he was listening to it): O, so and so, did you observe fast in the middle of the month? He said: No. Thereupon he (the Messenger of Allah) said: When you break it, then observe fast for two days.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي عَبْدُ اللهِ بْنُ مُحَمَّدِ بْنِ أَسْمَاءَ الضُّبَعِيُّ، حَدَّثَنَا مَهْدِيٌّ وَهُوَ ابْنُ مَيْمُونٍ، حَدَّثَنَا غَيْلَانُ بْنُ جَرِيرٍ، عَنْ مُطَرِّفٍ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ رَضِيَ اللهُ عَنْهُمَا، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ لَهُ: - أَوْ قَالَ لِرَجُل
+::ZOR//FICHE_MUSLIM_2745::

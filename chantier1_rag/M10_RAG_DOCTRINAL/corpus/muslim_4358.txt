@@ -1,0 +1,15 @@
+textid: muslim:4358
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4358
+arabe: وحَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللهِ، حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ، عَنْ مُعَاوِيَةَ بْنِ قُرَّةَ، عَنْ أَنَسٍ، قَالَ: أَتَى رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَفَرٌ مِنْ عُرَيْنَةَ، فَأَسْلَمُوا وَبَايَعُوهُ، وَقَدْ وَقَعَ بِالْمَدِينَةِ الْمُومُ، وَهُوَ الْبِرْسَامُ، ثُمَّ ذَكَرَ نَحْوَ حَدِيثِهِمْ، وَزَادَ: وَعِنْدَهُ شَبَابٌ مِنَ الْأَنْصَارِ قَرِيبٌ مِنْ عِشْرِينَ، فَأَرْسَلَهُمْ إِلَيْهِمْ، وَبَعَثَ مَعَهُمْ قَائِفً
+traduction: Anas reported: There came to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) some ponple from 'Uraina. They embraced Islam and swore allegiance to him and there had spread at that time pleurisy. The rest of the hadith is the same (but with this addition): There were by his (the Prophet (PBUH)'s) side about twenty young men of the Ansar; he sent them (behind) them (culprits), and he also sent along with them one expert in following the track so that he might trace their footprints.
+grade: sahih
+chapitre: 29 - The Book of Oaths, Muharibin, Qasas (Retaliation), and Diyat (Blood Money)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللهِ، حَدَّثَنَا مَالِكُ بْنُ إِسْمَاعِيلَ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ، عَنْ مُعَاوِيَةَ بْنِ قُرَّةَ، عَنْ أَنَسٍ، قَالَ: أَتَى رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَفَرٌ مِنْ عُرَيْنَةَ، فَأَسْلَمُوا وَبَايَعُوهُ، وَقَدْ وَقَعَ ب
+::ZOR//FICHE_MUSLIM_4358::

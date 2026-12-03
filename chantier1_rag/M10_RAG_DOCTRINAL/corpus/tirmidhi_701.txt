@@ -1,0 +1,15 @@
+textid: tirmidhi:701
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:701
+arabe: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، أَخْبَرَنَا أَبُو عَاصِمٍ، وَأَبُو الْمُغِيرَةِ، عَنْ الْأَوْزَاعِيِّ بِهَذَا الْإِسْنَادِ نَحْوَهُ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ
+traduction: Abu Hurairah narrated: (A Hadith similar to no. 700 with a different chain).
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، أَخْبَرَنَا أَبُو عَاصِمٍ، وَأَبُو الْمُغِيرَةِ، عَنْ الْأَوْزَاعِيِّ بِهَذَا الْإِسْنَادِ نَحْوَهُ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ
+::ZOR//FICHE_TIRMIDHI_701::

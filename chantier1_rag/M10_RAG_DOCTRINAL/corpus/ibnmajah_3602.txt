@@ -1,0 +1,15 @@
+textid: ibnmajah:3602
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3602
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، عَنْ عَبْدِ اللَّهِ بْنِ حُنَيْنٍ، قَالَ: سَمِعْتُ عَلِيًّا، يَقُولُ: نَهَانِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَلَا أَقُولُ نَهَاكُمْ، عَنْ لُبْسِ الْمُعَصْفَرِ .
+traduction: It was narrated that ‘Abdullah bin Hunain said: “I heard ‘Ali say: ‘The Messenger of Allah (ﷺ) forbade me – and I do not say that he forbade you – from wearing clothes dyed with safflower.’”
+grade: sahih
+chapitre: 34 - The Chapter on Dress
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، عَنْ عَبْدِ اللَّهِ بْنِ حُنَيْنٍ، قَالَ: سَمِعْتُ عَلِيًّا، يَقُولُ: نَهَانِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَلَا أَقُولُ نَهَاكُمْ، عَنْ لُبْسِ الْمُعَصْفَرِ .
+::ZOR//FICHE_IBNMAJAH_3602::

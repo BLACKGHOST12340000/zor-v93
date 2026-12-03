@@ -1,0 +1,15 @@
+textid: ahmad:366
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:366
+arabe: حَدَّثَنَا وَكِيعٌ، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَتَعَوَّذُ مِنْ الْبُخْلِ وَالْجُبْنِ وَعَذَابِ الْقَبْرِ وَأَرْذَلِ الْعُمُرِ وَفِتْنَةِ الصَّدْرِ قَالَ وَكِيعٌ فِتْنَةُ الصَّدْرِ أَنْ يَمُوتَ الرَّجُلُ وَذَكَرَ وَكِيعٌ الْفِتْنَةَ لَمْ يَتُبْ مِنْهَا‏.‏
+traduction: {'narrator': 'It was narrated from ‘Umar (رضي الله عنه) that The Prophet(ﷺ) used to seek refuge with Allah from miserliness, cowardice, the torment of the grave, the feebleness of old age and diseases of the heart (such as envy, hatred, and wrong ‘aqeedah). Wakee` said:', 'text': 'And diseases of the heart means dying. Wakee said: And turmoil (fitnah) from which he has not repented.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَتَعَوَّذُ مِنْ الْبُخْلِ وَالْجُبْنِ وَعَذَابِ الْقَبْرِ وَأَرْذَلِ الْعُمُرِ وَفِتْنَةِ الصَّدْرِ قَالَ وَكِيعٌ فِت
+::ZOR//FICHE_AHMAD_366::

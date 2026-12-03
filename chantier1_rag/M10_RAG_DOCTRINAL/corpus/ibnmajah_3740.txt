@@ -1,0 +1,15 @@
+textid: ibnmajah:3740
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3740
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ أَبِي التَّيَّاحِ،، عَنْ أَنَسٍ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَأْتِينَا فَيَقُولُ لِأَخٍ لِي وَكَانَ صَغِيرًا: يَا أَبَا عُمَيْرٍ .
+traduction: It was narrated that Anas said: The Prophet (PBUH)(ﷺ) used to come to us and say to a brother of mine, who was small: 'O Abu Umair.' .
+grade: sahih
+chapitre: 35 - Etiquette
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ أَبِي التَّيَّاحِ،، عَنْ أَنَسٍ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَأْتِينَا فَيَقُولُ لِأَخٍ لِي وَكَانَ صَغِيرًا: يَا أَبَا عُمَيْرٍ .
+::ZOR//FICHE_IBNMAJAH_3740::

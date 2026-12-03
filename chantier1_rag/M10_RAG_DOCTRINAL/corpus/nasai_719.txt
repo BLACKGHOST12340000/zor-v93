@@ -1,0 +1,15 @@
+textid: nasai:719
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:719
+arabe: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، وَمُحَمَّدُ بْنُ مَنْصُورٍ، قَالَا: حَدَّثَنَا سُفْيَانُ، قال: قُلْتُ لِعَمْرٍو: أَسَمِعْتَجَابِرًا، يَقُولُ: مَرَّ رَجُلٌ بِسِهَامٍ فِي الْمَسْجِدِ، فَقَالَ لَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: خُذْ بِنِصَالِهَا ؟ قَالَ: نَعَمْ.
+traduction: Sufyan said: I said to 'Amr: 'Did you hear Jabir say: A man passed through the Masjid carrying arrows, and the Messenger of Allah (ﷺ) said to him: 'Hold then by the blades.'? He said: 'Yes.'
+grade: sahih
+chapitre: 8 - The Book of the Masjids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، وَمُحَمَّدُ بْنُ مَنْصُورٍ، قَالَا: حَدَّثَنَا سُفْيَانُ، قال: قُلْتُ لِعَمْرٍو: أَسَمِعْتَجَابِرًا، يَقُولُ: مَرَّ رَجُلٌ بِسِهَامٍ فِي الْمَسْجِدِ، فَقَالَ لَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: خُذْ بِنِصَالِهَا ؟
+::ZOR//FICHE_NASAI_719::

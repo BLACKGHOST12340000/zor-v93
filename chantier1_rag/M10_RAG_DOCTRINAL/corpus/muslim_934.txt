@@ -1,0 +1,15 @@
+textid: muslim:934
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:934
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، ح وَحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، وَاللَّفْظُ لَهُ حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبةُ، عَنْ يَعْلَى وَهُوَ ابْنُ عَطَاءٍ، سَمِعَ أَبَا عَلْقَمَةَ، سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: إِنَّمَا الْإِمَامُ جُنَّةٌ، فَإِذَا صَلَّى قَاعِدًا فَصَلُّوا قُعُودًا، وَإِذَا قَالَ: سَمِعَ اللهُ لِمَنْ حَمِدَهُ. فَقُولُوا: اللهُمَّ رَبَّنَا لَكَ الْحَمْدُ
+traduction: Abu Huraira reported: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: Verily the Imam is a shield, say prayer sitting when he says prayer sitting. And when he says: Allah listens to him who praises Him, say: O Allah, our Lord, to Thee be the praise. and when the utterance of the people of the earth synchronises with that of the beings of heaven (angels), all the previous sins would be pardoned.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، ح وَحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، وَاللَّفْظُ لَهُ حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبةُ، عَنْ يَعْلَى وَهُوَ ابْنُ عَطَاءٍ، سَمِعَ أَبَا عَلْقَمَةَ، سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ 
+::ZOR//FICHE_MUSLIM_934::

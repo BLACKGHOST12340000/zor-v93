@@ -1,0 +1,14 @@
+textid: abudawud:89
+rang: N3
+livre: Sunan Abu Dawud
+ecole: salafi
+edition: fawazahmed0/hadith-api (Sunnah.com source)
+lieu: abudawud:89
+grade: Sahih
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ حَنْبَلٍ، وَمُسَدَّدٌ، وَمُحَمَّدُ بْنُ عِيسَى، - الْمَعْنَى - قَالُوا حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ أَبِي حَزْرَةَ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ، - قَالَ ابْنُ عِيسَى فِي حَدِيثِهِ ابْنُ أَبِي بَكْرٍ ثُمَّ اتَّفَقُوا أَخُو الْقَاسِمِ بْنِ مُحَمَّدٍ - قَالَ كُنَّا عِنْدَ عَائِشَةَ فَجِيءَ بِطَعَامِهَا فَقَامَ الْقَاسِمُ يُصَلِّي فَقَالَتْ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏ "‏ لاَ يُصَلَّى بِحَضْرَةِ الطَّعَامِ وَلاَ وَهُوَ يُدَافِعُهُ الأَخْبَثَانِ ‏"‏ ‏.‏
+traduction: Narrated 'Abd Allaah b. Muhammad:We were in the company of 'Aishah. When her food was brought in, al-Qasim stood up to say his prayer. Thereupon , 'Aishah said : I heard the Messenger of Allaah (sal Allaahu alayhi wa sallam) say: Prayer should not be offered in presence of meals, nor at the moment when one is struggling with two evils (e.g. when one is feeling the call of nature)
+url: https://sunnah.com/abudawud:89
+date_releve: 2026-11-26
+verification: Grade >= Hasan per Sahih
+excerpt: Narrated 'Abd Allaah b. Muhammad:We were in the company of 'Aishah. When her food was brought in, al-Qasim stood up to say his prayer. Thereupon , 'Aishah said : I heard the Messenger of Allaah (sal A...
+::ZOR//FICHE_HADITH::

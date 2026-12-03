@@ -1,0 +1,15 @@
+textid: ahmad:628
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:628
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، قَالَ عَبْد اللَّهِ وَسَمِعْتُهُ أَنَا مِنْ، مُحَمَّدِ بْنِ الصَّبَّاحِ حَدَّثَنَا إِسْمَاعِيلُ بْنُ زَكَرِيَّا، عَنْ كَثِيرٍ النَّوَّاءِ، عَنْ عَبْدِ اللَّهِ بْنِ مُلَيْلٍ، قَالَ سَمِعْتُ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ لَيْسَ مِنْ نَبِيٍّ كَانَ قَبْلِي إِلَّا قَدْ أُعْطِيَ سَبْعَةَ نُقَبَاءَ وُزَرَاءَ نُجَبَاءَ وَإِنِّي أُعْطِيتُ أَرْبَعَةَ عَشَرَ وَزِيرًا نَقِيبًا نَجِيبًا سَبْعَة
+traduction: {'narrator': 'It was narrated from Katheerun-Nawwa’ that ‘Abdullah bin Mulail said:', 'text': 'I heard `Ali (رضي الله عنه) say: I heard the Messenger of Allah (ﷺ) say: “There is no Prophet who came before me but he was given seven chiefs, advisors and nobles, but I have been given fourteen chiefs, advisers and nobles: seven from Quraish and seven from among the Muhajireen.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، قَالَ عَبْد اللَّهِ وَسَمِعْتُهُ أَنَا مِنْ، مُحَمَّدِ بْنِ الصَّبَّاحِ حَدَّثَنَا إِسْمَاعِيلُ بْنُ زَكَرِيَّا، عَنْ كَثِيرٍ النَّوَّاءِ، عَنْ عَبْدِ اللَّهِ بْنِ مُلَيْلٍ، قَالَ سَمِعْتُ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى 
+::ZOR//FICHE_AHMAD_628::

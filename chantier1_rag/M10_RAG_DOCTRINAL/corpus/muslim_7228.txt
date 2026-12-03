@@ -1,0 +1,15 @@
+textid: muslim:7228
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7228
+arabe: و حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ حَدَّثَنِي يَحْيَى وَهُوَ الْقَطَّانُ عَنْ عُثْمَانَ بْنِ الْأَسْوَدِ عَنْ ابْنِ أَبِي مُلَيْكَةَ عَنْ عَائِشَةَ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ مَنْ نُوقِشَ الْحِسَابَ هَلَكَ ثُمَّ ذَكَرَ بِمِثْلِ حَدِيثِ أَبِي يُونُسَ
+traduction: A'isha reported Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: He who is examined thoroughly In reckoning is undone.
+grade: sahih
+chapitre: 52 - The Book of Paradise, its Description, its Bounties and its Inhabitants
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ حَدَّثَنِي يَحْيَى وَهُوَ الْقَطَّانُ عَنْ عُثْمَانَ بْنِ الْأَسْوَدِ عَنْ ابْنِ أَبِي مُلَيْكَةَ عَنْ عَائِشَةَ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ مَنْ نُوقِشَ الْحِسَابَ هَلَكَ ثُمَّ ذَكَرَ بِمِثْلِ حَدِيثِ أَبِي يُونُسَ
+::ZOR//FICHE_MUSLIM_7228::

@@ -1,0 +1,15 @@
+textid: ibnmajah:2730
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2730
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ عَلِيِّ بْنِ الْحُسَيْنِأَنَّهُ حَدَّثَهُ، أَنَّ عَمْرَو بْنَ عُثْمَانَ أَخْبَرَهُ، عَنْ أُسَامَةَ بْنِ زَيْدٍ أَنَّهُ قَالَ: يَا رَسُولَ اللَّهِ، أَتَنْزِلُ فِي دَارِكَ بِمَكَّةَ قَالَ: وَهَلْ تَرَكَ لَنَا عَقِيلٌ مِنْ رِبَاعٍ أَوْ دُورٍ ، وَكَانَ عَقِيلٌ وَرِثَ أَبَا طَالِبٍ هُوَ وَطَالِبٌ وَلَمْ يَرِثْ جَعْفَرٌ وَلَا عَلِيٌّ شَيْئًا لِأَنَّهُمَا كَانَا مُسْلِمَ
+traduction: It was narrated from Usamah bin Zaid that he said: “O Messenger of Allah, will you stay in your house in Makkah?” He said: “Has ‘Aqeel left us any houses?”
+grade: sahih
+chapitre: 25 - The Chapter on Shares of Inheritance
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَمْرِو بْنِ السَّرْحِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ، أَنْبَأَنَا يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ عَلِيِّ بْنِ الْحُسَيْنِأَنَّهُ حَدَّثَهُ، أَنَّ عَمْرَو بْنَ عُثْمَانَ أَخْبَرَهُ، عَنْ أُسَامَةَ بْنِ زَيْدٍ أَنَّهُ قَالَ: يَا رَسُولَ اللَّهِ، أَتَنْزِلُ فِي دَار
+::ZOR//FICHE_IBNMAJAH_2730::

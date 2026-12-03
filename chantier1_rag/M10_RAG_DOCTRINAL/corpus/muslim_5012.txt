@@ -1,0 +1,15 @@
+textid: muslim:5012
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5012
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ عَدِيٍّ وَهُوَ ابْنُ ثَابِتٍ، قَالَ: سَمِعْتُ الْبَرَاءَ، وَعَبْدَ اللهِ بْنَ أَبِي أَوْفَى، يَقُولَانِ: أَصَبْنَا حُمُرًا فَطَبَخْنَاهَا، فَنَادَى مُنَادِي رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «اكْفَئُوا الْقُدُورَ»
+traduction: Adi (he was the son of Thabit) said: I heard al-Bara' and 'Abdullah b. Abu Aufa say: We found domestic asses and we cooked them. Then the announcer of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) made an announcement that the earthen pots should be turned over.
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ عَدِيٍّ وَهُوَ ابْنُ ثَابِتٍ، قَالَ: سَمِعْتُ الْبَرَاءَ، وَعَبْدَ اللهِ بْنَ أَبِي أَوْفَى، يَقُولَانِ: أَصَبْنَا حُمُرًا فَطَبَخْنَاهَا، فَنَادَى مُنَادِي رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «اكْفَئُوا ا
+::ZOR//FICHE_MUSLIM_5012::

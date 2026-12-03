@@ -1,0 +1,15 @@
+textid: tirmidhi:2231
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2231
+arabe: حَدَّثَنَا عَبْدُ الْجَبَّارِ بْنُ الْعَلَاءِ بْنِ عَبْدِ الْجَبَّارِ الْعَطَّارُ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: يَلِي رَجُلٌ مِنْ أَهْلِ بَيْتِي يُوَاطِئُ اسْمُهُ اسْمِي ، قَالَ عَاصِمٌ: وَأَخْبَرَنَا أَبُو صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: لَوْ لَمْ يَبْقَ مِنَ الدُّنْيَا إِلَّا يَوْمٌ لَطَوَّلَ اللَّهُ ذَلِكَ الْيَوْمَ حَتَّى يَلِيَ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَح
+traduction: Asim narrated from Zirr, from 'Abdullah, from the Prophet (PBUH)(s.a.w) who said: A man is coming from the people of my family whose name agrees with my name. 'Asim said: Abu Salih narrated to us from Abu Hurairah, who said: 'If there did not remain in the world but one day, then Allah would extend that day until he comes.'
+grade: sahih
+chapitre: 34 - Chapter on Al-Fitan
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ الْجَبَّارِ بْنُ الْعَلَاءِ بْنِ عَبْدِ الْجَبَّارِ الْعَطَّارُ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: يَلِي رَجُلٌ مِنْ أَهْلِ بَيْتِي يُوَاطِئُ اسْمُهُ اسْمِي ، قَالَ عَاصِمٌ: 
+::ZOR//FICHE_TIRMIDHI_2231::

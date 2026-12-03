@@ -1,0 +1,15 @@
+textid: nasai:3733
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3733
+arabe: أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدِ بْنِ سَلَّامٍ، قَالَ: حَدَّثَنَا إِسْحَاق الْأَزْرَقُ، قَالَ: حَدَّثَنَا بِهِ حُسَيْنٌ الْمُعَلِّمُ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ طَاوُسٍ، عَنْ ابْنِ عُمَرَ، وَابْنِ عَبَّاسٍ، قَالَا: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا يَحِلُّ لِأَحَدٍ أَنْ يُعْطِيَ الْعَطِيَّةَ فَيَرْجِعَ فِيهَا إِلَّا الْوَالِدَ فِيمَا يُعْطِي وَلَدَهُ وَمَثَلُ الَّذِي يُعْطِي الْعَطِيَّةَ فَيَرْجِعُ فِيهَا كَالْكَلْبِ يَأْكُلُ حَتَّى إِذَا شَبِعَ قَاء
+traduction: It was narrated from 'Amr bin Shu'aib, from Tawus, from Ibn 'Umar and Ibn 'Abbas, that they said: The Messenger of Allah said: 'It is not permissible for anyone to give a gift then take it back, except a father with regard to what he gives to his son. The likeness of the one who gives a gift then takes it back, is that of the dog which eats then when it is full it vomits, then it goes back to its vomit.'
+grade: sahih
+chapitre: 33 - The Book of Gifts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدِ بْنِ سَلَّامٍ، قَالَ: حَدَّثَنَا إِسْحَاق الْأَزْرَقُ، قَالَ: حَدَّثَنَا بِهِ حُسَيْنٌ الْمُعَلِّمُ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ طَاوُسٍ، عَنْ ابْنِ عُمَرَ، وَابْنِ عَبَّاسٍ، قَالَا: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا يَحِل
+::ZOR//FICHE_NASAI_3733::

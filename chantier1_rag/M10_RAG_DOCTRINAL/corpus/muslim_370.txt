@@ -1,0 +1,15 @@
+textid: muslim:370
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:370
+arabe: حَدَّثَنِي ابْنُ أَبِي عُمَرَ، حَدَّثَنَا مَرْوَانُ الْفَزَارِيُّ، حَدَّثَنَا أَبُو مَالِكٍ الْأَشْجَعِيُّ، عَنْ رِبْعِيٍّ، قالَ: لَمَّا قَدِمَ حُذَيْفَةُ مِنْ عِنْدِ عُمَرَ جَلَسَ، فَحَدَّثَنَا، فَقَالَ: إِنَّ أَمِيرَ الْمُؤْمِنِينَ أَمْسِ لَمَّا جَلَسْتُ إِلَيْهِ سَأَلَ أَصْحَابَهُ، أَيُّكُمْ يَحْفَظُ قَوْلَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الْفِتَنِ؟ وَسَاقَ الْحَدِيثَ بِمِثْلِ حَدِيثِ أَبِي خَالِدٍ، وَلَمْ يَذْكُرْ تَفْسِيرَ أَبِي مَالِكٍ لِقَوْلِهِ: «مُرْبَادًّا مُجَخِّيًا»
+traduction: It is narrated on the authority of Rib'i (b. Hirash). When Hudhaifa came from 'Umar he sat down to narrate to us and said: Verily yesterday when I was sitting with the Commander of the believers he asked his companions: When amongst you retains in his memory the utterance of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) with regard to the turmoil? -and he cited the hadith like the hadith narrated on the authority of Abu Khalid, but he did not mention the exposition of his words (Murbaddan)
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي ابْنُ أَبِي عُمَرَ، حَدَّثَنَا مَرْوَانُ الْفَزَارِيُّ، حَدَّثَنَا أَبُو مَالِكٍ الْأَشْجَعِيُّ، عَنْ رِبْعِيٍّ، قالَ: لَمَّا قَدِمَ حُذَيْفَةُ مِنْ عِنْدِ عُمَرَ جَلَسَ، فَحَدَّثَنَا، فَقَالَ: إِنَّ أَمِيرَ الْمُؤْمِنِينَ أَمْسِ لَمَّا جَلَسْتُ إِلَيْهِ سَأَلَ أَصْحَابَهُ، أَيُّكُمْ يَحْ
+::ZOR//FICHE_MUSLIM_370::

@@ -1,0 +1,15 @@
+textid: muslim:6240
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6240
+arabe: حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، عَنْ سُفْيَانَ، عَنِ الْمِقْدَامِ بْنِ شُرَيْحٍ، عَنْ أَبِيهِ، عَنْ سَعْدٍ، فِيَّ نَزَلَتْ: {وَلَا تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ} [الأنعام: 52] وَالْعَشِيِّ قَالَ: نَزَلَتْ فِي سِتَّةٍ: أَنَا وَابْنُ مَسْعُودٍ مِنْهُمْ، وَكَانَ الْمُشْرِكُونَ قَالُوا لَهُ: تُدْنِي هَؤُلَاءِ
+traduction: Sa'd reported: This verse was revealed in relation to six persons and I and Ibn Mas'ud were amongst them. The polytheists said to him (the Holy Prophet (PBUH)): Do not keep such persons near you. It was upon this that (this verse was revealed): Drive not away those who call upon their Lord morning and evening desiring only His pleasure (vi. 52).
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، عَنْ سُفْيَانَ، عَنِ الْمِقْدَامِ بْنِ شُرَيْحٍ، عَنْ أَبِيهِ، عَنْ سَعْدٍ، فِيَّ نَزَلَتْ: {وَلَا تَطْرُدِ الَّذِينَ يَدْعُونَ رَبَّهُمْ بِالْغَدَاةِ} [الأنعام: 52] وَالْعَشِيِّ قَالَ: نَزَلَتْ فِي سِتَّةٍ: أَنَا وَابْنُ مَسْعُودٍ مِنْ
+::ZOR//FICHE_MUSLIM_6240::

@@ -1,0 +1,15 @@
+textid: ibnmajah:2828
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2828
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنْ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ: كُنَّا نَتَحَدَّثُ أَنَّ أَصْحَابَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانُوا يَوْمَ بَدْرٍ ثَلَاثَ مِائَةٍ وَبِضْعَةَ عَشَرَ عَلَى عِدَّةِ أَصْحَابِ طَالُوتَ، مَنْ جَازَ مَعَهُ النَّهَرَ وَمَا جَازَ مَعَهُ إِلَّا مُؤْمِنٌ .
+traduction: It was narrated that Bara’ bin ‘Azib said: “We were talking about how, on the Day of Badr, the Companions of the Messenger of Allah (ﷺ) numbered three hundred ten and something, the same number as the Companions of (Talut) who crossed the river with him, and no one crossed the river with him but a believer.”
+grade: sahih
+chapitre: 26 - The Chapter on Jihad
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنْ الْبَرَاءِ بْنِ عَازِبٍ، قَالَ: كُنَّا نَتَحَدَّثُ أَنَّ أَصْحَابَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانُوا يَوْمَ بَدْرٍ ثَلَاثَ مِائَةٍ وَبِضْعَةَ عَشَرَ عَلَى عِدَّةِ أَص
+::ZOR//FICHE_IBNMAJAH_2828::

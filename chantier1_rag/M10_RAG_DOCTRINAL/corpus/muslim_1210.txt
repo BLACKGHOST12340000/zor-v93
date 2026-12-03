@@ -1,0 +1,15 @@
+textid: muslim:1210
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1210
+arabe: (541) حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدٌ هُوَ ابْنُ جَعْفَرٍ، ح قَالَ: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ، كِلَاهُمَا عَنْ شُعْبَةَ، فِي هَذَا الْإِسْنَادِ، وَلَيْسَ فِي حَدِيثِ ابْنِ جَعْفَرٍ قَوْلُهُ: فَذَعَتُّهُ، وَأَمَّا ابْنُ أَبِي شَيْبَةَ فَقَالَ فِي رِوَايَتِهِ: فَدَعَتُّهُ
+traduction: This hadith has been transmitted by Ibn Abi Shaiba.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: (541) حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدٌ هُوَ ابْنُ جَعْفَرٍ، ح قَالَ: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ، كِلَاهُمَا عَنْ شُعْبَةَ، فِي هَذَا الْإِسْنَادِ، وَلَيْسَ فِي حَدِيثِ ابْنِ جَعْفَرٍ قَوْلُهُ: فَذَعَتُّهُ، وَأَمَّا ابْنُ أَبِي شَيْبَ
+::ZOR//FICHE_MUSLIM_1210::

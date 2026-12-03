@@ -1,0 +1,15 @@
+textid: nasai:5401
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5401
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا أَبُو عَامِرٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنِ الشَّيْبَانِيِّ، عَنِ الشَّعْبِيِّ، عَنْ شُرَيْحٍ: أَنَّهُ كَتَبَ إِلَى عُمَرَ يَسْأَلُهُ ؟ فَكَتَبَ إِلَيْهِ: أَنْ اقْضِ بِمَا فِي كِتَابِ اللَّهِ، فَإِنْ لَمْ يَكُنْ فِي كِتَابِ اللَّهِ، فَبِسُنَّةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَإِنْ لَمْ يَكُنْ فِي كِتَابِ اللَّهِ وَلَا فِي سُنَّةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَاقْضِ بِمَا قَضَى بِهِ الصَّالِحُو
+traduction: It was narrated from Shuraih that: He wrote to 'Umar, to ask him (a question), and 'Umar wrote back to him telling him: Judge according to what is in the Book of Allah. If it is not (mentioned) in the Book of Allah, then (judge) according to the Sunnah of the Messenger of Allah [SAW]. If it is not (mentioned) in the Book of Allah or the Sunnah of the Messenger of Allah [SAW], then pass judgment according to the way the righteous passed judgment. If it is not (mentioned) in the Book of Allah, or 
+grade: sahih
+chapitre: 50 - The Book of the Etiquette of Judges
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا أَبُو عَامِرٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنِ الشَّيْبَانِيِّ، عَنِ الشَّعْبِيِّ، عَنْ شُرَيْحٍ: أَنَّهُ كَتَبَ إِلَى عُمَرَ يَسْأَلُهُ ؟ فَكَتَبَ إِلَيْهِ: أَنْ اقْضِ بِمَا فِي كِتَابِ اللَّهِ، فَإِنْ لَمْ يَكُنْ فِي كِتَابِ اللَّهِ، فَبِسُن
+::ZOR//FICHE_NASAI_5401::

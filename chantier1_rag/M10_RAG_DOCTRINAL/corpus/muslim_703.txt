@@ -1,0 +1,15 @@
+textid: muslim:703
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:703
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنِ ابْنِ جُرَيْجٍ، أَخْبَرَنِي نَافِعٌ، عَنِ ابْنِ عُمَرَ، أَنَّ عُمَرَ اسْتَفْتَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: هَلْ يَنَامُ أَحَدُنَا وَهُوَ جُنُبٌ؟ قَالَ: «نَعَمْ، لِيَتَوَضَّأْ ثُمَّ لِيَنَمْ، حَتَّى يَغْتَسِلَ إِذَا شَاءَ»
+traduction: Ibn 'Umar said: 'Umar asked the verdict of the Shari'ah from the Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) thus: Is it permissible for any one of us to sleep in a state of impurity? He (the Prophet (PBUH) said: Yes, he must perform ablution and then sleep and take a bath when he desires.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنِ ابْنِ جُرَيْجٍ، أَخْبَرَنِي نَافِعٌ، عَنِ ابْنِ عُمَرَ، أَنَّ عُمَرَ اسْتَفْتَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: هَلْ يَنَامُ أَحَدُنَا وَهُوَ جُنُبٌ؟ قَالَ: «نَعَمْ، لِيَتَوَضَّأْ ثُمَّ لِيَنَمْ، حَتَّى يَغْ
+::ZOR//FICHE_MUSLIM_703::

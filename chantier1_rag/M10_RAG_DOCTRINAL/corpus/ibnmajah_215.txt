@@ -1,0 +1,15 @@
+textid: ibnmajah:215
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:215
+arabe: حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ بُدَيْلٍ، عَنْ أَبِيهِ، عَنْأَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ لِلَّهِ أَهْلِينَ مِنَ النَّاسِ ، قَالُوا: يَا رَسُولَ اللَّهِ مَنْ هُمْ؟ قَالَ: هُمْ أَهْلُ الْقُرْآنِ أَهْلُ اللَّهِ وَخَاصَّتُهُ .
+traduction: It was narrated that Anas bin Malik said: The Messenger of Allah said: 'Allah has His own people among mankind.' They said: 'O Messenger of Allah, who are they?' He said: 'The people of the Qur'an, the people of Allah and those who are closest to Him.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ بُدَيْلٍ، عَنْ أَبِيهِ، عَنْأَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ لِلَّهِ أَهْلِينَ مِنَ النَّاسِ ، قَالُوا: يَا رَسُولَ ا
+::ZOR//FICHE_IBNMAJAH_215::

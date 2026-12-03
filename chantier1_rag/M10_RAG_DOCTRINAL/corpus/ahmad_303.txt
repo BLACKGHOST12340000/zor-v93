@@ -1,0 +1,15 @@
+textid: ahmad:303
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:303
+arabe: حَدَّثَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا حَرْبٌ يَعْنِي ابْنَ شَدَّادٍ، حَدَّثَنَا يَحْيَى، حَدَّثَنَا أَبُو سَلَمَةَ، حَدَّثَنَا أَبُو هُرَيْرَةَ، قَالَ بَيْنَمَا عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ يَخْطُبُ إِذْ جَاءَ رَجُلٌ فَجَلَسَ فَقَالَ عُمَرُ لِمَ تَحْتَبِسُونَ عَنْ الْجُمُعَةِ فَقَالَ الرَّجُلُ يَا أَمِيرَ الْمُؤْمِنِينَ مَا هُوَ إِلَّا أَنْ سَمِعْتُ النِّدَاءَ فَتَوَضَّأْتُ ثُمَّ أَقْبَلْتُ فَقَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ وَأَيْضًا أَلَمْ تَسْمَعُوا رَسُولَ اللَّهِ صَلَّى
+traduction: {'narrator': 'Abu Hurairah said:', 'text': 'Whilst `Umar bin al-Khattab was delivering a khutbah, a man came and sat down, `Umar said: Why are you coming late to Jumu’ah? The man said: O Ameer al-Mu`mineen, as soon as I heard the call I did wudoo`, then I came. `Umar said: Only wudoo? Didn`t you hear the Messenger of Allah (ﷺ) say: `When one of you goes to Jumu’ah, let him do ghusl`?\n\n\nAbu Salamah narrated that Abu Hurairah (...) told him that whilst ‘Umar was delivering the khutbah... and he
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا حَرْبٌ يَعْنِي ابْنَ شَدَّادٍ، حَدَّثَنَا يَحْيَى، حَدَّثَنَا أَبُو سَلَمَةَ، حَدَّثَنَا أَبُو هُرَيْرَةَ، قَالَ بَيْنَمَا عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ يَخْطُبُ إِذْ جَاءَ رَجُلٌ فَجَلَسَ فَقَالَ عُمَرُ لِمَ تَحْتَبِسُونَ عَنْ الْجُمُعَةِ فَقَ
+::ZOR//FICHE_AHMAD_303::

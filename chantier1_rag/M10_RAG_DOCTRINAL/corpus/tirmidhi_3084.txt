@@ -1,0 +1,15 @@
+textid: tirmidhi:3084
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3084
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الْأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي عُبَيْدَةَ بْنِ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ: لَمَّا كَانَ يَوْمُ بَدْرٍ وَجِيءَ بِالْأَسَارَى، قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا تَقُولُونَ فِي هَؤُلَاءِ الْأَسَارَى ؟ فَذَكَرَ فِي الْحَدِيثِ قِصَّةً طَوِيلَةً، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا يَنْفَلِتَنَّ مِنْهُمْ أَحَدٌ إِلَّا بِفِدَاءٍ أَوْ ضَرْبِ عُن
+traduction: Narrated 'Amr bin Murrah: that Abu 'Ubaidah bin 'Abdullah narrated from 'Abdullah bin Mas'ud who said: On the Day of Badr, when the captives were brought, the Messenger of Allah (ﷺ) said 'What do you say about these captives?' So he mentioned the story. And the Messenger of Allah (ﷺ) said 'Not one of them should be released without a ransom, or a blow to the neck.' So 'Abdullah bin Mas'ud said: O Messenger of Allah! With the exception of Suhail bin Baidam for indeed I heard him mentioning Islam.
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الْأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي عُبَيْدَةَ بْنِ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، قَالَ: لَمَّا كَانَ يَوْمُ بَدْرٍ وَجِيءَ بِالْأَسَارَى، قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا تَقُولُ
+::ZOR//FICHE_TIRMIDHI_3084::

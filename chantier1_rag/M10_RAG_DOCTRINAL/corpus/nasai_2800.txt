@@ -1,0 +1,15 @@
+textid: nasai:2800
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2800
+arabe: أَخْبَرَنَا عِمْرَانُ بْنُ يَزِيدَ، قَالَ: أَنْبَأَنَا شُعَيْبُ بْنُ إِسْحَاق، قَالَ: أَنْبَأَنَا ابْنُ جُرَيْجٍ، قَالَ: أَخْبَرَنِي جَعْفَرُ بْنُ مُحَمَّدٍ، عَنْ أَبِيهِ سَمِعَهُ يُحَدِّثُ، عَنْ جَابِرٍ أَنَّهُ سَمِعَهُ يُحَدِّثُ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سَاقَ هَدْيًا فِي حَجِّهِ .
+traduction: It was narrated that Jabir said: That the Prophet drove a Hadi during his Hajj.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عِمْرَانُ بْنُ يَزِيدَ، قَالَ: أَنْبَأَنَا شُعَيْبُ بْنُ إِسْحَاق، قَالَ: أَنْبَأَنَا ابْنُ جُرَيْجٍ، قَالَ: أَخْبَرَنِي جَعْفَرُ بْنُ مُحَمَّدٍ، عَنْ أَبِيهِ سَمِعَهُ يُحَدِّثُ، عَنْ جَابِرٍ أَنَّهُ سَمِعَهُ يُحَدِّثُ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سَاقَ هَدْيًا فِي
+::ZOR//FICHE_NASAI_2800::

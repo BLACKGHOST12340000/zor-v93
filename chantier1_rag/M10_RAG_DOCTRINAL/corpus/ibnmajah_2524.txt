@@ -1,0 +1,15 @@
+textid: ibnmajah:2524
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2524
+arabe: حَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ،  وَإِسْحَاق بْنُ مَنْصُورٍ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ الْبُرْسَانِيُّ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْقَتَادَةَ وَعَاصِمٍ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدَبٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ مَلَكَ ذَا رَحِمٍ مَحْرَمٍ فَهُوَ حُرٌّ .
+traduction: It was narrated from Samurah bin Jundub that the Prophet (PBUH) (ﷺ) said: “Whoever becomes the master of a Mahram relative (with whom marriage is not lawful), he becomes free.”
+grade: sahih
+chapitre: 21 - The Chapter on Manumission (of Slaves)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ،  وَإِسْحَاق بْنُ مَنْصُورٍ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ الْبُرْسَانِيُّ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْقَتَادَةَ وَعَاصِمٍ، عَنِ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدَبٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ مَلَكَ ذَا رَحِمٍ 
+::ZOR//FICHE_IBNMAJAH_2524::

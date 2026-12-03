@@ -1,0 +1,15 @@
+textid: muslim:441
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:441
+arabe: حَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا إِسْمَاعِيلُ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، قَالَ: سَأَلْتُ عَائِشَةَ، هَلْ رَأَى مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَبَّهُ؟ فَقَالَتْ: سُبْحَانَ اللهِ لَقَدْ قَفَّ شَعَرِي لِمَا قُلْتَ، وَسَاقَ الْحَدِيثَ بِقِصَّتِهِ وَحَدِيثُ دَاوُدَ أَتَمُّ وَأَطْوَلُ
+traduction: Masruq reported: I asked 'A'isha if Muhammad ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had seen his Lord. She replied: Hallowed be Allah, my hair stood on end when you said this, and he (Masruq) narrated the hadith as narrated above. The hadith reported by Diwud is more complete and longer.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا إِسْمَاعِيلُ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، قَالَ: سَأَلْتُ عَائِشَةَ، هَلْ رَأَى مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَبَّهُ؟ فَقَالَتْ: سُبْحَانَ اللهِ لَقَدْ قَفَّ شَعَرِي لِمَا قُلْتَ، وَسَاقَ الْحَدِيثَ بِقِصَّتِهِ وَحَدِيثُ دَا
+::ZOR//FICHE_MUSLIM_441::

@@ -1,0 +1,15 @@
+textid: tirmidhi:215
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:215
+arabe: حَدَّثَنَا هَنَّادٌ حَدَّثَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: صَلَاةُ الْجَمَاعَةِ تَفْضُلُ عَلَى صَلَاةِ الرَّجُلِ وَحْدَهُ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً ، قَالَ: وَفِي الْبَاب عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، وَأُبَيِّ بْنِ كَعْبٍ، وَمُعَاذِ بْنِ جَبَلٍ، وَأَبِي سَعِيدٍ، وَأَبِي هُرَيْرَةَ، وَأَنَسِ بْنِ مَالِكٍ. قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَرَ حَسَنٌ صَحِيحٌ، وَهَكَذَا رَ
+traduction: Allah's Messenger said: "Salat in congregation is twenty-seven degrees more virtuous than a man's Salat alone."
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ حَدَّثَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: صَلَاةُ الْجَمَاعَةِ تَفْضُلُ عَلَى صَلَاةِ الرَّجُلِ وَحْدَهُ بِسَبْعٍ وَعِشْرِينَ دَرَجَةً ، قَالَ: وَفِي الْبَاب عَنْ عَبْدِ
+::ZOR//FICHE_TIRMIDHI_215::

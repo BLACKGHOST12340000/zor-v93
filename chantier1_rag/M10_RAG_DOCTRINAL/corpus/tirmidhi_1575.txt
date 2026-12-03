@@ -1,0 +1,15 @@
+textid: tirmidhi:1575
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1575
+arabe: حَدَّثَنَا بِشْرُ بْنُ هِلَالٍ الصَّوَّافُ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ الضُّبَعِيُّ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَغْزُو بِأُمِّ سُلَيْمٍ وَنِسْوَةٍ مَعَهَا مِنْ الْأَنْصَارِ، يَسْقِينَ الْمَاءَ، وَيُدَاوِينَ الْجَرْحَى ، قَالَ أَبُو عِيسَى: وَفِي الْبَاب، عَنْ الرُّبَيِّعِ بِنْتِ مُعَوِّذٍ، وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Narrated Anas: The Messenger of Allah (ﷺ) used to go to battle with Umm Sulaim, and other women with her, from the Ansar, who would give water and attend to the wounded. [Abu 'Eisa said:] There is something on this topic from Ar-Rabi' bin Mu'awwidh. This Hadith is Hasan Sahih.
+grade: sahih
+chapitre: 22 - The Book on Military Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بِشْرُ بْنُ هِلَالٍ الصَّوَّافُ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ الضُّبَعِيُّ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَغْزُو بِأُمِّ سُلَيْمٍ وَنِسْوَةٍ مَعَهَا مِنْ الْأَنْصَارِ، يَسْقِينَ الْمَاءَ، وَيُدَاوِينَ الْجَرْحَى ، قَالَ
+::ZOR//FICHE_TIRMIDHI_1575::

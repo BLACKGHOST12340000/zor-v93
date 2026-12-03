@@ -1,0 +1,15 @@
+textid: ibnmajah:3642
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3642
+arabe: حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ بْنِ جُبَيْرٍ مَوْلَى عَلِيٍّ، عَنْ عَلِيٍّ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ التَّخَتُّمِ بِالذَّهَبِ .
+traduction: It was narrated that ‘Ali said: “The Messenger of Allah (ﷺ) forbade wearing gold rings.”
+grade: sahih
+chapitre: 34 - The Chapter on Dress
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ بْنِ جُبَيْرٍ مَوْلَى عَلِيٍّ، عَنْ عَلِيٍّ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ التَّخَتُّمِ بِالذَّهَبِ .
+::ZOR//FICHE_IBNMAJAH_3642::

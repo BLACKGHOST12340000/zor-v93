@@ -1,0 +1,15 @@
+textid: muslim:418
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:418
+arabe: حَدَّثَنِي مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، قَالَ ابْنُ الْمُثَنَّى: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قَالَ: سَمِعْتُ أَبَا الْعَالِيَةِ، يَقُولُ: حَدَّثَنِي ابْنُ عَمِّ نَبِيِّكُمْ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، يَعْنِي ابْنَ عَبَّاسٍ، قَالَ: ذَكَرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حِينَ أُسْرِيَ بِهِ، فَقَالَ: «مُوسَى آدَمُ، طُوَالٌ، كَأَنَّهُ مِنْ رِجَالِ شَنُوءَةَ»، وَقَالَ: «عِيسَى جَعْدٌ مَرْبُوعٌ»، وَذَكَرَ مَالِكًا خَازِ
+traduction: Qatada reported that he heard Abu al-'Aliya saying that the cousin of your Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ), i. e. Ibn Abbas, told him: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ), while narrating his night journey observed: Musa (peace be upon him) was a man of high stature as if he was of the people of the Shanu'a (tribe), and Jesus was a well-built person having curly hair. He also mentioned Malik, the guardian of Hell, and Dajjal.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، قَالَ ابْنُ الْمُثَنَّى: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قَالَ: سَمِعْتُ أَبَا الْعَالِيَةِ، يَقُولُ: حَدَّثَنِي ابْنُ عَمِّ نَبِيِّكُمْ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، يَعْنِي ابْنَ عَبَّاسٍ، قَالَ: ذ
+::ZOR//FICHE_MUSLIM_418::

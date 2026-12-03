@@ -1,0 +1,15 @@
+textid: muslim:4883
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4883
+arabe: حَدَّثَنَا زَكَرِيَّا بْنُ يَحْيَى بْنِ صَالِحٍ الْمِصْرِيُّ، حَدَّثَنَا الْمُفَضَّلُ يَعْنِي ابْنَ فَضَالَةَ، عَنْ عَيَّاشٍ وَهُوَ ابْنُ عَبَّاسٍ الْقِتْبَانِيُّ، عَنْ عَبْدِ اللهِ بْنِ يَزِيدَ أَبِي عَبْدِ الرَّحْمَنِ الْحُبُلِيِّ، عَنْ عَبْدِ اللهِ بْنِ عَمْرِو بْنِ الْعَاصِ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ «يُغْفَرُ لِلشَّهِيدِ كُلُّ ذَنْبٍ إِلَّا الدَّيْنَ»
+traduction: It has been reported on the authority of 'Amr b. al-'As that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: All the sins of a Shahid (martyr) are forgiven except debt.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا زَكَرِيَّا بْنُ يَحْيَى بْنِ صَالِحٍ الْمِصْرِيُّ، حَدَّثَنَا الْمُفَضَّلُ يَعْنِي ابْنَ فَضَالَةَ، عَنْ عَيَّاشٍ وَهُوَ ابْنُ عَبَّاسٍ الْقِتْبَانِيُّ، عَنْ عَبْدِ اللهِ بْنِ يَزِيدَ أَبِي عَبْدِ الرَّحْمَنِ الْحُبُلِيِّ، عَنْ عَبْدِ اللهِ بْنِ عَمْرِو بْنِ الْعَاصِ، أَنَّ رَسُولَ اللهِ 
+::ZOR//FICHE_MUSLIM_4883::

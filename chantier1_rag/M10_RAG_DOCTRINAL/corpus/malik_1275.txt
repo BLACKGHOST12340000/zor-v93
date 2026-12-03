@@ -1,0 +1,15 @@
+textid: malik:1275
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1275
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ ابْنَ شِهَابٍ، يَقُولُ عِدَّةُ الْمُطَلَّقَةِ الأَقْرَاءُ وَإِنْ تَبَاعَدَتْ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he heard Ibn Shihab say, "The\nidda of the divorced woman is reckoned by the menstrual cycles even if\nshe is estranged ." (The reason the idda is normally reckoned by the\nmenstrual cycle is to see whether the woman is pregnant or not.)'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ ابْنَ شِهَابٍ، يَقُولُ عِدَّةُ الْمُطَلَّقَةِ الأَقْرَاءُ وَإِنْ تَبَاعَدَتْ ‏.‏
+::ZOR//FICHE_MALIK_1275::

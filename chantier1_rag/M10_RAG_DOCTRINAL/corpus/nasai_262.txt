@@ -1,0 +1,15 @@
+textid: nasai:262
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:262
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا هِشَامُ بْنُ عَبْدِ الْمَلِكِ، قال: أَنْبَأَنَا شُعْبَةُ، ح وَأَنْبَأَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا يَحْيَى، عَنْ شُعْبَةَ، وَاللَّفْظُ لَهُ، عَنْ عَلِيِّ بْنِ مُدْرِكٍ، عَنْ أَبِي زُرْعَةَ، عَنْ عَبْدِ اللَّهِ بْنِ نُجَيٍّ، عَنْ أَبِيهِ، عَنْعَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا تَدْخُلُ الْمَلَائِكَةُ بَيْتًا فِيهِ صُورَةٌ وَلَا كَلْبٌ وَلَا جُنُبٌ .
+traduction: It was narrated from 'Ali that the Prophet (ﷺ) said: The angels do not enter a house where there is an image, a dog or a Junub person.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا هِشَامُ بْنُ عَبْدِ الْمَلِكِ، قال: أَنْبَأَنَا شُعْبَةُ، ح وَأَنْبَأَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا يَحْيَى، عَنْ شُعْبَةَ، وَاللَّفْظُ لَهُ، عَنْ عَلِيِّ بْنِ مُدْرِكٍ، عَنْ أَبِي زُرْعَةَ، عَنْ عَبْدِ اللَّهِ بْنِ نُجَيّ
+::ZOR//FICHE_NASAI_262::

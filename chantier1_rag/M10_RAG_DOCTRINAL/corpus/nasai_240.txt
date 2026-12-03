@@ -1,0 +1,15 @@
+textid: nasai:240
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:240
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، عَنْ مُحَمَّدٍ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ عَاصِمٍ، ح وأَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْعَاصِمٍ، عَنْ مُعَاذَةَ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قالت: كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ إِنَاءِ وَاحِدٍ يُبَادِرُنِي وَأُبَادِرُهُ، حَتَّى يَقُولَ: دَعِي لِي، وَأَقُولُ أَنَا: دَعْ لِي . قَالَ سُوَيْدٌ: يُبَادِرُنِي وَأُبَادِرُهُ، فَأَقُولُ: دَعْ لِي، دَعْ لِي.
+traduction: It was narrated that 'Aishah said: I used to perform Ghusl - the Messenger of Allah (ﷺ) and I - from one vessel. He would compete with me and I would with him until he would say: 'Leave me some' and I would say: 'Leave me some.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، عَنْ مُحَمَّدٍ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ عَاصِمٍ، ح وأَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْعَاصِمٍ، عَنْ مُعَاذَةَ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قالت: كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَ
+::ZOR//FICHE_NASAI_240::

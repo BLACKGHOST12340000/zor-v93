@@ -1,0 +1,15 @@
+textid: muslim:6067
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6067
+arabe: حَدَّثَنَا شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا جَرِيرُ بْنُ حَازِمٍ، حَدَّثَنَا قَتَادَةُ، قَالَ: قُلْتُ لِأَنَسِ بْنِ مَالِكٍ: كَيْفَ كَانَ شَعَرُ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ قَالَ: كَانَ شَعَرًا رَجِلًا لَيْسَ بِالْجَعْدِ وَلَا السَّبْطِ بَيْنَ أُذُنَيْهِ وَعَاتِقِهِ
+traduction: Qatada reported: I asked Anas b. Malik: How was the hair of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ )? Thereupon he said: His hair was neither very curly nor very straight, and they hung over his shoulders and earlobes.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا جَرِيرُ بْنُ حَازِمٍ، حَدَّثَنَا قَتَادَةُ، قَالَ: قُلْتُ لِأَنَسِ بْنِ مَالِكٍ: كَيْفَ كَانَ شَعَرُ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ قَالَ: كَانَ شَعَرًا رَجِلًا لَيْسَ بِالْجَعْدِ وَلَا السَّبْطِ بَيْنَ أُذُنَيْهِ وَعَاتِقِهِ
+::ZOR//FICHE_MUSLIM_6067::

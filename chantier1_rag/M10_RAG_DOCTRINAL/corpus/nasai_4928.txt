@@ -1,0 +1,15 @@
+textid: nasai:4928
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4928
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، أَنَّهَا سَمِعَتْ عَائِشَةَ، تَقُولُ: يُقْطَعُ فِي رُبْعِ دِينَارٍ فَصَاعِدًا ، قَالَ أَبُو عَبْد الرَّحْمَنِ: هَذَا الصَّوَابُ مِنْ حَدِيثِ يَحْيَى.
+traduction: It was narrated from 'Amrah that she heard 'Aishah say: The hand of the thief is to be cut off for one-quarter of a Dinar or more. (Sahih) Abu 'Abdur-Rahman (An-Nasai) said: This is the correct version of the narration of Yahya.
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ عَمْرَةَ، أَنَّهَا سَمِعَتْ عَائِشَةَ، تَقُولُ: يُقْطَعُ فِي رُبْعِ دِينَارٍ فَصَاعِدًا ، قَالَ أَبُو عَبْد الرَّحْمَنِ: هَذَا الصَّوَابُ مِنْ حَدِيثِ يَحْيَى.
+::ZOR//FICHE_NASAI_4928::

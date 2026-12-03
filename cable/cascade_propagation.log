@@ -1,0 +1,200 @@
+[2026-11-30 20:57:48]   TTL atteint (depth 3, ttl 0)
+[2026-11-30 20:57:48]   TTL atteint (depth 3, ttl 0)
+[2026-11-30 20:57:48] [EPIDEMIC SUMMARY] Pulse 35375acb4256645a | Origin: groq | Total: 7 | OK 7 | KO 0 | Max depth: 2
+[2026-11-30 21:22:05] [EPIDEMIC] Debut diffusion de groq (cycle 34, pulse f83241554a1fc1a8, TTL=3)
+[2026-11-30 21:22:05] [EPIDEMIC] groq (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-11-30 21:23:21]   groq-relay rejoint la file (depth 1, ttl 2)
+[2026-11-30 21:23:21]   groq-ai rejoint la file (depth 1, ttl 2)
+[2026-11-30 21:23:21] [EPIDEMIC] groq-relay (depth 1, ttl 2) -> 1 vecteur(s)
+[2026-11-30 21:23:21]   default rejoint la file (depth 2, ttl 1)
+[2026-11-30 21:23:21] [EPIDEMIC] groq-ai (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-11-30 21:23:21]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-11-30 21:23:21] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-11-30 21:23:21]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-11-30 21:23:21] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-11-30 21:23:21]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-11-30 21:23:21]   TTL atteint (depth 3, ttl 0)
+[2026-11-30 21:23:21]   TTL atteint (depth 3, ttl 0)
+[2026-11-30 21:23:21] [EPIDEMIC SUMMARY] Pulse f83241554a1fc1a8 | Origin: groq | Total: 7 | OK 7 | KO 0 | Max depth: 2
+[2026-11-30 21:46:39] [EPIDEMIC] Debut diffusion de groq (cycle 35, pulse 6ca7820acfed1339, TTL=3)
+[2026-11-30 21:46:39] [EPIDEMIC] groq (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-11-30 21:46:50]   groq-relay rejoint la file (depth 1, ttl 2)
+[2026-11-30 21:46:50]   groq-ai rejoint la file (depth 1, ttl 2)
+[2026-11-30 21:46:50] [EPIDEMIC] groq-relay (depth 1, ttl 2) -> 1 vecteur(s)
+[2026-11-30 21:46:50]   default rejoint la file (depth 2, ttl 1)
+[2026-11-30 21:46:50] [EPIDEMIC] groq-ai (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-11-30 21:46:50]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-11-30 21:46:50] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-11-30 21:46:50]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-11-30 21:46:50] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-11-30 21:46:50]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-11-30 21:46:50]   TTL atteint (depth 3, ttl 0)
+[2026-11-30 21:46:50]   TTL atteint (depth 3, ttl 0)
+[2026-11-30 21:46:50] [EPIDEMIC SUMMARY] Pulse 6ca7820acfed1339 | Origin: groq | Total: 7 | OK 7 | KO 0 | Max depth: 2
+[2026-11-30 22:15:27] [EPIDEMIC] Debut diffusion de groq (cycle 36, pulse 2d863d315d296bbc, TTL=3)
+[2026-11-30 22:15:27] [EPIDEMIC] groq (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-11-30 22:15:32]   groq-relay rejoint la file (depth 1, ttl 2)
+[2026-11-30 22:15:32]   groq-ai rejoint la file (depth 1, ttl 2)
+[2026-11-30 22:15:32] [EPIDEMIC] groq-relay (depth 1, ttl 2) -> 1 vecteur(s)
+[2026-11-30 22:15:32]   default rejoint la file (depth 2, ttl 1)
+[2026-11-30 22:15:32] [EPIDEMIC] groq-ai (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-11-30 22:15:32]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-11-30 22:15:32] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-11-30 22:15:32]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-11-30 22:15:32] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-11-30 22:15:32]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-11-30 22:15:32]   TTL atteint (depth 3, ttl 0)
+[2026-11-30 22:15:32]   TTL atteint (depth 3, ttl 0)
+[2026-11-30 22:15:32] [EPIDEMIC SUMMARY] Pulse 2d863d315d296bbc | Origin: groq | Total: 7 | OK 7 | KO 0 | Max depth: 2
+[2026-12-01 08:17:30] [EPIDEMIC] Pulse deja emis (sig 011cbc4d68040d9d) -> skip
+[2026-12-01 08:22:32] [EPIDEMIC] Pulse deja emis (sig be228f01130846a7) -> skip
+[2026-12-01 08:27:33] [EPIDEMIC] Pulse deja emis (sig 0476b28f9e4d0ba6) -> skip
+[2026-12-01 08:32:35] [EPIDEMIC] Pulse deja emis (sig 5567be1343e5a034) -> skip
+[2026-12-01 08:37:36] [EPIDEMIC] Pulse deja emis (sig df36740c8400f981) -> skip
+[2026-12-01 08:42:38] [EPIDEMIC] Pulse deja emis (sig 14010d05b03ae1d5) -> skip
+[2026-12-01 08:47:39] [EPIDEMIC] Pulse deja emis (sig ddb8ea7a4cb8c694) -> skip
+[2026-12-01 08:52:46] [EPIDEMIC] Pulse deja emis (sig 46ed2e232359c03a) -> skip
+[2026-12-01 08:57:47] [EPIDEMIC] Pulse deja emis (sig 88935089a46a385e) -> skip
+[2026-12-01 09:02:49] [EPIDEMIC] Pulse deja emis (sig 2456eb8bee88389b) -> skip
+[2026-12-01 09:07:51] [EPIDEMIC] Pulse deja emis (sig fab8cfee73974d56) -> skip
+[2026-12-01 09:12:52] [EPIDEMIC] Pulse deja emis (sig 31b0734a8cb669e6) -> skip
+[2026-12-01 09:17:54] [EPIDEMIC] Pulse deja emis (sig 3aea84f5b995a17c) -> skip
+[2026-12-01 09:35:37] [EPIDEMIC] Pulse deja emis (sig 81ed6b57d4d6c0b4) -> skip
+[2026-12-01 09:41:53] [EPIDEMIC] Pulse deja emis (sig 67b4eb4c6f57ed5f) -> skip
+[2026-12-01 09:46:54] [EPIDEMIC] Pulse deja emis (sig 1805a3f3093e7999) -> skip
+[2026-12-01 09:51:56] [EPIDEMIC] Pulse deja emis (sig 8165e976cbc5754c) -> skip
+[2026-12-01 09:56:58] [EPIDEMIC] Pulse deja emis (sig 65ea94e7ae2a82c1) -> skip
+[2026-12-01 10:02:00] [EPIDEMIC] Pulse deja emis (sig 132279f32371a14b) -> skip
+[2026-12-01 10:07:02] [EPIDEMIC] Pulse deja emis (sig 54400bebee1ad944) -> skip
+[2026-12-01 10:12:03] [EPIDEMIC] Pulse deja emis (sig 6007ef89aa6835f1) -> skip
+[2026-12-01 10:17:05] [EPIDEMIC] Pulse deja emis (sig 916486160e7e6453) -> skip
+[2026-12-01 10:22:12] [EPIDEMIC] Pulse deja emis (sig 2a3c5de8c1a3c4c8) -> skip
+[2026-12-01 10:27:14] [EPIDEMIC] Pulse deja emis (sig dec87be82215cada) -> skip
+[2026-12-01 10:32:15] [EPIDEMIC] Pulse deja emis (sig 85447249b2cdabc2) -> skip
+[2026-12-01 10:37:24] [EPIDEMIC] Pulse deja emis (sig fd32aaf9823b766f) -> skip
+[2026-12-01 10:42:25] [EPIDEMIC] Pulse deja emis (sig f995f73dd2a45330) -> skip
+[2026-12-01 10:47:32] [EPIDEMIC] Pulse deja emis (sig 56f466e4a2770987) -> skip
+[2026-12-01 10:52:34] [EPIDEMIC] Pulse deja emis (sig b3413c401631f249) -> skip
+[2026-12-01 10:57:35] [EPIDEMIC] Pulse deja emis (sig 19613a7a91bec252) -> skip
+[2026-12-01 11:02:37] [EPIDEMIC] Pulse deja emis (sig 37e59061feb464d9) -> skip
+[2026-12-01 11:07:38] [EPIDEMIC] Pulse deja emis (sig 2a3cc2f25133bbfd) -> skip
+[2026-12-01 11:13:57] [EPIDEMIC] Pulse deja emis (sig b65f18d1673f21b4) -> skip
+[2026-12-01 11:14:41] [EPIDEMIC] Pulse deja emis (sig 011cbc4d68040d9d) -> skip
+[2026-12-01 11:18:30] [EPIDEMIC] Pulse deja emis (sig 011cbc4d68040d9d) -> skip
+[2026-12-01 11:23:43] [EPIDEMIC] Pulse deja emis (sig be228f01130846a7) -> skip
+[2026-12-01 11:28:55] [EPIDEMIC] Pulse deja emis (sig 0476b28f9e4d0ba6) -> skip
+[2026-12-01 11:28:55] [EPIDEMIC] Debut diffusion de openrouter (cycle 3, pulse 93cb5cf69ab21740, TTL=3)
+[2026-12-01 11:28:55] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 11:28:57]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 11:28:57]   openrouter-ai rejoint la file (depth 1, ttl 2)
+[2026-12-01 11:28:57] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 11:28:57]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 11:28:57]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 11:28:57] [EPIDEMIC] openrouter-ai (depth 1, ttl 2) -> 1 vecteur(s)
+[2026-12-01 11:28:57] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 11:28:57]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 11:28:57] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 11:28:57]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 11:28:57]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 11:28:57]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 11:28:57] [EPIDEMIC SUMMARY] Pulse 93cb5cf69ab21740 | Origin: openrouter | Total: 7 | OK 7 | KO 0 | Max depth: 2
+[2026-12-01 11:34:58] [EPIDEMIC] Pulse deja emis (sig 5567be1343e5a034) -> skip
+[2026-12-01 11:43:55] [EPIDEMIC] Pulse deja emis (sig df36740c8400f981) -> skip
+[2026-12-01 11:49:08] [EPIDEMIC] Pulse deja emis (sig 14010d05b03ae1d5) -> skip
+[2026-12-01 11:54:23] [EPIDEMIC] Pulse deja emis (sig ddb8ea7a4cb8c694) -> skip
+[2026-12-01 12:06:48] [EPIDEMIC] Pulse deja emis (sig 46ed2e232359c03a) -> skip
+[2026-12-01 12:11:53] [EPIDEMIC] Pulse deja emis (sig 88935089a46a385e) -> skip
+[2026-12-01 12:11:53] [EPIDEMIC] Debut diffusion de openrouter (cycle 9, pulse e7a0656059153f50, TTL=3)
+[2026-12-01 12:11:53] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 12:11:55]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:11:55] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 12:11:55]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:11:55]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:11:55] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:11:55]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:11:55] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:11:55]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:11:55]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:11:55]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:11:55] [EPIDEMIC SUMMARY] Pulse e7a0656059153f50 | Origin: openrouter | Total: 6 | OK 5 | KO 1 | Max depth: 2
+[2026-12-01 12:17:00] [EPIDEMIC] Pulse deja emis (sig 2456eb8bee88389b) -> skip
+[2026-12-01 12:17:00] [EPIDEMIC] Debut diffusion de openrouter (cycle 10, pulse b7fd889ab2a211b2, TTL=3)
+[2026-12-01 12:17:00] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 12:17:02]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:17:02]   openrouter-ai rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:17:02] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 12:17:02]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:17:02]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:17:02] [EPIDEMIC] openrouter-ai (depth 1, ttl 2) -> 1 vecteur(s)
+[2026-12-01 12:17:02] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:17:02]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:17:02] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:17:02]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:17:02]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:17:02]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:17:02] [EPIDEMIC SUMMARY] Pulse b7fd889ab2a211b2 | Origin: openrouter | Total: 7 | OK 7 | KO 0 | Max depth: 2
+[2026-12-01 12:22:16] [EPIDEMIC] Pulse deja emis (sig fab8cfee73974d56) -> skip
+[2026-12-01 12:22:16] [EPIDEMIC] Debut diffusion de openrouter (cycle 11, pulse b871317011585971, TTL=3)
+[2026-12-01 12:22:16] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 12:22:17]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:22:17]   openrouter-ai rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:22:17] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 12:22:17]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:22:17]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:22:17] [EPIDEMIC] openrouter-ai (depth 1, ttl 2) -> 1 vecteur(s)
+[2026-12-01 12:22:17] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:22:17]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:22:17] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:22:17]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:22:17]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:22:17]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:22:17] [EPIDEMIC SUMMARY] Pulse b871317011585971 | Origin: openrouter | Total: 7 | OK 7 | KO 0 | Max depth: 2
+[2026-12-01 12:27:29] [EPIDEMIC] Pulse deja emis (sig 31b0734a8cb669e6) -> skip
+[2026-12-01 12:32:47] [EPIDEMIC] Pulse deja emis (sig 3aea84f5b995a17c) -> skip
+[2026-12-01 12:32:47] [EPIDEMIC] Debut diffusion de openrouter (cycle 13, pulse f9f77a02af7435ce, TTL=3)
+[2026-12-01 12:32:47] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 12:32:48]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:32:48]   openrouter-ai rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:32:48] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 12:32:48]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:32:48]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:32:48] [EPIDEMIC] openrouter-ai (depth 1, ttl 2) -> 1 vecteur(s)
+[2026-12-01 12:32:48] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:32:48]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:32:48] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:32:48]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:32:48]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:32:48]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:32:48] [EPIDEMIC SUMMARY] Pulse f9f77a02af7435ce | Origin: openrouter | Total: 7 | OK 7 | KO 0 | Max depth: 2
+[2026-12-01 12:38:02] [EPIDEMIC] Pulse deja emis (sig 81ed6b57d4d6c0b4) -> skip
+[2026-12-01 12:40:10] [EPIDEMIC] Pulse deja emis (sig 011cbc4d68040d9d) -> skip
+[2026-12-01 12:40:10] [EPIDEMIC] Debut diffusion de openrouter (cycle 1, pulse 0a7c2ce0d1f6a27a, TTL=3)
+[2026-12-01 12:40:10] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 12:40:10]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 12:40:10] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 12:40:10]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:40:10]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 12:40:10] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:40:11]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:40:11] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 12:40:11]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 12:40:11]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:40:11]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 12:40:11] [EPIDEMIC SUMMARY] Pulse 0a7c2ce0d1f6a27a | Origin: openrouter | Total: 6 | OK 5 | KO 1 | Max depth: 2
+[2026-12-01 12:50:45] [EPIDEMIC] Pulse deja emis (sig b8eceb180e6302a6) -> skip
+[2026-12-01 13:00:54] [EPIDEMIC] Debut diffusion de openrouter (cycle 5, pulse 3e03f83b60727de1, TTL=3)
+[2026-12-01 13:00:54] [EPIDEMIC] openrouter (depth 0, ttl 3) -> 2 vecteur(s)
+[2026-12-01 13:00:54]   openrouter-relay rejoint la file (depth 1, ttl 2)
+[2026-12-01 13:00:54] [EPIDEMIC] openrouter-relay (depth 1, ttl 2) -> 2 vecteur(s)
+[2026-12-01 13:00:54]   default rejoint la file (depth 2, ttl 1)
+[2026-12-01 13:00:54]   zor-relay-1 rejoint la file (depth 2, ttl 1)
+[2026-12-01 13:00:54] [EPIDEMIC] default (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 13:00:54]   default-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 13:00:54] [EPIDEMIC] zor-relay-1 (depth 2, ttl 1) -> 1 vecteur(s)
+[2026-12-01 13:00:54]   zor-relay-1-relay rejoint la file (depth 3, ttl 0)
+[2026-12-01 13:00:54]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 13:00:54]   TTL atteint (depth 3, ttl 0)
+[2026-12-01 13:00:54] [EPIDEMIC SUMMARY] Pulse 3e03f83b60727de1 | Origin: openrouter | Total: 6 | OK 5 | KO 1 | Max depth: 2
+[2026-12-01 13:05:58] [EPIDEMIC] Pulse deja emis (sig 14010d05b03ae1d5) -> skip
+[2026-12-01 13:11:44] [EPIDEMIC] Pulse deja emis (sig ddb8ea7a4cb8c694) -> skip
+[2026-12-01 14:06:28] [EPIDEMIC] Pulse deja emis (sig be228f01130846a7) -> skip

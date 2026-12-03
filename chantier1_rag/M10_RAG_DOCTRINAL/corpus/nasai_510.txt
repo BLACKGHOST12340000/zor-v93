@@ -1,0 +1,15 @@
+textid: nasai:510
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:510
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ أَبِي بَكْرِ بْنِ عُثْمَانَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، قال: سَمِعْتُ أَبَا أُمَامَةَ بْنَ سَهْلٍ، يَقُولُ: صَلَّيْنَا مَعَ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ الظُّهْرَ، ثُمَّ خَرَجْنَا حَتَّى دَخَلْنَا عَلَى أَنَسِ بْنِ مَالِكٍ، فَوَجَدْنَاهُ يُصَلِّي الْعَصْرَ، قُلْتُ: يَا عَمِّ، مَا هَذِهِ الصَّلَاةُ الَّتِي صَلَّيْتَ ؟ قَالَ: الْعَصْرَ، وَهَذِهِ صَلَاةُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الَّتِي كُنَّا نُصَلِّي 
+traduction: It was narrated that Abu Bakr bin 'Uthman bin Sahl bin Hunaif said: I heard Abu Umamah bin Sahl say: 'We prayed Zuhr with 'Umar bin 'Abdul-'Aziz, then we went out and entered upon Anas bin Malik, and we found him praying 'Asr.' I said: O uncle, what is this prayer that you prayed? He said: 'Asr; this is the prayer of the Messenger of Allah (ﷺ) that we used to pray with him.
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ أَبِي بَكْرِ بْنِ عُثْمَانَ بْنِ سَهْلِ بْنِ حُنَيْفٍ، قال: سَمِعْتُ أَبَا أُمَامَةَ بْنَ سَهْلٍ، يَقُولُ: صَلَّيْنَا مَعَ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ الظُّهْرَ، ثُمَّ خَرَجْنَا حَتَّى دَخَلْنَا عَلَى أَنَسِ بْنِ مَالِكٍ، فَوَ
+::ZOR//FICHE_NASAI_510::

@@ -1,0 +1,15 @@
+textid: ibnmajah:500
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:500
+arabe: حَدَّثَنَا أَبُو مُصْعَبٍ، حَدَّثَنَا عَبْدُ الْمُهَيْمِنِ بْنُ عَبَّاسِ بْنِ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيُّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَضْمِضُوا مِنَ اللَّبَنِ فَإِنَّ لَهُ دَسَمًا .
+traduction: Abdul-Muhaimin bin 'Abbas bin Sahl bin Sa'd As-Sa'di narraed from his father, from his grandfather, that: The Messenger of Allah said: Rinse your mouths after drinking milk, for it has some greasiness in it.
+grade: sahih
+chapitre: 2 - The Book of Purification and its Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو مُصْعَبٍ، حَدَّثَنَا عَبْدُ الْمُهَيْمِنِ بْنُ عَبَّاسِ بْنِ سَهْلِ بْنِ سَعْدٍ السَّاعِدِيُّ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَضْمِضُوا مِنَ اللَّبَنِ فَإِنَّ لَهُ دَسَمًا .
+::ZOR//FICHE_IBNMAJAH_500::

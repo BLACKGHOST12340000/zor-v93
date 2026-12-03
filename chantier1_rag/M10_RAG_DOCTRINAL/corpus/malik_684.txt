@@ -1,0 +1,15 @@
+textid: malik:684
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:684
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ سَعْدَ بْنَ أَبِي وَقَّاصٍ، وَعَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَا يَحْتَجِمَانِ وَهُمَا صَائِمَانِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ibn Shihab that Sad ibn Abi\nWaqqas and Abdullah ibn Umar used to be cupped while they were\nfasting.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Fasting
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ سَعْدَ بْنَ أَبِي وَقَّاصٍ، وَعَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَا يَحْتَجِمَانِ وَهُمَا صَائِمَانِ ‏.‏
+::ZOR//FICHE_MALIK_684::

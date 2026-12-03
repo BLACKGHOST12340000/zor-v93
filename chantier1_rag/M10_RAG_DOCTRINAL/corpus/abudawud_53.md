@@ -1,0 +1,14 @@
+textid: abudawud:53
+rang: N3
+livre: Sunan Abu Dawud
+ecole: salafi
+edition: fawazahmed0/hadith-api (Sunnah.com source)
+lieu: abudawud:53
+grade: Sahih
+arabe: حَدَّثَنَا يَحْيَى بْنُ مَعِينٍ، حَدَّثَنَا وَكِيعٌ، عَنْ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، عَنْ مُصْعَبِ بْنِ شَيْبَةَ، عَنْ طَلْقِ بْنِ حَبِيبٍ، عَنِ ابْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ، قَالَتْ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏ "‏ عَشْرٌ مِنَ الْفِطْرَةِ قَصُّ الشَّارِبِ وَإِعْفَاءُ اللِّحْيَةِ وَالسِّوَاكُ وَالاِسْتِنْشَاقُ بِالْمَاءِ وَقَصُّ الأَظْفَارِ وَغَسْلُ الْبَرَاجِمِ وَنَتْفُ الإِبِطِ وَحَلْقُ الْعَانَةِ وَانْتِقَاصُ الْمَاءِ ‏"‏ ‏.‏ يَعْنِي الاِسْتِنْجَاءَ بِالْمَاءِ ‏.‏ قَالَ زَكَرِيَّا قَالَ مُصْعَبٌ وَنَسِيتُ الْعَاشِرَةَ إِلاَّ أَنْ تَكُونَ الْمَضْمَضَةَ ‏.‏
+traduction: Narrated Aisha, Ummul Mu'minin: The Messenger of Allah (ﷺ) said: Ten are the acts according to fitrah (nature): clipping the moustache, letting the beard grow, using the tooth-stick, cleansing the nose (Al-Istinshaq) with water, cutting the nails, washing the finger joints, plucking the hair under the arm-pits, shaving the pubes, and cleansing one's private parts (after easing or urinating) with water. The narrator said: I have forgotten the tenth, but it may have been rinsing the mouth
+url: https://sunnah.com/abudawud:53
+date_releve: 2026-11-26
+verification: Grade >= Hasan per Sahih
+excerpt: Narrated Aisha, Ummul Mu'minin: The Messenger of Allah (ﷺ) said: Ten are the acts according to fitrah (nature): clipping the moustache, letting the beard grow, using the tooth-stick, cleansing the nos...
+::ZOR//FICHE_HADITH::

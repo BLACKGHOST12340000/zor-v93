@@ -1,0 +1,15 @@
+textid: ahmad:222
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:222
+arabe: حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا عَاصِمٌ الْأَحْوَلُ، عَنْ عَبْدِ اللَّهِ بْنِ سَرْجِسَ، قَالَ رَأَيْتُ الْأُصَيْلِعَ يَعْنِي عُمَرَ رَضِيَ اللَّهُ عَنْهُ يُقَبِّلُ الْحَجَرَ وَيَقُولُ إِنِّي لَأُقَبِّلُكَ وَأَعْلَمُ أَنَّكَ حَجَرٌ لَا تَنْفَعُ وَلَا تَضُرُّ وَلَوْلَا أَنِّي رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُقَبِّلُكَ لَمْ أُقَبِّلْكَ‏.‏
+traduction: {'narrator': "It\xa0was\xa0narrated\xa0that\xa0'Abdullah\xa0bin\xa0Sarjis\xa0said:", 'text': "I\xa0saw the\xa0bald\xa0one, meaning\xa0'Umar (رضي الله عنه), kiss\xa0the [Black)\xa0Stone\xa0and\xa0say:\xa0I\xa0am kissing\xa0you\xa0and\xa0I know that you\xa0are\xa0only\xa0a\xa0stone\xa0and\xa0cannot bring\xa0any\nbenefit\xa0or\xa0ward\xa0off\xa0any\xa0harm, were\xa0it not that I\xa0saw the\xa0Messenger of Allah\xa0رضي الله عنه kiss\xa0you, I would\xa0not have\xa0kissed\xa0you,"}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا عَاصِمٌ الْأَحْوَلُ، عَنْ عَبْدِ اللَّهِ بْنِ سَرْجِسَ، قَالَ رَأَيْتُ الْأُصَيْلِعَ يَعْنِي عُمَرَ رَضِيَ اللَّهُ عَنْهُ يُقَبِّلُ الْحَجَرَ وَيَقُولُ إِنِّي لَأُقَبِّلُكَ وَأَعْلَمُ أَنَّكَ حَجَرٌ لَا تَنْفَعُ وَلَا تَضُرُّ وَلَوْلَا أَنِّي رَأَيْتُ رَسُولَ
+::ZOR//FICHE_AHMAD_222::

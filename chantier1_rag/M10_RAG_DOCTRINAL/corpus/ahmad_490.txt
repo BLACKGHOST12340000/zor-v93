@@ -1,0 +1,15 @@
+textid: ahmad:490
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:490
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنْ أُمِّ مُوسَى، قَالَتْ كَانَ عُثْمَانُ مِنْ أَجْمَلِ النَّاسِ‏.‏
+traduction: {'narrator': 'It was narrated that Umm Moosa said:', 'text': '`Uthman was the most handsome of people.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنْ أُمِّ مُوسَى، قَالَتْ كَانَ عُثْمَانُ مِنْ أَجْمَلِ النَّاسِ‏.‏
+::ZOR//FICHE_AHMAD_490::

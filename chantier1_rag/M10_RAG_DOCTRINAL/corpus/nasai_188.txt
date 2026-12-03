@@ -1,0 +1,15 @@
+textid: nasai:188
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:188
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا سُفْيَانُ، عَنْ الْأَغَرِّ وَهوَ ابْنُ الصَّبَّاحِ، عَنْ خَلِيفَةَ بْنِ حُصَيْنٍ، عَنْ قَيْسِ بْنِ عَاصِمٍ، أَنَّهُ أَسْلَمَ فَأَمَرَهُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يَغْتَسِلَ بِمَاءٍ وَسِدْرٍ .
+traduction: It was narrated from Qais bin 'Asim that he accepted Islam, and the Prophet commanded him to perform Ghusl with water and lotus leaves.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا سُفْيَانُ، عَنْ الْأَغَرِّ وَهوَ ابْنُ الصَّبَّاحِ، عَنْ خَلِيفَةَ بْنِ حُصَيْنٍ، عَنْ قَيْسِ بْنِ عَاصِمٍ، أَنَّهُ أَسْلَمَ فَأَمَرَهُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يَغْتَسِلَ بِمَاءٍ وَسِدْرٍ .
+::ZOR//FICHE_NASAI_188::

@@ -1,0 +1,15 @@
+textid: ibnmajah:3291
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3291
+arabe: حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، ثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، ثَنَا إِبْرَاهِيمُ الْهَجَرِيُّ، عَنْ أَبِي الْأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا جَاءَ خَادِمُ أَحَدِكُمْ بِطَعَامِهِ، فَلْيُقْعِدْهُ مَعَهُ، وَلِيُنَاوِلْهُ مِنْهُ، فَإِنَّهُ هُوَ الَّذِي وَلِيَ حَرَّهُ وَدُخَانَهُ .
+traduction: It was narrated from ‘Abdullah that the Messenger of Allah (ﷺ) said: “When the servant of anyone of you brings his food, let him make him sit down with him or give him some of it, for he is the one who put up with its heat and smoke.”
+grade: sahih
+chapitre: 31 - The Chapter on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، ثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، ثَنَا إِبْرَاهِيمُ الْهَجَرِيُّ، عَنْ أَبِي الْأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا جَاءَ خَادِمُ أَحَدِكُمْ بِطَعَامِهِ، فَلْيُقْعِدْهُ مَعَهُ، وَلِيُنَاوِلْهُ مِنْهُ،
+::ZOR//FICHE_IBNMAJAH_3291::

@@ -1,0 +1,15 @@
+textid: nasai:5592
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5592
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، عَنْ إِسْمَاعِيلَ، عَنْ مُحَمَّدٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى أَنْ يُنْبَذَ فِي الدُّبَّاءِ، وَالْمُزَفَّتِ، وَالنَّقِيرِ، وَالْحَنْتَمِ، وَكُلُّ مُسْكِرٍ حَرَامٌ .
+traduction: It was narrated from Abu Hurairah that: The Messenger of Allah [SAW] forbade soaking (fruits) in Ad-Dubba', Al-Muzaffat, An-Naqir, Al-Hantam, and every intoxicant is unlawful.
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، عَنْ إِسْمَاعِيلَ، عَنْ مُحَمَّدٍ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى أَنْ يُنْبَذَ فِي الدُّبَّاءِ، وَالْمُزَفَّتِ، وَالنَّقِيرِ، وَالْحَنْتَمِ، وَكُلُّ مُسْكِرٍ حَرَامٌ .
+::ZOR//FICHE_NASAI_5592::

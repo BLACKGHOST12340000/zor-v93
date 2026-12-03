@@ -1,0 +1,15 @@
+textid: nasai:2864
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2864
+arabe: أَخْبَرَنَا شُعَيْبُ بْنُ يُوسُفَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالَا: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ حَجَّاجِ بْنِ الصَّوَّافِ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، عَنْ الْحَجَّاجِ بْنِ عَمْرٍو، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ كُسِرَ أَوْ عَرِجَ فَقَدْ حَلَّ وَعَلَيْهِ حَجَّةٌ أُخْرَى ، وَسَأَلْتُ ابْنَ عَبَّاسٍ، وَأَبَا هُرَيْرَةَ، فَقَالَا صَدَقَ، وَقَالَ شُعَيْبٌ فِي حَدِيثِهِ: وَعَلَيْهِ الْحَجُّ مِنْ قَابِلٍ .
+traduction: It was narrated from Ikramah, from Al-Hajja bin Amr that the Prophet said: Whoever breaks his leg or suffers a leg injury, then he has exited Ihram, but he has to perform another Hajj. I asked Ibn 'Abbas and Abu Hurairah and the said: He spoke the thurth. And in his narration (one of the narrators) shuaib said: He has to perfom Hajj the following year.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا شُعَيْبُ بْنُ يُوسُفَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، قَالَا: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ حَجَّاجِ بْنِ الصَّوَّافِ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، عَنْ الْحَجَّاجِ بْنِ عَمْرٍو، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ كُسِر
+::ZOR//FICHE_NASAI_2864::

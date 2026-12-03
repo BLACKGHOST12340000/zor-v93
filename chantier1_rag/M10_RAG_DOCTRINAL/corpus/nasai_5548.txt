@@ -1,0 +1,15 @@
+textid: nasai:5548
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5548
+arabe: أَخْبَرَنَا الْقَاسِمُ بْنُ زَكَرِيَّا، قَالَ: أَنْبَأَنَا عُبَيْدُ اللَّهِ، عَنْ شَيْبَانَ، عَنِ الْأَعْمَشِ، عَنْ مُحَارِبِ بْنِ دِثَارٍ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الزَّبِيبُ وَالتَّمْرُ هُوَ الْخَمْرُ .
+traduction: It was narrated from Jabir that: The Prophet [SAW] said: Raisins and dried dates are Khamr.
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْقَاسِمُ بْنُ زَكَرِيَّا، قَالَ: أَنْبَأَنَا عُبَيْدُ اللَّهِ، عَنْ شَيْبَانَ، عَنِ الْأَعْمَشِ، عَنْ مُحَارِبِ بْنِ دِثَارٍ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الزَّبِيبُ وَالتَّمْرُ هُوَ الْخَمْرُ .
+::ZOR//FICHE_NASAI_5548::

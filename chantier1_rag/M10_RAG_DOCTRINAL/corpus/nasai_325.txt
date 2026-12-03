@@ -1,0 +1,15 @@
+textid: nasai:325
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:325
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: أَنْبَأَنَا شُعْبَةُ، أَنَّ مُخَارِقًا أَخْبَرَهُمْ، عَنْ طَارِقٍ أَنَّ رَجُلًا أَجْنَبَ فَلَمْ يُصَلِّ، فَأَتَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَذَكَرَ ذَلِكَ لَهُ، فَقَالَ: أَصَبْتَ، فَأَجْنَبَ رَجُلٌ آخَرَ فَتَيَمَّمَ وَصَلَّى ، فَأَتَاهُ، فَقَالَ: نَحْوَ مَا قَالَ لِلْآخَرِ يَعْنِي أَصَبْتَ.
+traduction: It was narrated from Tariq that a man became Junub and did not pray, then he came to the Prophet (ﷺ) and mentioned that to him. He said: You did the right thing. Another man became Junub and performed Tayammum and prayed, and he came to him and he said something similar to what he had told the other man - meaning, you did the right thing.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: أَنْبَأَنَا شُعْبَةُ، أَنَّ مُخَارِقًا أَخْبَرَهُمْ، عَنْ طَارِقٍ أَنَّ رَجُلًا أَجْنَبَ فَلَمْ يُصَلِّ، فَأَتَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَذَكَرَ ذَلِكَ لَهُ، فَقَالَ: أَصَبْتَ، فَأَجْنَبَ رَجُلٌ آخَرَ ف
+::ZOR//FICHE_NASAI_325::

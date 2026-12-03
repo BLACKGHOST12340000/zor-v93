@@ -1,0 +1,15 @@
+textid: muslim:1463
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1463
+arabe: دَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ سَيَّارِ بْنِ سَلَامَةَ، قَالَ: سَمِعْتُ أَبَا بَرْزَةَ، يَقُولُ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَا يُبَالِي بَعْضَ تَأْخِيرِ صَلَاةِ الْعِشَاءِ إِلَى نِصْفِ اللَّيْلِ، وَكَانَ لَا يُحِبُّ النَّوْمَ قَبْلَهَا، وَلَا الْحَدِيثَ بَعْدَهَا» قَالَ شُعْبَةُ: ثُمَّ لَقِيتُهُ مَرَّةً أُخْرَى، فَقَالَ: «أَوْ ثُلُثِ اللَّيْلِ»
+traduction: Sayyar b. Salama reported: I heard Abu Barza saying that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) did not mind some delay in the 'Isha' prayer even up to midnight and he did not like sleeping before (observing it) and talking after it. Shu'ba said: I again met him (Sayyar b. Salama) for the second time and he said: Even up to the third (part) of the night.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: دَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ سَيَّارِ بْنِ سَلَامَةَ، قَالَ: سَمِعْتُ أَبَا بَرْزَةَ، يَقُولُ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَا يُبَالِي بَعْضَ تَأْخِيرِ صَلَاةِ الْعِشَاءِ إِلَى نِصْفِ اللَّيْلِ، وَكَانَ لَا يُحِبُّ النَّو
+::ZOR//FICHE_MUSLIM_1463::

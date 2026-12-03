@@ -1,0 +1,15 @@
+textid: nasai:2186
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2186
+arabe: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، قَالَ: أَنْبَأَنَا خَالِدٌ وَهُوَ ابْنُ الْحَارِثِ، عَنْ كَهْمَسٍ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، قَالَ: قُلْتُ لِعَائِشَةَ أَكَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي صَلَاةَ الضُّحَى ؟ قَالَتْ: لَا، إِلَّا أَنْ يَجِيءَ مِنْ مَغِيبِهِ، قُلْتُ: هَلْ كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصُومُ شَهْرًا كُلَّهُ ؟ قَالَتْ: لَا، مَا عَلِمْتُ صَامَ شَهْرًا كُلَّهُ إِلَّا رَمَضَانَ، وَلَا أَفْطَرَ حَتَّى يَصُومَ مِنْ
+traduction: It was narrated that 'Abdullah bin Shaqiq said: I said to Aishah: 'Did the Messenger of Allah offer Duha prayer? She said: No, unless he was returning from a journey, I Did the Messenger of Allah fast an entire month?' She said: 'No, I do not remember him fasting any month in full apart from Ramadan, and he did not break his fast for a whole month, rather he would fast some of (each month) until he passed away. ' '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، قَالَ: أَنْبَأَنَا خَالِدٌ وَهُوَ ابْنُ الْحَارِثِ، عَنْ كَهْمَسٍ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، قَالَ: قُلْتُ لِعَائِشَةَ أَكَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي صَلَاةَ الضُّحَى ؟ قَالَتْ: لَا، إِلَّا أَنْ يَجِيءَ مِنْ مَغِيبِ
+::ZOR//FICHE_NASAI_2186::

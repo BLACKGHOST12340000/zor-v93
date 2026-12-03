@@ -1,0 +1,15 @@
+textid: muslim:884
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:884
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا يَزِيدُ يَعْنِي ابْنَ زُرَيْعٍ، عَنْ حَبِيبٍ الْمُعَلِّمِ، عَنْ عَطَاءٍ، قَالَ: قَالَ أَبُو هُرَيْرَةَ: «فِي كُلِّ صَلَاةٍ قِرَاءَةٌ فَمَا أَسْمَعَنَا النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، أَسْمَعْنَاكُمْ، وَمَا أَخْفَى مِنَّا، أَخْفَيْنَاهُ مِنْكُمْ، وَمَنْ قَرَأَ بِأُمِّ الْكِتَابِ فَقَدْ أَجْزَأَتْ عَنْهُ، وَمَنْ زَادَ فَهُوَ أَفْضَ
+traduction: Ata' reported it on the authority of Abu Huraira who said: Recitation (of Surat al-Fatiha) in every (rak'ah) of prayer in essential. (The recitation) that we listened to from the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) we made you listen to it. And that which he recited inwardly to us, we recited it inwardly for you. And he who recites Umm al-Qur'an, it is enough for him (to complete the prayer), and he who adds to it (recites some other verses of the Holy Qur'an along with Surat al-Fati
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا يَزِيدُ يَعْنِي ابْنَ زُرَيْعٍ، عَنْ حَبِيبٍ الْمُعَلِّمِ، عَنْ عَطَاءٍ، قَالَ: قَالَ أَبُو هُرَيْرَةَ: «فِي كُلِّ صَلَاةٍ قِرَاءَةٌ فَمَا أَسْمَعَنَا النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، أَسْمَعْنَاكُمْ، وَمَا أَخْفَى مِنَّا، أَخْفَيْنَاهُ مِنْكُم
+::ZOR//FICHE_MUSLIM_884::

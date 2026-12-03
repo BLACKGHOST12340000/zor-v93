@@ -1,0 +1,15 @@
+textid: nasai:5423
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5423
+arabe: أَخْبَرَنَا الْحُسَيْنُ بْنُ مَنْصُورِ بْنِ جَعْفَرٍ، قَالَ: حَدَّثَنَا مُبَشِّرُ بْنُ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا سُفْيَانُ بْنُ حُسَيْنٍ، عَنْ جَعْفَرِ بْنِ إِيَاسٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرَةَ، وَكَانَ عَامِلًا عَلَى سِجِسْتَانَ، قَالَ: كَتَبَ إِلَيَّ أَبُو بَكْرَةَ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: لَا يَقْضِيَنَّ أَحَدٌ فِي قَضَاءٍ بِقَضَاءَيْنِ، وَلَا يَقْضِي أَحَدٌ بَيْنَ خَصْمَيْنِ وَهُوَ غَضْبَانُ .
+traduction: It was narrated that 'Abdullah bin Abi Bakrah, who was a governor in Sijistan, said: Abu Bakrah wrote to me, saying: 'I heard the Messenger of Allah [SAW] say: No one should pass two judgments on one issue, and no one should pass judgment between two disputing parties while he is angry.'
+grade: sahih
+chapitre: 50 - The Book of the Etiquette of Judges
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْحُسَيْنُ بْنُ مَنْصُورِ بْنِ جَعْفَرٍ، قَالَ: حَدَّثَنَا مُبَشِّرُ بْنُ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا سُفْيَانُ بْنُ حُسَيْنٍ، عَنْ جَعْفَرِ بْنِ إِيَاسٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرَةَ، وَكَانَ عَامِلًا عَلَى سِجِسْتَانَ، قَالَ: كَتَبَ إِلَيَّ أَبُو بَكْرَةَ، يَقُولُ
+::ZOR//FICHE_NASAI_5423::

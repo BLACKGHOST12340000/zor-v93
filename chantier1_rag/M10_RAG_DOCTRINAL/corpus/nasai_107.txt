@@ -1,0 +1,15 @@
+textid: nasai:107
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:107
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنَا سُلَيْمَانُ التَّيْمِيُّ، قال: حَدَّثَنَا بَكْرُ بْنُ عَبْدِ اللَّهِ الْمُزَنِيُّ، عَنْ الْحَسَنِ، عَنْ ابْنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، عَنْ الْمُغِيرَةِ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تَوَضَّأَ فَمَسَحَ نَاصِيَتَهُ وَعِمَامَتَهُ وَعَلَى الْخُفَّيْنِ ، قَالَ بَكْرٌ: وَقَدْ سَمِعْتُهُ مِنِ ابْنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، عَنْ أَبِيهِ.
+traduction: It was narrated from Al-Mughirah that the Prophet (ﷺ) performed Wudu', and he wiped the forehead, the 'Imamah, and over the Khuff. (Another chain)
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنَا سُلَيْمَانُ التَّيْمِيُّ، قال: حَدَّثَنَا بَكْرُ بْنُ عَبْدِ اللَّهِ الْمُزَنِيُّ، عَنْ الْحَسَنِ، عَنْ ابْنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، عَنْ الْمُغِيرَةِ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ 
+::ZOR//FICHE_NASAI_107::

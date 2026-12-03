@@ -1,0 +1,15 @@
+textid: tirmidhi:687
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:687
+arabe: حَدَّثَنَا مُسْلِمُ بْنُ حَجَّاجٍ، حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ: أَحْصُوا هِلَالَ شَعْبَانَ لِرَمَضَانَ . قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ غَرِيبٌ لَا نَعْرِفُهُ مِثْلَ هَذَا إِلَّا مِنْ حَدِيثِ أَبِي مُعَاوِيَةَ، وَالصَّحِيحُ مَا رُوِيَ عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ و
+traduction: Abu Hurairah narrated that : the Messenger of Allah said: Count the (the appearances of) the crescent of Sha'ban for Ramadan.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُسْلِمُ بْنُ حَجَّاجٍ، حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ: أَحْصُوا هِلَالَ شَعْبَانَ لِرَمَضَانَ . قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ غَرِيبٌ لَا ن
+::ZOR//FICHE_TIRMIDHI_687::

@@ -1,0 +1,15 @@
+textid: muslim:2384
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2384
+arabe: حَدَّثَنَا أَبُو كَامِلٍ الْجَحْدَرِيُّ حَدَّثَنَا عَبْدُ الْوَاحِدِ حَدَّثَنَا عُمَارَةُ بْنُ الْقَعْقَاعِ بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ جَرِيرٍ غَيْرَ أَنَّهُ قَالَ أَيُّ الصَّدَقَةِ أَفْضَلُ
+traduction: This hadith has been narrated with the same chain of transmitters except with this change (of words): Which charity is most excellent?
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كَامِلٍ الْجَحْدَرِيُّ حَدَّثَنَا عَبْدُ الْوَاحِدِ حَدَّثَنَا عُمَارَةُ بْنُ الْقَعْقَاعِ بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ جَرِيرٍ غَيْرَ أَنَّهُ قَالَ أَيُّ الصَّدَقَةِ أَفْضَلُ
+::ZOR//FICHE_MUSLIM_2384::

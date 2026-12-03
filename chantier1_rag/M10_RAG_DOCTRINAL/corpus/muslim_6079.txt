@@ -1,0 +1,15 @@
+textid: muslim:6079
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6079
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، وَأَحْمَدُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، وَهَارُونُ بْنُ عَبْدِ اللهِ، جَمِيعًا، عَنْ أَبِي دَاوُدَ، قَالَ: ابْنُ الْمُثَنَّى، حَدَّثَنَا سُلَيْمَانُ بْنُ دَاوُدَ، حَدَّثَنَا شُعْبَةُ، عَنْ خُلَيْدِ بْنِ جَعْفَرٍ، سَمِعَ أَبَا إِيَاسٍ، عَنْ أَنَسٍ: أَنَّهُ سُئِلَ عَنْ شَيْبِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: مَا شَانَهُ اللهُ بِبَيْضَاءَ
+traduction: Anas (b. Malik) was asked about the old age of Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). He said: Allah did not blemish him with white hair.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، وَأَحْمَدُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، وَهَارُونُ بْنُ عَبْدِ اللهِ، جَمِيعًا، عَنْ أَبِي دَاوُدَ، قَالَ: ابْنُ الْمُثَنَّى، حَدَّثَنَا سُلَيْمَانُ بْنُ دَاوُدَ، حَدَّثَنَا شُعْبَةُ، عَنْ خُلَيْدِ بْنِ جَعْفَرٍ، سَمِعَ أَبَا إِيَاسٍ، ع
+::ZOR//FICHE_MUSLIM_6079::

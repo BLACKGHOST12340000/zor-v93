@@ -1,0 +1,15 @@
+textid: nasai:4598
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4598
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، عَنْ الْمُلَائِيِّ، عَنْ سُفْيَانَ. ح وَأَنْبَأَنَا مُحَمَّدُ بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا أَبُو نُعَيْمٍ، عَنْ سُفْيَانَ، عَنْ حَنْظَلَةَ، عَنْ طَاوُسٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْمِكْيَالُ عَلَى مِكْيَالِ أَهْلِ الْمَدِينَةِ، وَالْوَزْنُ عَلَى وَزْنِ أَهْلِ مَكَّةَ ، وَاللَّفْظُ لِإِسْحَاقَ.
+traduction: It was narrated that Ibn 'Umar said: The Messenger of Allah said: Volume is to be measured according to the system of the people of Al-Madinah, and weight is to be measured according to the system of the peole of Makkah. ' (Sahih) This is the wording of Ishaq (one of the narrators).
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، عَنْ الْمُلَائِيِّ، عَنْ سُفْيَانَ. ح وَأَنْبَأَنَا مُحَمَّدُ بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا أَبُو نُعَيْمٍ، عَنْ سُفْيَانَ، عَنْ حَنْظَلَةَ، عَنْ طَاوُسٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْمِكْيَالُ ع
+::ZOR//FICHE_NASAI_4598::

@@ -1,0 +1,15 @@
+textid: tirmidhi:2287
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2287
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا الْأَنْصَارِيُّ، حَدَّثَنَا أَشْعَثُ، عَنِ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ ذَاتَ يَوْمٍ: مَنْ رَأَى مِنْكُمْ رُؤْيَا ؟ فَقَالَ رَجُلٌ: أَنَا رَأَيْتُ كَأَنَّ مِيزَانًا نَزَلَ مِنَ السَّمَاءِ فَوُزِنْتَ أَنْتَ وَأَبُو بَكْرٍ، فَرَجَحْتَ أَنْتَ بِأَبِي بَكْرٍ، وَوُزِنَ أَبُو بَكْرٍ وَعُمَرُ، فَرَجَحَ أَبُو بَكْرٍ، وَوُزِنَ عُمَرُ وَعُثْمَانُ، فَرَجَحَ عُمَرُ، ثُمَّ رُفِعَ الْمِيزَانُ فَرَأَيْنَا
+traduction: Abu Bakrah narrated: One day the Prophet (PBUH) (s.a.w) said: 'Who among you had a dream?' A man said: I did. I saw as if a scale had descended from the Heavens in which you and Abu Bakr were weighed So you outweighed Abu Bakr. Abu Bkar and 'Umar were weighed, and Abu Bakr outweighed ('Umar). 'Umar and 'Uthman were weighed and 'Umar outweighed ('Uthman). Then the scale was raised up.' Then I saw dislike in the the face of Messenger of Allah (s.a.w).
+grade: sahih
+chapitre: 35 - Chapter on Dreams
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا الْأَنْصَارِيُّ، حَدَّثَنَا أَشْعَثُ، عَنِ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ ذَاتَ يَوْمٍ: مَنْ رَأَى مِنْكُمْ رُؤْيَا ؟ فَقَالَ رَجُلٌ: أَنَا رَأَيْتُ كَأَنَّ مِيزَانًا نَزَلَ مِنَ السَّمَاءِ فَوُز
+::ZOR//FICHE_TIRMIDHI_2287::

@@ -1,0 +1,15 @@
+textid: tirmidhi:400
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:400
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، حَدَّثَنَا إِسْمَاعِيل بْنُ إِبْرَاهِيمَ، عَنْ سَعِيدِ بْنِ يَزِيدَ أَبِي مَسْلَمَةَ، قَالَ: قُلْتُ لِأَنَسِ بْنِ مَالِكٍ: أَكَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي فِي نَعْلَيْهِ ؟ قَالَ: نَعَمْ ، قَالَ: وَفِي الْبَاب عَنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، وَعَبْدِ اللَّهِ بْنِ أَبِي حَبِيبَةَ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍ، وَعَمْرِو بْنِ حُرَيْثٍ، وَشَدَّادِ بْنِ أَوْسٍ، وَأَوْسٍ الثَّقَفِيِّ، وَأَبِي هُرَيْرَةَ، وَعَطَاءٍ رَجُلٍ مِنْ بَنِي
+traduction: Sa'eed bin Yazid Abu Maslamah said: I said to Anas bin Malik: 'Would Allah's Messenger (S) perform Salat wearing his sandals?' He said: 'Yes.'
+grade: sahih
+chapitre: 3 - The Book on Rulings and issues related to forgetfulness in prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، حَدَّثَنَا إِسْمَاعِيل بْنُ إِبْرَاهِيمَ، عَنْ سَعِيدِ بْنِ يَزِيدَ أَبِي مَسْلَمَةَ، قَالَ: قُلْتُ لِأَنَسِ بْنِ مَالِكٍ: أَكَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي فِي نَعْلَيْهِ ؟ قَالَ: نَعَمْ ، قَالَ: وَفِي الْبَاب عَنْ عَبْدِ اللَّهِ بْنِ
+::ZOR//FICHE_TIRMIDHI_400::

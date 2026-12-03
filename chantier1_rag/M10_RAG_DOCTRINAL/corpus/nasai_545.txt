@@ -1,0 +1,15 @@
+textid: nasai:545
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:545
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قال: حَدَّثَنَا إِسْمَاعِيلُ، قال: حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، أَنَّ رَجُلًا أَتَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَسَأَلَهُ عَنْ وَقْتِ صَلَاةِ الْغَدَاةِ، فَلَمَّا أَصْبَحْنَا مِنَ الْغَدِ أَمَرَ حِينَ انْشَقَّ الْفَجْرُ أَنْ تُقَامَ الصَّلَاةُ فَصَلَّى بِنَا، فَلَمَّا كَانَ مِنَ الْغَدِ أَسْفَرَ ثُمَّ أَمَرَ فَأُقِيمَتِ الصَّلَاةُ فَصَلَّى بِنَا، ثُمَّ قَالَ: أَيْنَ السَّائِلُ عَنْ وَقْتِ الصَّلَاةِ ؟ مَا بَيْنَ هَذَيْنِ وَقْتٌ .
+traduction: Humaid narrated from Ans that a man came to the Prophet (ﷺ) and asked him about the time of the Subh prayer. The following morning he commanded that the Iqamah for prayer be said when dawn broke, and he led us in prayer. The next day when there was light he commanded that the Iqamah for prayer be said and he led us in prayer. Then he said: Where is the one who was asking about the time for prayer? (It is) between these two times.
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قال: حَدَّثَنَا إِسْمَاعِيلُ، قال: حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، أَنَّ رَجُلًا أَتَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَسَأَلَهُ عَنْ وَقْتِ صَلَاةِ الْغَدَاةِ، فَلَمَّا أَصْبَحْنَا مِنَ الْغَدِ أَمَرَ حِينَ انْشَقَّ الْفَجْرُ أَنْ تُقَامَ الصَّلَاةُ
+::ZOR//FICHE_NASAI_545::

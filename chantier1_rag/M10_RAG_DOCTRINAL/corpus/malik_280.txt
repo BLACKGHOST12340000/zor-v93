@@ -1,0 +1,15 @@
+textid: malik:280
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:280
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ، قَالَ مَا أُبَالِي لَوْ أُقِيمَتْ صَلاَةُ الصُّبْحِ وَأَنَا أُوتِرُ، ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Hisham ibn Urwa from his\nfather that Abdullah ibn Masud said, "I do not mind if the iqama for\nthe subh prayer is called while I am still praying witr."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Tahajjud
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ، قَالَ مَا أُبَالِي لَوْ أُقِيمَتْ صَلاَةُ الصُّبْحِ وَأَنَا أُوتِرُ، ‏.‏
+::ZOR//FICHE_MALIK_280::

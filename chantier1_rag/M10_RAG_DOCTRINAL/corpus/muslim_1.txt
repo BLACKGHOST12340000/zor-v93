@@ -1,0 +1,15 @@
+textid: muslim:1
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1
+arabe: وَاعْلَمْ وَفَّقَكَ اللهُ تَعَالَى أَنَّ الْوَاجِبَ عَلَى كُلِّ أَحَدٍ عَرَفَ التَّمْيِيزِ بَيْنَ صَحِيحِ الرِّوَايَاتِ وَسَقِيمِهَا، وَثِقَاتِ النَّاقِلِينَ لَهَا مِنَ الْمُتَّهَمِينَ، أَنْ لَا يَرْوِيَ مِنْهَا إِلَّا مَا عَرَفَ صِحَّةَ مَخَارِجِهِ، وَالسِّتَارَةَ فِي نَاقِلِيهِ، وَأَنْ يَتَّقِيَ مِنْهَا مَا كَانَ مِنْهَا عَنْ أَهْلِ التُّهَمِ وَالْمُعَانِدِينَ مِنْ أَهْلِ الْبِدَعِ‘وَالدَّلِيلُ عَلَى أَنَّ الَّذِي قُلْنَا مِنْ هَذَا هُوَ اللَّازِمُ دُونَ مَا خَالَفَهُ، قَوْلُ اللهُ جَلَّ ذِكْر
+traduction: Know - may Allah, exalted is He, grant you success – that what is obligatory upon everyone who is aware of the distinction between the Sahīh transmissions and their weak, the trustworthy narrators from those who stand accused, is to not transmit from them except what is known for the soundness of its emergence and the protection of its narrators; and that they fear what may be from those accused (of deficiency in narrating) and the stubborn people of innovation. The proof that what we have said 
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَاعْلَمْ وَفَّقَكَ اللهُ تَعَالَى أَنَّ الْوَاجِبَ عَلَى كُلِّ أَحَدٍ عَرَفَ التَّمْيِيزِ بَيْنَ صَحِيحِ الرِّوَايَاتِ وَسَقِيمِهَا، وَثِقَاتِ النَّاقِلِينَ لَهَا مِنَ الْمُتَّهَمِينَ، أَنْ لَا يَرْوِيَ مِنْهَا إِلَّا مَا عَرَفَ صِحَّةَ مَخَارِجِهِ، وَالسِّتَارَةَ فِي نَاقِلِيهِ، وَأَنْ يَتَّقِيَ م
+::ZOR//FICHE_MUSLIM_1::

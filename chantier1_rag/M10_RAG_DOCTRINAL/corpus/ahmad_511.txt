@@ -1,0 +1,15 @@
+textid: ahmad:511
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:511
+arabe: حَدَّثَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا سَالِمٌ أَبُو جُمَيْعٍ، حَدَّثَنَا الْحَسَنُ، وَذَكَرَ، عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ وَشِدَّةَ حَيَائِهِ فَقَالَ إِنْ كَانَ لَيَكُونُ فِي الْبَيْتِ وَالْبَابُ عَلَيْهِ مُغْلَقٌ فَمَا يَضَعُ عَنْهُ الثَّوْبَ لِيُفِيضَ عَلَيْهِ الْمَاءَ يَمْنَعُهُ الْحَيَاءُ أَنْ يُقِيمَ صُلْبَهُ‏.‏
+traduction: {'narrator': 'Al-Hasan mentioned `Uthman`s extreme shyness and said:', 'text': 'If he was in a room with the door closed, and he took off his garment to pour water on himself, shyness prevented him from standing up straight.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا سَالِمٌ أَبُو جُمَيْعٍ، حَدَّثَنَا الْحَسَنُ، وَذَكَرَ، عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ وَشِدَّةَ حَيَائِهِ فَقَالَ إِنْ كَانَ لَيَكُونُ فِي الْبَيْتِ وَالْبَابُ عَلَيْهِ مُغْلَقٌ فَمَا يَضَعُ عَنْهُ الثَّوْبَ لِيُفِيضَ عَلَيْهِ الْمَاءَ يَمْنَعُهُ الْحَيَاءُ 
+::ZOR//FICHE_AHMAD_511::

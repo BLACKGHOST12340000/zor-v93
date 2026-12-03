@@ -1,0 +1,15 @@
+textid: ahmad:23
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:23
+arabe: حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ عَطَاءٍ، عَنْ زِيَادٍ الْجَصَّاصِ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عُمَرَ، قَالَ سَمِعْتُ أَبَا بَكْرٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَنْ يَعْمَلْ سُوءًا يُجْزَ بِهِ فِي الدُّنْيَا‏.‏
+traduction: {'narrator': "It was narrated that Ibn 'Umar said:", 'text': 'I heard Abu Bakr say: The Messenger of Allah (ﷺ) said: `Whoever does an evil deed will be requited for it in this world.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Abu Bakr as-Siddiq (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ عَطَاءٍ، عَنْ زِيَادٍ الْجَصَّاصِ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عُمَرَ، قَالَ سَمِعْتُ أَبَا بَكْرٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَنْ يَعْمَلْ سُوءًا يُجْزَ بِهِ فِي الدُّنْيَا‏.‏
+::ZOR//FICHE_AHMAD_23::

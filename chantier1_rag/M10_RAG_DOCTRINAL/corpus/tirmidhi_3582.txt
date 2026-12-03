@@ -1,0 +1,15 @@
+textid: tirmidhi:3582
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3582
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي جَعْفَرٍ، عَنْ صَفْوَانَ بْنِ سُلَيْمٍ، قَالَ: مَا نَهَضَ مَلَكٌ مِنَ الْأَرْضِ حَتَّى قَالَ: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ .
+traduction: [Safwan bin Sulaim said: “No angel has risen from the earth until he said: ‘There is no might or power except with Allah (Lā ḥawla wa lā quwwata illā billāh).’”]
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ أَبِي جَعْفَرٍ، عَنْ صَفْوَانَ بْنِ سُلَيْمٍ، قَالَ: مَا نَهَضَ مَلَكٌ مِنَ الْأَرْضِ حَتَّى قَالَ: لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ .
+::ZOR//FICHE_TIRMIDHI_3582::

@@ -1,0 +1,15 @@
+textid: muslim:2662
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2662
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَمْرٌو النَّاقِدُ، جَمِيعًا عَنْ سُفْيَانَ - قَالَ أَبُو بَكْرٍ، حَدَّثَنَا ابْنُ عُيَيْنَةَ - عَنْ عُبَيْدِ اللهِ بْنِ أَبِي يَزِيدَ، سَمِعَ ابْنَ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، وَسُئِلَ عَنْ صِيَامِ يَوْمِ عَاشُورَاءَ فَقَالَ: «مَا عَلِمْتُ أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ صَامَ يَوْمًا يَطْلُبُ فَضْلَهُ عَلَى الْأَيَّامِ إِلَّا هَذَا الْيَوْمَ وَلَا شَهْرًا إِلَّا هَذَا الشَّهْرَ». يَعْنِي رَمَضَانَ
+traduction: Ibn Abbas was asked about observing of fast on the day of Ashura, whereupon he said: I do not know Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) singling out any day's fast and considering it more excellent than another, except this day (the day of Ashura) and this month, meaning the month of Ramadan.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَمْرٌو النَّاقِدُ، جَمِيعًا عَنْ سُفْيَانَ - قَالَ أَبُو بَكْرٍ، حَدَّثَنَا ابْنُ عُيَيْنَةَ - عَنْ عُبَيْدِ اللهِ بْنِ أَبِي يَزِيدَ، سَمِعَ ابْنَ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، وَسُئِلَ عَنْ صِيَامِ يَوْمِ عَاشُورَاءَ فَقَالَ: «مَا عَلِمْتُ أَنَّ ر
+::ZOR//FICHE_MUSLIM_2662::

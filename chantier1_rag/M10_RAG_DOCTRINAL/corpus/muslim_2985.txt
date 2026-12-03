@@ -1,0 +1,15 @@
+textid: muslim:2985
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2985
+arabe: وحَدَّثَنَاه ابْنُ نُمَيْرٍ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنْ حَفْصَةَ رَضِيَ اللهُ عَنْهُمْ، قَالَتْ: قُلْتُ يَا رَسُولَ اللهِ مَا لَكَ لَمْ تَحِلَّ بِنَحْوِهِ
+traduction: Hafsa (Allah be pleased with her) reported: I said: Messenger of Allah what is the matter with you that you have not put off Ihram? The rest of the hadith is the same.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه ابْنُ نُمَيْرٍ، حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنْ حَفْصَةَ رَضِيَ اللهُ عَنْهُمْ، قَالَتْ: قُلْتُ يَا رَسُولَ اللهِ مَا لَكَ لَمْ تَحِلَّ بِنَحْوِهِ
+::ZOR//FICHE_MUSLIM_2985::

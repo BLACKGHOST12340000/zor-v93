@@ -1,0 +1,15 @@
+textid: ibnmajah:3332
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3332
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا أَبُو عَامِرٍ الْخَزَّازُ، عَنْ الْحَسَنِ، عَنْ سَعْدٍ مَوْلَى أَبِي بَكْرٍ، وَكَانَ سَعْدٌ يَخْدُمُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَكَانَ يُعْجِبُهُ حَدِيثُهُ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى عَنِ الْإِقْرَانِ، يَعْنِي: فِي التَّمْرِ .
+traduction: It was narrated from Sa’d, the freed slave of Abu Bakr – and Sa’d used to serve the Messenger of Allah (ﷺ) and he liked this Hadith – that the Prophet (PBUH) (ﷺ) forbade eating two dates at once.
+grade: sahih
+chapitre: 31 - The Chapter on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا أَبُو عَامِرٍ الْخَزَّازُ، عَنْ الْحَسَنِ، عَنْ سَعْدٍ مَوْلَى أَبِي بَكْرٍ، وَكَانَ سَعْدٌ يَخْدُمُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَكَانَ يُعْجِبُهُ حَدِيثُهُ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ
+::ZOR//FICHE_IBNMAJAH_3332::

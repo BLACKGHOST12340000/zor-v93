@@ -1,0 +1,15 @@
+textid: nasai:411
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:411
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: حَدَّثَنَا عَبْدُ اللَّهِ، عَنْ هِشَامٍ، ح وأَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْأَبِيهِ، عَنْ عَائِشَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَغْتَسِلُ وَأَنَا مِنْ إِنَاءٍ وَاحِدٍ، نَغْتَرِفُ مِنْهُ جَمِيعًا . وَقَالَ سُوَيْدٌ: قَالَتْ: كُنْتُ أَنَا.
+traduction: It was narrated from 'Aishah that the Messenger of Allah (ﷺ) used to perform Ghusl, he and I from a single vessel, both of us scooping water from it.
+grade: sahih
+chapitre: 4 - The Book of Ghusl and Tayammum
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: حَدَّثَنَا عَبْدُ اللَّهِ، عَنْ هِشَامٍ، ح وأَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْأَبِيهِ، عَنْ عَائِشَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَغْتَسِلُ وَأَنَا مِنْ إِنَاءٍ وَاحِدٍ، نَغْتَرِفُ مِنْهُ جَ
+::ZOR//FICHE_NASAI_411::

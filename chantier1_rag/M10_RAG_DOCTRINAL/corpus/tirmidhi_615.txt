@@ -1,0 +1,15 @@
+textid: tirmidhi:615
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:615
+arabe: وقَالَ مُحَمَّدٌ: حَدَّثَنَا ابْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ مُوسَى، عَنْ غَالِبٍ بِهَذَا.
+traduction: Muhammad said: Ibn Numair narrated to us from Ubaidullah bin Musa, from Ghalib with this (Hadith).
+grade: sahih
+chapitre: 7 - The Book on Traveling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وقَالَ مُحَمَّدٌ: حَدَّثَنَا ابْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ مُوسَى، عَنْ غَالِبٍ بِهَذَا.
+::ZOR//FICHE_TIRMIDHI_615::

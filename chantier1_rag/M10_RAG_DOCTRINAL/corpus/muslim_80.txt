@@ -1,0 +1,15 @@
+textid: muslim:80
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:80
+arabe: حَدَّثَنَا عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا زَكَرِيَّاءُ بْنُ عَدِيٍّ، قَالَ: قَالَ لِي أَبُو إِسْحَاقَ الْفَزَارِيُّ: «اكْتُبْ عَنْ بَقِيَّةَ، مَا رَوَى عَنِ الْمَعْرُوفِينَ، وَلَا تَكْتُبْ عَنْهُ مَا رَوَى عَنْ غَيْرِ الْمَعْرُوفِينَ، وَلَا تَكْتُبْ عَنْ إِسْمَاعِيلَ بْنِ عَيَّاشٍ، مَا رَوَى عَنِ الْمَعْرُوفِينَ، وَلَا عَنْ غَيْرِهِمْ»
+traduction: Abd Allah bin Abd ar-Rahman ad-Dārimī narrated to us, Zakariyyā’ bin Adī informed us, he said, Abū Ishāq al-Fazarī said to me: ‘Write from Baqiyyah what he transmits on authority of those who are well-known, and do not write from him what he transmits on authority of those who are not; do not write from Ismā’īl bin Ayyāsh what he transmits on authority of those who are well-known or otherwise ’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا زَكَرِيَّاءُ بْنُ عَدِيٍّ، قَالَ: قَالَ لِي أَبُو إِسْحَاقَ الْفَزَارِيُّ: «اكْتُبْ عَنْ بَقِيَّةَ، مَا رَوَى عَنِ الْمَعْرُوفِينَ، وَلَا تَكْتُبْ عَنْهُ مَا رَوَى عَنْ غَيْرِ الْمَعْرُوفِينَ، وَلَا تَكْتُبْ عَنْ إِسْمَاعِيلَ
+::ZOR//FICHE_MUSLIM_80::

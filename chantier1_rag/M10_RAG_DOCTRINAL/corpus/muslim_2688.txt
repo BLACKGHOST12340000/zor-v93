@@ -1,0 +1,15 @@
+textid: muslim:2688
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2688
+arabe: وَحَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا بِشْرُ بْنُ عُمَرَ الزَّهْرَانِيُّ، حَدَّثَنِي سُلَيْمَانُ بْنُ بِلَالٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ: وَذَلِكَ لِمَكَانِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.
+traduction: This hadith is narrated on the authority of Yahya b. Sa'id with the same chain of transmitters but with this variation that he said that ('A'isha did not observe fast but in Sha'ban) out of regard for the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ).
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا بِشْرُ بْنُ عُمَرَ الزَّهْرَانِيُّ، حَدَّثَنِي سُلَيْمَانُ بْنُ بِلَالٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ: وَذَلِكَ لِمَكَانِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ.
+::ZOR//FICHE_MUSLIM_2688::

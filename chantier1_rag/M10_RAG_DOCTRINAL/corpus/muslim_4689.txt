@@ -1,0 +1,15 @@
+textid: muslim:4689
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4689
+arabe: وحَدَّثَنِي أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا زَائِدَةُ، حَدَّثَنَا سُلَيْمَانُ الْأَعْمَشُ، عَنِ الْمُخْتَارِ بْنِ صَيْفِيٍّ، عَنْ يَزِيدَ بْنِ هُرْمُزَ، قَالَ: كَتَبَ نَجْدَةُ إِلَى ابْنِ عَبَّاسٍ، فَذَكَرَ بَعْضَ الْحَدِيثِ، وَلَمْ يُتِمَّ الْقِصَّةَ كَإِتْمَامِ مَنْ ذَكَرْنَا حَدِيثَهُمْ
+traduction: This hadith has been transmitted on the authority of Yazid b. Hurmuz. but not complete (as we find in the above mentioned ahadith).
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا زَائِدَةُ، حَدَّثَنَا سُلَيْمَانُ الْأَعْمَشُ، عَنِ الْمُخْتَارِ بْنِ صَيْفِيٍّ، عَنْ يَزِيدَ بْنِ هُرْمُزَ، قَالَ: كَتَبَ نَجْدَةُ إِلَى ابْنِ عَبَّاسٍ، فَذَكَرَ بَعْضَ الْحَدِيثِ، وَلَمْ يُتِمَّ الْقِصَّةَ كَإِتْمَامِ مَنْ ذَكَرْنَ
+::ZOR//FICHE_MUSLIM_4689::

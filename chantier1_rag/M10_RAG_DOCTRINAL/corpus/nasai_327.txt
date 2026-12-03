@@ -1,0 +1,15 @@
+textid: nasai:327
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:327
+arabe: أَخْبَرَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ، قال: حَدَّثَنَا أَبُو أُسَامَةَ، قال: حَدَّثَنَا الْوَلِيدُ بْنُ كَثِيرٍ، قال: حَدَّثَنَا مُحَمَّدُ بْنُ كَعْبٍ الْقُرَظِيُّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ رَافِعٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قال: قِيلَ: يَا رَسُولَ اللَّهِ، أَتَتَوَضَّأُ مِنْ بِئْرِ بُضَاعَةَ وَهِيَ بِئْرٌ يُطْرَحُ فِيهَا لُحُومُ الْكِلَابِ وَالْحِيَضُ وَالنَّتَنُ ؟ فَقَالَ: الْمَاءُ طَهُورٌ لَا يُنَجِّسُهُ شَيْءٌ .
+traduction: It was narrated that Abu Sa'eed Al-Khudri said: It was said: 'O Messenger of Allah, you perform Wudu' from the well into which the bodies of dogs, menstrual rags and garbage are thrown?' He said: 'Water is pure and it is not made impure by anything.'
+grade: sahih
+chapitre: 2 - The Book of Water
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ، قال: حَدَّثَنَا أَبُو أُسَامَةَ، قال: حَدَّثَنَا الْوَلِيدُ بْنُ كَثِيرٍ، قال: حَدَّثَنَا مُحَمَّدُ بْنُ كَعْبٍ الْقُرَظِيُّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ رَافِعٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قال: قِيلَ: يَا رَسُولَ اللَّهِ، أَتَتَ
+::ZOR//FICHE_NASAI_327::

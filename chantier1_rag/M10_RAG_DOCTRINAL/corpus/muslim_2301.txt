@@ -1,0 +1,15 @@
+textid: muslim:2301
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2301
+arabe: و حَدَّثَنَاه أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ حَدَّثَنَا أَبُو مُعَاوِيَةَ عَنْ الْأَعْمَشِ عَنْ الْمَعْرُورِ عَنْ أَبِي ذَرٍّ قَالَ انْتَهَيْتُ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ جَالِسٌ فِي ظِلِّ الْكَعْبَةِ فَذَكَرَ نَحْوَ حَدِيثِ وَكِيعٍ غَيْرَ أَنَّهُ قَالَ وَالَّذِي نَفْسِي بِيَدِهِ مَا عَلَى الْأَرْضِ رَجُلٌ يَمُوتُ فَيَدَعُ إِبِلًا أَوْ بَقَرًا أَوْ غَنَمًا لَمْ يُؤَدِّ زَكَاتَهَا
+traduction: Abu Dbarr reported: I went to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and he was sitting under the shade of the Ka'ba, and the rest of the hadith it the same but for this that he (the Holy Prophet (PBUH)) said: By Allah, in Whose hand is my life, no person on earth who dies and leaves behind camels, or cattle or goat and sheep, and does not pay Zakat (would be spared the punishment).
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ حَدَّثَنَا أَبُو مُعَاوِيَةَ عَنْ الْأَعْمَشِ عَنْ الْمَعْرُورِ عَنْ أَبِي ذَرٍّ قَالَ انْتَهَيْتُ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ جَالِسٌ فِي ظِلِّ الْكَعْبَةِ فَذَكَرَ نَحْوَ حَدِيثِ وَكِيعٍ غَيْرَ أَنَّهُ قَالَ وَالّ
+::ZOR//FICHE_MUSLIM_2301::

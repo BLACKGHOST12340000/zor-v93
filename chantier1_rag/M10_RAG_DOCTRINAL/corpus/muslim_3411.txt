@@ -1,0 +1,15 @@
+textid: muslim:3411
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3411
+arabe: وحَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، بِهَذَا الْإِسْنَادِ، مِثْلَهُ. وَقَالَ: ثُمَّ قَرَأَ عَلَيْنَا هَذِهِ الْآيَةَ، وَلَمْ يَقُلْ: قَرَأَ عَبْدُ اللهِ،
+traduction: This hadith has been narrated on the authority of Jarir with the same chain of transmitters and he also recited this (above-mentioned verse) to us, but he did not say that 'Abdullah recited it.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، بِهَذَا الْإِسْنَادِ، مِثْلَهُ. وَقَالَ: ثُمَّ قَرَأَ عَلَيْنَا هَذِهِ الْآيَةَ، وَلَمْ يَقُلْ: قَرَأَ عَبْدُ اللهِ،
+::ZOR//FICHE_MUSLIM_3411::

@@ -1,0 +1,15 @@
+textid: tirmidhi:718
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:718
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْثَرُ بْنُ الْقَاسِمِ، عَنْ أَشْعَثَ، عَنْ مُحَمَّدٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ مَاتَ وَعَلَيْهِ صِيَامُ شَهْرٍ فَلْيُطْعَمْ عَنْهُ مَكَانَ كُلِّ يَوْمٍ مِسْكِينًا . قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَرَ لَا نَعْرِفُهُ مَرْفُوعًا إِلَّا مِنْ هَذَا الْوَجْهِ، وَالصَّحِيحُ عَنْ ابْنِ عُمَرَ مَوْقُوفٌ قَوْلُهُ، وَاخْتَلَفَ أَهْلُ الْعِلْمِ فِي هَذَا الْبَاب، فَقَالَ بَعْضُهُمْ، يُصَامُ عَنِ
+traduction: Ibn Umar narrated that : the Prophet (PBUH) said: Whoever died while he had a month to fast, then a needy person should be fed on his behalf in place of every day.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْثَرُ بْنُ الْقَاسِمِ، عَنْ أَشْعَثَ، عَنْ مُحَمَّدٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ مَاتَ وَعَلَيْهِ صِيَامُ شَهْرٍ فَلْيُطْعَمْ عَنْهُ مَكَانَ كُلِّ يَوْمٍ مِسْكِينًا . قَالَ أَبُو عِيسَى: حَدِيثُ
+::ZOR//FICHE_TIRMIDHI_718::

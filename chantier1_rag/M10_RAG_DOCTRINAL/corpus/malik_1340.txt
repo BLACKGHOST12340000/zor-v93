@@ -1,0 +1,15 @@
+textid: malik:1340
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1340
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ كَانَ يَقُولُ الرَّضَاعَةُ قَلِيلُهَا وَكَثِيرُهَا تُحَرِّمُ وَالرَّضَاعَةُ مِنْ قِبَلِ الرِّجَالِ تُحَرِّمُ ‏.‏ قَالَ يَحْيَى وَسَمِعْتُ مَالِكًا يَقُولُ الرَّضَاعَةُ قَلِيلُهَا وَكَثِيرُهَا إِذَا كَانَ فِي الْحَوْلَيْنِ تُحَرِّمُ فَأَمَّا مَا كَانَ بَعْدَ الْحَوْلَيْنِ فَإِنَّ قَلِيلَهُ وَكَثِيرَهُ لاَ يُحَرِّمُ شَيْئًا وَإِنَّمَا هُوَ بِمَنْزِلَةِ الطَّعَامِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ibn Shihab that he said,\n"Suckling however little or much, makes haram. Kinship by suckling\nmakes men mahram."\n\n\nYahya said that he had heard Malik say,\n"Suckling, however little or much when it is in the first two years,\nmakes haram. As for what is after the first two years, little or much,\nit does not make anything haram. It is like food."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Suckling
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ كَانَ يَقُولُ الرَّضَاعَةُ قَلِيلُهَا وَكَثِيرُهَا تُحَرِّمُ وَالرَّضَاعَةُ مِنْ قِبَلِ الرِّجَالِ تُحَرِّمُ ‏.‏ قَالَ يَحْيَى وَسَمِعْتُ مَالِكًا يَقُولُ الرَّضَاعَةُ قَلِيلُهَا وَكَثِيرُهَا إِذَا كَانَ فِي الْحَوْلَيْنِ تُحَرِّمُ فَأَمَّا مَا 
+::ZOR//FICHE_MALIK_1340::

@@ -1,0 +1,15 @@
+textid: tirmidhi:383
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:383
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامِ بْنِ حَسَّانَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى أَنْ يُصَلِّيَ الرَّجُلُ مُخْتَصِرًا قَالَ: وَفِي الْبَاب عَنْ ابْنِ عُمَرَ، قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ حَدِيثٌ حَسَنٌ صَحِيحٌ، وَقَدْ كَرِهَ بَعْضُ أَهْلِ الْعِلْمِ الِاخْتِصَارَ فِي الصَّلَاةِ، وَكَرِهَ بَعْضُهُمْ أَنْ يَمْشِيَ الرَّجُلُ مُخْتَصِرًا، وَالِاخْتِصَارُ أَنْ يَضَعَ الرَّجُلُ
+traduction: Abu Hurairah narrated: The Prophet (PBUH) (S) prohibited than a man to pray with his hands on his hip.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ هِشَامِ بْنِ حَسَّانَ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى أَنْ يُصَلِّيَ الرَّجُلُ مُخْتَصِرًا قَالَ: وَفِي الْبَاب عَنْ ابْنِ عُمَرَ، قَالَ أَبُو عِيسَى: حَدِيثُ أَب
+::ZOR//FICHE_TIRMIDHI_383::

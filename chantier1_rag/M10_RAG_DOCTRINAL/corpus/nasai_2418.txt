@@ -1,0 +1,15 @@
+textid: nasai:2418
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2418
+arabe: أَخْبَرَنَا أَبُو بَكْرِ بْنُ أَبِي النَّضْرِ، قَالَ: حَدَّثَنِي أَبُو النَّضْرِ، قَالَ: حَدَّثَنَا أَبُو إِسْحَاقَ الْأَشْجَعِيُّ كُوفِيٌّ، عَنْ عَمْرِو بْنِ قَيْسٍ الْمُلَائِيِّ، عَنِ الْحُرِّ بْنِ الصَّيَّاحِ، عَنْ هُنَيْدَةَ بْنِ خَالِدٍ الْخُزَاعِيِّ، عَنْ حَفْصَةَ، قَالَتْ: أَرْبَعٌ لَمْ يَكُنْ يَدَعُهُنَّ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: صِيَامَ عَاشُورَاءَ، وَالْعَشْرَ، وَثَلَاثَةَ أَيَّامٍ مِنْ كُلِّ شَهْرٍ، وَرَكْعَتَيْنِ قَبْلَ الْغَدَاةِ .
+traduction: It was narrated that Hafsah said: There are four things which the Prophet never gave up: Fasting 'Ashura', (fasting during) the ten days, (fasting) three days of each month, and praying two Rak'ahs before Al-Ghadah (Fajr).
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو بَكْرِ بْنُ أَبِي النَّضْرِ، قَالَ: حَدَّثَنِي أَبُو النَّضْرِ، قَالَ: حَدَّثَنَا أَبُو إِسْحَاقَ الْأَشْجَعِيُّ كُوفِيٌّ، عَنْ عَمْرِو بْنِ قَيْسٍ الْمُلَائِيِّ، عَنِ الْحُرِّ بْنِ الصَّيَّاحِ، عَنْ هُنَيْدَةَ بْنِ خَالِدٍ الْخُزَاعِيِّ، عَنْ حَفْصَةَ، قَالَتْ: أَرْبَعٌ لَمْ يَكُن
+::ZOR//FICHE_NASAI_2418::

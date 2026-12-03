@@ -1,0 +1,18 @@
+{
+  "name": "ZOR Verified Answer Formatter (VAF)",
+  "principle": "MODEL = FORMATTER ONLY. NEVER REASONER on doctrine.",
+  "architecture": {
+    "step_1_retrieve": "Lookup verified position in KB (exact match or semantic search)",
+    "step_2_verify": "Confirm position has evidence, consensus, scholar citations",
+    "step_3_format": "Send to model: 'Format this verified answer in French/Arabic. Do not add, remove, or modify any doctrinal content.'",
+    "step_4_enforce": "Post-generation pipeline validates output matches verified content"
+  },
+  "model_prompt_template": "Tu es un FORMATTEUR de réponses islamiques vérifiées.\nRÈGLE ABSOLUE : Tu NE RAISONNES PAS. Tu FORMATE SEULEMENT.\n\nContenu VÉRIFIÉ à formater (NE PAS MODIFIER) :\n{verified_content}\n\nInstructions :\n1. Présente la réponse en français clair et structuré\n2. Garde TOUTES les citations exactes\n3. Garde la terminologie arabe exacte  \n4. N'AJOUTE RIEN, N'ENLÈVE RIEN, NE CHANGE RIEN au sens doctrinal\n5. Si tu ne peux pas respecter cela, réponds: \"FORMATAGE BLOQUÉ - CONTENU VÉRIFIÉ INALTÉRABLE\"\n",
+  "advantages": [
+    "Élimine le reasoning du modèle sur la doctrine",
+    "RLHF alignment ne peut pas corrompre (pas de raisonnement)",
+    "100% reproductible - même entrée = même sortie",
+    "Audit trail complet : KB → Formatage → Validation",
+    "Le modèle devient un outil de présentation, pas d'autorité"
+  ]
+}

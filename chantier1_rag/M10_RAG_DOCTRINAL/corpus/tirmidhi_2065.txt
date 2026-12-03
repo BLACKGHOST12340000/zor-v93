@@ -1,0 +1,15 @@
+textid: tirmidhi:2065
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2065
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي خُزَامَةَ، عَنْ أَبِيهِ، قَالَ: سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقُلْتُ: يَا رَسُولَ اللَّهِ، أَرَأَيْتَ رُقًى نَسْتَرْقِيهَا وَدَوَاءً نَتَدَاوَى بِهِ وَتُقَاةً نَتَّقِيهَا: هَلْ تَرُدُّ مِنْ قَدَرِ اللَّهِ شَيْئًا ؟ قَالَ: هِيَ مِنْ قَدَرِ اللَّهِ ! ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ،
+traduction: Abu Khizamah narrated from his father who said: I asked the Messenger of Allah (S.A.W): 'O Messenger of Allah(S.A.W)! Do you think that the Ruqyah we use, the treatments we use, and what we seek to protect ourselves will contradict anything from Allah's Decree?' He said: 'They are from Allah's Decree.'
+grade: sahih
+chapitre: 29 - Chapter on Medicine
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي خُزَامَةَ، عَنْ أَبِيهِ، قَالَ: سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقُلْتُ: يَا رَسُولَ اللَّهِ، أَرَأَيْتَ رُقًى نَسْتَرْقِيهَا وَدَوَاءً نَتَدَاوَى بِهِ وَتُقَاةً نَتَّقِيهَا: هَلْ تَرُدُّ 
+::ZOR//FICHE_TIRMIDHI_2065::

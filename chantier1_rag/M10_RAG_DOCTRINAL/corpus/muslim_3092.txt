@@ -1,0 +1,15 @@
+textid: muslim:3092
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3092
+arabe: وحَدَّثَنَا سُرَيْجُ بْنُ يُونُسَ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا حُصَيْنٌ، عَنْ كَثِيرِ بْنِ مُدْرِكٍ الْأَشْجَعِيِّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ، أَنَّ عَبْدَ اللهِ، لَبَّى حِينَ أَفَاضَ مِنْ جَمْعٍ فَقِيلَ أَعْرَابِيٌّ هَذَا؟ فَقَالَ عَبْدُ اللهِ: أَنَسِيَ النَّاسُ أَمْ ضَلُّوا، سَمِعْتُ الَّذِي أُنْزِلَتْ عَلَيْهِ سُورَةُ الْبَقَرَةِ يَقُولُ: فِي هَذَا الْمَكَانِ «لَبَّيْكَ، اللهُمَّ، لَبَّيْكَ»
+traduction: Abd al-Rahman b. Yazid reported that 'Abdullah (b. Mas'ud) pronounced Talbiya as he returned from the gathering of the people (at Muzdalifa). It was said: He might be a Bedouin (not knowing correctly the rituals of Hajj and, therefore, pronouncing Talbia at this stage), whereupon Abdullah said: Hive the people forgotten (this Sunnah of the Holy Prophet (PBUH)) or have they gone astray? I heard him, upon whom Sibrah al-Baqara was revealed, pronouncing Talbiya at the very place.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا سُرَيْجُ بْنُ يُونُسَ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا حُصَيْنٌ، عَنْ كَثِيرِ بْنِ مُدْرِكٍ الْأَشْجَعِيِّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ يَزِيدَ، أَنَّ عَبْدَ اللهِ، لَبَّى حِينَ أَفَاضَ مِنْ جَمْعٍ فَقِيلَ أَعْرَابِيٌّ هَذَا؟ فَقَالَ عَبْدُ اللهِ: أَنَسِيَ النَّاسُ أَمْ ضَلُّوا، سَمِعْ
+::ZOR//FICHE_MUSLIM_3092::

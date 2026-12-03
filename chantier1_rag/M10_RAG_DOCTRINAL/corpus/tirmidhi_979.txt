@@ -1,0 +1,15 @@
+textid: tirmidhi:979
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:979
+arabe: حَدَّثَنَا الْحَسَنُ بْنُ الصَّبَّاحِ الْبَزَّارُ الْبَغْدَادِيُّ، حَدَّثَنَا مُبَشِّرُ بْنُ إِسْمَاعِيلَ الْحَلَبِيُّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْعَلاَئِ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ، عَنْ عَائِشَةَ قَالَتْ: مَا أَغْبِطُ أَحَدًا بِهَوْنِ مَوْتٍ بَعْدَ الَّذِي رَأَيْتُ مِنْ شِدَّةِ مَوْتِ رَسُولِ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ . قَالَ: سَأَلْتُ أَبَا زُرْعَةَ عَنْ هَذَا الْحَدِيثِ. وَقُلْتُ لَهُ: مَنْ عَبْدُالرَّحْمَنِ بْنُ الْعَلاَئِ؟ فَقَالَ: هُوَ الْعَلاَئُ بْنُ اللَّجْلاَجِ
+traduction: Aishah narrated: I was not envious of anyone whose death was easy after I saw the severity the death of the Messenger of Allah.
+grade: sahih
+chapitre: 11 - The Book on Jana`iz (Funerals)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا الْحَسَنُ بْنُ الصَّبَّاحِ الْبَزَّارُ الْبَغْدَادِيُّ، حَدَّثَنَا مُبَشِّرُ بْنُ إِسْمَاعِيلَ الْحَلَبِيُّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْعَلاَئِ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ، عَنْ عَائِشَةَ قَالَتْ: مَا أَغْبِطُ أَحَدًا بِهَوْنِ مَوْتٍ بَعْدَ الَّذِي رَأَيْتُ مِنْ شِدَّةِ مَوْتِ ر
+::ZOR//FICHE_TIRMIDHI_979::

@@ -1,0 +1,15 @@
+textid: muslim:6702
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6702
+arabe: و حَدَّثَنِيهِ عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ حَدَّثَنَا يَحْيَى يَعْنِي ابْنَ سَعِيدٍ عَنْ التَّيْمِيِّ بِهَذَا الْإِسْنَادِ وَقَالَ فَهَلْ سَمِعْتَ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَيْئًا تُطَيِّبُ بِهِ أَنْفُسَنَا عَنْ مَوْتَانَا قَالَ نَعَمْ
+traduction: This hadith has been narrated on the authority of Tamim with the same chain of transmitters. And he is reported to have said: Did you hear from Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) anything which may soothe our heart in our bereavements? He said: Yes.
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِيهِ عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ حَدَّثَنَا يَحْيَى يَعْنِي ابْنَ سَعِيدٍ عَنْ التَّيْمِيِّ بِهَذَا الْإِسْنَادِ وَقَالَ فَهَلْ سَمِعْتَ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَيْئًا تُطَيِّبُ بِهِ أَنْفُسَنَا عَنْ مَوْتَانَا قَالَ نَعَمْ
+::ZOR//FICHE_MUSLIM_6702::

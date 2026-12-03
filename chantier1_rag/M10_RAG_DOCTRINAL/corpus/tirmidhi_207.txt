@@ -1,0 +1,15 @@
+textid: tirmidhi:207
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:207
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو الْأَحْوَصِ، وَأَبُو مُعَاوِيَةَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْإِمَامُ ضَامِنٌ وَالْمُؤَذِّنُ مُؤْتَمَنٌ، اللَّهُمَّ أَرْشِدِ الْأَئِمَّةَ وَاغْفِرْ لِلْمُؤَذِّنِينَ . قَالَ أَبُو عِيسَى: وَفِي الْبَاب عَنْ عَائِشَةَ، وَسَهْلِ بْنِ سَعْدٍ، وَعُقْبَةَ بْنِ عَامِرٍ. قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ، رَوَاهُ سُفْيَانُ الثَّوْرِيُّ، وَحَفْصُ بْنُ غِيَاث
+traduction: Allah's Messenger said: The Imam is answerable and the Mu'adh-dhin is entrusted. O Allah! Guide the Imams and pardon the Mu'adh-dhins.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو الْأَحْوَصِ، وَأَبُو مُعَاوِيَةَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْإِمَامُ ضَامِنٌ وَالْمُؤَذِّنُ مُؤْتَمَنٌ، اللَّهُمَّ أَرْشِدِ الْأَئِمَّةَ وَاغْفِرْ لِلْمُؤَذِّنِي
+::ZOR//FICHE_TIRMIDHI_207::

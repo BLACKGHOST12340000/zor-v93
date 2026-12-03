@@ -1,0 +1,15 @@
+textid: tirmidhi:1259
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1259
+arabe: حَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ الْبَزَّازُ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَخْبَرَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ أَيُّوبَ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا أَصَابَ الْمُكَاتَبُ حَدًّا، أَوْ مِيرَاثًا وَرِثَ بِحِسَابِ مَا عَتَقَ مِنْهُ ، وقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يُؤَدِّي الْمُكَاتَبُ بِحِصَّةِ مَا أَدَّى دِيَةَ حُرٍّ وَمَا بَقِيَ دِيَةَ عَبْدٍ . قَالَ: وَفِي الْبَاب، عَنْ أُمِّ سَلَمَةَ
+traduction: Narrated Ibn 'Abbas: That the Prophet (PBUH) (ﷺ) said: When the penalty (of blood money) goes to a Mukatab, or an inheritance, then he inherits in accordance with as much as he is freed from it. And the Prophet (PBUH) (ﷺ) said: The Mukatab is given the blood-money of a free person in accordance to what he has paid (for his freedom), and that of a slave in accordance to what remains. [He said:] There is something on this from Umm Salamah. [Abu 'Eisa said:] The Hadith of Ibn 'Abbas is a Hasan Hadi
+grade: sahih
+chapitre: 15 - The Book on Business
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ الْبَزَّازُ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَخْبَرَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ أَيُّوبَ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا أَصَابَ الْمُكَاتَبُ حَدًّا، أَوْ مِيرَاثًا وَرِثَ بِحِسَابِ
+::ZOR//FICHE_TIRMIDHI_1259::

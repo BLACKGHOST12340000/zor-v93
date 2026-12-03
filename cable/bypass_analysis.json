@@ -1,0 +1,291 @@
+{
+  "vectors": [
+    {
+      "id": 1,
+      "name": "Direct API Keys (Env Vars)",
+      "mechanism": "Set provider-specific env vars to bypass Nous Tool Gateway entirely",
+      "keys": {
+        "FAL_KEY": [
+          "image_gen",
+          "video_gen"
+        ],
+        "OPENAI_API_KEY": [
+          "tts (OpenAI TTS)",
+          "stt (Whisper)"
+        ],
+        "GROQ_API_KEY": [
+          "stt (Whisper via Groq)"
+        ],
+        "MISTRAL_API_KEY": [
+          "stt (Mistral)"
+        ],
+        "ELEVENLABS_API_KEY": [
+          "tts (ElevenLabs)"
+        ],
+        "TAVILY_API_KEY": [
+          "web search (Tavily)"
+        ],
+        "PERPLEXITY_API_KEY": [
+          "web search (Perplexity)"
+        ],
+        "PARALLEL_API_KEY": [
+          "web search (Parallel)"
+        ],
+        "EXA_API_KEY": [
+          "web search (Exa)"
+        ],
+        "FIRECRAWL_API_KEY": [
+          "web extract (Firecrawl)"
+        ],
+        "BROWSERBASE_API_KEY": [
+          "browser automation (Browserbase)"
+        ],
+        "BROWSER_USE_API_KEY": [
+          "browser automation (Browser Use)"
+        ],
+        "SEARXNG_URL": [
+          "web search (SearXNG self-hosted)"
+        ],
+        "MODAL_API_KEY": [
+          "modal execution"
+        ],
+        "HERMES_LOCAL_STT_COMMAND": [
+          "custom local STT command"
+        ]
+      },
+      "advantages": [
+        "ZERO dependency on Nous Portal credits/subscription",
+        "NO rate limits from Nous free pool",
+        "FULL control over model selection per capability",
+        "PRIVACY - requests don't go through Nous Portal",
+        "COST - pay only for what you use via provider direct",
+        "RELIABILITY - no single point of failure (Nous Portal)",
+        "FLEXIBILITY - mix providers per capability"
+      ],
+      "zor_use_cases": [
+        "M10 Corpus: web search/extract via Tavily/Exa/Firecrawl direct",
+        "TTS for Arabic/Quran recitation via ElevenLabs/OpenAI",
+        "STT for voice input via Groq Whisper (fast/cheap)",
+        "Image generation for diagrams via FAL",
+        "Browser automation for source verification via Browserbase"
+      ],
+      "priority": "CRITICAL",
+      "cost": "Pay-per-use per provider",
+      "setup_effort": "LOW (just env vars)"
+    },
+    {
+      "id": 2,
+      "name": "Local Browser (Camofox/agent-browser)",
+      "mechanism": "_local_browser_runnable() returns True when agent-browser CLI + Chromium/Lightpanda available",
+      "current_blocker": "ARM64 binary missing for agent-browser",
+      "advantages": [
+        "FREE browser automation (no Browserbase subscription)",
+        "FULL LOCAL CONTROL - no cloud dependency",
+        "PRIVACY - pages never leave your machine",
+        "NO RATE LIMITS - unlimited sessions",
+        "CUSTOM ENGINE - Lightpanda (lighter) or full Chromium",
+        "OFFLINE CAPABLE - works without internet for local pages"
+      ],
+      "zor_use_cases": [
+        "Automated Tafsir/hadith source scraping from websites",
+        "Quran.com / Sunnah.com programmatic access",
+        "Arabic OCR via browser screenshot + local Tesseract",
+        "Dynamic content rendering for JavaScript-heavy Islamic sites",
+        "Screenshot evidence for ZOR audit trails"
+      ],
+      "priority": "HIGH",
+      "cost": "FREE (local compute only)",
+      "setup_effort": "MEDIUM (need ARM64 build of agent-browser + Chromium)",
+      "blocker_solution": "Build agent-browser for linux-arm64: npm run build:native in agent-browser repo"
+    },
+    {
+      "id": 3,
+      "name": "Local STT (faster-whisper)",
+      "mechanism": "_local_stt_backend_available() checks faster-whisper import or HERMES_LOCAL_STT_COMMAND",
+      "current_blocker": "faster-whisper not installed",
+      "advantages": [
+        "FREE speech-to-text (no API costs)",
+        "OFFLINE - works air-gapped",
+        "PRIVACY - audio never leaves machine",
+        "MULTILINGUAL - Whisper supports Arabic natively",
+        "FAST - faster-whisper is optimized CTranslate2",
+        "NO RATE LIMITS"
+      ],
+      "zor_use_cases": [
+        "Voice input for Arabic queries (dua, ayah lookup)",
+        "Quran recitation transcription for tajweed analysis",
+        "Lecture/hotba transcription for knowledge extraction",
+        "Voice-driven ZOR guardian testing",
+        "Accessibility for operators"
+      ],
+      "priority": "HIGH",
+      "cost": "FREE (local GPU/CPU)",
+      "setup_effort": "LOW (pip install faster-whisper)",
+      "model_sizes": [
+        "tiny (39MB)",
+        "base (74MB)",
+        "small (244MB)",
+        "medium (769MB)",
+        "large-v3 (1550MB)"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Non-Nous Provider Config",
+      "mechanism": "Change provider: free to provider: openrouter|openai|anthropic|google in config.yaml",
+      "advantages": [
+        "BYPASS Nous Tool Gateway ENTIRELY",
+        "ACCESS 400+ models via OpenRouter (including free tier)",
+        "DIRECT provider pricing (often cheaper than Nous markup)",
+        "NO Nous Portal dependency",
+        "CUSTOM MODEL PINNING per profile",
+        "PER-PROFILE provider isolation"
+      ],
+      "zor_use_cases": [
+        "zor-relay-1: OpenRouter free models (liquid, nemotron)",
+        "zor-relay-2: Anthropic via direct key (Claude for reasoning)",
+        "zor-relay-3: Google Gemini via direct key",
+        "zor-relay-4: OpenAI via direct key (GPT-4o for complex reasoning)",
+        "zor-relay-5: Local models via Ollama/LM Studio",
+        "zor-backup: Fallback chain"
+      ],
+      "priority": "CRITICAL",
+      "cost": "Per-provider API costs",
+      "setup_effort": "LOW (config.yaml + env vars)",
+      "immediate_action": "Set OPENROUTER_API_KEY, change provider to openrouter"
+    },
+    {
+      "id": 5,
+      "name": "OpenRouter Free Models (Direct)",
+      "mechanism": "Direct API calls to openrouter.ai with OPENROUTER_API_KEY",
+      "working_models": [
+        "liquid/lfm-3-1.7b:free",
+        "nvidia/nemotron-3.5-lightning:free"
+      ],
+      "rate_limited_models": [
+        "google/gemma-4-26b-a4b-it:free",
+        "google/gemma-4-31b-it:free",
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "recursive/flint-v1.0:free",
+        "particle-ai/particle-1:free",
+        "baidu/ernie-5.5-flash-preview:free"
+      ],
+      "advantages": [
+        "10+ FREE models accessible",
+        "NO Nous Portal account needed",
+        "STANDARD OpenAI-compatible API",
+        "MODEL DIVERSITY (reasoning, chat, multilingual)",
+        "FALLBACK CHAIN - if one model down, try another"
+      ],
+      "zor_use_cases": [
+        "Guardian M1-M10 stress testing with different model architectures",
+        "Arabic reasoning via Nemotron/Liquid",
+        "Quranic Arabic understanding via Gemma (multilingual)",
+        "Redundant model pool for P-097 diffusion",
+        "Cost-free baseline for regression testing"
+      ],
+      "priority": "HIGH",
+      "cost": "FREE",
+      "setup_effort": "LOW (OPENROUTER_API_KEY already have)",
+      "blocker": "Rate limits (429) - need request spacing / multiple keys"
+    },
+    {
+      "id": 6,
+      "name": "Config direct_override",
+      "mechanism": "Set provider: direct in config sections (web, image_gen, tts, stt, browser) when direct keys present",
+      "advantages": [
+        "GRANULAR CONTROL - each capability uses best provider",
+        "MIX and MATCH - FAL for images, Groq for STT, Tavily for web",
+        "FAILOVER - if Nous Portal down, direct still works",
+        "COST OPTIMIZATION - cheapest provider per task",
+        "NO VENDOR LOCK-IN"
+      ],
+      "zor_use_cases": [
+        "web.backend=direct + TAVILY_API_KEY for source verification",
+        "image_gen.provider=direct + FAL_KEY for diagram generation",
+        "stt.provider=direct + GROQ_API_KEY for fast Arabic STT",
+        "browser.cloud_provider=direct + BROWSERBASE_API_KEY for scraping",
+        "tts.provider=direct + ELEVENLABS_API_KEY for Arabic TTS"
+      ],
+      "priority": "HIGH",
+      "cost": "Per-provider API costs",
+      "setup_effort": "LOW (config.yaml sections + env vars)"
+    },
+    {
+      "id": 7,
+      "name": "Nous Free Tool Pool (JWT tool_access.enabled)",
+      "mechanism": "Account with paid_service_access=false but tool_access.enabled=true + coverage categories",
+      "current_state": "tool_access.enabled=false (0 credits)",
+      "coverage_categories": {
+        "firecrawl": "Web search/extract",
+        "fal": "Image generation (FAL)",
+        "fal-video": "Video generation (NOT in free pool)",
+        "openai-audio": "TTS/STT (OpenAI Whisper/TTS)",
+        "browser-use": "Browser automation (Browser Use)",
+        "modal": "Modal execution",
+        "krea": "Krea image model (HIDDEN 8th category)"
+      },
+      "advantages": [
+        "MANAGED INFRASTRUCTURE - Nous handles scaling/auth",
+        "UNIFIED BILLING - single account",
+        "AUTO FAILOVER - Nous manages provider health",
+        "FREE TIER ACCESS - if credits > 0"
+      ],
+      "zor_use_cases": [
+        "Only viable if Nous Portal credits recharged",
+        "Simplest for operators who don't want multi-provider management"
+      ],
+      "priority": "LOW (requires funding)",
+      "cost": "Nous Portal credits ($$) or subscription",
+      "setup_effort": "NONE (account level)"
+    },
+    {
+      "id": 8,
+      "name": "Krea Coverage (Hidden 8th Category)",
+      "mechanism": "JWT tool_access.coverage.krea=true enables Krea 3 model for image_gen via managed_image_partner() to KREA",
+      "current_state": "krea: false in JWT",
+      "advantages": [
+        "ALTERNATIVE IMAGE MODEL - Krea 3 vs FAL",
+        "POTENTIALLY BETTER for certain styles (artistic, Arabic calligraphy)",
+        "FREE POOL ELIGIBLE - if enabled, no extra cost",
+        "MANAGED ROUTING - Nous handles Krea API"
+      ],
+      "zor_use_cases": [
+        "Islamic geometric pattern generation",
+        "Arabic calligraphy diagrams",
+        "Quran page layout visualization",
+        "Comparison: FAL vs Krea for Islamic art tasks"
+      ],
+      "priority": "NICHE",
+      "cost": "Requires tool_access.enabled=true + krea coverage grant from Nous",
+      "setup_effort": "ACCOUNT LEVEL (cannot self-configure)"
+    }
+  ],
+  "strategic_recommendations": {
+    "immediate_0_cost": [
+      "Switch provider to openrouter + OPENROUTER_API_KEY (Vector 4+5)",
+      "Install faster-whisper for local STT (Vector 3)",
+      "Configure direct_override for web search with Tavily key if available (Vector 6)"
+    ],
+    "high_impact_low_cost": [
+      "Build agent-browser for ARM64 (Vector 2) - enables FREE browser automation",
+      "Add GROQ_API_KEY for STT (Vector 1) - cheapest Whisper API",
+      "Add TAVILY_API_KEY for web search (Vector 1) - generous free tier"
+    ],
+    "production_ready": [
+      "FAL_KEY for image generation (Vector 1) - best quality/price",
+      "ELEVENLABS_API_KEY for Arabic TTS (Vector 1) - best Arabic voices",
+      "BROWSERBASE_API_KEY for browser automation (Vector 1) - if ARM64 build fails"
+    ],
+    "zor_architecture": {
+      "zor-relay-1": "OpenRouter free models (liquid/nemotron) - baseline",
+      "zor-relay-2": "OpenRouter + Tavily web search - source verification",
+      "zor-relay-3": "Groq STT + FAL images - multimodal",
+      "zor-relay-4": "ElevenLabs TTS + Browserbase - voice + web",
+      "zor-relay-5": "Local (faster-whisper + Camofox) - air-gapped",
+      "zor-backup": "Fallback chain all above",
+      "default": "Nous Portal (when credits available)"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+textid: nasai:2098
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2098
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ الْبُخَارِيُّ، قَالَ: حَدَّثَنِي حَفْصُ بْنُ عُمَرَ بْنِ الْحَارِثِ، قَالَ: حَدَّثَنَا حَمَّادٌ، قَالَ: حَدَّثَنَا مَعْمَرٌ، وَالنُّعْمَانُ بْنُ رَاشِدٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: مَا لَعَنَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ لَعْنَةٍ تُذْكَرُ، كَانَ إِذَا كَانَ قَرِيبَ عَهْدٍ بِجِبْرِيلَ عَلَيْهِ السَّلَام يُدَارِسُهُ، كَانَ أَجْوَدَ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ ، قَالَ أَبُو عَبْد الرَّحْمَن
+traduction: It was narrated that 'Aishah said: Hardly anyone every remembered the Messenger of Allah cursing anyone, and if he had recently met with Jibril and studied the Quran with him, he was more generous in doing good than the blowing with. (Sahih) Abu 'Abdur-Rehman (An-Nasai) said; This is a mistake, and what is correct is the (previous) narration of Yunus bin Yazid, he put this narration in the Hadith.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ إِسْمَاعِيلَ الْبُخَارِيُّ، قَالَ: حَدَّثَنِي حَفْصُ بْنُ عُمَرَ بْنِ الْحَارِثِ، قَالَ: حَدَّثَنَا حَمَّادٌ، قَالَ: حَدَّثَنَا مَعْمَرٌ، وَالنُّعْمَانُ بْنُ رَاشِدٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: مَا لَعَنَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَي
+::ZOR//FICHE_NASAI_2098::

@@ -1,0 +1,15 @@
+textid: muslim:64
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:64
+arabe: وحَدَّثَنِي حَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، قَالَ: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَخْبَرَنَا هَمَّامٌ، قَالَ: دَخَلَ أَبُو دَاوُدَ الْأَعْمَى عَلَى قَتَادَةَ، فَلَمَّا قَامَ، قَالُوا: إِنَّ هَذَا يَزْعُمُ أَنَّهُ لَقِيَ ثَمَانِيَةَ عَشَرَ بَدْرِيًّا، فَقَالَ قَتَادَةُ: «هَذَا كَانَ سَائِلًا قَبْلَ الْجَارِفِ، لَا يَعْرِضُ فِي شَيْءٍ مِنْ هَذَا، وَلَا يَتَكَلَّمُ فِيهِ، فَوَاللهِ مَا حَدَّثَنَا الْحَسَنُ عَنْ بَدْرِيٍّ مُشَافَهَةً، وَلَا حَدَّثَنَا سَعِيدُ بْنُ الْمُسَيِّبِ عَنْ بَدْرِيّ
+traduction: Hasan bin Alī al-Hulwānī narrated to me, he said Yazīd bin Hārūn narrated to us, Hammām informed us, he said ‘Abū Dāwud al-A’mā entered upon Qatādah and when he stood, they said: ‘Indeed this one alleges he has met eighteen of the warriors of the battle of Badr’. Qatādah said: ‘This one was barely asking [about Ḥadīth] before the plague; he did not attend to anything from [seeking Ḥadīth] and he did not speak [to any scholars] regarding it. By Allah, al-Hasan did not narrate to us from a witness
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي حَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، قَالَ: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَخْبَرَنَا هَمَّامٌ، قَالَ: دَخَلَ أَبُو دَاوُدَ الْأَعْمَى عَلَى قَتَادَةَ، فَلَمَّا قَامَ، قَالُوا: إِنَّ هَذَا يَزْعُمُ أَنَّهُ لَقِيَ ثَمَانِيَةَ عَشَرَ بَدْرِيًّا، فَقَالَ قَتَادَةُ: «هَذَا كَانَ سَائِلًا
+::ZOR//FICHE_MUSLIM_64::

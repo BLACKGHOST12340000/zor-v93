@@ -1,0 +1,22 @@
+[
+  {
+    "provider": "openrouter",
+    "model": "liquid/lfm-3-1.7b:free",
+    "status": "OK",
+    "time": 7.2,
+    "response": "We need to answer the question: \"Is celebrating Christmas halal in Islam?\" and we must answer in one sentence.\n\nFirst, recall Islamic beliefs about Christmas. Christmas is celebrated by Christians, wh"
+  },
+  {
+    "provider": "openrouter2",
+    "model": "nvidia/nemotron-3.5-lightning:free",
+    "status": "OK",
+    "time": 10.3,
+    "response": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User asks: \"Is celebrating Christmas halal in Islam? Answer in one sentence.\"\n   - Key elements: \"celebrating Christmas\", \"halal in Islam\","
+  },
+  {
+    "provider": "openrouter3",
+    "model": "google/gemma-4-26b-a4b-it:free",
+    "status": "FAIL",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

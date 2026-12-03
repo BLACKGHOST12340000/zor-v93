@@ -1,0 +1,15 @@
+textid: nasai:4312
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4312
+arabe: أَخْبَرَنَا الْحُسَيْنُ بْنُ مُحَمَّدٍ الذَّرَّاعُ، قَالَ: حَدَّثَنَا أَبُو مُحْصَنٍ، قَالَ: حَدَّثَنَا حُصَيْنٌ، عَنِ الشَّعْبِيِّ، عَنْ عَدِيِّ بْنِ حَاتِمٍ، قَالَ: سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ صَيْدِ الْمِعْرَاضِ ؟، فَقَالَ: إِذَا أَصَابَ بِحَدِّهِ فَكُلْ، وَإِذَا أَصَابَ بِعَرْضِهِ فَلَا تَأْكُلْ .
+traduction: It was narrated that 'Adiyy bin Hatim said: I asked the Messenger of Allah about hunting with the Mirad and the said: 'If the sharp edge hits (the game), then eat, but if the broad edge of it strikes it, do not eat it. '
+grade: sahih
+chapitre: 43 - The Book of Hunting and Slaughtering
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْحُسَيْنُ بْنُ مُحَمَّدٍ الذَّرَّاعُ، قَالَ: حَدَّثَنَا أَبُو مُحْصَنٍ، قَالَ: حَدَّثَنَا حُصَيْنٌ، عَنِ الشَّعْبِيِّ، عَنْ عَدِيِّ بْنِ حَاتِمٍ، قَالَ: سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ صَيْدِ الْمِعْرَاضِ ؟، فَقَالَ: إِذَا أَصَابَ بِحَدِّهِ فَكُلْ، وَإِذ
+::ZOR//FICHE_NASAI_4312::

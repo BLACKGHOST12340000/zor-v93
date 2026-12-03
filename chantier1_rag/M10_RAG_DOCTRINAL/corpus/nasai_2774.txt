@@ -1,0 +1,15 @@
+textid: nasai:2774
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2774
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: أَنْبَأَنَا وَكِيعٌ، قَالَ: حَدَّثَنِي أَفْلَحُ بْنُ حُمَيْدٍ، عَنْ الْقَاسِمِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَشْعَرَ بُدْنَهُ .
+traduction: It was narrated from Aishah: That the Messenger of Allah marked his Budn
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: أَنْبَأَنَا وَكِيعٌ، قَالَ: حَدَّثَنِي أَفْلَحُ بْنُ حُمَيْدٍ، عَنْ الْقَاسِمِ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَشْعَرَ بُدْنَهُ .
+::ZOR//FICHE_NASAI_2774::

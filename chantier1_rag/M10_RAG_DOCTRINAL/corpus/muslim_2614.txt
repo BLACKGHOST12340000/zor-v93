@@ -1,0 +1,15 @@
+textid: muslim:2614
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2614
+arabe: وحَدَّثَنَاه أَحْمَدُ بْنُ عُثْمَانَ النَّوْفَلِيُّ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، نَحْوَهُ، وَزَادَ: قَالَ شُعْبَةُ: وَكَانَ يَبْلُغُنِي عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ أَنَّهُ كَانَ يَزِيدُ فِي هَذَا الْحَدِيثِ، وَفِي هَذَا الْإِسْنَادِ أَنَّهُ قَالَ: «عَلَيْكُمْ بِرُخْصَةِ اللهِ الَّذِي رَخَّصَ لَكُمْ» قَالَ: فَلَمَّا سَأَلْتُهُ، لَمْ يَحْفَظْهُ
+traduction: This hadith has been narrated on the authority of Shu'ba with the same chain of transmitters but with this addition that he (the Holy Prophet (PBUH)) said: Take advantage of the concession of Allah Who Wanted it to you. When he (one of the narrators) asked him (the other one, Yabya b. Abi Kathar) he did not retain it in his mind.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه أَحْمَدُ بْنُ عُثْمَانَ النَّوْفَلِيُّ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، نَحْوَهُ، وَزَادَ: قَالَ شُعْبَةُ: وَكَانَ يَبْلُغُنِي عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ أَنَّهُ كَانَ يَزِيدُ فِي هَذَا الْحَدِيثِ، وَفِي هَذَا الْإِسْنَادِ أَنَّهُ قَالَ: «عَلَيْ
+::ZOR//FICHE_MUSLIM_2614::

@@ -1,0 +1,15 @@
+textid: muslim:2120
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2120
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا سَالِمُ بْنُ نُوحٍ أَخْبَرَنَا الْجُرَيْرِيُّ عَنْ حَيَّانَ بْنِ عُمَيْرٍ عَنْ عَبْدِ الرَّحْمَنِ بْنِ سَمُرَةَ قَالَ بَيْنَمَا أَنَا أَتَرَمَّى بِأَسْهُمٍ لِي عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذْ خَسَفَتْ الشَّمْسُ ثُمَّ ذَكَرَ نَحْوَ حَدِيثِهِمَا
+traduction: Abd al-Rahman b. Samura reported: I was shooting some of my arrows during the lifetime of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) that the sun eclipsed. The rest of the hadith is the same.
+grade: sahih
+chapitre: 11 - The Book of Prayer - Eclipses
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا سَالِمُ بْنُ نُوحٍ أَخْبَرَنَا الْجُرَيْرِيُّ عَنْ حَيَّانَ بْنِ عُمَيْرٍ عَنْ عَبْدِ الرَّحْمَنِ بْنِ سَمُرَةَ قَالَ بَيْنَمَا أَنَا أَتَرَمَّى بِأَسْهُمٍ لِي عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذْ خَسَفَتْ الشَّمْسُ ثُمّ
+::ZOR//FICHE_MUSLIM_2120::

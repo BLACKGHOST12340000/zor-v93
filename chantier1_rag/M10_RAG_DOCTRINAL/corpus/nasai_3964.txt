@@ -1,0 +1,15 @@
+textid: nasai:3964
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3964
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: أَنْبَأَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاق، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْأَسْوَدِ، قَالَ: كَانَ عَمَّايَ يَزْرَعَانِ بِالثُّلُثِ وَالرُّبُعِ، وَأَبِي شَرِيكَهُمَا وَعَلْقَمَةُ، وَالْأَسْوَدُ يَعْلَمَانِ فَلَا يُغَيِّرَانِ .
+traduction: It was narrated that 'Abdur-Rahman bin Al-Aswad said: Two of my paternal uncles used to cultivate (land) in return for one-third or one-quarter of the crop, and my father was their partner. 'Alqamah and Al-Aswad knew about that and did not change anything.
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: أَنْبَأَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاق، عَنْ عَبْدِ الرَّحْمَنِ بْنِ الْأَسْوَدِ، قَالَ: كَانَ عَمَّايَ يَزْرَعَانِ بِالثُّلُثِ وَالرُّبُعِ، وَأَبِي شَرِيكَهُمَا وَعَلْقَمَةُ، وَالْأَسْوَدُ يَعْلَمَانِ فَلَا يُغَيِّرَانِ .
+::ZOR//FICHE_NASAI_3964::

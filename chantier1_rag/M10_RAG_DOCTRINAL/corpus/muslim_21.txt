@@ -1,0 +1,15 @@
+textid: muslim:21
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:21
+arabe: وحَدَّثَنِي أَبُو أَيُّوبَ سُلَيْمَانُ بْنُ عُبَيْدِ اللهِ الْغَيْلَانِيُّ، حَدَّثَنَا أَبُو عَامِرٍ يَعْنِي الْعَقَدِيَّ، حَدَّثَنَا رَبَاحٌ، عَنْ قَيْسِ بْنِ سَعْدٍ، عَنْ مُجَاهِدٍ، قَالَ: جَاءَ بُشَيْرٌ الْعَدَوِيُّ إِلَى ابْنِ عَبَّاسٍ، فَجَعَلَ يُحَدِّثُ، وَيَقُولُ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَجَعَلَ ابْنُ عَبَّاسٍ لَا يَأْذَنُ لِحَدِيثِهِ، وَلَا يَنْظُرُ إِلَيْهِ، فَقَالَ: يَا ابْنَ عَبَّاسٍ، مَالِي لَا أَرَاكَ
+traduction: He said Bushayr ul-Adawī came to Ibn Abbās then he set about narrating to him, saying: ‘The Messenger of Allah, peace and blessings of Allah upon him, said…’, ‘the Messenger of Allah, peace and blessings of Allah upon him, said…’. Then it seemed that Ibn Abbās was not listening to his Ḥadīth and not reflecting on them, so [Bushayr] said: ‘Oh Ibn Abbās, why is it that I see you not listening to my Ḥadīth? I narrate to you on authority of the Messenger of Allah, peace and blessings of Allah upon h
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو أَيُّوبَ سُلَيْمَانُ بْنُ عُبَيْدِ اللهِ الْغَيْلَانِيُّ، حَدَّثَنَا أَبُو عَامِرٍ يَعْنِي الْعَقَدِيَّ، حَدَّثَنَا رَبَاحٌ، عَنْ قَيْسِ بْنِ سَعْدٍ، عَنْ مُجَاهِدٍ، قَالَ: جَاءَ بُشَيْرٌ الْعَدَوِيُّ إِلَى ابْنِ عَبَّاسٍ، فَجَعَلَ يُحَدِّثُ، وَيَقُولُ: قَالَ رَسُولُ اللهِ صَلَّى ا
+::ZOR//FICHE_MUSLIM_21::

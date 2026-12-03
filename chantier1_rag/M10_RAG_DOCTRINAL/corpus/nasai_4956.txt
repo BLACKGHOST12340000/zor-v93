@@ -1,0 +1,15 @@
+textid: nasai:4956
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4956
+arabe: أَخْبَرَنِي حُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ سُفْيَانَ وَهُوَ ابْنُ حَبِيبٍ، عَنْ الْعَرْزَمِيِّ وَهُوَ عَبْدُ الْمَلِكِ بْنُ أَبِي سُلَيْمَانَ، عَنْ عَطَاءٍ، قَالَ: أَدْنَى مَا يُقْطَعُ فِيهِ ثَمَنُ الْمِجَنِّ ، قَالَ: وَثَمَنُ الْمِجَنِّ يَوْمَئِذٍ عَشْرَةُ دَرَاهِمَ ، قَالَ أَبُو عَبْد الرَّحْمَنِ: وَأَيْمَنُ الَّذِي تَقَدَّمَ ذِكْرُنَا لِحَدِيثِهِ مَا أَحْسَبُ أَنَّ لَهُ صُحْبَةً، وَقَدْ رُوِيَ عَنْهُ حَدِيثٌ آخَرُ يَدُلُّ عَلَى مَا قُلْنَاهُ.
+traduction: It was narrated that 'Ata' said: The least for which the hand of a thief is to be cut off is the price of a shield. And the price of a shield in those days was ten Dirhams. (Hasan) Abu 'Abdur-Rahman (An-Nasai) said: Ayman, the one whose narrations preceded, I do not think he was a Companion, and another Hadith has been related from him which proves what we have said:
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي حُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ سُفْيَانَ وَهُوَ ابْنُ حَبِيبٍ، عَنْ الْعَرْزَمِيِّ وَهُوَ عَبْدُ الْمَلِكِ بْنُ أَبِي سُلَيْمَانَ، عَنْ عَطَاءٍ، قَالَ: أَدْنَى مَا يُقْطَعُ فِيهِ ثَمَنُ الْمِجَنِّ ، قَالَ: وَثَمَنُ الْمِجَنِّ يَوْمَئِذٍ عَشْرَةُ دَرَاهِمَ ، قَالَ أَبُو عَبْد الرَّحْمَنِ:
+::ZOR//FICHE_NASAI_4956::

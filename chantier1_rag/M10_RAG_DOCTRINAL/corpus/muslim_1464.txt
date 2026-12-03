@@ -1,0 +1,15 @@
+textid: muslim:1464
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1464
+arabe: وَحَدَّثَنَاهُ أَبُو كُرَيْبٍ، حَدَّثَنَا سُوَيْدُ بْنُ عَمْرٍو الْكَلْبِيُّ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ سَيَّارِ بْنِ سَلَامَةَ أَبِي الْمِنْهَالِ، قَالَ: سَمِعْتُ أَبَا بَرْزَةَ الْأَسْلَمِيَّ، يَقُولُ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُؤَخِّرُ الْعِشَاءَ إِلَى ثُلُثِ اللَّيْلِ، وَيَكْرَهُ النَّوْمَ قَبْلَهَا، وَالْحَدِيثَ بَعْدَهَا، وَكَانَ يَقْرَأُ فِي صَلَاةِ الْفَجْرِ مِنَ الْمِائَةِ إِلَى السِّتِّينَ، وَكَانَ يَنْصَرِفُ حِينَ يَعْرِفُ بَعْضُنَا وَجْهَ بَعْضٍ»
+traduction: Abu Barza b. Aslami is reported to have said: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) delayed the night prayer till a third of the night had passed and he did not approve of sleeping before it, and talking after it, and he used to recite in the morning prayer from one hundred to sixty verses (and completed the prayer at such hours) when we recognised the faces of one another.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو كُرَيْبٍ، حَدَّثَنَا سُوَيْدُ بْنُ عَمْرٍو الْكَلْبِيُّ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ سَيَّارِ بْنِ سَلَامَةَ أَبِي الْمِنْهَالِ، قَالَ: سَمِعْتُ أَبَا بَرْزَةَ الْأَسْلَمِيَّ، يَقُولُ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُؤَخِّرُ الْعِشَاءَ إِلَى ثُلُثِ ا
+::ZOR//FICHE_MUSLIM_1464::

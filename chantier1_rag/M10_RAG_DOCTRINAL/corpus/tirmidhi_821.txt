@@ -1,0 +1,15 @@
+textid: tirmidhi:821
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:821
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ: سَمِعْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: لَبَّيْكَ بِعُمْرَةٍ وَحَجَّةٍ . قَالَ: وَفِي الْبَاب عَنْ عُمَرَ، وَعِمْرَانَ بْنِ حُصَيْنٍ. قَالَ أَبُو عِيسَى: حَدِيثُ أَنَسٍ حَدِيثٌ حَسَنٌ صَحِيحٌ، وَقَدْ ذَهَبَ بَعْضُ أَهْلِ الْعِلْمِ إِلَى هَذَا، وَاخْتَارُوهُ مِنْ أَهْلِ الْكُوفَةِ وَغَيْرِهِمْ.
+traduction: Anas narrated: I heard the Prophet (PBUH) saying: (Labbaika Bi'umratin wa Hajjah) 'Here I am for 'Umrah and Hajj.'
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ حُمَيْدٍ، عَنْ أَنَسٍ، قَالَ: سَمِعْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: لَبَّيْكَ بِعُمْرَةٍ وَحَجَّةٍ . قَالَ: وَفِي الْبَاب عَنْ عُمَرَ، وَعِمْرَانَ بْنِ حُصَيْنٍ. قَالَ أَبُو عِيسَى: حَدِيثُ أَنَسٍ حَدِيثٌ حَسَنٌ ص
+::ZOR//FICHE_TIRMIDHI_821::

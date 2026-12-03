@@ -1,0 +1,15 @@
+textid: nasai:3443
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3443
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، قَالَ: سَمِعْتُ سَالِمَ بْنَ رَزِينٍ يُحَدِّثُ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فِي الرَّجُلِ تَكُونُ لَهُ الْمَرْأَةُ يُطَلِّقُهَا، ثُمَّ يَتَزَوَّجُهَا رَجُلٌ آخَرُ، فَيُطَلِّقُهَا قَبْلَ أَنْ يَدْخُلَ بِهَا، فَتَرْجِعَ إِلَى زَوْجِهَا الْأَوَّلِ، قَالَ: لَا
+traduction: It was narrated from Ibn 'Umar that the Prophet said, concerning a man who had a wife and he divorced her, then she married another man who divorced her before consummating the marriage with her, and (it was asked) whether she could go back to her first husband: No, not until she tastes his sweetness.
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، قَالَ: سَمِعْتُ سَالِمَ بْنَ رَزِينٍ يُحَدِّثُ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ 
+::ZOR//FICHE_NASAI_3443::

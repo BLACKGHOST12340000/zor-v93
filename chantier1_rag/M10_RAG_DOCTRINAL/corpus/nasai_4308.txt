@@ -1,0 +1,15 @@
+textid: nasai:4308
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4308
+arabe: أَخْبَرَنِي أَحْمَدُ بْنُ خَالِدٍ الْخَلَّالُ، قَالَ: حَدَّثَنَا مَعْنٌ، قَالَ: أَنْبَأَنَا مُعَاوِيَةُ وَهُوَ ابْنُ صَالِحٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ جُبَيْرِ بْنِ نُفَيْرٍ، عَنْ أَبِيهِ، عَنْ أَبِي ثَعْلَبَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: فِي الَّذِي يُدْرِكُ صَيْدَهُ بَعْدَ ثَلَاثٍ فَلْيَأْكُلْهُ، إِلَّا أَنْ يُنْتِنَ .
+traduction: It was narrated from Abu Tha'labah from the Prophet that: the one who catches up with the game (he shot) after three days may eat from it, unless it has turned rotten.
+grade: sahih
+chapitre: 43 - The Book of Hunting and Slaughtering
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي أَحْمَدُ بْنُ خَالِدٍ الْخَلَّالُ، قَالَ: حَدَّثَنَا مَعْنٌ، قَالَ: أَنْبَأَنَا مُعَاوِيَةُ وَهُوَ ابْنُ صَالِحٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ جُبَيْرِ بْنِ نُفَيْرٍ، عَنْ أَبِيهِ، عَنْ أَبِي ثَعْلَبَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: فِي الَّذِي يُدْرِكُ صَيْدَهُ بَع
+::ZOR//FICHE_NASAI_4308::

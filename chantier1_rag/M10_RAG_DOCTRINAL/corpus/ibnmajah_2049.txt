@@ -1,0 +1,15 @@
+textid: ibnmajah:2049
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2049
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ جُوَيْبِرٍ، عَنْ الضَّحَّاكِ، عَنْ النَّزَّالِ بْنِ سَبْرَةَ، عَنْعَلِيِّ بْنِ أَبِي طَالِبٍ رَضِيَ اللَّهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا طَلَاقَ قَبْلَ النِّكَاحِ .
+traduction: It was narrated from ' Ali bin Abu Talib that the Prophet (PBUH) (ﷺ) said : There is no divorce before marriage.
+grade: sahih
+chapitre: 12 - The Chapter on Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ جُوَيْبِرٍ، عَنْ الضَّحَّاكِ، عَنْ النَّزَّالِ بْنِ سَبْرَةَ، عَنْعَلِيِّ بْنِ أَبِي طَالِبٍ رَضِيَ اللَّهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا طَلَاقَ قَبْلَ النِّكَاحِ .
+::ZOR//FICHE_IBNMAJAH_2049::

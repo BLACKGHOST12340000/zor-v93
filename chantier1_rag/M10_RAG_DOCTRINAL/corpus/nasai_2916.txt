@@ -1,0 +1,15 @@
+textid: nasai:2916
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2916
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ عَمْرٍو، أَنَّ ابْنَ عَبَّاسٍ، قَالَ: لَمْ يُصَلِّ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي الْكَعْبَةِ، وَلَكِنَّهُ كَبَّرَ فِي نَوَاحِيهِ .
+traduction: It was narrated that Ibn Abbas said: The Prophet did not pray inside the Kabah, but he recited the Takbir in its corners. (Sahih) Chatper 131. Dhikr And Supplication Inside The House
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ عَمْرٍو، أَنَّ ابْنَ عَبَّاسٍ، قَالَ: لَمْ يُصَلِّ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي الْكَعْبَةِ، وَلَكِنَّهُ كَبَّرَ فِي نَوَاحِيهِ .
+::ZOR//FICHE_NASAI_2916::

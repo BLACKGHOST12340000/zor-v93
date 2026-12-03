@@ -1,0 +1,15 @@
+textid: ahmad:489
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:489
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنَا شَيْبَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُبَارَكُ بْنُ فَضَالَةَ، حَدَّثَنَا الْحَسَنُ، قَالَ شَهِدْتُ عُثْمَانَ يَأْمُرُ فِي خُطْبَتِهِ بِقَتْلِ الْكِلَابِ وَذَبْحِ الْحَمَامِ‏.‏
+traduction: {'narrator': 'Al Hasan narrated:', 'text': 'I saw `Uthman enjoining, in his khutbah, the killing of dogs and the slaughter of pigeons.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنَا شَيْبَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُبَارَكُ بْنُ فَضَالَةَ، حَدَّثَنَا الْحَسَنُ، قَالَ شَهِدْتُ عُثْمَانَ يَأْمُرُ فِي خُطْبَتِهِ بِقَتْلِ الْكِلَابِ وَذَبْحِ الْحَمَامِ‏.‏
+::ZOR//FICHE_AHMAD_489::

@@ -1,0 +1,15 @@
+textid: nasai:5603
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5603
+arabe: أَخْبَرَنَا سُوَيْدٌ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ عَبْدِ الْمَلِكِ بْنِ الطُّفَيْلِ الْجَزَرِيِّ، قَالَ: كَتَبَ إِلَيْنَا عُمَرُ بْنُ عَبْدِ الْعَزِيزِ: لَا تَشْرَبُوا مِنَ الطِّلَاءِ حَتَّى يَذْهَبَ ثُلُثَاهُ وَيَبْقَى ثُلُثَهُ، وَكُلُّ مُسْكِرٍ حَرَامٌ .
+traduction: It was narrated that 'Abdul-Malik bin At-Tufail Al-Jazari said: Umar bin 'Abdul-Aziz wrote to us, saying: 'Do not drink the thickened juice of grapes (obtained by boiling it down) until two-third of it has gone and one-third is left. And every intoxicant is unlawful.'
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدٌ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ عَبْدِ الْمَلِكِ بْنِ الطُّفَيْلِ الْجَزَرِيِّ، قَالَ: كَتَبَ إِلَيْنَا عُمَرُ بْنُ عَبْدِ الْعَزِيزِ: لَا تَشْرَبُوا مِنَ الطِّلَاءِ حَتَّى يَذْهَبَ ثُلُثَاهُ وَيَبْقَى ثُلُثَهُ، وَكُلُّ مُسْكِرٍ حَرَامٌ .
+::ZOR//FICHE_NASAI_5603::

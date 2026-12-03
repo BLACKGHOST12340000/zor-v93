@@ -1,0 +1,19 @@
+textid: ahmad:1129
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1129
+arabe: حَدَّثَنَا يَزِيدُ، أَنْبَأَنَا شُعْبَةُ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ حَبَّةَ الْعُرَنِيِّ، قَالَ سَمِعْتُ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ يَقُولُ أَنَا أَوَّلُ، رَجُلٍ صَلَّى مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ‏.‏
+حَدَّثَنَا يَزِيدُ، حَدَّثَنَا شُعْبَةُ (ح)
+وحجاج، عَنْ شُعْبَةُ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، قَالَ: سَمِعْتُ حَبَّةَ الْعُرَنِيِّ قَالَ، سَمِعْتُ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ يَقُولُ أَنَا أَوَّلُ مَن صَلَّى مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَ
+traduction: {'narrator': 'It was narrated that Habbah al-`Urani said:', 'text': 'I heard ‘Ali (رضي الله عنه) say: I was the first man to pray with the Messenger of Allah (ﷺ). \n\n\nIt was narrated that Habbah al-Urani said: I heard Ali (رضي الله عنه) say: I was the first who prayed with the Messenger of Allah (ﷺ).'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا يَزِيدُ، أَنْبَأَنَا شُعْبَةُ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ حَبَّةَ الْعُرَنِيِّ، قَالَ سَمِعْتُ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ يَقُولُ أَنَا أَوَّلُ، رَجُلٍ صَلَّى مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ‏.‏
+حَدَّثَنَا يَزِيدُ، حَدَّثَنَا شُعْبَةُ (ح)
+وحجاج، عَنْ شُعْ
+::ZOR//FICHE_AHMAD_1129::

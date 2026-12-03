@@ -1,0 +1,15 @@
+textid: muslim:458
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:458
+arabe: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا وُهَيْبٌ، ح، وَحَدَّثَنَا حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا عَمْرُو بْنُ عَوْنٍ، أَخْبَرَنَا خَالِدٌ كِلَاهُمَا عَنْ عَمْرِو بْنِ يَحْيَى، بِهَذَا الْإِسْنَادِ، وَقَالَا: فَيُلْقَوْنَ فِي نَهَرٍ يُقَالَ لَهُ: الْحَيَاةُ، وَلَمْ يَشُكَّا، وَفِي حَدِيثِ خَالِدٍ: «كَمَا تَنْبُتُ الْغُثَاءَةُ فِي جَانِبِ السَّيْلِ»، وَفِي حَدِيثِ وُهَيْبٍ: «كَمَا تَنْبُتُ الْحِبَّةُ فِي حَمِئَةٍ - أَوْ حَمِيلَةِ السَّيْلِ»
+traduction: This hadith is transmitted by 'Amr b. Yahya with the same chain of transmitters who narrated: They would be cast into the river which is called (the river of) life, and (both the narrators) did not doubt the hadith. The text transmitted by Khalid is: just as seeds sprout beside the flood water; and in the hadith of Wuhaib it is: Just as the seed sprouts in the silt or deposit left by flood.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا وُهَيْبٌ، ح، وَحَدَّثَنَا حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا عَمْرُو بْنُ عَوْنٍ، أَخْبَرَنَا خَالِدٌ كِلَاهُمَا عَنْ عَمْرِو بْنِ يَحْيَى، بِهَذَا الْإِسْنَادِ، وَقَالَا: فَيُلْقَوْنَ فِي نَهَرٍ يُقَالَ لَهُ: الْحَيَاة
+::ZOR//FICHE_MUSLIM_458::

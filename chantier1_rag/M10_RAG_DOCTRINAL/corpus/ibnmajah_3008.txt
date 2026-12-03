@@ -1,0 +1,15 @@
+textid: ibnmajah:3008
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3008
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عُمَرَ الْعَدَنِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُحَمَّدِ بْنِ عُقْبَةَ، عَنْ مُحَمَّدِ بْنِ أَبِي بَكْرٍ، عَنْأَنَسٍ، قَالَ: غَدَوْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي هَذَا الْيَوْمِ مِنْ مِنًى إِلَى عَرَفَةَ، فَمِنَّا مَنْ يُكَبِّرُ، وَمِنَّا مَنْ يُهِلُّ، فَلَمْ يَعِبْ هَذَا عَلَى هَذَا، وَلَا هَذَا عَلَى هَذَا، وَرُبَّمَا قَالَ: هَؤُلَاءِ عَلَى هَؤُلَاءِ، وَلَا هَؤُلَاءِ عَلَى هَؤُلَاءِ .
+traduction: It was narrated that Anas said: “We went in the morning on this day with the Messenger of Allah (ﷺ) from Mina to ‘Arafat. Some of us recited the Takbir (Allahu Akbar) and some of us recited the Tahlil (La ilaha illallah), and neither criticized the other.”
+grade: sahih
+chapitre: 27 - The Chapter on Hajj Rituals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عُمَرَ الْعَدَنِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُحَمَّدِ بْنِ عُقْبَةَ، عَنْ مُحَمَّدِ بْنِ أَبِي بَكْرٍ، عَنْأَنَسٍ، قَالَ: غَدَوْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي هَذَا الْيَوْمِ مِنْ مِنًى إِلَى عَرَفَةَ، فَمِنَّا مَنْ 
+::ZOR//FICHE_IBNMAJAH_3008::

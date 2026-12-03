@@ -1,0 +1,15 @@
+textid: muslim:1674
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1674
+arabe: و حَدَّثَنِي سُلَيْمَانُ بْنُ مَعْبَدٍ حَدَّثَنَا مُعَلَّى بْنُ أَسَدٍ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُخْتَارٍ عَنْ عَبْدِ اللَّهِ الدَّانَاجِ قَالَ حَدَّثَنِي أَبُو رَافِعٍ الصَّائِغُ قَالَ سَمِعْتُ أَبَا هُرَيْرَةَ قَالَ أَوْصَانِي خَلِيلِي أَبُو الْقَاسِمِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِثَلَاثٍ فَذَكَرَ مِثْلَ حَدِيثِ أَبِي عُثْمَانَ عَنْ أَبِي هُرَيْرَة
+traduction: Abu Huraira reported: My friend Abu'l-Qasim ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) instructed me to do three things, and the rest of the hadith is the same.
+grade: sahih
+chapitre: 6 - The Book of Prayer - Travellers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي سُلَيْمَانُ بْنُ مَعْبَدٍ حَدَّثَنَا مُعَلَّى بْنُ أَسَدٍ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُخْتَارٍ عَنْ عَبْدِ اللَّهِ الدَّانَاجِ قَالَ حَدَّثَنِي أَبُو رَافِعٍ الصَّائِغُ قَالَ سَمِعْتُ أَبَا هُرَيْرَةَ قَالَ أَوْصَانِي خَلِيلِي أَبُو الْقَاسِمِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِ
+::ZOR//FICHE_MUSLIM_1674::

@@ -1,0 +1,15 @@
+textid: muslim:5266
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5266
+arabe: و حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ عَنْ مَالِكِ بْنِ أَنَسٍ فِيمَا قُرِئَ عَلَيْهِ ح و حَدَّثَنَا ابْنُ نُمَيْرٍ حَدَّثَنَا أَبِي ح و حَدَّثَنَا ابْنُ الْمُثَنَّى حَدَّثَنَا يَحْيَى وَهُوَ الْقَطَّانُ كِلَاهُمَا عَنْ عُبَيْدِ اللَّهِ جَمِيعًا عَنْ الزُّهْرِيِّ بِإِسْنَادِ سُفْيَانَ
+traduction: This hadith is reported by Zuhri on the authority of Sufyan with a different chain of transmitters.
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ عَنْ مَالِكِ بْنِ أَنَسٍ فِيمَا قُرِئَ عَلَيْهِ ح و حَدَّثَنَا ابْنُ نُمَيْرٍ حَدَّثَنَا أَبِي ح و حَدَّثَنَا ابْنُ الْمُثَنَّى حَدَّثَنَا يَحْيَى وَهُوَ الْقَطَّانُ كِلَاهُمَا عَنْ عُبَيْدِ اللَّهِ جَمِيعًا عَنْ الزُّهْرِيِّ بِإِسْنَادِ سُفْيَانَ
+::ZOR//FICHE_MUSLIM_5266::

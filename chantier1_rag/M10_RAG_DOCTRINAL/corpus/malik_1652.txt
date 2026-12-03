@@ -1,0 +1,15 @@
+textid: malik:1652
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1652
+arabe: باب الْحَدِّ فِي الْخَمْرِ
+traduction: {'narrator': '', 'text': ''}
+grade: Sahih (Muwatta authentique)
+chapitre: Drinks
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: باب الْحَدِّ فِي الْخَمْرِ
+::ZOR//FICHE_MALIK_1652::

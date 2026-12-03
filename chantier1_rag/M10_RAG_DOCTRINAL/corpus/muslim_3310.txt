@@ -1,0 +1,15 @@
+textid: muslim:3310
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3310
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حَكِيمٍ الْأَوْدِيُّ، أَخْبَرَنَا شَرِيكٌ، عَنْ عَمَّارٍ الدُّهْنِيِّ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، «أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ دَخَلَ يَوْمَ فَتْحِ مَكَّةَ، وَعَلَيْهِ عِمَامَةٌ سَوْدَاءُ»
+traduction: Jabir b. Abdullah reported that Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) entered on the day of Victory of Mecca wearing a black turban on his head.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حَكِيمٍ الْأَوْدِيُّ، أَخْبَرَنَا شَرِيكٌ، عَنْ عَمَّارٍ الدُّهْنِيِّ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، «أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ دَخَلَ يَوْمَ فَتْحِ مَكَّةَ، وَعَلَيْهِ عِمَامَةٌ سَوْدَاءُ»
+::ZOR//FICHE_MUSLIM_3310::

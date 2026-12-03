@@ -1,0 +1,15 @@
+textid: nasai:4390
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4390
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا إِسْمَاعِيل، عَنْ عَبْدِ الْعَزِيزِ وَهُوَ ابْنُ صُهَيْبٍ، عَنْ أَنَسٍ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يُضَحِّي بِكَبْشَيْنِ ، قَالَ أَنَسٌ: وَأَنَا أُضَحِّي بِكَبْشَيْنِ.
+traduction: It was narrated form Anas that: the Messenger of Allah used to sacrifice two rams. And Anas said: And I sacrifice two rams.
+grade: sahih
+chapitre: 44 - The Book of Ad-Dahaya (Sacrifices)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا إِسْمَاعِيل، عَنْ عَبْدِ الْعَزِيزِ وَهُوَ ابْنُ صُهَيْبٍ، عَنْ أَنَسٍ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يُضَحِّي بِكَبْشَيْنِ ، قَالَ أَنَسٌ: وَأَنَا أُضَحِّي بِكَبْشَيْنِ.
+::ZOR//FICHE_NASAI_4390::

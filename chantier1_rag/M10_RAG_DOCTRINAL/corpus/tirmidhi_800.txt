@@ -1,0 +1,15 @@
+textid: tirmidhi:800
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:800
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل، حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ: حَدَّثَنِي زَيْدُ بْنُ أَسْلَمَ، قَالَ: حَدَّثَنِي مُحَمَّدُ بْنُ الْمُنْكَدِرِ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ، قَالَ: أَتَيْتُ أَنَسَ بْنُ مَالِكٍ فِي رَمَضَانَ فَذَكَرَ نَحْوَهُ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ، وَمُحَمَّدُ بْنُ جَعْفَرٍ هُوَ ابْنُ أَبِي كَثِيرٍ هُوَ مَدِينِيٌّ ثِقَةٌ، وَهُوَ أَخُو إِسْمَاعِيل بْنِ جَعْفَرٍ، وَعَبْدُ اللَّهِ بْنُ جَعْفَرٍ هُوَ ابْنُ ن
+traduction: (Another chain) from Muhammad bin Ka'b who said: I went to Anas bin Malik during Ramadan and he mentioned a similar narration (as no. 799).
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل، حَدَّثَنَا سَعِيدُ بْنُ أَبِي مَرْيَمَ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ: حَدَّثَنِي زَيْدُ بْنُ أَسْلَمَ، قَالَ: حَدَّثَنِي مُحَمَّدُ بْنُ الْمُنْكَدِرِ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ، قَالَ: أَتَيْتُ أَنَسَ بْنُ مَالِكٍ فِي رَمَضَانَ فَذَكَرَ نَحْوَهُ. 
+::ZOR//FICHE_TIRMIDHI_800::

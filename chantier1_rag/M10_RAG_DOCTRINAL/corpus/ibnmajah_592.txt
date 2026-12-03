@@ -1,0 +1,15 @@
+textid: ibnmajah:592
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:592
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عُمَرَ بْنِ هَيَّاجٍ، حَدَّثَنَا إِسْمَاعِيل بْنُ صُبَيْحٍ، حَدَّثَنَا أَبُو أُوَيْسٍ، عَنْ شُرَحْبِيلَ بْنِ سَعْدٍ، عَنْجَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: سُئِلَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الْجُنُبِ هَلْ يَنَامُ، أَوْ يَأْكُلُ، أَوْ يَشْرَبُ؟ قَالَ: نَعَمْ، إِذَا تَوَضَّأَ وُضُوءَهُ لِلصَّلَاةِ .
+traduction: It was narrated that Jabir bin 'Abdullah said: The Prophet (PBUH) was asked about whether a person who is sexually impure can sleep, or eat, or drink. He said: 'yes, if he does ablution as for the prayer.'
+grade: sahih
+chapitre: 3 - The Book of Tayammum (Rubbing Hands And Feet With Dust)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عُمَرَ بْنِ هَيَّاجٍ، حَدَّثَنَا إِسْمَاعِيل بْنُ صُبَيْحٍ، حَدَّثَنَا أَبُو أُوَيْسٍ، عَنْ شُرَحْبِيلَ بْنِ سَعْدٍ، عَنْجَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: سُئِلَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الْجُنُبِ هَلْ يَنَامُ، أَوْ يَأْكُلُ، أَوْ يَشْرَبُ؟ قَالَ:
+::ZOR//FICHE_IBNMAJAH_592::

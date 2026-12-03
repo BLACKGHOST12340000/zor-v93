@@ -1,0 +1,15 @@
+textid: muslim:85
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:85
+arabe: وحَدَّثَنَا أَبُو جَعْفَرٍ الدَّارِمِيُّ، حَدَّثَنَا بِشْرُ بْنُ عُمَرَ، قَالَ: سَأَلْتُ مَالِكَ بْنَ أَنَسٍ عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ الَّذِي يَرْوِي عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، فَقَالَ: «لَيْسَ بِثِقَةٍ»، وَسَأَلْتُهُ عَنْ صَالِحٍ، مَوْلَى التَّوْأَمَةِ، فَقَالَ: «لَيْسَ بِثِقَةٍ»، وَسَأَلْتُهُ عَنْ أَبِي الْحُوَيْرِثِ، فَقَالَ: «لَيْسَ بِثِقَةٍ»، وَسَأَلْتُهُ عَنْ شُعْبَةَ الَّذِي رَوَى عَنْهُ ابْنُ أَبِي ذِئْبٍ، فَقَالَ: «لَيْسَ بِثِقَةٍ»، وَسَأَلْتُهُ عَنْ حَرَامِ بْنِ عُثْ
+traduction: Abū Ja’far ad-Dārimī narrated to us, Bishr bin Umar narrated to us, he said: ‘I asked Mālik bin Anas about Muhammad bin Abd ar-Rahman who transmits on authority of Sa’īd bin al-Musayyib, so he said: ‘He is not trustworthy ‘. I asked him about Sālih, a freed slave of at-Taw’amah, then he said: ‘He is not trustworthy’. I asked him about Abūl-Huwayrith , and he said: ‘He is not trustworthy’. I asked him about Shu’bah on whose authority Ibn Abī Dhi’b transmitted, and he said: ‘He is not trustworthy’
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو جَعْفَرٍ الدَّارِمِيُّ، حَدَّثَنَا بِشْرُ بْنُ عُمَرَ، قَالَ: سَأَلْتُ مَالِكَ بْنَ أَنَسٍ عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ الَّذِي يَرْوِي عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، فَقَالَ: «لَيْسَ بِثِقَةٍ»، وَسَأَلْتُهُ عَنْ صَالِحٍ، مَوْلَى التَّوْأَمَةِ، فَقَالَ: «لَيْسَ بِثِقَةٍ»
+::ZOR//FICHE_MUSLIM_85::

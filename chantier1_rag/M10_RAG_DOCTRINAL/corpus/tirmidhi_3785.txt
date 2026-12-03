@@ -1,0 +1,15 @@
+textid: tirmidhi:3785
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3785
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ كَثِيرٍ النَّوَّاءِ، عَنْ أَبِي إِدْرِيسَ، عَنِ الْمُسَيِّبِ بْنِ نَجَبَةَ، قَالَ: قَالَ عَلِيُّ بْنُ أَبِي طَالِبٍ، قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ كُلَّ نَبِيٍّ أُعْطِيَ سَبْعَةَ نُجَبَاءَ، أَوْ نُقَبَاءَ، وَأُعْطِيتُ أَنَا أَرْبَعَةَ عَشَرَ ، قُلْنَا: مَنْ هُمْ ؟ قَالَ: أَنَا، وَابْنَايَ، وَجَعْفَرُ، وَحَمْزَةُ، وَأَبُو بَكْرٍ، وَعُمَرُ، وَمُصْعَبُ بْنُ عُمَيْرٍ، وَبِلَالٌ، وَسَلْمَانُ، وَالْمِقْدَادُ، وَحُذَي
+traduction: Narrated Al-Musayyab bin Najabah: 'Ali bin Abi Talib said: Indeed every Prophet (PBUH) is given seven select attendants - or he said: guards - and I was given fourteen. We said: Who are they? He said: 'Myself, my two sons (Al-Hasan and Al-Husain), Ja'far, Hamzah, Abu Bakr, 'Umar, Mus'ab bin 'Umair, Bilal, Salman, 'Ammar, Al-Miqdad, Hudhaifah, Abu Dharr, and 'Abdullah bin Mas'ud.'
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ كَثِيرٍ النَّوَّاءِ، عَنْ أَبِي إِدْرِيسَ، عَنِ الْمُسَيِّبِ بْنِ نَجَبَةَ، قَالَ: قَالَ عَلِيُّ بْنُ أَبِي طَالِبٍ، قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ كُلَّ نَبِيٍّ أُعْطِيَ سَبْعَةَ نُجَبَاءَ، أَوْ نُقَبَاءَ، وَأُعْطِ
+::ZOR//FICHE_TIRMIDHI_3785::

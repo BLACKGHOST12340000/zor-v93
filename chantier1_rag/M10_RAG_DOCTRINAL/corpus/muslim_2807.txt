@@ -1,0 +1,15 @@
+textid: muslim:2807
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2807
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَيَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ بْنُ سَعِيدٍ، وَعَلِيُّ بْنُ حُجْرٍ - قَالَ يَحْيَى: أَخْبَرَنَا، وَقَالَ الْآخَرُونَ: - حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ عَبْدِ اللهِ بْنِ دِينَارٍ، أَنَّهُ سَمِعَ ابْنَ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، قَالَ: أَمَرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَهْلَ الْمَدِينَةِ أَنْ يُهِلُّوا مِنْ ذِي الْحُلَيْفَةِ، وَأَهْلَ الشَّامِ مِنَ الْجُحْفَةِ، وَأَهْلَ نَجْدٍ، مِنْ قَرْنٍ. وَقَالَ عَبْدُ اللهِ بْنُ عُمَر
+traduction: Salim b. 'Abdullah b. 'Umar b. al-Khattab (Allah be pleased with them) reported his father as saying: I heard the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying that the people of Medina should enter upon the state of Ihram at Dhu'l- Hulaifa, the people of Syria at Mahya'a and that is Juhfa, and the people of Najd at Qarn (al-Manazil). 'Abdullah b. 'Umar (Allah be pleased with them) said: (I did not hear it myself from him) but heard from them saying that the Messenger of Allah ( ‌صلی
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَيَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ بْنُ سَعِيدٍ، وَعَلِيُّ بْنُ حُجْرٍ - قَالَ يَحْيَى: أَخْبَرَنَا، وَقَالَ الْآخَرُونَ: - حَدَّثَنَا إِسْمَاعِيلُ بْنُ جَعْفَرٍ، عَنْ عَبْدِ اللهِ بْنِ دِينَارٍ، أَنَّهُ سَمِعَ ابْنَ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، قَالَ: أَمَرَ رَ
+::ZOR//FICHE_MUSLIM_2807::

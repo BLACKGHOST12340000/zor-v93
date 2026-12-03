@@ -1,0 +1,15 @@
+textid: tirmidhi:1908
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1908
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا بَشِيرٌ أَبُو إِسْمَاعِيل، وَفِطْرُ بْنُ خَلِيفَةَ، عَنْ مُجَاهِدٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَيْسَ الْوَاصِلُ بِالْمُكَافِئِ، وَلَكِنَّ الْوَاصِلَ الَّذِي إِذَا انْقَطَعَتْ رَحِمُهُ وَصَلَهَا ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَفِي الْبَابِ عَنْ سَلْمَانَ، وَعَائِشَةَ، وَعَبْدِ اللَّهِ بْنِ عُمَرَ.
+traduction: Abdullah bin Amr narrated that: the Prophet (PBUH) said: Merely maintaining the ties of kinship is not adequate. But connecting the ties of kinship is when his ties to the womb are severed and he connects it.
+grade: sahih
+chapitre: 28 - Chapter on Righteousness And Maintaining Good Relations With Relatives
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا بَشِيرٌ أَبُو إِسْمَاعِيل، وَفِطْرُ بْنُ خَلِيفَةَ، عَنْ مُجَاهِدٍ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَيْسَ الْوَاصِلُ بِالْمُكَافِئِ، وَلَكِنَّ الْوَاصِلَ الَّذِي إِذَا انْقَطَع
+::ZOR//FICHE_TIRMIDHI_1908::

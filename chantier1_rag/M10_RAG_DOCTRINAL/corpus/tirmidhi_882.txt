@@ -1,0 +1,15 @@
+textid: tirmidhi:882
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:882
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ أَبِي إِسْحَاق، عَنْ حَارِثَةَ بْنِ وَهْبٍ، قَالَ: صَلَّيْتُ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِنًى آمَنَ مَا كَانَ النَّاسُ وَأَكْثَرَهُ رَكْعَتَيْنِ . قَالَ: وَفِي الْبَاب عَنْ ابْنِ مَسْعُودٍ، وَابْنِ عُمَرَ، وَأَنَسٍ. قَالَ أَبُو عِيسَى: حَدِيثُ حَارِثَةَ بْنِ وَهْبٍ حَدِيثٌ حَسَنٌ صَحِيحٌ، وَرُوِيَ عَنْ ابْنِ مَسْعُودٍ، أَنَّهُ قَالَ: صَلَّيْتُ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِنًى رَكْعَتَيْنِ،
+traduction: Harithah bin Wahb said: I prayed two Rak'ah with the Prophet (PBUH) at Mina, and the people were as secure as they ever were, and even more so.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ أَبِي إِسْحَاق، عَنْ حَارِثَةَ بْنِ وَهْبٍ، قَالَ: صَلَّيْتُ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِنًى آمَنَ مَا كَانَ النَّاسُ وَأَكْثَرَهُ رَكْعَتَيْنِ . قَالَ: وَفِي الْبَاب عَنْ ابْنِ مَسْعُودٍ، وَابْنِ عُمَرَ، وَأَنَسٍ. ق
+::ZOR//FICHE_TIRMIDHI_882::

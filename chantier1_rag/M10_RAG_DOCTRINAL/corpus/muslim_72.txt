@@ -1,0 +1,15 @@
+textid: muslim:72
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:72
+arabe: حَدَّثَنِي عُبَيْدُ اللهِ بْنُ مُعَاذٍ الْعَنْبَرِيُّ، حَدَّثَنَا أَبِي، قَالَ: كَتَبْتُ إِلَى شُعْبَةَ أَسْأَلُهُ عَنْ أَبِي شَيْبَةَ قَاضِي وَاسِطَ، فَكَتَبَ إِلَيَّ: «لَا تَكْتُبْ عَنْهُ شَيْئًا وَمَزِّقْ كِتَابِي»
+traduction: Ubayd Allah bin Mu’ādh al-Anbarī narrated to me, my father narrated to us, he said: ‘I wrote to Shu’bah asking him about Abū Shaybah , a judge of Wāsit, so he wrote to me: ‘Do not write anything from him [of Ḥadīth] and tear up my letter [to you about this]’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عُبَيْدُ اللهِ بْنُ مُعَاذٍ الْعَنْبَرِيُّ، حَدَّثَنَا أَبِي، قَالَ: كَتَبْتُ إِلَى شُعْبَةَ أَسْأَلُهُ عَنْ أَبِي شَيْبَةَ قَاضِي وَاسِطَ، فَكَتَبَ إِلَيَّ: «لَا تَكْتُبْ عَنْهُ شَيْئًا وَمَزِّقْ كِتَابِي»
+::ZOR//FICHE_MUSLIM_72::

@@ -1,0 +1,15 @@
+textid: tirmidhi:2243
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2243
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنِ الْعَلَاءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: الْإِيمَانُ يَمَانٍ، وَالْكُفْرُ مِنْ قِبَلِ الْمَشْرِقِ، وَالسَّكِينَةُ لِأَهْلِ الْغَنَمِ، وَالْفَخْرُ وَالرِّيَاءُ فِي الْفَدَّادِينَ أَهْلِ الْخَيْلِ وَأَهْلِ الْوَبَرِ، يَأْتِي الْمَسِيحُ إِذَا جَاءَ دُبُرَ أُحُدٍ صَرَفَتِ الْمَلَائِكَةُ وَجْهَهُ قِبَلَ الشَّامِ، وَهُنَالِكَ يَهْلَكُ ، 
+traduction: Abu Hurairah narrated that the Messenger of Allah(s.a.w) said: Faith is Yemeni, and disbelief is from the direction of the east. Tranquility is for the people of sheep, and wickedness and Riya is in those who boast among the people of horses and the people of camels. Al-Masih – that is Ad-Dajjal- will come, and when he reaches behind Uhud, the angels will turn his face to the direction of Ash-Sham, and is there that he will be destroyed.” (Sahih)
+grade: sahih
+chapitre: 34 - Chapter on Al-Fitan
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنِ الْعَلَاءِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: الْإِيمَانُ يَمَانٍ، وَالْكُفْرُ مِنْ قِبَلِ الْمَشْرِقِ، وَالسَّكِينَةُ لِأَهْلِ الْغَنَمِ،
+::ZOR//FICHE_TIRMIDHI_2243::

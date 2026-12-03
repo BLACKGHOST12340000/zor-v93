@@ -1,0 +1,15 @@
+textid: muslim:3273
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3273
+arabe: وَحَدَّثَنَاهُ أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا حَمَّادٌ، عَنْ عَمْرٍو، بِهَذَا الْإِسْنَادِ نَحْوَهُ،
+traduction: A hadith like this has been narrated by 'Amr on the authority of the same chain of transmitters.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا حَمَّادٌ، عَنْ عَمْرٍو، بِهَذَا الْإِسْنَادِ نَحْوَهُ،
+::ZOR//FICHE_MUSLIM_3273::

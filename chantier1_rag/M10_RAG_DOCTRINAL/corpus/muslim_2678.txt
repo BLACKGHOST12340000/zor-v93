@@ -1,0 +1,15 @@
+textid: muslim:2678
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2678
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ، حَدَّثَنَا إِسْمَاعِيلُ يَعْنِي ابْنَ عُلَيَّةَ، عَنْ خَالِدٍ الْحَذَّاءِ، حَدَّثَنِي أَبُو قِلَابَةَ، عَنْ أَبِي الْمَلِيحِ، عَنْ نُبَيْشَةَ، قَالَ خَالِدٌ: فَلَقِيتُ أَبَا الْمَلِيحِ، فَسَأَلْتُهُ، فَحَدَّثَنِي بِهِ، فَذَكَرَ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، بِمِثْلِ حَدِيثِ هُشَيْمٍ وَزَادَ فِيهِ «وَذِكْرٍ لِلَّهِ»
+traduction: Nabaisha reported that Khalid said: I met Abu Malih and asked him and he narrated it to me from the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). a hadith like one (narrated above) with this addition: And remembrance of Allah
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ، حَدَّثَنَا إِسْمَاعِيلُ يَعْنِي ابْنَ عُلَيَّةَ، عَنْ خَالِدٍ الْحَذَّاءِ، حَدَّثَنِي أَبُو قِلَابَةَ، عَنْ أَبِي الْمَلِيحِ، عَنْ نُبَيْشَةَ، قَالَ خَالِدٌ: فَلَقِيتُ أَبَا الْمَلِيحِ، فَسَأَلْتُهُ، فَحَدَّثَنِي بِهِ، فَذَكَرَ عَنِ النَّبِيِّ صَ
+::ZOR//FICHE_MUSLIM_2678::

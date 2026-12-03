@@ -1,0 +1,15 @@
+textid: malik:179
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:179
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ إِذَا فَاتَهُ شَىْءٌ مِنَ الصَّلاَةِ مَعَ الإِمَامِ فِيمَا جَهَرَ فِيهِ الإِمَامُ بِالْقِرَاءَةِ أَنَّهُ إِذَا سَلَّمَ الإِمَامُ - قَامَ عَبْدُ اللَّهِ بْنُ عُمَرَ فَقَرَأَ لِنَفْسِهِ فِيمَا يَقْضِي وَجَهَرَ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that when Abdullah ibn\nUmar missed anything of the prayer in which the imam recited out loud,\nhe would stand up when the imam had said the taslim and recite what he\nowed out loud to himself.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ إِذَا فَاتَهُ شَىْءٌ مِنَ الصَّلاَةِ مَعَ الإِمَامِ فِيمَا جَهَرَ فِيهِ الإِمَامُ بِالْقِرَاءَةِ أَنَّهُ إِذَا سَلَّمَ الإِمَامُ - قَامَ عَبْدُ اللَّهِ بْنُ عُمَرَ فَقَرَأَ لِنَفْسِهِ فِيمَا يَقْضِي وَجَهَرَ ‏.‏
+::ZOR//FICHE_MALIK_179::

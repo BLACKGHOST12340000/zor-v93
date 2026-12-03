@@ -1,0 +1,15 @@
+textid: muslim:3603
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3603
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ حُمَيْدِ بْنِ نَافِعٍ، عَنْ زَيْنَبَ بِنْتِ أُمِّ سَلَمَةَ، قَالَتْ: قَالَتْ أُمُّ سَلَمَةَ، لِعَائِشَةَ، إِنَّهُ يَدْخُلُ عَلَيْكِ الْغُلَامُ الْأَيْفَعُ، الَّذِي مَا أُحِبُّ أَنْ يَدْخُلَ عَلَيَّ، قَالَ: فَقَالَتْ عَائِشَةُ: أَمَا لَكِ فِي رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أُسْوَةٌ؟ قَالَتْ: إِنَّ امْرَأَةَ أَبِي حُذَيْفَةَ قَالَتْ: يَا رَسُولَ اللهِ، إِنَّ سَالِمًا يَدْخُلُ عَلَيّ
+traduction: Umm Salama said to 'A'isha (Allah be pleased with her): A young boy who is at the threshold of puberty comes to you. I, however, do not like that he should come to me, whereupon 'A'isha (Allah be pleased with her) said: Don't you see in Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) a model for you? She also said: The wife of Abu Hudhaifa said: Messenger of Allah, Salim comes to me and now he is a (grown-up) person, and there is something that (rankles) in the mind of Abu Hudhaifa about him, whe
+grade: sahih
+chapitre: 18 - The Book of Suckling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ حُمَيْدِ بْنِ نَافِعٍ، عَنْ زَيْنَبَ بِنْتِ أُمِّ سَلَمَةَ، قَالَتْ: قَالَتْ أُمُّ سَلَمَةَ، لِعَائِشَةَ، إِنَّهُ يَدْخُلُ عَلَيْكِ الْغُلَامُ الْأَيْفَعُ، الَّذِي مَا أُحِبُّ أَنْ يَدْخُلَ عَلَيَّ،
+::ZOR//FICHE_MUSLIM_3603::

@@ -1,0 +1,15 @@
+textid: ibnmajah:3990
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3990
+arabe: حدثنا هشام بن عمار حدثنا عبد العزيز بن محمد الدراوردي حدثنا زيد بن أسلم عن عبد الله بن عمر قال: قال رسول الله صلى الله عليه وسلم: «الناس كإبل مائة لا تكاد تجد فيها راحلة».
+traduction: It was narrated from ‘Abdullah bin ‘Umar that the Messenger of Allah (ﷺ) said: “People are like a hundred camels; you can hardly find one worth riding among them.”
+grade: sahih
+chapitre: 38 - Tribulations
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا هشام بن عمار حدثنا عبد العزيز بن محمد الدراوردي حدثنا زيد بن أسلم عن عبد الله بن عمر قال: قال رسول الله صلى الله عليه وسلم: «الناس كإبل مائة لا تكاد تجد فيها راحلة».
+::ZOR//FICHE_IBNMAJAH_3990::

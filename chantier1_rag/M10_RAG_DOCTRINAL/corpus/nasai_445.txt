@@ -1,0 +1,15 @@
+textid: nasai:445
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:445
+arabe: أَخْبَرَنَا قُتَيْبَةُ، عَنْ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ يَعْنِي ابْنَ أَبِي بَكْرٍ، قال عَلَى أَثَرِهِ، قال أَبُو عَبْدِ الرَّحْمَنِ: وَلَمْ أُتْقِنْهُ، عَنْعُرْوَةَ، عَنْ بُسْرَةَ، قالت: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ مَسَّ فَرْجَهُ فَلْيَتَوَضَّأْ .
+traduction: It was narrated that Busrah said: The Messenger of Allah (ﷺ) said: 'Whoever touches his private part, let him perform Wudu'.'
+grade: sahih
+chapitre: 4 - The Book of Ghusl and Tayammum
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، عَنْ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ يَعْنِي ابْنَ أَبِي بَكْرٍ، قال عَلَى أَثَرِهِ، قال أَبُو عَبْدِ الرَّحْمَنِ: وَلَمْ أُتْقِنْهُ، عَنْعُرْوَةَ، عَنْ بُسْرَةَ، قالت: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ مَسَّ فَرْجَهُ فَلْيَتَوَضَّأْ .
+::ZOR//FICHE_NASAI_445::

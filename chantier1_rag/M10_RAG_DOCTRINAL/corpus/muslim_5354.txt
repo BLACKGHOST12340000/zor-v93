@@ -1,0 +1,15 @@
+textid: muslim:5354
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5354
+arabe: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ حَدَّثَنِي أَبِي حَدَّثَنَا الْمُثَنَّى بْنُ سَعِيدٍ عَنْ طَلْحَةَ بْنِ نَافِعٍ حَدَّثَنَا جَابِرُ بْنُ عَبْدِ اللَّهِ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَخَذَ بِيَدِهِ إِلَى مَنْزِلِهِ بِمِثْلِ حَدِيثِ ابْنِ عُلَيَّةَ إِلَى قَوْلِهِ فَنِعْمَ الْأُدُمُ الْخَلُّ وَلَمْ يَذْكُرْ مَا بَعْدَهُ
+traduction: This hadith is reported on the authority of Jabir b. 'Abdullah that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) took hold of his hand and led him to his residence as narrated above up to the words: Vinegar is a good condiment. But in the hadith transmitted through this chain of transmitters, there is no mention of the subsequent part.
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ حَدَّثَنِي أَبِي حَدَّثَنَا الْمُثَنَّى بْنُ سَعِيدٍ عَنْ طَلْحَةَ بْنِ نَافِعٍ حَدَّثَنَا جَابِرُ بْنُ عَبْدِ اللَّهِ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَخَذَ بِيَدِهِ إِلَى مَنْزِلِهِ بِمِثْلِ حَدِيثِ ابْنِ عُلَيَّةَ إِلَى قَوْلِه
+::ZOR//FICHE_MUSLIM_5354::

@@ -1,0 +1,15 @@
+textid: ahmad:629
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:629
+arabe: حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ حَارِثَةَ بْنِ مُضَرِّبٍ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ قَالَ بَعَثَنِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَى الْيَمَنِ فَقُلْتُ يَا رَسُولَ اللَّهِ إِنَّكَ تَبْعَثُنِي إِلَى قَوْمٍ هُمْ أَسَنُّ مِنِّي لِأَقْضِيَ بَيْنَهُمْ قَالَ اذْهَبْ فَإِنَّ اللَّهَ تَعَالَى سَيُثَبِّتُ لِسَانَكَ وَيَهْدِي قَلْبَكَ‏.‏
+traduction: {'narrator': 'It was narrated that ‘Ali (رضي الله عنه) said:', 'text': 'The Messenger of Allah (ﷺ) sent me to Yemen and I said: O Messenger of Allah, are you sending me to people who are older than me to judge between them? He said: “Go, for Allah, may He be exalted, will make your tongue steadfast and guide your heart.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ أَبِي إِسْحَاقَ، عَنْ حَارِثَةَ بْنِ مُضَرِّبٍ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ قَالَ بَعَثَنِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَى الْيَمَنِ فَقُلْتُ يَا رَسُولَ اللَّهِ إِنَّكَ تَبْعَثُنِي إِلَى قَوْمٍ هُمْ أَسَنّ
+::ZOR//FICHE_AHMAD_629::

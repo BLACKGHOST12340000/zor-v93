@@ -1,0 +1,15 @@
+textid: nasai:4911
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4911
+arabe: أَخْبَرَنَا يُونُسُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ: حَدَّثَنَا حَنْظَلَةُ، أَنَّ نَافِعًا حَدَّثَهُمْ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ: قَطَعَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي مِجَنٍّ ثَمَنُهُ ثَلَاثَةُ دَرَاهِمَ ، قَالَ أَبُو عَبْد الرَّحْمَنِ: هَذَا الصَّوَابُ.
+traduction: Abdullah bin 'Umar said: The Messenger of Allah cut off (a thief's hand) for a shield which was worth three Dirham. (Sahih) Abu 'Abdur-Rahman (An-Nasai) said: This is correct.
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يُونُسُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ: حَدَّثَنَا حَنْظَلَةُ، أَنَّ نَافِعًا حَدَّثَهُمْ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ: قَطَعَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي مِجَنٍّ ثَمَنُهُ ثَلَاثَةُ دَرَاهِمَ ، قَالَ أَبُو عَبْد الرَّحْ
+::ZOR//FICHE_NASAI_4911::

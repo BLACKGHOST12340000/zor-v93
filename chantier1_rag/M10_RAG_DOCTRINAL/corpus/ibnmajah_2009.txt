@@ -1,0 +1,15 @@
+textid: ibnmajah:2009
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2009
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلَّادٍ،  وَيَحْيَى بْنُ حَكِيمٍ، قَالَا: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا مُحَمَّدُ بْنُ إِسْحَاق، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ،  أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَدَّ ابْنَتَهُ عَلَى أَبِي الْعَاصِ بْنِ الرَّبِيعِ بَعْدَ سَنَتَيْنِ بِنِكَاحِهَا الْأَوَّلِ .
+traduction: It was narrated from Ibn 'Abbas that: the Messenger of Allah returned his daughter to Abul-'As bin Rabi' after two years, on the basis of the first marriage contract.
+grade: sahih
+chapitre: 11 - The Chapter on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ خَلَّادٍ،  وَيَحْيَى بْنُ حَكِيمٍ، قَالَا: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا مُحَمَّدُ بْنُ إِسْحَاق، عَنْ دَاوُدَ بْنِ الْحُصَيْنِ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ،  أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَدَّ ابْنَتَهُ عَلَى أَبِي الْ
+::ZOR//FICHE_IBNMAJAH_2009::

@@ -1,0 +1,15 @@
+textid: muslim:6488
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6488
+arabe: حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي سَعِيدٍ، قَالَ: كَانَ بَيْنَ خَالِدِ بْنِ الْوَلِيدِ، وَبَيْنَ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ شَيْءٌ، فَسَبَّهُ خَالِدٌ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا تَسُبُّوا أَحَدًا مِنْ أَصْحَابِي، فَإِنَّ أَحَدَكُمْ لَوْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا، مَا أَدْرَكَ مُدَّ أَحَدِهِمْ، وَلَا نَصِيفَهُ»
+traduction: Abu Sa'id reported there was some altercation between Khalid b. Walid and Abd al-Rahman b. 'Auf and Khalid reviled him. Thereupon Allah's Messwger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: None should revile my Companions. for if one amongst you were to spend as much gold as Uhud, it would not amount to as much as one mudd of one of them or half of it.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي سَعِيدٍ، قَالَ: كَانَ بَيْنَ خَالِدِ بْنِ الْوَلِيدِ، وَبَيْنَ عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ شَيْءٌ، فَسَبَّهُ خَالِدٌ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا تَسُبُّو
+::ZOR//FICHE_MUSLIM_6488::

@@ -1,0 +1,15 @@
+textid: muslim:1738
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1738
+arabe: حَدَّثَنِي عَلِيُّ بْنُ حُجْرٍ حَدَّثَنَا حَسَّانُ قَاضِي كِرْمَانَ عَنْ سَعِيدِ بْنِ مَسْرُوقٍ عَنْ أَبِي الضُّحَى عَنْ مَسْرُوقٍ عَنْ عَائِشَةَ قَالَتْ كُلَّ اللَّيْلِ قَدْ أَوْتَرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَانْتَهَى وِتْرُهُ إِلَى آخِرِ اللَّيْلِ
+traduction: A'isha reported that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) used to observe Witr every night, and he would (at times) complete his Witr at the end of the night.
+grade: sahih
+chapitre: 6 - The Book of Prayer - Travellers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عَلِيُّ بْنُ حُجْرٍ حَدَّثَنَا حَسَّانُ قَاضِي كِرْمَانَ عَنْ سَعِيدِ بْنِ مَسْرُوقٍ عَنْ أَبِي الضُّحَى عَنْ مَسْرُوقٍ عَنْ عَائِشَةَ قَالَتْ كُلَّ اللَّيْلِ قَدْ أَوْتَرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَانْتَهَى وِتْرُهُ إِلَى آخِرِ اللَّيْلِ
+::ZOR//FICHE_MUSLIM_1738::

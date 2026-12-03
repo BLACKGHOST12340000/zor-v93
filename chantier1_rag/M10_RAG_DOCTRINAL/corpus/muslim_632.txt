@@ -1,0 +1,15 @@
+textid: muslim:632
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:632
+arabe: وَحَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا عُمَرُ بْنُ أَبِي زَائِدَةَ، عَنِ الشَّعْبِيِّ، عَنْ عُرْوَةَ بْنِ الْمُغِيرَةِ، عَنْ أَبِيهِ، أَنَّهُ وَضَّأَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَتَوَضَّأَ وَمَسَحَ عَلَى خُفَّيْهِ، فَقَالَ لَهُ: فَقَالَ: «إِنِّي أَدْخَلْتُهُمَا طَاهِرَتَيْنِ»
+traduction: Urwah al Mughira reported it from his father: He (Mughira) helped the Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) in performing the ablution, and he performed it and wiped over his shoes. He (Mughira) said to him (about the washing of the feet after putting them off), but he (the Holy Prophet (PBUH)) said: I put them (feet) in when these were clean.
+grade: sahih
+chapitre: 2 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا إِسْحَاقُ بْنُ مَنْصُورٍ، حَدَّثَنَا عُمَرُ بْنُ أَبِي زَائِدَةَ، عَنِ الشَّعْبِيِّ، عَنْ عُرْوَةَ بْنِ الْمُغِيرَةِ، عَنْ أَبِيهِ، أَنَّهُ وَضَّأَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَتَوَضَّأَ وَمَسَحَ عَلَى خُفَّيْهِ، فَقَالَ لَهُ: فَقَالَ: 
+::ZOR//FICHE_MUSLIM_632::

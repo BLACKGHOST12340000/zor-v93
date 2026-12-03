@@ -1,0 +1,15 @@
+textid: muslim:2355
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2355
+arabe: حَدَّثَنِي يَحْيَى بْنُ مَعِينٍ حَدَّثَنَا غُنْدَرٌ حَدَّثَنَا شُعْبَةُ ح و حَدَّثَنِيهِ بِشْرُ بْنُ خَالِدٍ وَاللَّفْظُ لَهُ أَخْبَرَنَا مُحَمَّدٌ يَعْنِي ابْنَ جَعْفَرٍ عَنْ شُعْبَةَ عَنْ سُلَيْمَانَ عَنْ أَبِي وَائِلٍ عَنْ أَبِي مَسْعُودٍ قَالَ أُمِرْنَا بِالصَّدَقَةِ قَالَ كُنَّا نُحَامِلُ قَالَ فَتَصَدَّقَ أَبُو عَقِيلٍ بِنِصْفِ صَاعٍ قَالَ وَجَاءَ إِنْسَانٌ بِشَيْءٍ أَكْثَرَ مِنْهُ فَقَالَ الْمُنَافِقُونَ إِنَّ اللَّهَ لَغَنِيٌّ عَنْ صَدَقَةِ هَذَا وَمَا فَعَلَ هَذَا الْآخَرُ إِلَّا رِيَاء
+traduction: Abu Mas'ud reported: We were commanded to give charity (despite the fact.) that we were coolies. Abu 'Aqil donated half a sa'. And there came another man with more than this. The hypocrites said: Verily Allah does not stand in need of the charity of this, and the second one has done nothing but only made a show (of his charity). Then this verse was revealed. Those who scoff at the voluntary givers of charity among the believers as well as those who cannot find anything (to give) but with their h
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي يَحْيَى بْنُ مَعِينٍ حَدَّثَنَا غُنْدَرٌ حَدَّثَنَا شُعْبَةُ ح و حَدَّثَنِيهِ بِشْرُ بْنُ خَالِدٍ وَاللَّفْظُ لَهُ أَخْبَرَنَا مُحَمَّدٌ يَعْنِي ابْنَ جَعْفَرٍ عَنْ شُعْبَةَ عَنْ سُلَيْمَانَ عَنْ أَبِي وَائِلٍ عَنْ أَبِي مَسْعُودٍ قَالَ أُمِرْنَا بِالصَّدَقَةِ قَالَ كُنَّا نُحَامِلُ قَالَ
+::ZOR//FICHE_MUSLIM_2355::

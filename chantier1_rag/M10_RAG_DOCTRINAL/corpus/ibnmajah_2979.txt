@@ -1,0 +1,15 @@
+textid: ibnmajah:2979
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2979
+arabe: حدثنا أبو بكر بن أبي شيبة ومحمد بن بشار قالا: حدثنا محمد بن جعفر (ح) وحدثنا نصر بن علي الجهضمي حدثني أبي قالا: حدثنا شعبة عن الحكم عن عمارة بن عمير عن إبراهيم بن أبي موسى عن أبي موسى الأشعري أنه كان يفتي بالمتعة فقال له رجل رويدك بعض فتياك فإنك لا تدري ما أحدث أمير المؤمنين في النسك بعدك. حتى لقيته بعد فسألته فقال عمر قد علمت أن رسول الله صلى الله عليه وسلم فعله وأصحابه ولكني كرهت أن يظلوا بهن معرسين تحت الأراك ثم يروحون بالحج تقطر رءوسهم.
+traduction: It was narrated from Ibrahim bin Abu Musa: “Abu Musa Al-Ash’ari used to issue rulings concerning Tamattu’. Then a man said to him: ‘Withhold some of your rulings, for you do not know what the Commander of the Believers has introduced into the rites after you.’ (Abu Musa said:) ‘Then when I met him later on, I asked him.’ ‘Umar said: ‘I know that the Messenger of Allah (ﷺ) and his Companions did it, but I did not like that people should lie with their wives in the shade of the Arak trees and then
+grade: sahih
+chapitre: 27 - The Chapter on Hajj Rituals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا أبو بكر بن أبي شيبة ومحمد بن بشار قالا: حدثنا محمد بن جعفر (ح) وحدثنا نصر بن علي الجهضمي حدثني أبي قالا: حدثنا شعبة عن الحكم عن عمارة بن عمير عن إبراهيم بن أبي موسى عن أبي موسى الأشعري أنه كان يفتي بالمتعة فقال له رجل رويدك بعض فتياك فإنك لا تدري ما أحدث أمير المؤمنين في النسك بعدك. حتى لقيته 
+::ZOR//FICHE_IBNMAJAH_2979::

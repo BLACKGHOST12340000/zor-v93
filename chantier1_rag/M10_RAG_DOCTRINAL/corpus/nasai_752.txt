@@ -1,0 +1,15 @@
+textid: nasai:752
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:752
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنِي شُعْبَةُ، وَهِشَامٌ، عَنْ قَتَادَةَ، قال: قُلْتُ لِجَابِرِ بْنِ زَيْدٍ: مَا يَقْطَعُ الصَّلَاةَ ؟ قَالَ: كَانَ ابْنُ عَبَّاسٍ، يَقُولُ: الْمَرْأَةُ الْحَائِضُ وَالْكَلْبُ . قَالَ يَحْيَى: رَفَعَهُ شُعْبَةُ.
+traduction: It was narrated that Qatadah said: I aid to Jabir bin Zaid: What invalidates prayer? He said: Ibn Abbas used to say: A menstruating woman and a dog. (One of the narrators)Yahya said: Shubah said it was a marfu report.
+grade: sahih
+chapitre: 9 - The Book of the Qiblah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنِي شُعْبَةُ، وَهِشَامٌ، عَنْ قَتَادَةَ، قال: قُلْتُ لِجَابِرِ بْنِ زَيْدٍ: مَا يَقْطَعُ الصَّلَاةَ ؟ قَالَ: كَانَ ابْنُ عَبَّاسٍ، يَقُولُ: الْمَرْأَةُ الْحَائِضُ وَالْكَلْبُ . قَالَ يَحْيَى: رَفَعَهُ شُعْبَةُ.
+::ZOR//FICHE_NASAI_752::

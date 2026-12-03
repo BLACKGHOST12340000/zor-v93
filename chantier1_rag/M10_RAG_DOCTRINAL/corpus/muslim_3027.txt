@@ -1,0 +1,15 @@
+textid: muslim:3027
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3027
+arabe: وحَدَّثَنِيهِ حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا عَبْدُ الصَّمَدِ، ح وحَدَّثَنِي عَبْدُ اللهِ بْنُ هَاشِمٍ، حَدَّثَنَا بَهْزٌ، قَالَا: حَدَّثَنَا سَلِيمُ بْنُ حَيَّانَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ غَيْرَ أَنَّ فِي رِوَايَةِ بَهْزٍ «لَحَلَلْتُ»
+traduction: This hadith is narrated by Salim b. Hayyin with the same chain of transmitters, but with a slight variation of words.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا عَبْدُ الصَّمَدِ، ح وحَدَّثَنِي عَبْدُ اللهِ بْنُ هَاشِمٍ، حَدَّثَنَا بَهْزٌ، قَالَا: حَدَّثَنَا سَلِيمُ بْنُ حَيَّانَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ غَيْرَ أَنَّ فِي رِوَايَةِ بَهْزٍ «لَحَلَلْتُ»
+::ZOR//FICHE_MUSLIM_3027::

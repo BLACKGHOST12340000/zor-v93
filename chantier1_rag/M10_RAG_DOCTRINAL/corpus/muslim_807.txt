@@ -1,0 +1,15 @@
+textid: muslim:807
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:807
+arabe: وَحَدَّثَنِي أَبُو الطَّاهِرِ، وَحَرْمَلَةُ، قَالَا: حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ عُتْبَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَجَدَ شَاةً مَيْتَةً أُعْطِيَتْهَا مَوْلَاةٌ لِمَيْمُونَةَ مِنَ الصَّدَقَةِ. فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «هَلَّا انْتَفَعْتُمْ بِجِلْدِهَا» قَالُوا: إِنَّهَا مَيْتَةٌ. فَقَالَ: «إِنَّمَا حَرُمَ أَكْلُهَا»
+traduction: Ibn 'Abbas said: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) saw a dead goat, which had been given in charity to the freed slave-girl of Maimuna. The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: Why don't you make use of its skin? They (the Companions around the Holy Prophet (PBUH)) said: It is dead. Upon this he said: It is the eating (of the dead animal) which is prohibited.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي أَبُو الطَّاهِرِ، وَحَرْمَلَةُ، قَالَا: حَدَّثَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ عُتْبَةَ، عَنِ ابْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَجَدَ شَاةً مَيْتَةً أُعْطِيَتْهَا مَوْلَاةٌ لِمَيْمُو
+::ZOR//FICHE_MUSLIM_807::

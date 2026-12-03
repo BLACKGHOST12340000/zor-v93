@@ -1,0 +1,15 @@
+textid: muslim:416
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:416
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسِ [ص:150] بْنِ مَالِكٍ، لَعَلَّهُ قَالَ: عَنْ مَالِكِ بْنِ صَعْصَعَةَ، رَجُلٍ مِنْ قَوْمِهِ قَالَ: قَالَ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: بَيْنَا أَنَا عِنْدَ الْبَيْتِ بَيْنَ النَّائِمِ وَالْيَقْظَانِ، إِذْ سَمِعْتُ قَائِلًا يَقُولُ: أَحَدُ الثَّلَاثَةِ بَيْنَ الرَّجُلَيْنِ، فَأُتِيتُ فَانْطُلِقَ بِي، فَأُتِيتُ بِطَسْتٍ مِنْ ذَهَبٍ فِيهَا مِنْ مَاءِ زَمْزَمَ، فَشُرِحَ صَد
+traduction: Anas b. Malik reported on the authority of Malik b. Sa sa', perhaps a person of his tribe, that the Prophet (PBUH) of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: I was near the House (i. e. Ka'bah) in a state between sleep and wakefulness when I heard someone say: He is the third among the two persons. Then he came to me and took me with him. Then a golden basin containing the water of Zamzam was brought to me and my heart was opened up to such and such (part). Qatada said: I asked him who was with
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسِ [ص:150] بْنِ مَالِكٍ، لَعَلَّهُ قَالَ: عَنْ مَالِكِ بْنِ صَعْصَعَةَ، رَجُلٍ مِنْ قَوْمِهِ قَالَ: قَالَ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: بَيْنَا أَنَا عِنْدَ الْبَيْتِ بَيْنَ
+::ZOR//FICHE_MUSLIM_416::

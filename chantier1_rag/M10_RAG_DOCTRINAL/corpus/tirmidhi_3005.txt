@@ -1,0 +1,15 @@
+textid: tirmidhi:3005
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3005
+arabe: حَدَّثَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ الْبَصْرِيُّ، حَدَّثَنَا خَالِدُ ابْنُ الْحَارِثِ، عَنْ مُحَمَّدِ بْنِ عَجْلَانَ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: كَانَ يَدْعُو عَلَى أَرْبَعَةِ نَفَرٍ فَأَنْزَلَ اللَّهُ تَبَارَكَ وَتَعَالَى: لَيْسَ لَكَ مِنَ الأَمْرِ شَيْءٌ أَوْ يَتُوبَ عَلَيْهِمْ أَوْ يُعَذِّبَهُمْ فَإِنَّهُمْ ظَالِمُونَ سورة آل عمران آية 128 فَهَدَاهُمُ اللَّهُ لِلْإِسْلَامِ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيث
+traduction: Narrated 'Abdullah bin 'Umar: The Messenger of Allah (ﷺ) was supplicating against four people, so Allah, Blessed and Most High, revealed: Not for you is the decision; whether He turns in mercy towards them or punishes them; verily they are the wrongdoers (3:128). So Allah guided them to Islam.
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ الْبَصْرِيُّ، حَدَّثَنَا خَالِدُ ابْنُ الْحَارِثِ، عَنْ مُحَمَّدِ بْنِ عَجْلَانَ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: كَانَ يَدْعُو عَلَى أَرْبَعَةِ نَفَرٍ فَأَنْزَلَ اللَّهُ تَبَارَكَ و
+::ZOR//FICHE_TIRMIDHI_3005::

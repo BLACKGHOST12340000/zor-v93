@@ -1,0 +1,15 @@
+textid: ibnmajah:878
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:878
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ، عَنْ عُبَيْدِ بْنِ الْحَسَنِ، عَنْ ابْنِ أَبِي أَوْفَى، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ قَالَ: سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، اللَّهُمَّ رَبَّنَا وَلَكَ الْحَمْدُ مِلْءَ السَّمَوَاتِ وَمِلْءَ الْأَرْضِ وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ .
+traduction: It was narrated that Ibn Abu Awfa said: “When the Messenger of Allah (ﷺ) raised his head from Ruku’, he said: ‘Sami’ Allahu liman hamidah, Allahumma, Rabbana lakal-hamd, mil’ as-samawati wa mil’ al- ard wa mil’ ma shi’ta min shay’in ba’d (Allah hears those who praise Him. O Allah! O our Lord, to You is the praise as much as fills the heavens, as much as fills the earth and as much as You will after that).’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ، عَنْ عُبَيْدِ بْنِ الْحَسَنِ، عَنْ ابْنِ أَبِي أَوْفَى، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ قَالَ: سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، اللَّهُمّ
+::ZOR//FICHE_IBNMAJAH_878::

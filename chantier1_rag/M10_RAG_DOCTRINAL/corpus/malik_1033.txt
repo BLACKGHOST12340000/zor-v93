@@ -1,0 +1,15 @@
+textid: malik:1033
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1033
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، كَانَ يَقُولُ اللَّهُمَّ لاَ تَجْعَلْ قَتْلِي بِيَدِ رَجُلٍ صَلَّى لَكَ سَجْدَةً وَاحِدَةً يُحَاجُّنِي بِهَا عِنْدَكَ يَوْمَ الْقِيَامَةِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Zayd ibn Aslam that Umar ibn\nal-Khattab used to say, "O Allah! Do not let me be slain by the hand\nof a man who has prayed a single prostration to You with which he will\ndispute with me before You on the Day of Rising!"'}
+grade: Sahih (Muwatta authentique)
+chapitre: Jihad
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، كَانَ يَقُولُ اللَّهُمَّ لاَ تَجْعَلْ قَتْلِي بِيَدِ رَجُلٍ صَلَّى لَكَ سَجْدَةً وَاحِدَةً يُحَاجُّنِي بِهَا عِنْدَكَ يَوْمَ الْقِيَامَةِ ‏.‏
+::ZOR//FICHE_MALIK_1033::

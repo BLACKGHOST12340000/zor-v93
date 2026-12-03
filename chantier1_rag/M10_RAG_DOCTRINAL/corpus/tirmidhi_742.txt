@@ -1,0 +1,15 @@
+textid: tirmidhi:742
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:742
+arabe: حَدَّثَنَا الْقَاسِمُ بْنُ دِينَارٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، وَطَلْقُ بْنُ غَنَّامٍ، عَنْ شَيْبَانَ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللَّهِ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصُومُ مِنْ غُرَّةِ كُلِّ شَهْرٍ ثَلَاثَةَ أَيَّامٍ، وَقَلَّمَا كَانَ يُفْطِرُ يَوْمَ الْجُمُعَةِ . قَالَ: وَفِي الْبَاب عَنْ ابْنِ عُمَرَ، وأَبِي هُرَيْرَةَ. قَالَ أَبُو عِيسَى: حَدِيثُ عَبْدِ اللَّهِ حَدِيثٌ حَسَنٌ غَرِيبٌ، وَقَدِ اسْتَحَبَّ قَوْمٌ مِنْ أَهْلِ الْعِلْم
+traduction: Abdullah narrated: The Messenger of Allah would fasting during the beginning of every month for three days, and Friday was the least of the days that he did not fast.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا الْقَاسِمُ بْنُ دِينَارٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، وَطَلْقُ بْنُ غَنَّامٍ، عَنْ شَيْبَانَ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ عَبْدِ اللَّهِ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصُومُ مِنْ غُرَّةِ كُلِّ شَهْرٍ ثَلَاثَةَ أَيَّامٍ، وَقَلَّمَا كَانَ ي
+::ZOR//FICHE_TIRMIDHI_742::

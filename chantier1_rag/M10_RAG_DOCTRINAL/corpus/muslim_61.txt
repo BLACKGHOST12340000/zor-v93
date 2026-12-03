@@ -1,0 +1,15 @@
+textid: muslim:61
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:61
+arabe: حَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، قَالَ: قَالَ أَيُّوبُ: «إِنَّ لِي جَارًا، ثُمَّ ذَكَرَ مِنْ فَضْلِهِ، وَلَوْ شَهِدَ عِنْدِي عَلَى تَمْرَتَيْنِ مَا رَأَيْتُ شَهَادَتَهُ جَائِزَةً»
+traduction: Hajjāj bin ash-Shā’ir narrated to me, Sulaymān bin Harb narrated to us, Hammād bin Zayd narrated to us, he said, Ayyūb said: ‘Indeed I have a neighbor’ and he mentioned some of his virtues, [and continued] ‘…even if he testified to me about two dates I would not see his testimony as permissible’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، قَالَ: قَالَ أَيُّوبُ: «إِنَّ لِي جَارًا، ثُمَّ ذَكَرَ مِنْ فَضْلِهِ، وَلَوْ شَهِدَ عِنْدِي عَلَى تَمْرَتَيْنِ مَا رَأَيْتُ شَهَادَتَهُ جَائِزَةً»
+::ZOR//FICHE_MUSLIM_61::

@@ -1,0 +1,15 @@
+textid: ibnmajah:1401
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1401
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ شُعْبَةَ، عَنْ عَبْدِ رَبِّهِ بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنْ ابْنِ مُحَيْرِيزٍ، عَنْ الْمُخْدِجِيِّ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: خَمْسُ صَلَوَاتٍ افْتَرَضَهُنَّ اللَّهُ عَلَى عِبَادِهِ، فَمَنْ جَاءَ بِهِنَّ لَمْ يَنْتَقِصْ مِنْهُنَّ شَيْئًا اسْتِخْفَافًا بِحَقِّهِنَّ، فَإِنَّ اللَّهَ جَاعِلٌ لَهُ يَوْمَ الْقِيَامَةِ
+traduction: It was narrated that ‘Ubadah bin Samit said: “I heard the Messenger of Allah (ﷺ) say: ‘Five prayers that Allah has enjoined upon His slaves, so whoever does them, and does not omit anything out of negligence, on the Day of Resurrection Allah will make a covenant with him that He will admit him to Paradise. But whoever does them but omits something from them out of negligence, will not have such a covenant with Allah; if He wills He will punish him, and if He wills, He will forgive him.’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ شُعْبَةَ، عَنْ عَبْدِ رَبِّهِ بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ يَحْيَى بْنِ حَبَّانَ، عَنْ ابْنِ مُحَيْرِيزٍ، عَنْ الْمُخْدِجِيِّ، عَنْ عُبَادَةَ بْنِ الصَّامِتِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّ
+::ZOR//FICHE_IBNMAJAH_1401::

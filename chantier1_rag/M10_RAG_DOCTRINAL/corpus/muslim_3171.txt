@@ -1,0 +1,15 @@
+textid: muslim:3171
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3171
+arabe: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، أَنَّ أَبَا بَكْرٍ، وَعُمَرَ، وَابْنَ عُمَرَ كَانُوا يَنْزِلُونَ الْأَبْطَحَ. قَالَ الزُّهْرِيُّ: وَأَخْبَرَنِي عُرْوَةُ، عَنْ عَائِشَةَ، أَنَّهَا لَمْ تَكُنْ تَفْعَلُ ذَلِكَ، وَقَالَتْ: «إِنَّمَا نَزَلَهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، لِأَنَّهُ كَانَ مَنْزِلًا أَسْمَحَ لِخُرُوجِهِ»
+traduction: Salim reported that Abu Bakr, 'Umar and Ibn Umar used to halt at Abtah. 'Urwa narrated from 'A'isha (Allah be pleased with her) that he did not observe this practice and said: Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) halted there, for it is a place from where it was easy to depart.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، أَنَّ أَبَا بَكْرٍ، وَعُمَرَ، وَابْنَ عُمَرَ كَانُوا يَنْزِلُونَ الْأَبْطَحَ. قَالَ الزُّهْرِيُّ: وَأَخْبَرَنِي عُرْوَةُ، عَنْ عَائِشَةَ، أَنَّهَا لَمْ تَكُنْ تَفْعَلُ ذَلِكَ، وَقَ
+::ZOR//FICHE_MUSLIM_3171::

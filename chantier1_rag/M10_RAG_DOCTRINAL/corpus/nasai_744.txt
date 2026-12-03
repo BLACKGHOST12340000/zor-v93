@@ -1,0 +1,15 @@
+textid: nasai:744
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:744
+arabe: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ ابْنِ عُمَرَ، قال: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي عَلَى رَاحِلَتِهِ فِي السَّفَرِ حَيْثُمَا تَوَجَّهَتْ . قَالَ مَالِكٌ: قَالَ عَبْدُ اللَّهِ بْنُ دِينَارٍ: وَكَانَ ابْنُ عُمَرَ يَفْعَلُ ذَلِكَ.
+traduction: It was narrated that Ibn Umar said: The messenger of Allah (peace be upon him) used to pray atop his mount while travelling, facing whatever direction it was facing. (One of the narrators) Malik said: Abdullah bin Dinar said: and Ibn Umar used to do likewise .
+grade: sahih
+chapitre: 9 - The Book of the Qiblah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ ابْنِ عُمَرَ، قال: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي عَلَى رَاحِلَتِهِ فِي السَّفَرِ حَيْثُمَا تَوَجَّهَتْ . قَالَ مَالِكٌ: قَالَ عَبْدُ اللَّهِ بْنُ دِينَارٍ: وَكَانَ ابْنُ عُمَر
+::ZOR//FICHE_NASAI_744::

@@ -1,0 +1,15 @@
+textid: tirmidhi:1703
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1703
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا تَصْحَبُ الْمَلَائِكَةُ رُفْقَةً فِيهَا كَلْبٌ، وَلَا جَرَسٌ ، قَالَ أَبُو عِيسَى: وَفِي الْبَاب، عَنْ عُمَرَ، وَعَائِشَةَ، وَأُمِّ حَبِيبَةَ، وَأُمِّ سَلَمَةَ، وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Narrated Abu Hurairah: That the Messenger of Allah (ﷺ) said: The angels do no accompany a group among whom there is a dog or a bell. [Abu 'Eisa said:] There are narrations on this topic from Ibn 'Umar, Umm Habibah, and Umm Salamah. This Hadith is Hasan Sahih.
+grade: sahih
+chapitre: 24 - The Book on Jihad
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا تَصْحَبُ الْمَلَائِكَةُ رُفْقَةً فِيهَا كَلْبٌ، وَلَا جَرَسٌ ، قَالَ أَبُو عِيسَى: وَفِي الْبَا
+::ZOR//FICHE_TIRMIDHI_1703::

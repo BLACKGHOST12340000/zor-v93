@@ -1,0 +1,15 @@
+textid: muslim:3006
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3006
+arabe: وحَدَّثَنَاه ابْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، ح وحَدَّثَنَاه ابْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدٌ يَعْنِي ابْنَ جَعْفَرٍ، جَمِيعًا عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، فَأَمَّا عَبْدُ الرَّحْمَنِ فَفِي حَدِيثِهِ الْمُتْعَةُ وَلَمْ يَقُلْ مُتْعَةُ الْحَجِّ، وَأَمَّا ابْنُ جَعْفَرٍ فَقَالَ: قَالَ شُعْبَةُ قَالَ مُسْلِمٌ: «لَا أَدْرِي مُتْعَةُ الْحَجِّ أَوْ مُتْعَةُ النِّسَاءِ»
+traduction: This hadith has been narrated on the authority of Shu'ba with the same chain of transmitters, but with a slight variation of words.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه ابْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، ح وحَدَّثَنَاه ابْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدٌ يَعْنِي ابْنَ جَعْفَرٍ، جَمِيعًا عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، فَأَمَّا عَبْدُ الرَّحْمَنِ فَفِي حَدِيثِهِ الْمُتْعَةُ وَلَمْ يَقُلْ مُتْعَةُ الْحَجِّ، وَأَمَّا ابْنُ جَعْفَرٍ فَ
+::ZOR//FICHE_MUSLIM_3006::

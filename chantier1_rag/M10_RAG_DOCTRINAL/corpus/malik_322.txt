@@ -1,0 +1,15 @@
+textid: malik:322
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:322
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، أَنَّ مُحَمَّدَ بْنَ عَمْرِو بْنِ حَزْمٍ، كَانَ يُصَلِّي فِي الْقَمِيصِ الْوَاحِدِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Rabia ibn Abi Abd ar-Rahman\nthat Muhammad ibn Amr ibn Hazm used to pray in a single long shirt.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer in Congregation
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، أَنَّ مُحَمَّدَ بْنَ عَمْرِو بْنِ حَزْمٍ، كَانَ يُصَلِّي فِي الْقَمِيصِ الْوَاحِدِ ‏.‏
+::ZOR//FICHE_MALIK_322::

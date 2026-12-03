@@ -1,0 +1,15 @@
+textid: ibnmajah:3301
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3301
+arabe: حَدَّثَنَا أَبُو السَّائِبِ سَلْمُ بْنُ جُنَادَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: كُنَّا عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، نَأْكُلُ وَنَحْنُ نَمْشِي، وَنَشْرَبُ وَنَحْنُ قِيَامٌ .
+traduction: It was narrated that Ibn ‘Umar said: “At the time of the Messenger of Allah (ﷺ) we used to eat while walking, and drink while standing up.”
+grade: sahih
+chapitre: 31 - The Chapter on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو السَّائِبِ سَلْمُ بْنُ جُنَادَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: كُنَّا عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، نَأْكُلُ وَنَحْنُ نَمْشِي، وَنَشْرَبُ وَنَحْنُ قِيَامٌ .
+::ZOR//FICHE_IBNMAJAH_3301::

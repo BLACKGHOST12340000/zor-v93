@@ -1,0 +1,15 @@
+textid: nasai:231
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:231
+arabe: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قال: حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي جَعْفَرٍ، قال: تَمَارَيْنَا فِي الْغُسْلِ عِنْدَ جَابِرِ بْنِ عَبْدِ اللَّهِ، فَقَالَ جَابِرٌ: يَكْفِي مِنَ الْغُسْلِ مِنَ الْجَنَابَةِ صَاعٌ مِنْ مَاءٍ ، قُلْنَا: مَا يَكْفِي صَاعٌ وَلَا صَاعَانِ، قَالَ جَابِرٌ: قَدْ كَانَ يَكْفِي مَنْ كَانَ خَيْرًا مِنْكُمْ وَأَكْثَرَ شَعْرًا .
+traduction: It was narrated that Abu Ja'far said: We argued about Ghusl in the presence of jabir in 'Abdullah, and Jabir said: 'One Sa' of water is sufficient for ghusl from Janabah.' We said: 'One Sa' is not enough and neither is two.' Jabir said: 'It was sufficient for one who was better than you and had more hair.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قال: حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنْ أَبِي جَعْفَرٍ، قال: تَمَارَيْنَا فِي الْغُسْلِ عِنْدَ جَابِرِ بْنِ عَبْدِ اللَّهِ، فَقَالَ جَابِرٌ: يَكْفِي مِنَ الْغُسْلِ مِنَ الْجَنَابَةِ صَاعٌ مِنْ مَاءٍ ، قُلْنَا: مَا يَكْفِي صَاعٌ وَلَا صَاعَان
+::ZOR//FICHE_NASAI_231::

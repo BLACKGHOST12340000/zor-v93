@@ -1,0 +1,15 @@
+textid: nasai:529
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:529
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ قُدَامَةَ، قال: حَدَّثَنَا جَرِيرٌ، عَنْ رَقَبَةَ، عَنْ جَعْفَرِ بْنِ إِيَاسٍ، عَنْ حَبِيبِ بْنِ سَالِمٍ، عَنْ النُّعْمَانِ بْنِ بَشِيرٍ، قال: أَنَا أَعْلَمُ النَّاسِ بِمِيقَاتِ هَذِهِ الصَّلَاةِ عِشَاءِ الْآخِرَةِ،  كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّيهَا لِسُقُوطِ الْقَمَرِ لِثَالِثَةٍ .
+traduction: It was narrated that An-Nu'man bin Bashir said: I am the most knowledgeable of people about the time of the 'Isha' prayer. The Prophet (ﷺ) used to pray it when the moon set on the third night of the month.
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ قُدَامَةَ، قال: حَدَّثَنَا جَرِيرٌ، عَنْ رَقَبَةَ، عَنْ جَعْفَرِ بْنِ إِيَاسٍ، عَنْ حَبِيبِ بْنِ سَالِمٍ، عَنْ النُّعْمَانِ بْنِ بَشِيرٍ، قال: أَنَا أَعْلَمُ النَّاسِ بِمِيقَاتِ هَذِهِ الصَّلَاةِ عِشَاءِ الْآخِرَةِ،  كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ 
+::ZOR//FICHE_NASAI_529::

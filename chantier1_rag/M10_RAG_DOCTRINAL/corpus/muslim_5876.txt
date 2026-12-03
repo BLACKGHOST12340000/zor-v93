@@ -1,0 +1,15 @@
+textid: muslim:5876
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5876
+arabe: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ، قَالَا: حَدَّثَنَا أَبُو مُعَاوِيَةَ، ح وَحَدَّثَنَا أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا وَكِيعٌ، كِلَاهُمَا عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، وَفِي حَدِيثِهِمَا وَلَا يَقُلِ الْعَبْدُ لِسَيِّدِهِ مَوْلَايَ وَزَادَ فِي حَدِيثِ أَبِي مُعَاوِيَةَ فَإِنَّ مَوْلَاكُمُ اللهُ عَزَّ وَجَلَّ وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ ص
+traduction: This hadith has been reported on the authority of al-A'mash with the same chain of transmitters, and the words are that the servant should not say to his chief: My Lord, and Abu Mu'awiya made an addition: For it is Allah, the Exalted and Glorious, Who is your Lord.
+grade: sahih
+chapitre: 41 - The Book Concerning the use of Correct Words
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ، قَالَا: حَدَّثَنَا أَبُو مُعَاوِيَةَ، ح وَحَدَّثَنَا أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا وَكِيعٌ، كِلَاهُمَا عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، وَفِي حَدِيثِهِمَا وَلَا يَقُلِ الْعَبْدُ لِسَيِّدِهِ مَوْلَايَ وَزَادَ فِي حَدِيثِ أ
+::ZOR//FICHE_MUSLIM_5876::

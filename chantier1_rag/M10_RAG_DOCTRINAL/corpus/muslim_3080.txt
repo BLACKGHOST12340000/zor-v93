@@ -1,0 +1,15 @@
+textid: muslim:3080
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3080
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، أَخْبَرَنِي أَبِي، قَالَ: قُلْتُ لِعَائِشَةَ: مَا أَرَى عَلَيَّ جُنَاحًا أَنْ لَا أَتَطَوَّفَ بَيْنَ الصَّفَا وَالْمَرْوَةِ، قَالَتْ: «لِمَ؟» قُلْتُ: لِأَنَّ اللهَ عَزَّ وَجَلَّ يَقُولُ: {إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللهِ} [البقرة: 158] الْآيَةَ، فَقَالَتْ: لَوْ كَانَ كَمَا تَقُولُ، لَكَانَ: فَلَا جُنَاحَ عَلَيْهِ أَنْ لَا يَطَّوَّفَ بِهِمَا، إِنَّمَا أُنْزِلَ هَذَا فِي أُن
+traduction: Hisham b. 'Urwa narrated on the authority of his father who reported: I said to 'A'isha: I do not see any harm to me if I do not circumambulate betweez al-Safa' and al-Marwa. She said: On what ground do you say so? (I said: ) Since Allah, the Exalted and Majestic, says: Verily al-Safa' and al-Marwa are among the Signs of Allah. It (your assertion) were (correct), it would have been said like this: There is no harm for him, that he should not circumambulate between them. It (this verse) has been 
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، أَخْبَرَنِي أَبِي، قَالَ: قُلْتُ لِعَائِشَةَ: مَا أَرَى عَلَيَّ جُنَاحًا أَنْ لَا أَتَطَوَّفَ بَيْنَ الصَّفَا وَالْمَرْوَةِ، قَالَتْ: «لِمَ؟» قُلْتُ: لِأَنَّ اللهَ عَزَّ وَجَلَّ يَقُولُ: {إِنّ
+::ZOR//FICHE_MUSLIM_3080::

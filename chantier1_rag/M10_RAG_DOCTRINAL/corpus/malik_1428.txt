@@ -1,0 +1,17 @@
+textid: malik:1428
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1428
+arabe: وَحَدَّثَنِي مَالِكٌ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ، كَانَ يُحَدِّثُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ أَيُّمَا بَيِّعَيْنِ تَبَايَعَا فَالْقَوْلُ مَا قَالَ الْبَائِعُ أَوْ يَتَرَادَّانِ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik related to me that he had heard that Abdullah ibn Masud\nused to relate that the Messenger of Allah, may Allah bless him and\ngrant him peace, said, "When two parties dispute about a business\ntransaction, the seller\'s word is taken, or they make an agreement\namong themselves.\n\n\nMalik spoke about someone who sold goods to\na man, and said at the contracting of the sale, \'I will sell to you\nprovided I consult so-and-so. If he is satisfied, the sale is\npermi
+grade: Sahih (Muwatta authentique)
+chapitre: Business Transactions
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي مَالِكٌ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ مَسْعُودٍ، كَانَ يُحَدِّثُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ أَيُّمَا بَيِّعَيْنِ تَبَايَعَا فَالْقَوْلُ مَا قَالَ الْبَائِعُ أَوْ يَتَرَادَّانِ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_1428::

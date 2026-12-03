@@ -1,0 +1,15 @@
+textid: nasai:5190
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5190
+arabe: أَخْبَرَنَا يُوسُفُ بْنُ حَمَّادٍ الْمَعْنِيُّ الْبَصْرِيُّ، قَالَ: حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنْ أَبِي التَّيَّاحِ، قَالَ: حَدَّثَنَا حَفْصٌ اللَّيْثِيُّ، قَالَ: أَشْهَدُ عَلَى عِمْرَانَ أَنَّهُ حَدَّثَنَا، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ لُبْسِ الْحَرِيرِ، وَعَنِ التَّخَتُّمِ بِالذَّهَبِ، وَعَنِ الشُّرْبِ فِي الْحَنَاتِمِ .
+traduction: Hafs Al-Laithi said: I bear witness that 'Imran narrated to us, he said: 'The Messenger of Allah [SAW] forbade wearing silk, and gold rings, and drinking from Al-Hanatim.'
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يُوسُفُ بْنُ حَمَّادٍ الْمَعْنِيُّ الْبَصْرِيُّ، قَالَ: حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنْ أَبِي التَّيَّاحِ، قَالَ: حَدَّثَنَا حَفْصٌ اللَّيْثِيُّ، قَالَ: أَشْهَدُ عَلَى عِمْرَانَ أَنَّهُ حَدَّثَنَا، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ لُبْسِ الْحَرِيرِ، 
+::ZOR//FICHE_NASAI_5190::

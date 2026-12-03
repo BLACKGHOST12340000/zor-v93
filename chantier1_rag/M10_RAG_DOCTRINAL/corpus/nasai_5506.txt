@@ -1,0 +1,15 @@
+textid: nasai:5506
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5506
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ يَحْيَى، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَسْتَعِيذُ بِاللَّهِ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الدَّجَّالِ، قَالَ: وَقَالَ: إِنَّكُمْ تُفْتَنُونَ فِي قُبُورِكُمْ .
+traduction: It was narrated from 'Aishah that: The Prophet [SAW] used to seek refuge with Allah from the torment of the grave and the tribulation of the Dajjal, and he said: You will be tried in your graves.
+grade: sahih
+chapitre: 51 - The Book of Seeking Refuge with Allah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ يَحْيَى، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَسْتَعِيذُ بِاللَّهِ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الدَّجَّالِ، قَالَ: وَقَالَ: إِنَّكُمْ تُفْتَنُونَ فِي قُبُورِكُمْ .
+::ZOR//FICHE_NASAI_5506::

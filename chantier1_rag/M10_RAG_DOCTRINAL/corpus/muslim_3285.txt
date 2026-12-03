@@ -1,0 +1,15 @@
+textid: muslim:3285
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3285
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ عَبَّادٍ، حَدَّثَنَا حَاتِمٌ وَهُوَ ابْنُ إِسْمَاعِيلَ، عَنْ مُوسَى وَهُوَ ابْنُ عُقْبَةَ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أُتِيَ فِي مُعَرَّسِهِ بِذِي الْحُلَيْفَةِ، فَقِيلَ لَهُ: إِنَّكَ بِبَطْحَاءَ مُبَارَكَةٍ
+traduction: Salim (b. Abdullah b. 'Umar) reported on the authority of his father (Allah be pleased with them) that Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was visited by (someone, i. e. an angel) during the fag end of the night at Dhu'l-Hulaifa, and it was said to him: Verily it is a blessed stony-ground.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ عَبَّادٍ، حَدَّثَنَا حَاتِمٌ وَهُوَ ابْنُ إِسْمَاعِيلَ، عَنْ مُوسَى وَهُوَ ابْنُ عُقْبَةَ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أُتِيَ فِي مُعَرَّسِهِ بِذِي الْحُلَيْفَةِ، فَقِيلَ لَهُ: إِنَّكَ بِبَطْحَاءَ مُبَارَكَةٍ
+::ZOR//FICHE_MUSLIM_3285::

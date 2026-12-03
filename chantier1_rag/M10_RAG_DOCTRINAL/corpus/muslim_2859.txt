@@ -1,0 +1,15 @@
+textid: muslim:2859
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2859
+arabe: وحَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الْأَحْوَصِ، ح وحَدَّثَنَا قُتَيْبَةُ، وَإِسْحَاقُ، عَنْ جَرِيرٍ، كِلَاهُمَا عَنْ عَبْدِ الْعَزِيزِ بْنِ رُفَيْعٍ، عَنْ عَبْدِ اللهِ بْنِ أَبِي قَتَادَةَ، قَالَ: كَانَ أَبُو قَتَادَةَ فِي نَفَرٍ مُحْرِمِينَ، وَأَبُو قَتَادَةَ مُحِلٌّ، وَاقْتَصَّ الْحَدِيثَ، وَفِيهِ: قَالَ: «هَلْ أَشَارَ إِلَيْهِ إِنْسَانٌ مِنْكُمْ أَوْ أَمَرَهُ بِشَيْءٍ؟» قَالُوا: لَا، يَا رَسُولَ اللهِ، قَالَ: «فَكُلُوا»
+traduction: Abdullah b. Abi Qatada reported that Abu Qatada was among the party of those who had entered upon the state of Ihram whereas he was not. The rest of the hadith is the same (and herein it is also narrated): He (the Holy Prophet (PBUH)) said: Did any person among you point to him (to hunt) or command him (in any form)? They said: Messenger of Allah, not at all. Thereupon he said: Then eat it.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو الْأَحْوَصِ، ح وحَدَّثَنَا قُتَيْبَةُ، وَإِسْحَاقُ، عَنْ جَرِيرٍ، كِلَاهُمَا عَنْ عَبْدِ الْعَزِيزِ بْنِ رُفَيْعٍ، عَنْ عَبْدِ اللهِ بْنِ أَبِي قَتَادَةَ، قَالَ: كَانَ أَبُو قَتَادَةَ فِي نَفَرٍ مُحْرِمِينَ، وَأَبُو قَتَادَةَ مُحِلٌّ، و
+::ZOR//FICHE_MUSLIM_2859::

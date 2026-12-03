@@ -1,0 +1,15 @@
+textid: tirmidhi:208
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:208
+arabe: حَدَّثَنَا إِسْحَاق بْنُ مُوسَى الْأَنْصَارِيُّ، حَدَّثَنَا مَعْنٌ، حَدَّثَنَا مَالِكٌ. ح قَالَ: وحَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ الزُّهْرِيِّ، عَنْ عَطَاءِ بْنِ يَزِيدَ اللَّيْثِيِّ، عَنْ أَبِي سَعِيدٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا سَمِعْتُمُ النِّدَاءَ فَقُولُوا مِثْلَ مَا يَقُولُ الْمُؤَذِّنُ . قَالَ أَبُو عِيسَى: وَفِي الْبَاب عَنْ أَبِي رَافِعٍ، وَأَبِي هُرَيْرَةَ، وَأُمِّ حَبِيبَةَ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو، وَعَبْدِ اللَّهِ بْنِ رَبِ
+traduction: Allah's Messenger said: "When you hear the call (to prayer) then say the similar to what the Mu'adh-dhin says."
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْحَاق بْنُ مُوسَى الْأَنْصَارِيُّ، حَدَّثَنَا مَعْنٌ، حَدَّثَنَا مَالِكٌ. ح قَالَ: وحَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ الزُّهْرِيِّ، عَنْ عَطَاءِ بْنِ يَزِيدَ اللَّيْثِيِّ، عَنْ أَبِي سَعِيدٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا سَمِعْتُمُ النِّ
+::ZOR//FICHE_TIRMIDHI_208::

@@ -1,0 +1,15 @@
+textid: nasai:885
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:885
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، قال: حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ، عَنْأَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ دَخَلَ الْمَسْجِدَ فَدَخَلَ رَجُلٌ فَصَلَّى، ثُمَّ جَاءَ فَسَلَّمَ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَرَدَّ عَلَيْهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَقَالَ: ارْجِعْ فَصَلِّ فَإِنَّكَ لَمْ تُصَلِّ فَرَجَعَ فَصَلَّ
+traduction: It was narrated from Abu Hurairah that: The Messenger of Allah (ﷺ) entered the Masjid, then a man entered and prayed, then he came and greeted the Messenger of Allah (ﷺ) with Salam. The Messenger of Allah (ﷺ) returned his greeting and said: Go back and pray, for you have not prayed. So he went back and prayed as he has prayed before, then he came to the Prophet (ﷺ) and greeted him with Salam, and the Messenger of Allah (ﷺ) said to him: Wa alaika as-salam (and upon you be peace). Go back and pray
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، قال: حَدَّثَنِي سَعِيدُ بْنُ أَبِي سَعِيدٍ، عَنْأَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ دَخَلَ الْمَسْجِدَ فَدَخَلَ رَجُلٌ فَصَلَّى، ثُمَّ جَا
+::ZOR//FICHE_NASAI_885::

@@ -1,0 +1,15 @@
+textid: muslim:3100
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3100
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَخْبَرَنَا اللَّيْثُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُوسَى بْنِ عُقْبَةَ، مَوْلَى الزُّبَيْرِ، عَنْ كُرَيْبٍ، مَوْلَى ابْنِ عَبَّاسٍ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ: انْصَرَفَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَعْدَ الدَّفْعَةِ مِنْ عَرَفَاتٍ إِلَى بَعْضِ تِلْكَ الشِّعَابِ لِحَاجَتِهِ، فَصَبَبْتُ عَلَيْهِ مِنَ الْمَاءِ، فَقُلْتُ: أَتُصَلِّي؟ فَقَالَ: الْمُصَلَّى أَمَامَكَ
+traduction: Usama b. Zaid (Allah be pleased with him) reported: Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) on his way back from 'Arafat got down in one of these creeks (to answer the call of nature), and after he had done that I poured water (over his hands) and said: Are you going to pray? Thereupon he said: The place of prayer is ahead of you.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَخْبَرَنَا اللَّيْثُ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُوسَى بْنِ عُقْبَةَ، مَوْلَى الزُّبَيْرِ، عَنْ كُرَيْبٍ، مَوْلَى ابْنِ عَبَّاسٍ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ: انْصَرَفَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَعْدَ الدَّفْعَةِ مِنْ عَرَفَاتٍ إِل
+::ZOR//FICHE_MUSLIM_3100::

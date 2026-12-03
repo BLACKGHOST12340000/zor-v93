@@ -1,0 +1,15 @@
+textid: nasai:2129
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2129
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ رِبْعِيٍّ، عَنْ بَعْضِ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَقَدَّمُوا الشَّهْرَ حَتَّى تُكْمِلُوا الْعِدَّةَ، أَوْ تَرَوْا الْهِلَالَ، ثُمَّ صُومُوا وَلَا تُفْطِرُوا حَتَّى تَرَوْا الْهِلَالَ، أَوْ تُكْمِلُوا الْعِدَّةَ ثَلَاثِينَ ، أَرْسَلَهُ الْحَجَّاجُ بْنُ أَرْطَاةَ.
+traduction: It was narrated from Ribi that one of the Companions of the Prophet said: The Messenger of Allah said: 'D not anticipate the month until you complete the number, or you see the crescent. Then fast, and do not stop fasting until you see the crescent, or your complete thirty days. ' (Sahih) Al-Hajjaj bin Artah reported it in a Mursal from.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ رِبْعِيٍّ، عَنْ بَعْضِ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَقَدَّمُوا الشَّهْرَ حَتَّى
+::ZOR//FICHE_NASAI_2129::

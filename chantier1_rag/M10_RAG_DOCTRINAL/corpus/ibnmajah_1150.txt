@@ -1,0 +1,15 @@
+textid: ibnmajah:1150
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1150
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا الْجُرَيْرِيُّ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يُصَلِّي رَكْعَتَيْنِ قَبْلَ الْفَجْرِ ، وَكَانَ يَقُولُ: نِعْمَ، السُّورَتَانِ هُمَا يُقْرَأُ بِهِمَا فِي رَكْعَتَيِ الْفَجْرِ: قُلْ هُوَ اللَّهُ أَحَدٌ وَ قُلْ يَا أَيُّهَا الْكَافِرُونَ .
+traduction: It was narrated that ‘Aishah said: “The Messenger of Allah (ﷺ) used to perform two Rak’ah before Fajr, and he used to say: ‘The best two Surah to recite in the two Rak’ah of Fajr are: “Say: Allah is One” [Al-Ikhlas (112)] and “Say: O you disbelievers.” [Al-Kafirun (109)]
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، حَدَّثَنَا الْجُرَيْرِيُّ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يُصَلِّي رَكْعَتَيْنِ قَبْلَ الْفَجْرِ ، وَكَانَ يَقُولُ: نِعْمَ، السُّورَتَان
+::ZOR//FICHE_IBNMAJAH_1150::

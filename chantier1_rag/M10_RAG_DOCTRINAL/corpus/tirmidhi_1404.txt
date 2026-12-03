@@ -1,0 +1,15 @@
+textid: tirmidhi:1404
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1404
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، عَنْ أَبِي بَكْرِ بْنِ عَيَّاشٍ، عَنْ أَبِي سَعْدٍ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَدَى الْعَامِرِيَّيْنِ بِدِيَةِ الْمُسْلِمِينَ، وَكَانَ لَهُمَا عَهْدٌ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ، لَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ، وَأَبُو سَعْدٍ الْبَقَّالُ اسْمُهُ: سَعِيدُ بْنُ الْمَرْزُبَانِ.
+traduction: Narrated Ibn 'Abbas: The Prophet (PBUH) (ﷺ) assigned the same blood-money for the two 'Amiris as that of the Muslims, and they had covenant from the Messenger of Allah (ﷺ).
+grade: sahih
+chapitre: 17 - The Book on Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، عَنْ أَبِي بَكْرِ بْنِ عَيَّاشٍ، عَنْ أَبِي سَعْدٍ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَدَى الْعَامِرِيَّيْنِ بِدِيَةِ الْمُسْلِمِينَ، وَكَانَ لَهُمَا عَهْدٌ مِنْ رَسُولِ اللَّهِ صَلَّى ال
+::ZOR//FICHE_TIRMIDHI_1404::

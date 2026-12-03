@@ -1,0 +1,15 @@
+textid: nasai:2863
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2863
+arabe: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ الْبَصْرِيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ وَهُوَ ابْنُ حَبِيبٍ، عَنْ الْحَجَّاجِ الصَّوَّافِ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، عَنْ الْحَجَّاجِ بْنِ عَمْرٍو الْأَنْصَارِيِّ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: مَنْ عَرِجَ أَوْ كُسِرَ فَقَدْ حَلَّ، وَعَلَيْهِ حَجَّةٌ أُخْرَى ، فَسَأَلْتُ ابْنَ عَبَّاسٍ، وَأَبَا هُرَيْرَةَ عَنْ ذَلِكَ، فَقَالَا: صَدَقَ.
+traduction: It was narrated from Ikrimah, from Al-Hajjaj bin Amr Al-Ansari that: he heard the Messenger of Allah say Whoever suffers a leg injury of breaks his leg, he has exited Ihram, but he has to perform another Hajj. I asked Ibn Abbas and Abu Hurarirah about that and he said He spoke the truth.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ الْبَصْرِيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ وَهُوَ ابْنُ حَبِيبٍ، عَنْ الْحَجَّاجِ الصَّوَّافِ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، عَنْ الْحَجَّاجِ بْنِ عَمْرٍو الْأَنْصَارِيِّ، أَنَّهُ سَمِعَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ
+::ZOR//FICHE_NASAI_2863::

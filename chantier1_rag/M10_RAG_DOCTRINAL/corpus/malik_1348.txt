@@ -1,0 +1,15 @@
+textid: malik:1348
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1348
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، قَالَ مَنْ بَاعَ عَبْدًا وَلَهُ مَالٌ فَمَالُهُ لِلْبَائِعِ إِلاَّ أَنْ يَشْتَرِطَهُ الْمُبْتَاعُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi from Abdullah ibn Umar\nthat Umar ibn al-Khattab said, "If a slave who has wealth is sold,\nthat wealth belongs to the seller unless the buyer stipulates its\ninclusion."\n\n\nMalik said, "The generally agreed upon way of\ndoing things among us is that if the buyer stipulates the inclusion of\nthe slave\'s property whether it be cash, debts, or goods of known or\nunknown value, then they belong to the buyer, even if the slave\npo
+grade: Sahih (Muwatta authentique)
+chapitre: Business Transactions
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، قَالَ مَنْ بَاعَ عَبْدًا وَلَهُ مَالٌ فَمَالُهُ لِلْبَائِعِ إِلاَّ أَنْ يَشْتَرِطَهُ الْمُبْتَاعُ ‏.‏
+::ZOR//FICHE_MALIK_1348::

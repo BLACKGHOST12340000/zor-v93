@@ -1,0 +1,15 @@
+textid: tirmidhi:83
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:83
+arabe: وَرَوَى أَبُو أُسَامَةَ، وَغَيْرُ وَاحِدٍ هَذَا الْحَدِيثَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ مَرْوَانَ، عَنْ بُسْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَحْوَهُ، حَدَّثَنَا بِذَلِكَ إِسْحَاق بْنُ مَنْصُورٍ، حَدَّثَنَا أَبُو أُسَامَةَ بِهَذَا.
+traduction: Busrah narrated : a similar report (as no. 82) from the Prophet (PBUH).
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وَرَوَى أَبُو أُسَامَةَ، وَغَيْرُ وَاحِدٍ هَذَا الْحَدِيثَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ مَرْوَانَ، عَنْ بُسْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَحْوَهُ، حَدَّثَنَا بِذَلِكَ إِسْحَاق بْنُ مَنْصُورٍ، حَدَّثَنَا أَبُو أُسَامَةَ بِهَذَا.
+::ZOR//FICHE_TIRMIDHI_83::

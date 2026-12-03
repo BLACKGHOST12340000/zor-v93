@@ -1,0 +1,15 @@
+textid: muslim:5412
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5412
+arabe: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ حَدَّثَنَا جَرِيرُ بْنُ عَبْدِ الْحَمِيدِ ح و حَدَّثَنَا ابْنُ نُمَيْرٍ حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ كِلَاهُمَا عَنْ عَاصِمٍ بِهَذَا الْإِسْنَادِ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي الْحَرِيرِ بِمِثْلِهِ
+traduction: This hadith has been transmitted on the authority of 'Asim.
+grade: sahih
+chapitre: 38 - The Book of Clothes and Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ حَدَّثَنَا جَرِيرُ بْنُ عَبْدِ الْحَمِيدِ ح و حَدَّثَنَا ابْنُ نُمَيْرٍ حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ كِلَاهُمَا عَنْ عَاصِمٍ بِهَذَا الْإِسْنَادِ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي الْحَرِيرِ بِمِثْلِهِ
+::ZOR//FICHE_MUSLIM_5412::

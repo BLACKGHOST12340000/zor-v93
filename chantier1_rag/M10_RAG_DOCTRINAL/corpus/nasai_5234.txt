@@ -1,0 +1,15 @@
+textid: nasai:5234
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5234
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ الْحُسَيْنِ، عَنْ أُمَيَّةَ بْنِ خَالِدٍ، عَنْ شُعْبَةَ، عَنْ أَبِي إِسْحَاق، عَنْ الْبَرَاءِ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَجِلًا مَرْبُوعًا عَرِيضَ مَا بَيْنَ الْمَنْكِبَيْنِ، كَثَّ اللِّحْيَةِ، تَعْلُوهُ حُمْرَةٌ جُمَّتُهُ إِلَى شَحْمَتَيْ أُذُنَيْهِ، لَقَدْ رَأَيْتُهُ فِي حُلَّةٍ حَمْرَاءَ مَا رَأَيْتُ أَحْسَنَ مِنْهُ .
+traduction: It was narrated that Al-Bara' said: The Messenger of Allah [SAW] was a man of average height with broad shoulders, a thick beard and a reddish complexion, and his hair came down to his earlobes. I saw him in a red Hullah and I never saw anything more handsome than him.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ الْحُسَيْنِ، عَنْ أُمَيَّةَ بْنِ خَالِدٍ، عَنْ شُعْبَةَ، عَنْ أَبِي إِسْحَاق، عَنْ الْبَرَاءِ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَجِلًا مَرْبُوعًا عَرِيضَ مَا بَيْنَ الْمَنْكِبَيْنِ، كَثَّ اللِّحْيَةِ، تَعْلُوهُ حُمْرَةٌ جُمَّتُهُ إِلَى شَحْمَتَ
+::ZOR//FICHE_NASAI_5234::

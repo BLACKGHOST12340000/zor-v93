@@ -1,0 +1,15 @@
+textid: ibnmajah:1760
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1760
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَحْمَدُ بْنُ خَالِدٍ الْوَهْبِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاق، عَنْ عِيسَى بْنِ عَبْدِ اللَّهِ بْنِ مَالِكٍ، عَنْ عَطِيَّةَ بْنِ سُفْيَانَ بْنِ عَبْدِ اللَّهِ بْنِ رَبِيعَةَ، قَالَ: حَدَّثَنَا وَفْدُنَا الَّذِينَ قَدِمُوا عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِإِسْلَامِ ثَقِيفٍ، قَالَ: وَقَدِمُوا عَلَيْهِ فِي رَمَضَانَ، فَضَرَبَ عَلَيْهِمْ قُبَّةً فِي الْمَسْجِدِ، فَلَمَّا أَسْلَمُوا صَامُوا مَا بَقِيَ عَلَيْهِمْ مِنَ الشّ
+traduction: It was narrated that ‘Atiyyah bin Sufyan bin ‘Abdullah bin Rabi’ah said: “Our delegation who went to the Messenger of Allah (ﷺ) to announce the Islam of Thaqif told us that they came to him in Ramadan. He set up a tent for them in the mosque, and when they became Muslim, they fasted what was left of the month.”
+grade: sahih
+chapitre: 9 - Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا أَحْمَدُ بْنُ خَالِدٍ الْوَهْبِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ إِسْحَاق، عَنْ عِيسَى بْنِ عَبْدِ اللَّهِ بْنِ مَالِكٍ، عَنْ عَطِيَّةَ بْنِ سُفْيَانَ بْنِ عَبْدِ اللَّهِ بْنِ رَبِيعَةَ، قَالَ: حَدَّثَنَا وَفْدُنَا الَّذِينَ قَدِمُوا عَلَى رَسُولِ اللَّهِ ص
+::ZOR//FICHE_IBNMAJAH_1760::

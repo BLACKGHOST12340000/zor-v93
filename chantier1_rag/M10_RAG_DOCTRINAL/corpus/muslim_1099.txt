@@ -1,0 +1,15 @@
+textid: muslim:1099
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1099
+arabe: حَدَّثَنَا أَبُو الطَّاهِرِ، أَخْبَرَنَا عَبْدُ اللهِ بْنُ وَهْبٍ، حَدَّثَنِي ابْنُ جُرَيْجٍ، عَنْ عَبْدِ اللهِ بْنِ طَاوُسٍ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللهِ بْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعٍ، وَلَا أَكْفِتَ الشَّعْرَ، وَلَا الثِّيَابَ، الْجَبْهَةِ، وَالْأَنْفِ، وَالْيَدَيْنِ، وَالرُّكْبَتَيْنِ، وَالْقَدَمَيْنِ»
+traduction: Ibn Abbas reported: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: I was commanded to prostrate myself on the seven (bones) and forbidden to fold back hair and clothing. (The seven bones are): forehead, nose, hands, knees and feet.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو الطَّاهِرِ، أَخْبَرَنَا عَبْدُ اللهِ بْنُ وَهْبٍ، حَدَّثَنِي ابْنُ جُرَيْجٍ، عَنْ عَبْدِ اللهِ بْنِ طَاوُسٍ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللهِ بْنِ عَبَّاسٍ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «أُمِرْتُ أَنْ أَسْجُدَ عَلَى سَبْعٍ، وَلَا أَكْفِتَ الشَّعْرَ، وَلَ
+::ZOR//FICHE_MUSLIM_1099::

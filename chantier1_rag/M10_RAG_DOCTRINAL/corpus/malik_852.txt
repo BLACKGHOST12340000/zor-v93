@@ -1,0 +1,15 @@
+textid: malik:852
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:852
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، أَنَّ أَبَاهُ، كَانَ إِذَا طَافَ بِالْبَيْتِ يَسْتَلِمُ الأَرْكَانَ كُلَّهَا وَكَانَ لاَ يَدَعُ الْيَمَانِيَ إِلاَّ أَنْ يُغْلَبَ عَلَيْهِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Hisham ibn Urwa that his\nfather used to salute all the corners when he did tawaf of the House\nand did not omit the Yamani corner unless he was prevented from it.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، أَنَّ أَبَاهُ، كَانَ إِذَا طَافَ بِالْبَيْتِ يَسْتَلِمُ الأَرْكَانَ كُلَّهَا وَكَانَ لاَ يَدَعُ الْيَمَانِيَ إِلاَّ أَنْ يُغْلَبَ عَلَيْهِ ‏.‏
+::ZOR//FICHE_MALIK_852::

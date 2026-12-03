@@ -1,0 +1,15 @@
+textid: muslim:6016
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6016
+arabe: قَالَ أَنَسٌ: وَاللهِ لَقَدْ خَدَمْتُهُ تِسْعَ سِنِينَ، مَا عَلِمْتُهُ قَالَ لِشَيْءٍ صَنَعْتُهُ: لِمَ فَعَلْتَ كَذَا وَكَذَا؟ أَوْ لِشَيْءٍ تَرَكْتُهُ: هَلَّا فَعَلْتَ كَذَا وَكَذَا
+traduction: Anas further said: I served him for nine years but I know not that he ever said to me about a thing which I had done why I did that, or about a thing I had left as to why I had not done that.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: قَالَ أَنَسٌ: وَاللهِ لَقَدْ خَدَمْتُهُ تِسْعَ سِنِينَ، مَا عَلِمْتُهُ قَالَ لِشَيْءٍ صَنَعْتُهُ: لِمَ فَعَلْتَ كَذَا وَكَذَا؟ أَوْ لِشَيْءٍ تَرَكْتُهُ: هَلَّا فَعَلْتَ كَذَا وَكَذَا
+::ZOR//FICHE_MUSLIM_6016::

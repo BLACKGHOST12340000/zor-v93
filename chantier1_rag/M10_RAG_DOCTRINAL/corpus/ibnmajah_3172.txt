@@ -1,0 +1,15 @@
+textid: ibnmajah:3172
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3172
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ، ابْنُ أَخِي حُسَيْنٍ الْجُعْفِيِّ، حَدَّثَنَا مَرْوَانُ بْنُ مُحَمَّدٍ، حَدَّثَنَا ابْنُ لَهِيعَةَ، حَدَّثَنِي قُرَّةُ بْنُ حَيْوَئِيلَ، عَنْ الزُّهْرِيِّ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ بْنِ عُمَرَ، عَنْ أَبِيهِ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ: أَمَرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِحَدِّ الشِّفَارِ، وَأَنْ تُوَارَى عَنِ الْبَهَائِمِ، وَقَالَ: إِذَا ذَبَحَ أَحَدُكُمْ، فَلْيُجْهِزْ .
+traduction: It was narrated that ‘Abdullah bin ‘Umar said: “The Messenger of Allah (ﷺ) commanded that the blade should be sharpened, and hidden from the animals, and he said: ‘When one of you slaughters, let him do it quickly.’”
+grade: sahih
+chapitre: 29 - The Chapter on Slaughtering
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ، ابْنُ أَخِي حُسَيْنٍ الْجُعْفِيِّ، حَدَّثَنَا مَرْوَانُ بْنُ مُحَمَّدٍ، حَدَّثَنَا ابْنُ لَهِيعَةَ، حَدَّثَنِي قُرَّةُ بْنُ حَيْوَئِيلَ، عَنْ الزُّهْرِيِّ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ بْنِ عُمَرَ، عَنْ أَبِيهِ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ: أَمَ
+::ZOR//FICHE_IBNMAJAH_3172::

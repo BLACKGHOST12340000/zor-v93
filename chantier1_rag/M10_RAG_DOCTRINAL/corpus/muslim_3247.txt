@@ -1,0 +1,15 @@
+textid: muslim:3247
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3247
+arabe: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ عَمْرِو بْنِ جَبَلَةَ، حَدَّثَنَا أَبُو عَاصِمٍ، ح وحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، كِلَاهُمَا عَنِ ابْنِ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ. مِثْلَ حَدِيثِ ابْنِ بَكْرٍ
+traduction: This hadith has been narrated on the authority of Juraij with the same chain of transmitters.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ عَمْرِو بْنِ جَبَلَةَ، حَدَّثَنَا أَبُو عَاصِمٍ، ح وحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، كِلَاهُمَا عَنِ ابْنِ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ. مِثْلَ حَدِيثِ ابْنِ بَكْرٍ
+::ZOR//FICHE_MUSLIM_3247::

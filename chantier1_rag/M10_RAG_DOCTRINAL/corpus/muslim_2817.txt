@@ -1,0 +1,15 @@
+textid: muslim:2817
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2817
+arabe: وحَدَّثَنَاه قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا حَاتِمٌ يَعْنِي ابْنَ إِسْمَاعِيلَ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ سَالِمٍ، قَالَ: كَانَ ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، إِذَا قِيلَ لَهُ: الْإِحْرَامُ مِنَ الْبَيْدَاءِ، قَالَ: الْبَيْدَاءُ الَّتِي تَكْذِبُونَ فِيهَا عَلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، «مَا أَهَلَّ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَّا مِنْ عِنْدِ الشَّجَرَةِ، حِينَ قَامَ بِهِ بَعِيرُهُ»
+traduction: Salim reported that when it was said to Ibn 'Umar (Allah be pleased with them) that the state of Ihram (commences from)a al-Baida' he said: Al-Baida', you attribute lie about it to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). And the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) did not enter upon the state of Ihram but near the tree when his camel stood up with him.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا حَاتِمٌ يَعْنِي ابْنَ إِسْمَاعِيلَ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ سَالِمٍ، قَالَ: كَانَ ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، إِذَا قِيلَ لَهُ: الْإِحْرَامُ مِنَ الْبَيْدَاءِ، قَالَ: الْبَيْدَاءُ الَّتِي تَكْذِبُونَ فِيهَا عَلَى رَسُولِ اللهِ صَلَّى 
+::ZOR//FICHE_MUSLIM_2817::

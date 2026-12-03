@@ -1,0 +1,15 @@
+textid: nasai:4546
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4546
+arabe: صحيح وضعيف سنن النسائي الألباني: حديث نمبر 4541
+traduction: It was narrated from Sahl bin Abi Hathamah that the Prophet forbade selling fruits before their condition was known, but he granted a concession allowing 'Araya sales by estimate, so its people could eat fresh dates.
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: صحيح وضعيف سنن النسائي الألباني: حديث نمبر 4541
+::ZOR//FICHE_NASAI_4546::

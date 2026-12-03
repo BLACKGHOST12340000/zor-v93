@@ -1,0 +1,15 @@
+textid: tirmidhi:847
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:847
+arabe: حَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ أَبِي النَّضْرِ، عَنْ نَافِعٍ مَوْلَى أَبِي قَتَادَةَ، عَنْ أَبِي قَتَادَةَ، أَنَّهُ كَانَ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، حَتَّى إِذَا كَانَ بِبَعْضِ طَرِيقِ مَكَّةَ تَخَلَّفَ مَعَ أَصْحَابٍ لَهُ مُحْرِمِينَ وَهُوَ غَيْرُ مُحْرِمٍ، فَرَأَى حِمَارًا وَحْشِيًّا فَاسْتَوَى عَلَى فَرَسِهِ، فَسَأَلَ أَصْحَابَهُ أَنْ يُنَاوِلُوهُ سَوْطَهُ فَأَبَوْا، فَسَأَلَهُمْ رُمْحَهُ فَأَبَوْا عَلَيْهِ فَأَخَذَهُ، ثُمَّ شَدَّ عَلَى الْحِمَار
+traduction: Abu Qatadah narrated that: He was with the Prophet (PBUH) and when he got to one of the roads of Makkah some of the companions were Muhrim and he (Abu Qatadah) was not a Muhrim. So he saw a wild donkey, so he mounted his horse, asked his companions to give him his whip but they refused, so he asked them to give him his spear and they refused. So he (himself) took it and struck the donkey killing it. Some of the Companions of the Prophet (PBUH) ate it and some of them refused. When they caught up
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكِ بْنِ أَنَسٍ، عَنْ أَبِي النَّضْرِ، عَنْ نَافِعٍ مَوْلَى أَبِي قَتَادَةَ، عَنْ أَبِي قَتَادَةَ، أَنَّهُ كَانَ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، حَتَّى إِذَا كَانَ بِبَعْضِ طَرِيقِ مَكَّةَ تَخَلَّفَ مَعَ أَصْحَابٍ لَهُ مُحْرِمِينَ وَهُوَ غَيْرُ مُحْ
+::ZOR//FICHE_TIRMIDHI_847::

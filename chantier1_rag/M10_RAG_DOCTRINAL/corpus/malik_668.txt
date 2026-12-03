@@ -1,0 +1,15 @@
+textid: malik:668
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:668
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، أَنَّ أَبَا هُرَيْرَةَ، وَسَعْدَ بْنَ أَبِي وَقَّاصٍ، كَانَا يُرَخِّصَانِ فِي الْقُبْلَةِ لِلصَّائِمِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Zayd ibn Aslam that Abu\nHurayra and Sad ibn Abi Waqqas used to say that someone who was\nfasting was allowed to kiss.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Fasting
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، أَنَّ أَبَا هُرَيْرَةَ، وَسَعْدَ بْنَ أَبِي وَقَّاصٍ، كَانَا يُرَخِّصَانِ فِي الْقُبْلَةِ لِلصَّائِمِ ‏.‏
+::ZOR//FICHE_MALIK_668::

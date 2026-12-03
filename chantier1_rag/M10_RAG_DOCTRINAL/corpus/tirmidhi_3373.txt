@@ -1,0 +1,15 @@
+textid: tirmidhi:3373
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3373
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيل، عَنْ أَبِي الْمَلِيحِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ لَمْ يَسْأَلِ اللَّهَ يَغْضَبْ عَلَيْهِ . قَالَ أَبُو عِيسَى: وَقَدْ رَوَى وَكِيعٌ، وَغَيْرُ وَاحِدٍ، عَنْ أَبِي الْمَلِيحِ هَذَا الْحَدِيثَ وَلَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ، وَأَبُو الْمَلِيحِ اسْمُهُ صَبِيحٌ، سَمِعْت مُحَمَّدًا يَقُولُهُ: وَقَالَ: يُقَالُ لَهُ الْفَارِ
+traduction: Abu Hurairah (ra) narrated that : the Messenger of Allah (ﷺ) said: “Indeed, he who does not ask Allah, he gets angry with him.”
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيل، عَنْ أَبِي الْمَلِيحِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ رَضِيَ اللَّهُ عَنْهُ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ لَمْ يَسْأَلِ اللَّهَ يَغْضَبْ عَلَيْهِ . قَالَ أَبُو عِيسَى: وَقَدْ رَوَى وَكِيعٌ،
+::ZOR//FICHE_TIRMIDHI_3373::

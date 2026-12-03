@@ -1,0 +1,15 @@
+textid: nasai:997
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:997
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قال: حَدَّثَنَا زَائِدَةُ، عَنْ مَنْصُورٍ، عَنْ هِلَالِ بْنِ يَسَافٍ، عَنْ رَبِيعِ بْنِ خُثَيْمٍ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنِ ابْنِ أَبِي لَيْلَى، عَنِ امْرَأَةٍ، عَنْ أَبِي أَيُّوبَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: قُلْ هُوَ اللَّهُ أَحَدٌ ثُلُثُ الْقُرْآنِ . قَالَ أَبُو عَبْد الرَّحْمَنِ: مَا أَعْرِفُ إِسْنَادًا أَطْوَلَ مِنْ هَذَا.
+traduction: It was narrated from Abu Ayyub that: The Prophet (ﷺ) said: Say: He is Allah, (the) One is one-third of the Quran.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قال: حَدَّثَنَا زَائِدَةُ، عَنْ مَنْصُورٍ، عَنْ هِلَالِ بْنِ يَسَافٍ، عَنْ رَبِيعِ بْنِ خُثَيْمٍ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنِ ابْنِ أَبِي لَيْلَى، عَنِ امْرَأَةٍ، عَنْ أَبِي أَيُّوبَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْه
+::ZOR//FICHE_NASAI_997::

@@ -1,0 +1,15 @@
+textid: muslim:2453
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2453
+arabe: حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ، بِهَذَا الْإِسْنَادِ، قَالَ: وَعَلْقَمَةُ بْنُ عُلَاثَةَ، وَلَمْ يَذْكُرْ عَامِرَ بْنَ الطُّفَيْلِ، وَقَالَ: نَاتِئُ الْجَبْهَةِ، وَلَمْ يَقُلْ: نَاشِزُ، وَزَادَ: فَقَامَ إِلَيْهِ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللهُ عَنْهُ فَقَالَ: يَا رَسُولَ اللهِ أَلَا أَضْرِبُ عُنُقَهُ؟ قَالَ: «لَا» قَالَ: ثُمَّ أَدْبَرَ فَقَامَ إِلَيْهِ خَالِدٌ، سَيْفُ اللهِ، فَقَالَ: يَا رَسُولَ اللهِ، أَلَا أَضْرِبُ عُنُقَهُ؟ 
+traduction: This hadith has been narrated through another chain of transmitters and (the narrator) made a mention of elevated forehead, but he made no mention of tucked-up loin cloth and made this addition: There stood up 'Umar b. Khattab (Allah be pleased with him), and said: Should I not strike his neck? Upon this he said: No. Then he turned away, and Khalid the Sword of Allah stood up against him, and said: Prophet (PBUH) of Allah. shall I not strike off his neck? He said, No, and then said: A people wou
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ، بِهَذَا الْإِسْنَادِ، قَالَ: وَعَلْقَمَةُ بْنُ عُلَاثَةَ، وَلَمْ يَذْكُرْ عَامِرَ بْنَ الطُّفَيْلِ، وَقَالَ: نَاتِئُ الْجَبْهَةِ، وَلَمْ يَقُلْ: نَاشِزُ، وَزَادَ: فَقَامَ إِلَيْهِ عُمَرُ بْنُ الْخَطَّابِ 
+::ZOR//FICHE_MUSLIM_2453::

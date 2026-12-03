@@ -1,0 +1,17 @@
+textid: malik:1723
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1723
+arabe: وَحَدَّثَنِي يَحْيَى بْنُ يَحْيَى، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ الأَنْصَارِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ اللَّهُمَّ بَارِكْ لَهُمْ فِي مِكْيَالِهِمْ وَبَارِكْ لَهُمْ فِي صَاعِهِمْ وَمُدِّهِمْ ‏"‏ ‏.‏ يَعْنِي أَهْلَ الْمَدِينَةِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya ibn Yahya related to me from Ishaq ibn Abdullah ibn Abi\nTalha al-Ansari from Anas ibn Malik that the Messenger of Allah, may\nAllah bless him and grant him peace, said, "O Allah! Bless them in\ntheir measure, and bless them in their sa and mudd." He meant the\npeople of Madina.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Madina
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي يَحْيَى بْنُ يَحْيَى، قَالَ حَدَّثَنِي مَالِكٌ، عَنْ إِسْحَاقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ الأَنْصَارِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ اللَّهُمَّ بَارِكْ لَهُمْ فِي مِكْيَالِهِمْ وَبَارِكْ لَهُمْ فِي صَاعِهِمْ وَمُدِّهِمْ ‏"‏
+::ZOR//FICHE_MALIK_1723::

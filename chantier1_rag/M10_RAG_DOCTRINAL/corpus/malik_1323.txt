@@ -1,0 +1,15 @@
+textid: malik:1323
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1323
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ صَفِيَّةَ بِنْتِ أَبِي عُبَيْدٍ، عَنْ عَائِشَةَ، وَحَفْصَةَ، زَوْجَىِ النَّبِيِّ صلى الله عليه وسلم أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏"‏ لاَ يَحِلُّ لاِمْرَأَةٍ تُؤْمِنُ
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi from Safiyya bint Abi\nUbayd from A\'isha and Hafsa, the wives of the Prophet, may Allah bless\nhim and grant him peace, that the Messenger of Allah, may Allah bless\nhim and grant him peace, said, "It is not halal for a woman in\nmourning for someone who has died, if she trusts in Allah and the Last\nDay, to abstain from adornment for more than three nights, except for\na husband."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ صَفِيَّةَ بِنْتِ أَبِي عُبَيْدٍ، عَنْ عَائِشَةَ، وَحَفْصَةَ، زَوْجَىِ النَّبِيِّ صلى الله عليه وسلم أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏"‏ لاَ يَحِلُّ لاِمْرَأَةٍ تُؤْمِنُ
+::ZOR//FICHE_MALIK_1323::

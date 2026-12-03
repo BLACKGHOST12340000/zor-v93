@@ -1,0 +1,15 @@
+textid: muslim:2551
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2551
+arabe: وحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَأَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، جَمِيعًا عَنْ وَكِيعٍ، ح وحَدَّثَنِيهِ أَبُو الطَّاهِرِ، أَخْبَرَنَا ابْنُ وَهْبٍ، كِلَاهُمَا عَنْ مُوسَى بْنِ عُلَيٍّ بِهَذَا الْإِسْنَادِ
+traduction: Musa b. 'Ali has narrated this hadith through the same chain of transmitters.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَأَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، جَمِيعًا عَنْ وَكِيعٍ، ح وحَدَّثَنِيهِ أَبُو الطَّاهِرِ، أَخْبَرَنَا ابْنُ وَهْبٍ، كِلَاهُمَا عَنْ مُوسَى بْنِ عُلَيٍّ بِهَذَا الْإِسْنَادِ
+::ZOR//FICHE_MUSLIM_2551::

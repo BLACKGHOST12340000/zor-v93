@@ -1,0 +1,15 @@
+textid: tirmidhi:921
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:921
+arabe: حَدَّثَنَا إِسْحَاق بْنُ مَنْصُورٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَبُو بَكْرٍ، وَعُمَرُ، وَعُثْمَانُ يَنْزِلُونَ الْأَبْطَحَ . قَالَ: وَفِي الْبَاب عَنْ عَائِشَةَ، وَأَبِي رَافِعٍ، وَابْنِ عَبَّاسٍ. قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَرَ حَدِيثٌ صَحِيحٌ حَسَنٌ غَرِيبٌ، إِنَّمَا نَعْرِفُهُ مِنْ حَدِيثِ عَبْدِ الرَّزَّاقِ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، وَ
+traduction: Ibn Umar narrated: The Prophet (PBUH), Abu Bakr, Umar, and Uthman would camp at Al-Abtah.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْحَاق بْنُ مَنْصُورٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ عُمَرَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَبُو بَكْرٍ، وَعُمَرُ، وَعُثْمَانُ يَنْزِلُونَ الْأَبْطَحَ . قَالَ: وَفِي الْبَاب عَنْ عَائِشَةَ
+::ZOR//FICHE_TIRMIDHI_921::

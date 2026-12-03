@@ -1,0 +1,15 @@
+textid: nasai:654
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:654
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ عَمْرِو بْنِ أَوْسٍ، يَقُولُ: أَنْبَأَنَا رَجُلٌ مِنْ ثَقِيفٍ، أَنَّهُ سَمِعَ مُنَادِيَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَعْنِي فِي لَيْلَةٍ مَطِيرَةٍ فِي السَّفَرِ، يَقُولُ: حَيَّ عَلَى الصَّلَاةِ حَيَّ عَلَى الْفَلَاحِ، صَلُّوا فِي رِحَالِكُمْ .
+traduction: It was narrated that 'Amr bin Aws said: A man of Thaqif told us that he heard the caller of the Messenger of Allah (ﷺ) on a rainy night during a journey saying: 'Hayya 'ala as-salah, Hayya 'ala al'falah, sallu fi rihalikum (Come to prayer, come to prosperity, pray in your dwellings).'
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ عَمْرِو بْنِ أَوْسٍ، يَقُولُ: أَنْبَأَنَا رَجُلٌ مِنْ ثَقِيفٍ، أَنَّهُ سَمِعَ مُنَادِيَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَعْنِي فِي لَيْلَةٍ مَطِيرَةٍ فِي السَّفَرِ، يَقُولُ: حَيَّ عَلَى الصَّلَاةِ حَيَّ
+::ZOR//FICHE_NASAI_654::

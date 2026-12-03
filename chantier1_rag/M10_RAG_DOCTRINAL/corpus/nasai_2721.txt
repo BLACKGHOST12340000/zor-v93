@@ -1,0 +1,15 @@
+textid: nasai:2721
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2721
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا مُصْعَبُ بْنُ الْمِقْدَامِ، عَنْ زِائِدَةَ، عَنْ مَنْصُورٍ، عَنْ شَقِيقٍ، قَالَ: أَنْبَأَنَا الصُّبَيُّ، فَذَكَرَ مِثْلَهُ، قَالَ: فَأَتَيْتُ عُمَرَ، فَقَصَصْتُ عَلَيْهِ الْقِصَّةَ إِلَّا قَوْلَهُ يَا هَنَاهْ.
+traduction: (Another chain) that shaqiq said; a As-Subai told us something similar, and he said: 'I came to 'Umar and told him the story, apart from the words: 'Hey you!'''
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا مُصْعَبُ بْنُ الْمِقْدَامِ، عَنْ زِائِدَةَ، عَنْ مَنْصُورٍ، عَنْ شَقِيقٍ، قَالَ: أَنْبَأَنَا الصُّبَيُّ، فَذَكَرَ مِثْلَهُ، قَالَ: فَأَتَيْتُ عُمَرَ، فَقَصَصْتُ عَلَيْهِ الْقِصَّةَ إِلَّا قَوْلَهُ يَا هَنَاهْ.
+::ZOR//FICHE_NASAI_2721::

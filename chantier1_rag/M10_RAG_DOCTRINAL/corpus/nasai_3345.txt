@@ -1,0 +1,15 @@
+textid: nasai:3345
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3345
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ رَافِعٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ آدَمَ، قَالَ: حَدَّثَنَا سُفْيَانُ. ح وَأَنْبَأَنَا عَمْرُو بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ يُونُسَ، عَنْ ابْنِ الْحَبْحَابِ، عَنْ أَنَسٍ،  أَعْتَقَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ صَفِيَّةَ، وَجَعَلَ عِتْقَهَا مَهْرَهَا ، وَاللَّفْظُ لِمُحَمَّدٍ.
+traduction: It was narrated from Anas that the Messenger of Allah manumitted Safiyyah and made her freedom her dowry.
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ رَافِعٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ آدَمَ، قَالَ: حَدَّثَنَا سُفْيَانُ. ح وَأَنْبَأَنَا عَمْرُو بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ يُونُسَ، عَنْ ابْنِ الْحَبْحَابِ، عَنْ أَنَسٍ،  أَعْتَقَ رَسُولُ اللَّهِ صَلَّى اللَّهُ ع
+::ZOR//FICHE_NASAI_3345::

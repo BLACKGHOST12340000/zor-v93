@@ -1,0 +1,15 @@
+textid: muslim:777
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:777
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ الْعَنْبَرِيُّ، حَدَّثَنَا الْمُعْتَمِرُ، حَدَّثَنَا أَبِي، حَدَّثَنَا أَبُو الْعَلَاءِ بْنُ الشِّخِّيرِ، قَالَ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَنْسَخُ حَدِيثُهُ بَعْضُهُ بَعْضًا، كَمَا يَنْسَخُ الْقُرْآنُ بَعْضُهُ بَعْضًا»
+traduction: Abu al. 'Ala' b. al-Shikhkhir said: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) abrogated some of his commands by others, just as the Qur'an abrogates some part with the other.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ الْعَنْبَرِيُّ، حَدَّثَنَا الْمُعْتَمِرُ، حَدَّثَنَا أَبِي، حَدَّثَنَا أَبُو الْعَلَاءِ بْنُ الشِّخِّيرِ، قَالَ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَنْسَخُ حَدِيثُهُ بَعْضُهُ بَعْضًا، كَمَا يَنْسَخُ الْقُرْآنُ بَعْضُهُ بَعْضًا»
+::ZOR//FICHE_MUSLIM_777::

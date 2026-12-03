@@ -1,0 +1,15 @@
+textid: muslim:2492
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2492
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَأَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَمْرٌو النَّاقِدُ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ يَحْيَى: أَخْبَرَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ عَمْرِو بْنِ مُرَّةَ، قَالَ: سَمِعْتُ عَبْدَ اللهِ بْنَ أَبِي أَوْفَى، ح وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، - وَاللَّفْظُ لَهُ - حَدَّثَنَا أَبِي، عَنْ شُعْبَةَ، عَنْ عَمْرٍو وَهُوَ ابْنُ مُرَّةَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ أَبِي أَوْفَى، قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، إِذَا أَتَاهُ ق
+traduction: Abdullah b. Abu Aufa said that it was the common practice of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) that when the people brought to him sadaqa he blessed them: O Allah, bless them. So when Abu Aufa brought to him Sadaqa he (the Holy Prophet (PBUH)) said: O Allah, bless, the posterity of Abu Aufa.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَأَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَعَمْرٌو النَّاقِدُ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، قَالَ يَحْيَى: أَخْبَرَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ عَمْرِو بْنِ مُرَّةَ، قَالَ: سَمِعْتُ عَبْدَ اللهِ بْنَ أَبِي أَوْفَى، ح وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، - وَاللّ
+::ZOR//FICHE_MUSLIM_2492::

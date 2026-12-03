@@ -1,0 +1,15 @@
+textid: tirmidhi:2517
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2517
+arabe: حَدَّثَنَا أَبُو حَفْصٍ عَمْرُو بْنُ عَلِيٍّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، حَدَّثَنَا الْمُغِيرَةُ بْنُ أَبِي قُرَّةَ السَّدُوسِيُّ، قَال: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يَقُولُ: قَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ، أَعْقِلُهَا وَأَتَوَكَّلُ أَوْ أُطْلِقُهَا وَأَتَوَكَّلُ قَالَ: اعْقِلْهَا وَتَوَكَّلْ ، قَالَ عَمْرُو بْنُ عَلِيٍّ: قَالَ يَحْيَى: وَهَذَا عِنْدِي حَدِيثٌ مُنْكَرٌ، قَالَ أَبُو عِيسَى: وَهَذَا حَدِيثٌ غَرِيبٌ مِنْ حَدِيثِ أَنَسٍ لَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ
+traduction: Anas bin Malik narrated that a man said: O Messenger of Allah! Shall I tie it and rely(upon Allah), or leave it loose and rely(upon Allah)? He said: Tie it and rely(upon Allah).
+grade: sahih
+chapitre: 38 - Chapter on the description of the Day of Judgement, Ar-Riqaq, and Al-Wara`
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو حَفْصٍ عَمْرُو بْنُ عَلِيٍّ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، حَدَّثَنَا الْمُغِيرَةُ بْنُ أَبِي قُرَّةَ السَّدُوسِيُّ، قَال: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يَقُولُ: قَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ، أَعْقِلُهَا وَأَتَوَكَّلُ أَوْ أُطْلِقُهَا وَأَتَوَكَّلُ قَالَ: اعْقِلْه
+::ZOR//FICHE_TIRMIDHI_2517::

@@ -1,0 +1,15 @@
+textid: tirmidhi:263
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:263
+arabe: قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ شُعْبَةَ نَحْوَهُ، وَقَدْ رُوِيَ، عَنْ حُذَيْفَةَ هَذَا الْحَدِيثُ مِنْ غَيْرِ هَذَا الْوَجْهِ أَنَّهُ صَلَّى بِاللَّيْلِ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرَ الْحَدِيثَ.
+traduction: (Another similar narration) This Hadith has been narrated from Hudhaifah : from another route: That he performed Salat during the night with the Prophet (PBUH) and he mentioned the Hadith.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ شُعْبَةَ نَحْوَهُ، وَقَدْ رُوِيَ، عَنْ حُذَيْفَةَ هَذَا الْحَدِيثُ مِنْ غَيْرِ هَذَا الْوَجْهِ أَنَّهُ صَلَّى بِاللَّيْلِ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرَ الْحَدِيثَ.
+::ZOR//FICHE_TIRMIDHI_263::

@@ -1,0 +1,15 @@
+textid: nasai:3333
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3333
+arabe: أَخْبَرَنَا أَحْمَدُ بْنُ عُثْمَانَ بْنِ حَكِيمٍ، قَالَ: حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ: حَدَّثَنَا الْحَسَنُ بْنُ صَالِحٍ، عَنْ السُّدِّيِّ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، عَنْ الْبَرَاءِ، قَالَ: لَقِيتُ خَالِي وَمَعَهُ الرَّايَةُ، فقلت أين تريد ؟ قَالَ: أَرْسَلَنِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَى رَجُلٍ تَزَوَّجَ امْرَأَةَ أَبِيهِ مِنْ بَعْدِهِ أَنْ أَضْرِبَ عُنُقَهُ أَوْ أَقْتُلَهُ .
+traduction: It was narrated that Al-Bara' said: I met my maternal uncle who was carrying a flag (for an expedition) and I said: 'Where are you going?' He said: 'The Messenger of Allah is sending me to a man who has married his father's wife after he died, to strike his neck or kill him.'
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَحْمَدُ بْنُ عُثْمَانَ بْنِ حَكِيمٍ، قَالَ: حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ: حَدَّثَنَا الْحَسَنُ بْنُ صَالِحٍ، عَنْ السُّدِّيِّ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، عَنْ الْبَرَاءِ، قَالَ: لَقِيتُ خَالِي وَمَعَهُ الرَّايَةُ، فقلت أين تريد ؟ قَالَ: أَرْسَلَنِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَل
+::ZOR//FICHE_NASAI_3333::

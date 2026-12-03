@@ -1,0 +1,15 @@
+textid: muslim:3178
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3178
+arabe: وحَدَّثَنَاه إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا عِيسَى بْنُ يُونُسَ، ح وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، وَعَبْدُ بْنُ حُمَيْدٍ، جَمِيعًا عَنْ مُحَمَّدِ بْنِ بَكْرٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، كِلَاهُمَا عَنْ عُبَيْدِ اللهِ بْنِ عُمَرَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ
+traduction: A hadith like this has been narrated by 'Ubaidullah b. Umar with the the same chain of transmitters.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا عِيسَى بْنُ يُونُسَ، ح وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، وَعَبْدُ بْنُ حُمَيْدٍ، جَمِيعًا عَنْ مُحَمَّدِ بْنِ بَكْرٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، كِلَاهُمَا عَنْ عُبَيْدِ اللهِ بْنِ عُمَرَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ
+::ZOR//FICHE_MUSLIM_3178::

@@ -1,0 +1,15 @@
+textid: ibnmajah:1883
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1883
+arabe: حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنَ ابْنِ عُمَرَ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الشِّغَارِ، وَالشِّغَارُ أَنْ يَقُولَ الرَّجُلُ لِلرَّجُلِ زَوِّجْنِي ابْنَتَكَ، أَوْ زوجني أُخْتَكَ عَلَى أَنْ أُزَوِّجَكَ ابْنَتِي، أَوْ أُخْتِي، وَلَيْسَ بَيْنَهُمَا صَدَاقٌ .
+traduction: It was narrated that: Ibn Umar said: “The Messenger of Allah forbade Shighar. Shighar is when a man says to another man: 'Marry your daughter or sister to me, on condition that I will marry my daughter or sister to you,' and they do not give any dower (i.e. neither of them give other the dower).”
+grade: sahih
+chapitre: 11 - The Chapter on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنَ ابْنِ عُمَرَ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الشِّغَارِ، وَالشِّغَارُ أَنْ يَقُولَ الرَّجُلُ لِلرَّجُلِ زَوِّجْنِي ابْنَتَكَ، أَوْ زوجني أُخْتَكَ عَلَى أَنْ أُزَوِّجَكَ ابْنَتِي،
+::ZOR//FICHE_IBNMAJAH_1883::

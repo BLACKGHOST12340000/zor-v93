@@ -1,0 +1,15 @@
+textid: tirmidhi:1064
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1064
+arabe: حَدَّثَنَا عُبَيْدُ بْنِ أَسْبَاطِ بْنِ مُحَمَّدٍ الْقُرَشِيُّ الْكُوفِيُّ، حَدَّثَنَا أَبِي، حَدَّثَنَا أَبُو سِنَانٍ الشَّيْبَانِيُّ، عَنْ أَبِي إِسْحَاق السَّبِيعِيِّ، قَالَ: قَالَ سُلَيْمَانُ بْنُ صُرَدٍ لِخَالِدِ بْنِ عُرْفُطَةَ، أَوْ خَالِدٌ لِسُلَيْمَانَ: أَمَا سَمِعْتَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: مَنْ قَتَلَهُ بَطْنُهُ لَمْ يُعَذَّبْ فِي قَبْرِهِ . فَقَالَ أَحَدُهُمَا لِصَاحِبِهِ: نَعَمْ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ فِي هَذَا الْبَابِ،
+traduction: Abu Ishaq As-Sabi'i said: Sulaiman bin Surad said to Khalid bin Urfutah - or, Khalid said to Sulaiman - 'Did you hear the Messenger of Allah saying: Whoever is killed by his stomach then he will not be punished in the grave ?' One of them said to the other: Yes.
+grade: sahih
+chapitre: 11 - The Book on Jana`iz (Funerals)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عُبَيْدُ بْنِ أَسْبَاطِ بْنِ مُحَمَّدٍ الْقُرَشِيُّ الْكُوفِيُّ، حَدَّثَنَا أَبِي، حَدَّثَنَا أَبُو سِنَانٍ الشَّيْبَانِيُّ، عَنْ أَبِي إِسْحَاق السَّبِيعِيِّ، قَالَ: قَالَ سُلَيْمَانُ بْنُ صُرَدٍ لِخَالِدِ بْنِ عُرْفُطَةَ، أَوْ خَالِدٌ لِسُلَيْمَانَ: أَمَا سَمِعْتَ رَسُولَ اللَّهِ صَلَّى
+::ZOR//FICHE_TIRMIDHI_1064::

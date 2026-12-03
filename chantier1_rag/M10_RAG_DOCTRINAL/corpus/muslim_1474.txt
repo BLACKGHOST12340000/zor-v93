@@ -1,0 +1,15 @@
+textid: muslim:1474
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1474
+arabe: وَحَدَّثَنِي أَبُو بَكْرِ بْنُ إِسْحَاقَ، حَدَّثَنَا أَبُو الْيَمَانِ، أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ: أَخْبَرَنِي سَعِيدٌ، وَأَبُو سَلَمَةَ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ: سَمِعْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ بِمِثْلِ حَدِيثِ عَبْدِ الْأَعْلَى، عَنْ مَعْمَرٍ إِلَّا أَنَّهُ قَالَ: «بِخَمْسٍ وَعِشْرِينَ جُزْءًا»
+traduction: A hadith like this has been narrated by Abu Huraira with another chain of transmitters with a very slight change of words.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي أَبُو بَكْرِ بْنُ إِسْحَاقَ، حَدَّثَنَا أَبُو الْيَمَانِ، أَخْبَرَنَا شُعَيْبٌ، عَنِ الزُّهْرِيِّ، قَالَ: أَخْبَرَنِي سَعِيدٌ، وَأَبُو سَلَمَةَ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ: سَمِعْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ بِمِثْلِ حَدِيثِ عَبْدِ الْأَعْلَى، عَنْ مَعْمَرٍ 
+::ZOR//FICHE_MUSLIM_1474::

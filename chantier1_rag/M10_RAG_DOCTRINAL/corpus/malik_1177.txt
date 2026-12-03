@@ -1,0 +1,15 @@
+textid: malik:1177
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1177
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، وَعَبْدَ اللَّهِ بْنَ عُمَرُ، سُئِلاَ عَنْ رَجُلٍ، كَانَتْ تَحْتَهُ امْرَأَةٌ حُرَّةٌ فَأَرَادَ أَنْ يَنْكِحَ عَلَيْهَا أَمَةً فَكَرِهَا أَنْ يَجْمَعَ بَيْنَهُمَا ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that Abdullah\nibn Abbas and Abdullah ibn Umar were asked about a man who had a free\nwoman as a wife and then wanted to marry a slave-girl. They\ndisapproved that he should combine the two of them.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Marriage
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، وَعَبْدَ اللَّهِ بْنَ عُمَرُ، سُئِلاَ عَنْ رَجُلٍ، كَانَتْ تَحْتَهُ امْرَأَةٌ حُرَّةٌ فَأَرَادَ أَنْ يَنْكِحَ عَلَيْهَا أَمَةً فَكَرِهَا أَنْ يَجْمَعَ بَيْنَهُمَا ‏.‏
+::ZOR//FICHE_MALIK_1177::

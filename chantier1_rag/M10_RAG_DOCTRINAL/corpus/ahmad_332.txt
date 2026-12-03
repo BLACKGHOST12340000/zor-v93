@@ -1,0 +1,15 @@
+textid: ahmad:332
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:332
+arabe: حَدَّثَنَا إِسْمَاعِيلُ، عَنِ ابْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنِ ابْنِ الْمُسَيَّبِ، أَنَّ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ إِنَّ مِنْ آخِرِ مَا أُنْزِلَ آيَةُ الرِّبَا وَإِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تُوُفِّيَ وَلَمْ يُفَسِّرْهَا فَدَعُوا الرِّبَا وَالرِّيبَةَ‏.‏
+traduction: {'narrator': 'It was narrated from Ibn al Musayyab that `Umar (رضي الله عنه) said:', 'text': 'One of the last verses to be revealed was the verse on riba, and when the Messenger of Allah (ﷺ) died, he had not explained it. So avoid riba and any dubious matter.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا إِسْمَاعِيلُ، عَنِ ابْنِ أَبِي عَرُوبَةَ، عَنْ قَتَادَةَ، عَنِ ابْنِ الْمُسَيَّبِ، أَنَّ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ إِنَّ مِنْ آخِرِ مَا أُنْزِلَ آيَةُ الرِّبَا وَإِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تُوُفِّيَ وَلَمْ يُفَسِّرْهَا فَدَعُوا الرِّبَا وَالرِّيبَةَ‏
+::ZOR//FICHE_AHMAD_332::

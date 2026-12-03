@@ -1,0 +1,15 @@
+textid: muslim:444
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:444
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بشَّارٍ، حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنَا أَبِي ح، وَحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا عفَّانُ بْنُ مُسْلمٍ، حَدَّثَنَا هَمَّامٌ كِلَاهمَا عَنْ قَتَادَةَ، عَنْ عَبْدِ اللهِ بْنِ شَقِيقٍ، قَالَ: قُلْتَ لِأَبِي ذرٍّ، لَوْ رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَسَأَلْتُهُ فَقَالَ: عَنْ أيِّ شيْءٍ كُنْتَ تَسْأَلُهُ؟ قَالَ: كُنْتُ أَسْأَلُهُ هَلْ رَأَيْتَ رَبَّكَ؟ قَالَ أَبُو ذَرٍّ: قَدْ سَأَلْتُ، فَقَالَ: «رَأَيْتُ نُورًا»
+traduction: Abdullah b. Shaqiq reported: I said to Abu Dharr: Had I seen the Messenger of Allah, I would have asked him. He (Abu Dharr) said: What is that thing that you wanted to inquire of him? He said: I wanted to ask him whether he had seen his Lord. Abu Dharr said: I, in fact, inquired of him, and he replied: I saw Light.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بشَّارٍ، حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنَا أَبِي ح، وَحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا عفَّانُ بْنُ مُسْلمٍ، حَدَّثَنَا هَمَّامٌ كِلَاهمَا عَنْ قَتَادَةَ، عَنْ عَبْدِ اللهِ بْنِ شَقِيقٍ، قَالَ: قُلْتَ لِأَبِي ذرٍّ، لَوْ رَأَيْتُ رَسُولَ اللهِ صَلَّى
+::ZOR//FICHE_MUSLIM_444::

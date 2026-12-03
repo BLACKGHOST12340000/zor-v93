@@ -1,0 +1,15 @@
+textid: nasai:640
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:640
+arabe: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا حَفْصٌ، عَنْ عُبَيْدِ اللَّهِ، عَنْ الْقَاسِمِ، عَنْ عَائِشَةَ، قالت: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا أَذَّنَ بِلَالٌ فَكُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ، قَالَتْ: وَلَمْ يَكُنْ بَيْنَهُمَا إِلَّا أَنْ يَنْزِلَ هَذَا وَيَصْعَدَ هَذَا .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah (ﷺ) said: 'Bilal calls the Adhan during the night, so eat and drink until Ibn Umm Maktum calls the Adhan. She said: And there was no more between then than the time it takes for one to come down and the other to go up.
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا حَفْصٌ، عَنْ عُبَيْدِ اللَّهِ، عَنْ الْقَاسِمِ، عَنْ عَائِشَةَ، قالت: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا أَذَّنَ بِلَالٌ فَكُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ، قَالَتْ: وَلَمْ يَكُنْ بَيْنَهُمَ
+::ZOR//FICHE_NASAI_640::

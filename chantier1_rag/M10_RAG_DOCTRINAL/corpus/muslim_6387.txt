@@ -1,0 +1,15 @@
+textid: muslim:6387
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6387
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ عَدِيٍّ وَهُوَ ابْنُ ثَابِتٍ، قَالَ: سَمِعْتُ الْبَرَاءَ بْنَ عَازِبٍ، قَالَ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ لِحَسَّانَ بْنِ ثَابِتٍ: «اهْجُهُمْ، أَوْ هَاجِهِمْ، وَجِبْرِيلُ مَعَكَ»
+traduction: Al-Bari' b. 'Azib reported: I heard Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: Hassan b. Thibit, write satire (against the non-believers) ; Gabriel is with you.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ عَدِيٍّ وَهُوَ ابْنُ ثَابِتٍ، قَالَ: سَمِعْتُ الْبَرَاءَ بْنَ عَازِبٍ، قَالَ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ لِحَسَّانَ بْنِ ثَابِتٍ: «اهْجُهُمْ، أَوْ هَاجِهِمْ، وَجِبْرِيلُ مَعَكَ»
+::ZOR//FICHE_MUSLIM_6387::

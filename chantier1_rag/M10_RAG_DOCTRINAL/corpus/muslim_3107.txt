@@ -1,0 +1,15 @@
+textid: muslim:3107
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3107
+arabe: وحَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، وَعَبْدُ اللهِ بْنُ نُمَيْرٍ، وَحُمَيْدُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ هِشَامِ بْنِ عُرْوَةَ، بِهَذَا الْإِسْنَادِ وَزَادَ فِي حَدِيثِ حُمَيْدٍ، قَالَ هِشَامٌ: وَالنَّصُّ فَوْقَ الْعَنَقِ
+traduction: This hadith has been narrated on the authority of 'Urwa with the same chain of transmitters. and in the hadith narrated by Humaid there is an addition (of these words): Hisham said: Al-nass (speed of camel) is faster than al-'anaq.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، وَعَبْدُ اللهِ بْنُ نُمَيْرٍ، وَحُمَيْدُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ هِشَامِ بْنِ عُرْوَةَ، بِهَذَا الْإِسْنَادِ وَزَادَ فِي حَدِيثِ حُمَيْدٍ، قَالَ هِشَامٌ: وَالنَّصُّ فَوْقَ الْعَنَقِ
+::ZOR//FICHE_MUSLIM_3107::

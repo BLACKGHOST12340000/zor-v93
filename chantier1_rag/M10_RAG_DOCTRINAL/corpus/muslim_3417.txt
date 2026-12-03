@@ -1,0 +1,15 @@
+textid: muslim:3417
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3417
+arabe: حَدَّثَنَا حَامِدُ بْنُ عُمَرَ الْبَكْرَاوِيُّ، حَدَّثَنَا عَبْدُ الْوَاحِدِ يَعْنِي ابْنَ زِيَادٍ، عَنْ عَاصِمٍ، عَنْ أَبِي نَضْرَةَ، قَالَ: كُنْتُ عِنْدَ جَابِرِ بْنِ عَبْدِ اللهِ، فَأَتَاهُ آتٍ، فَقَالَ: ابْنُ عَبَّاسٍ وَابْنُ الزُّبَيْرِ اخْتَلَفَا فِي الْمُتْعَتَيْنِ، فَقَالَ جَابِرٌ: «فَعَلْنَاهُمَا مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، ثُمَّ نَهَانَا عَنْهُمَا عُمَرُ، فَلَمْ نَعُدْ لَهُمَا
+traduction: Abu Nadra reported: While I was in the company of Jabir b. Abdullah, a person came to him and said that Ibn 'Abbas and Ibn Zubair differed on the two types of Mut'as (Tamattu' of Hajj 1846 and Tamattu' with women), whereupon Jabir said: We used to do these two during the lifetime of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). Umar then forbade us to do them, and so we did not revert to them.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا حَامِدُ بْنُ عُمَرَ الْبَكْرَاوِيُّ، حَدَّثَنَا عَبْدُ الْوَاحِدِ يَعْنِي ابْنَ زِيَادٍ، عَنْ عَاصِمٍ، عَنْ أَبِي نَضْرَةَ، قَالَ: كُنْتُ عِنْدَ جَابِرِ بْنِ عَبْدِ اللهِ، فَأَتَاهُ آتٍ، فَقَالَ: ابْنُ عَبَّاسٍ وَابْنُ الزُّبَيْرِ اخْتَلَفَا فِي الْمُتْعَتَيْنِ، فَقَالَ جَابِرٌ: «فَعَلْنَ
+::ZOR//FICHE_MUSLIM_3417::

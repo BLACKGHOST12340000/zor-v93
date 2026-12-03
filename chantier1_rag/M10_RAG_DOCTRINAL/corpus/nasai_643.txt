@@ -1,0 +1,15 @@
+textid: nasai:643
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:643
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا يَزِيدُ، قال: حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، أَنَّ سَائِلًا سَأَلَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ وَقْتِ الصُّبْحِ فَأَمَرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِلَالًا فَأَذَّنَ حِينَ طَلَعَ الْفَجْرُ، فَلَمَّا كَانَ مِنَ الْغَدِ أَخَّرَ الْفَجْرَ حَتَّى أَسْفَرَ، ثُمَّ أَمَرَهُ فَأَقَامَ فَصَلَّى، ثُمَّ قَالَ: هَذَا وَقْتُ الصَّلَاةِ .
+traduction: It was narrated from Anas that someone asked the Messenger of Allah (ﷺ) about the time of Subh. The Messenger of Allah (ﷺ) commanded Bilal to call the Adhan when dawn broke. then the next day he delayed Fajr until it was very light, then he told him to call the Adhan and he prayed. Then he said: This is the time for the prayer.
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا يَزِيدُ، قال: حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، أَنَّ سَائِلًا سَأَلَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ وَقْتِ الصُّبْحِ فَأَمَرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِلَالًا فَأَذَّنَ حِينَ طَلَعَ الْفَجْرُ،
+::ZOR//FICHE_NASAI_643::

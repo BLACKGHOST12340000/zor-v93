@@ -1,0 +1,15 @@
+textid: muslim:46
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:46
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنْ إِبْرَاهِيمَ، قَالَ: قَالَ عَلْقَمَةُ: «قَرَأْتُ الْقُرْآنَ فِي سَنَتَيْنِ» فَقَالَ الْحَارِثُ: «الْقُرْآنُ هَيِّنٌ الْوَحْيُ أَشَدُّ»
+traduction: Qutaybah bin Sa’īd narrated to us, Jarīr narrated to us, on authority of Mughīrah, on authority of Ibrāhīm [bin Yazīd an-Nakhā’ī], he said, Alqamah said: ‘I memorized the Qur’ān in two years’. Al-Hārith said: ‘The Qur’ān is easy; the revelation [i.e. the secret revelation to Alī in the belief of the Shī’ah] is more difficult ’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنْ إِبْرَاهِيمَ، قَالَ: قَالَ عَلْقَمَةُ: «قَرَأْتُ الْقُرْآنَ فِي سَنَتَيْنِ» فَقَالَ الْحَارِثُ: «الْقُرْآنُ هَيِّنٌ الْوَحْيُ أَشَدُّ»
+::ZOR//FICHE_MUSLIM_46::

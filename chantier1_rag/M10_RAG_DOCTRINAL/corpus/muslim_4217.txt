@@ -1,0 +1,15 @@
+textid: muslim:4217
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4217
+arabe: وحَدَّثَنِي مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْأَعْلَى، حَدَّثَنَا هِشَامٌ، عَنْ مُحَمَّدٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، حَدَّثَنِي ثَلَاثَةٌ مِنْ وَلَدِ سَعْدِ بْنِ مَالِكٍ، كُلُّهُمْ يُحَدِّثُنِيهِ بِمِثْلِ حَدِيثِ صَاحِبِهِ، فَقَالَ: مَرِضَ سَعْدٌ بِمَكَّةَ، فَأَتَاهُ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَعُودُهُ بِمِثْلِ حَدِيثِ عَمْرِو بْنِ سَعِيدٍ، عَنْ حُمَيْدٍ الْحِمْيَرِيِّ
+traduction: Humaid b. Abd al-Rahman reported this hadith on the authority of three of Sa'd's sons: Sa'd fell ill in Mecca and Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) visited him. The rest of the hadith is the same.
+grade: sahih
+chapitre: 26 - The Book Of Wills
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْأَعْلَى، حَدَّثَنَا هِشَامٌ، عَنْ مُحَمَّدٍ، عَنْ حُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، حَدَّثَنِي ثَلَاثَةٌ مِنْ وَلَدِ سَعْدِ بْنِ مَالِكٍ، كُلُّهُمْ يُحَدِّثُنِيهِ بِمِثْلِ حَدِيثِ صَاحِبِهِ، فَقَالَ: مَرِضَ سَعْدٌ بِمَكَّةَ، فَأَتَاهُ النّ
+::ZOR//FICHE_MUSLIM_4217::

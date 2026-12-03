@@ -1,0 +1,15 @@
+textid: tirmidhi:2030
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2030
+arabe: حَدَّثَنَا عَبَّاسٌ الْعَنْبَرِيُّ، حَدَّثَنَا أَبُو دَاوُدَ الطَّيَالِسِيُّ، عَنْ عَبْدِ الْعَزِيزِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي سَلَمَةَ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ ، قَالَ أَبُو عِيسَى: وَفِي الْبَابِ عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، وَعَائِشَةَ، وَأَبِي مُوسَى، وَأَبِي هُرَيْرَةَ، وَجَابِرٍ، وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ، مِنْ حَدِيثِ ابْنِ عُمَرَ.
+traduction: Ibn 'Umar narrated that Prophet (PBUH) said: Oppression shall be darkness on the Day of Judgment.
+grade: sahih
+chapitre: 28 - Chapter on Righteousness And Maintaining Good Relations With Relatives
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبَّاسٌ الْعَنْبَرِيُّ، حَدَّثَنَا أَبُو دَاوُدَ الطَّيَالِسِيُّ، عَنْ عَبْدِ الْعَزِيزِ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي سَلَمَةَ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ ، قَالَ
+::ZOR//FICHE_TIRMIDHI_2030::

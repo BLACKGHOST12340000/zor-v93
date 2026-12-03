@@ -1,0 +1,15 @@
+textid: ibnmajah:179
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:179
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلَاءِ الْهَمْدَانِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ السَّمَّانِ، عَنْ أَبِي سَعِيدٍ، قَالَ: قُلْنَا: يَا رَسُولَ اللَّهِ أَنَرَى رَبَّنَا؟ قَالَ: تَضَامُّونَ فِي رُؤْيَةِ الشَّمْسِ فِي الظَّهِيرَةِ فِي غَيْرِ سَحَابٍ ، قُلْنَا: لَا، قَالَ: فَتَضَارُّونَ فِي رُؤْيَةِ الْقَمَرِ لَيْلَةَ الْبَدْرِ فِي غَيْرِ سَحَابٍ ، قَالُوا: لَا، قَالَ: إِنَّكُمْ لَا تَضَارُّونَ فِي رُؤْيَتِهِ إِلَّا كَمَا تَضَارُّونَ فِي رُؤْيَتِهِم
+traduction: It was narrated that Abu Sa'eed said: We said: 'O Messenger of Allah! Will we see our Lord?' He said: 'Do you crowd one another to see the sun at mid-day when there are no clouds?' We said: 'No.' He said: 'Do you crowd one another to see the moon on the night when it is full and there are no clouds?' We said: 'No.' He said: 'You will not crowd one another to see Him, just as you do not crowd to see these two things.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْعَلَاءِ الْهَمْدَانِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ السَّمَّانِ، عَنْ أَبِي سَعِيدٍ، قَالَ: قُلْنَا: يَا رَسُولَ اللَّهِ أَنَرَى رَبَّنَا؟ قَالَ: تَضَامُّونَ فِي رُؤْيَةِ الشَّمْسِ فِي الظَّهِيرَةِ فِي غَيْرِ سَحَابٍ ، 
+::ZOR//FICHE_IBNMAJAH_179::

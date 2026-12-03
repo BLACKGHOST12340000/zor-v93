@@ -1,0 +1,15 @@
+textid: ahmad:123
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:123
+arabe: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا خَالِدٌ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنْ عَاصِمِ بْنِ عُبَيْدِ اللَّهِ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ قَالَ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَعْدَ الْحَدَثِ تَوَضَّأَ وَمَسَحَ عَلَى الْخُفَّيْنِ‏.‏
+traduction: {'narrator': 'It was narrated that ʼUmar bin al-Khattab said:', 'text': 'l saw the Messenger of Allah ﷺ do wudoo’after minor impurity and he wiped over the khuffain.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا خَالِدٌ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنْ عَاصِمِ بْنِ عُبَيْدِ اللَّهِ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ قَالَ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَعْدَ الْحَدَثِ تَوَضَّأَ وَمَسَحَ عَلَى الْ
+::ZOR//FICHE_AHMAD_123::

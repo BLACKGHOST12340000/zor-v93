@@ -1,0 +1,15 @@
+textid: malik:902
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:902
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ ثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، عَنْ عِكْرِمَةَ، مَوْلَى ابْنِ عَبَّاسٍ قَالَ لاَ أَظُنُّهُ إِلاَّ عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، أَنَّهُ قَالَ الَّذِي يُصِيبُ أَهْلَهُ قَبْلَ أَنْ يُفِيضَ يَعْتَمِرُ وَيُهْدِي ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Thawr ibn Zayd ad-Dili that\nlkrama, the mawla of Ibn Abbas, said, (and Thawr believed it to be\nfrom Abdullah ibn Abbas), "Someone who has intercourse with his wife\nbefore he has done the tawaf al-ifada should do an umra and sacrifice\nan animal."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ ثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، عَنْ عِكْرِمَةَ، مَوْلَى ابْنِ عَبَّاسٍ قَالَ لاَ أَظُنُّهُ إِلاَّ عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، أَنَّهُ قَالَ الَّذِي يُصِيبُ أَهْلَهُ قَبْلَ أَنْ يُفِيضَ يَعْتَمِرُ وَيُهْدِي ‏.‏
+::ZOR//FICHE_MALIK_902::

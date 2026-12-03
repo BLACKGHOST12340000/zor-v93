@@ -1,0 +1,15 @@
+textid: nasai:973
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:973
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ شُجَاعٍ الْمَرُّوذِيُّ، قال: حَدَّثَنَا أَبُو عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدٍ، قال: سَمِعْتُ أَبَا بَكْرِ بْنَ النَّضْرِ، قال: كُنَّا بِالطَّفِّ عِنْدَ أَنَسٍ فَصَلَّى بِهِمُ الظُّهْرَ فَلَمَّا فَرَغَ قال: إِنِّي صَلَّيْتُ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الظُّهْرَ فَقَرَأَ لَنَا بِهَاتَيْنِ السُّورَتَيْنِ فِي الرَّكْعَتَيْنِ سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى و هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ .
+traduction: Abu Bakr bin An-Nadr said: We were in At-Taff with Anas, and he led them in praying Zuhr. When he had finished, he said: 'I prayed Zuhr with the Messenger of Allah (ﷺ) and he recited two surahs for us in the two rak'ahs: Glorify the Name of your Lord, the Most High' and 'Has there come to you the narration of the over-whelming (i.e. The Day of Resurrection)?'
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ شُجَاعٍ الْمَرُّوذِيُّ، قال: حَدَّثَنَا أَبُو عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدٍ، قال: سَمِعْتُ أَبَا بَكْرِ بْنَ النَّضْرِ، قال: كُنَّا بِالطَّفِّ عِنْدَ أَنَسٍ فَصَلَّى بِهِمُ الظُّهْرَ فَلَمَّا فَرَغَ قال: إِنِّي صَلَّيْتُ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ 
+::ZOR//FICHE_NASAI_973::

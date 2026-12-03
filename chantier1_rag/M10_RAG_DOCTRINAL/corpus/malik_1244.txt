@@ -1,0 +1,15 @@
+textid: malik:1244
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1244
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ رُبَيِّعَ بِنْتَ مُعَوِّذِ بْنِ عَفْرَاءَ، جَاءَتْ هِيَ وَعَمُّهَا إِلَى عَبْدِ اللَّهِ بْنِ عُمَرَ فَأَخْبَرَتْهُ أَنَّهَا اخْتَلَعَتْ مِنْ زَوْجِهَا فِي زَمَانِ عُثْمَانَ بْنِ عَفَّانَ فَبَلَغَ ذَلِكَ عُثْمَانَ بْنَ عَفَّانَ فَلَمْ يُنْكِرْهُ ‏.‏ وَقَالَ عَبْدُ اللَّهِ بْنُ عُمَرَ عِدَّتُهَا عِدَّةُ الْمُطَلَّقَةِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Rubayyi bint\nMuawwidh ibn Afra came with her paternal uncle to Abdullah ibn Umar\nand told him that she had divorced her husband for a compensation in\nthe time of Uthman ibn Affan, and he heard about it and did not\ndisapprove. Abdullah ibn Umar said, "Her idda is the idda of a\ndivorced woman."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ رُبَيِّعَ بِنْتَ مُعَوِّذِ بْنِ عَفْرَاءَ، جَاءَتْ هِيَ وَعَمُّهَا إِلَى عَبْدِ اللَّهِ بْنِ عُمَرَ فَأَخْبَرَتْهُ أَنَّهَا اخْتَلَعَتْ مِنْ زَوْجِهَا فِي زَمَانِ عُثْمَانَ بْنِ عَفَّانَ فَبَلَغَ ذَلِكَ عُثْمَانَ بْنَ عَفَّانَ فَلَمْ يُنْكِرْهُ ‏
+::ZOR//FICHE_MALIK_1244::

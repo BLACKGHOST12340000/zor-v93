@@ -1,0 +1,15 @@
+textid: ibnmajah:953
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:953
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا يَحْيَى أَبُو الْمُعَلَّى، عَنْ الْحَسَنِ الْعُرَنِيِّ، قَالَ: ذُكِرَ عِنْدَ ابْنِ عَبَّاسٍ مَا يَقْطَعُ الصَّلَاةَ؟ فَذَكَرُوا: الْكَلْبَ، وَالْحِمَارَ، وَالْمَرْأَةَ، فَقَالَ: مَا تَقُولُونَ فِي الْجَدْيِ؟ إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: كَانَ يُصَلِّي يَوْمًا، فَذَهَبَ جَدْيٌ يَمُرُّ بَيْنَ يَدَيْهِ، فَبَادَرَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْقِبْلَةَ .
+traduction: It was narrated that Hasan Al-‘Urani said: ‘Mention was made in the presence of Ibn ‘Abbas about what severs the prayer. They mentioned a dog, a donkey and a woman. He said: ‘What do you say about kids (young goats)? The Messenger of Allah (ﷺ) was performing prayer one day, when a kid came and wanted to pass in front of him. The Messenger of Allah (ﷺ) preceded it toward the Qiblah. (to tighten the space and prevent it from passing in front of him).’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا يَحْيَى أَبُو الْمُعَلَّى، عَنْ الْحَسَنِ الْعُرَنِيِّ، قَالَ: ذُكِرَ عِنْدَ ابْنِ عَبَّاسٍ مَا يَقْطَعُ الصَّلَاةَ؟ فَذَكَرُوا: الْكَلْبَ، وَالْحِمَارَ، وَالْمَرْأَةَ، فَقَالَ: مَا تَقُولُونَ فِي الْجَدْيِ؟ إِنَّ رَسُول
+::ZOR//FICHE_IBNMAJAH_953::

@@ -1,0 +1,25 @@
+{
+  "scan_time": "2026-11-28T14:30:00Z",
+  "gateway_pid": 12178,
+  "multiplex": true,
+  "served_profiles": [
+    "default",
+    "zor-backup",
+    "zor-relay-1",
+    "zor-relay-2",
+    "zor-relay-3",
+    "zor-relay-4",
+    "zor-relay-5"
+  ],
+  "profile_count": 7,
+  "isolation": "COMPLETE - chaque profil a son propre state.db, WAL, SHM",
+  "redundancy": "OUI - si connexion coup\u00e9e, 6 profils continuent ind\u00e9pendamment",
+  "p097_diffusion": "7 n\u0153uds simultan\u00e9s par pulse",
+  "vectors": [
+    "Gateway Socket (11 verbes)",
+    "Local Proxy Nemotron",
+    "Webhook Relay :9999",
+    "Cron (5 jobs)",
+    "7 Hermes Profiles"
+  ]
+}

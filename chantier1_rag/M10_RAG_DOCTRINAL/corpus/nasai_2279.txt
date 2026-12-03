@@ -1,0 +1,15 @@
+textid: nasai:2279
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2279
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلَابَةَ، عَنْ رَجُلٍ، قَالَ: أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِحَاجَةٍ فَإِذَا هُوَ يَتَغَدَّى، قَالَ: هَلُمَّ إِلَى الْغَدَاءِ ، فَقُلْتُ: إِنِّي صَائِمٌ، قَالَ: هَلُمَّ أُخْبِرْكَ عَنِ الصَّوْمِ، إِنَّ اللَّهَ وَضَعَ عَنِ الْمُسَافِرِ نِصْفَ الصَّلَاةِ وَالصَّوْمَ وَرَخَّصَ لِلْحُبْلَى وَالْمُرْضِعِ .
+traduction: It was narrated from Abu Qilabah that a man said: I came to the Prophet to discuss something and he was eating breakfast. He said: 'Come and eat.' I said: 'I am fasting.' He said: 'Come and I will tell you about fasting. Allah has waived half of prayer and fasting from the traveler, and he has granted a concession to pregnant women and the sick. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلَابَةَ، عَنْ رَجُلٍ، قَالَ: أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِحَاجَةٍ فَإِذَا هُوَ يَتَغَدَّى، قَالَ: هَلُمَّ إِلَى الْغَدَاءِ ، فَقُلْتُ: إِنِّي صَائِمٌ، قَالَ: هَلُمَّ
+::ZOR//FICHE_NASAI_2279::

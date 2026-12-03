@@ -1,0 +1,15 @@
+textid: muslim:1144
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1144
+arabe: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ: عَدَلْتُمُونَا بِالْكِلَابِ وَالْحُمُرِ، «لَقَدْ رَأَيْتُنِي مُضْطَجِعَةً عَلَى السَّرِيرِ، فَيَجِيءُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَيَتَوَسَّطُ السَّرِيرَ، فَيُصَلِّي فَأَكْرَهُ أَنْ أَسْنَحَهُ، فَأَنْسَلُّ مِنْ قِبَلِ رِجْلَيِ السَّرِيرِ حَتَّى أَنْسَلَّ مِنْ لِحَافِي»
+traduction: Al-Aswad reported that 'A'isha said: You have made us equal to the dogs and the asses, whereas I lay on the bedstead and the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) came there and stood in the middle of the bedstead and said prayer. I did not like to take off the quilt from me (in that state), so I moved away quietly from the front legs of the bedstead and thus came out of the quilt.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ: عَدَلْتُمُونَا بِالْكِلَابِ وَالْحُمُرِ، «لَقَدْ رَأَيْتُنِي مُضْطَجِعَةً عَلَى السَّرِيرِ، فَيَجِيءُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَيَتَوَسَّطُ
+::ZOR//FICHE_MUSLIM_1144::

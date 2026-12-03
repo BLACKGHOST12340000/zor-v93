@@ -1,0 +1,15 @@
+textid: muslim:866
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:866
+arabe: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، بِهَذَا الْإِسْنَادِ أَنَّهُ رَأَى نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَقَالَ: حَتَّى يُحَاذِيَ بِهِمَا فُرُوعَ أُذُنَيْهِ
+traduction: This hadith has been transmitted by Qatada with the same chain of transmitters that he saw the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) doing this (i.e. raising his hands) till they were opposite the lobes of ears.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، بِهَذَا الْإِسْنَادِ أَنَّهُ رَأَى نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَقَالَ: حَتَّى يُحَاذِيَ بِهِمَا فُرُوعَ أُذُنَيْهِ
+::ZOR//FICHE_MUSLIM_866::

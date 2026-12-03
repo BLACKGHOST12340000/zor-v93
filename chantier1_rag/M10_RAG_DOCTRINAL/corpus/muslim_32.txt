@@ -1,0 +1,15 @@
+textid: muslim:32
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:32
+arabe: وَحَدَّثَنِي مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ قُهْزَاذَ مِنْ أَهْلِ مَرْوَ، قَالَ: سَمِعْتُ عَبْدَانَ بْنَ عُثْمَانَ يَقُولُ: سَمِعْتُ عَبْدَ اللهِ بْنَ الْمُبَارَكِ، يَقُولُ: «الْإِسْنَادُ مِنَ الدِّينِ، وَلَوْلَا الْإِسْنَادُ لَقَالَ مَنْ شَاءَ مَا شَاءَ‘وقَالَ مُحَمَّدُ بْنُ عَبْدِ اللهِ: حَدَّثَنِي الْعَبَّاسُ بْنُ أَبِي رِزْمَةَ، قَالَ: سَمِعْتُ عَبْدَ اللهِ، يَقُولُ: «بَيْنَنَا وَبَيْنَ [ص:16] الْقَوْمِ الْقَوَائِمُ» يَعْنِي الْإِسْنَادَ‘وقَالَ مُحَمَّدٌ: سَمِعْتُ أَبَا إِسْحَاقَ إِبْرَاهِ
+traduction: Muhammad bin Abd Allah bin Quhzādh from the people of Marw narrated to us, he said I heard Abdān bin Uthmān saying, I heard Abd Allah bin al-Mubārak saying: ‘The chain of narration is from the Dīn, and were it not for the chain of narration whoever wished could say what he wanted’. Muhammad bin Abd Allah said, al-Abbās bin Abī Rizmah narrated to me, he said I heard Abd Allah [bin al-Mubārak] saying: ‘Between us and the people are ‘the legs’ (meaning the chain of narration, i.e. if a Ḥadīth was l
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ قُهْزَاذَ مِنْ أَهْلِ مَرْوَ، قَالَ: سَمِعْتُ عَبْدَانَ بْنَ عُثْمَانَ يَقُولُ: سَمِعْتُ عَبْدَ اللهِ بْنَ الْمُبَارَكِ، يَقُولُ: «الْإِسْنَادُ مِنَ الدِّينِ، وَلَوْلَا الْإِسْنَادُ لَقَالَ مَنْ شَاءَ مَا شَاءَ‘وقَالَ مُحَمَّدُ بْنُ عَبْدِ اللهِ: حَدَّثَ
+::ZOR//FICHE_MUSLIM_32::

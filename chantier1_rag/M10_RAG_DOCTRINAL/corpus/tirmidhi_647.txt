@@ -1,0 +1,15 @@
+textid: tirmidhi:647
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:647
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، أَخْبَرَنَا مُحَمَّدُ بْنُ يَزِيدَ، عَنْ مُجَالِدٍ، عَنْ الشَّعْبِيِّ، عَنْ جَرِيرٍ، قَالَ: قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا أَتَاكُمُ الْمُصَدِّقُ فَلَا يُفَارِقَنَّكُمْ إِلَّا عَنْ رِضًا .
+traduction: Jarir narrated that : the Prophet (PBUH) said: When the charity collector comes to you, then he should not depart from you except while pleased.
+grade: sahih
+chapitre: 8 - The Book on Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، أَخْبَرَنَا مُحَمَّدُ بْنُ يَزِيدَ، عَنْ مُجَالِدٍ، عَنْ الشَّعْبِيِّ، عَنْ جَرِيرٍ، قَالَ: قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا أَتَاكُمُ الْمُصَدِّقُ فَلَا يُفَارِقَنَّكُمْ إِلَّا عَنْ رِضًا .
+::ZOR//FICHE_TIRMIDHI_647::

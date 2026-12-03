@@ -1,0 +1,15 @@
+textid: malik:88
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:88
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ سَمِعَهُ وَرَجُلٌ، يَسْأَلُهُ فَقَالَ إِنِّي لأَجِدُ الْبَلَلَ وَأَنَا أُصَلِّي، أَفَأَنْصَرِفُ فَقَالَ لَهُ سَعِيدٌ لَوْ سَالَ عَلَى فَخِذِي مَا انْصَرَفْتُ حَتَّى أَقْضِيَ صَلاَتِي ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Yahya ibn Said that he was\nlistening to Said ibn al-Musayyab and a man questioned him saying, "I\ndiscover a liquid when I am praying. Should I leave?"\n\n\nSaid\nibn al-Musayyab said to him, "Even if it were to flow on my leg I\nwould not leave until I had finished the prayer."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Purity
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ سَمِعَهُ وَرَجُلٌ، يَسْأَلُهُ فَقَالَ إِنِّي لأَجِدُ الْبَلَلَ وَأَنَا أُصَلِّي، أَفَأَنْصَرِفُ فَقَالَ لَهُ سَعِيدٌ لَوْ سَالَ عَلَى فَخِذِي مَا انْصَرَفْتُ حَتَّى أَقْضِيَ صَلاَتِي ‏.‏
+::ZOR//FICHE_MALIK_88::

@@ -1,0 +1,15 @@
+textid: muslim:78
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:78
+arabe: وحَدَّثَنَا الْحَسَنُ الْحُلْوَانِيُّ، قَالَ: سَمِعْتُ عَفَّانَ، قَالَ: سَمِعْتُ أَبَا عَوَانَةَ، قَالَ: «مَا بَلَغَنِي عَنِ الْحَسَنِ حَدِيثٌ إِلَّا أَتَيْتُ بِهِ أَبَانَ بْنَ أَبِي عَيَّاشٍ، فَقَرَأَهُ عَلَيَّ
+traduction: Al-Hasan al-Hulwānī narrated to us, he said, I heard Affān say, I heard Abū Awānah say: ‘A Ḥadīth did not reach me on authority of al-Hasan except I presented it to Abān bin Abī Ayyāsh , then he read it to me ’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا الْحَسَنُ الْحُلْوَانِيُّ، قَالَ: سَمِعْتُ عَفَّانَ، قَالَ: سَمِعْتُ أَبَا عَوَانَةَ، قَالَ: «مَا بَلَغَنِي عَنِ الْحَسَنِ حَدِيثٌ إِلَّا أَتَيْتُ بِهِ أَبَانَ بْنَ أَبِي عَيَّاشٍ، فَقَرَأَهُ عَلَيَّ
+::ZOR//FICHE_MUSLIM_78::

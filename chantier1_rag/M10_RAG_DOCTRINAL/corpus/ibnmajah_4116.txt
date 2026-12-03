@@ -1,0 +1,15 @@
+textid: ibnmajah:4116
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4116
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا سُفْيَانُ، عَنْ مَعْبَدِ بْنِ خَالِدٍ، قَالَ: سَمِعْتُ حَارِثَةَ بْنَ وَهْبٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَلَا أُنَبِّئُكُمْ بِأَهْلِ الْجَنَّةِ، كُلُّ ضَعِيفٍ مُتَضَعِّفٍ، أَلَا أُنَبِّئُكُمْ بِأَهْلِ النَّارِ، كُلُّ عُتُلٍّ جَوَّاظٍ مُسْتَكْبِرٍ .
+traduction: Harithah bin Wahb narrated that the Messenger of Allah (ﷺ) said: “Shall I not tell you about the people of Paradise? Every weak and oppressed one. Shall I not tell you about the people of Hell? Every harsh, haughty and arrogant one.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، حَدَّثَنَا سُفْيَانُ، عَنْ مَعْبَدِ بْنِ خَالِدٍ، قَالَ: سَمِعْتُ حَارِثَةَ بْنَ وَهْبٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَلَا أُنَبِّئُكُمْ بِأَهْلِ الْجَنَّةِ، كُلُّ ضَعِيفٍ مُتَضَعِّف
+::ZOR//FICHE_IBNMAJAH_4116::

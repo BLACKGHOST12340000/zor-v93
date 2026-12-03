@@ -1,0 +1,15 @@
+textid: nasai:2657
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2657
+arabe: أَخْبَرَنِي مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَمَّارٍ الْمَوْصِلِيُّ، قَالَ: حَدَّثَنَا أَبُو هَاشِمٍ مُحَمَّدُ بْنُ عَلِيٍّ، عَنْ الْمُعَافَى، عَنْ أَفْلَحَ بْنِ حُمَيْدٍ، عَنْ الْقَاسِمِ، عَنْ عَائِشَةَ، قَالَتْ: وَقَّتَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِأَهْلِ الْمَدِينَةِ ذَا الْحُلَيْفَةِ، وَلِأَهْلِ الشَّامِ وَمِصْرَ الْجُحْفَةَ، وَلِأَهْلِ الْعِرَاقِ ذَاتَ عِرْقٍ، وَلِأَهْلِ نَجْدٍ قَرْنًا، وَلِأَهْلِ الْيَمَنِ يَلَمْلَمَ .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah designated Dhul-Hulaifah as the Miqat for the people of Al-Madinah, Al-Juhfah for the people Ash-sham and Egypt, Dhat 'Irq for the people Al-'Iraq, Qarn for the people of Najd and Yalamlam for the people of Yemen.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَمَّارٍ الْمَوْصِلِيُّ، قَالَ: حَدَّثَنَا أَبُو هَاشِمٍ مُحَمَّدُ بْنُ عَلِيٍّ، عَنْ الْمُعَافَى، عَنْ أَفْلَحَ بْنِ حُمَيْدٍ، عَنْ الْقَاسِمِ، عَنْ عَائِشَةَ، قَالَتْ: وَقَّتَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِأَهْلِ الْمَدِينَةِ ذَا
+::ZOR//FICHE_NASAI_2657::

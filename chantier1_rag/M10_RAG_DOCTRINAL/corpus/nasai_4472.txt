@@ -1,0 +1,15 @@
+textid: nasai:4472
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4472
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَلِيٍّ الْمَرْوَزِيُّ، قَالَ: حَدَّثَنَا مُحْرِزٌ بُنُ الْوَضَّاحُ، عَنْ إِسْمَاعِيل، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْمُتَبَايِعَانِ بِالْخِيَارِ مَا لَمْ يَفْتَرِقَا، إِلَّا أَنْ يَكُونَ الْبَيْعُ كَانَ عَنْ خِيَارٍ، فَإِنْ كَانَ الْبَيْعُ عَنْ خِيَارٍ فَقَدْ وَجَبَ الْبَيْعُ .
+traduction: it was narrated from Ismail, from Nafi, that Ibn 'Umar said: The Messenger of Allah said: 'The two parties to a transaction both have the choice so long as they have not separated, unless they have both chosen to conclude they transaction. If they have both chosen to conclude the transaction, then the transaction is binding. (Sahih )
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَلِيٍّ الْمَرْوَزِيُّ، قَالَ: حَدَّثَنَا مُحْرِزٌ بُنُ الْوَضَّاحُ، عَنْ إِسْمَاعِيل، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْمُتَبَايِعَانِ بِالْخِيَارِ مَا لَمْ يَفْتَرِقَا، إِلَّا أَنْ يَكُونَ الْبَيْعُ كَانَ 
+::ZOR//FICHE_NASAI_4472::

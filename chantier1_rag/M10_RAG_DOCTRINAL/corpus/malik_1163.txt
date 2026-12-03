@@ -1,0 +1,15 @@
+textid: malik:1163
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1163
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّهُ كَانَ يَقُولُ لِلْبِكْرِ سَبْعٌ وَلِلثَّيِّبِ ثَلاَثٌ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Humayd at-Tawil that Anas ibn\nMalik said, "A virgin has seven nights, and a woman who has been\npreviously married has three nights."\n\n\nMalik affirmed, "That\nis what is done among us."\n\n\nMalik added, "If the man has\nanother wife, he divides his time equally between them after the\nwedding nights. He does not count the wedding nights against the one\nhe has just married."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Marriage
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّهُ كَانَ يَقُولُ لِلْبِكْرِ سَبْعٌ وَلِلثَّيِّبِ ثَلاَثٌ ‏.‏
+::ZOR//FICHE_MALIK_1163::

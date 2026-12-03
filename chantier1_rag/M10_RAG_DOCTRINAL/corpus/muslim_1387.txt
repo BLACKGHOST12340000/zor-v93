@@ -1,0 +1,15 @@
+textid: muslim:1387
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1387
+arabe: حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ، ح قَالَ: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، كِلَاهُمَا عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، وَفِي حَدِيثِهِمَا: قَالَ شُعْبَةُ: رَفَعَهُ مَرَّةً، وَلَمْ يَرْفَعْهُ مَرَّتَيْنِ
+traduction: Abu Bakr b Abu Shaiban and Yahya b Abu Bukair both of them narrated this hadith with the same chain of transmitters.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ، ح قَالَ: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ أَبِي بُكَيْرٍ، كِلَاهُمَا عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، وَفِي حَدِيثِهِمَا: قَالَ شُعْبَةُ: رَفَعَهُ مَرَّةً، وَلَمْ يَرْفَعْهُ مَرَّتَيْنِ
+::ZOR//FICHE_MUSLIM_1387::

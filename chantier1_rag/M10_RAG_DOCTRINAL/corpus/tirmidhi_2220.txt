@@ -1,0 +1,15 @@
+textid: tirmidhi:2220
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2220
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، عَنْ شَرِيكِ بْنِ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ عُصْمٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: فِي ثَقِيفٍ كَذَّابٌ وَمُبِيرٌ ، قَالَ أَبُو عِيسَى: يُقَالُ الْكَذَّابُ: الْمُخْتَارُ بْنُ أَبِي عُبَيْدٍ، وَالْمُبِيرُ: الْحَجَّاجُ بْنُ يُوسُفَ،
+traduction: Ibn 'Umar narrated that the Messenger of Allah(s.a.w) said: In Thaqif there will be a great liar and destroyer.
+grade: sahih
+chapitre: 34 - Chapter on Al-Fitan
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، عَنْ شَرِيكِ بْنِ عَبْدِ اللَّهِ، عَنْ عَبْدِ اللَّهِ بْنِ عُصْمٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: فِي ثَقِيفٍ كَذَّابٌ وَمُبِيرٌ ، قَالَ أَبُو عِيسَى: يُقَالُ الْكَذَّابُ: الْمُخْتَا
+::ZOR//FICHE_TIRMIDHI_2220::

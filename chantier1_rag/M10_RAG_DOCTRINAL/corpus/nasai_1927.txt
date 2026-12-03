@@ -1,0 +1,15 @@
+textid: nasai:1927
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1927
+arabe: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، عَنِ ابْنِ عُلَيَّةَ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي مِجْلَزٍ، عَنِ ابْنِ عَبَّاسٍ، وَالْحَسَنِ بْنِ عَلِيٍّ مَرَّتْ بِهِمَا جِنَازَةٌ فَقَامَ أَحَدُهُمَا وَقَعَدَ الآخَرُ، فَقَالَ الَّذِي قَامَ: أَمَا وَاللَّهِ لَقَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ قَامَ، قَالَ لَهُ الَّذِي جَلَسَ: لَقَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ جَلَسَ .
+traduction: It was narrated from Ibn 'Abbas and Al-Hasan bin 'Ali that: a funeral passed by them and one of them stood and the other sat. The one who stood up said: By Allah, I know that the Messnger of Allah stood up. The one who was sitting said: I know that the Messenger of Allah sat.
+grade: sahih
+chapitre: 21 - The Book of Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، عَنِ ابْنِ عُلَيَّةَ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ أَبِي مِجْلَزٍ، عَنِ ابْنِ عَبَّاسٍ، وَالْحَسَنِ بْنِ عَلِيٍّ مَرَّتْ بِهِمَا جِنَازَةٌ فَقَامَ أَحَدُهُمَا وَقَعَدَ الآخَرُ، فَقَالَ الَّذِي قَامَ: أَمَا وَاللَّهِ لَقَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّه
+::ZOR//FICHE_NASAI_1927::

@@ -1,0 +1,15 @@
+textid: tirmidhi:3743
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3743
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، عَنْ الزُّبَيْرِ، قَالَ: جَمَعَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَبَوَيْهِ يَوْمَ قُرَيْظَةَ، فَقَالَ: بِأَبِي وَأُمِّي . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ صَحِيحٌ.
+traduction: Narrated 'Abdullah bin Az-Zubair: from Az-Zubair, who said: The Messenger of Allah (ﷺ) gathered together his parents for me the Day of Quraizah, (i.e. the battle of Ahzab) and said: 'May my mother and father be ransomed for you.'
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، عَنْ الزُّبَيْرِ، قَالَ: جَمَعَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَبَوَيْهِ يَوْمَ قُرَيْظَةَ، فَقَالَ: بِأَبِي وَأُمِّي . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ ص
+::ZOR//FICHE_TIRMIDHI_3743::

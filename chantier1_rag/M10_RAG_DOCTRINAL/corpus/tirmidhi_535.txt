@@ -1,0 +1,15 @@
+textid: tirmidhi:535
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:535
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ ضَمْرَةَ بْنِ سَعِيدٍ بِهَذَا الْإِسْنَادِ نَحْوَهُ. قَالَ أَبُو عِيسَى: وَأَبُو وَاقِدٍ اللَّيْثِيُّ بن عوف
+traduction: Ubaidullah bin Abdullah bin Utbah: There is a another chain with similar narration.
+grade: sahih
+chapitre: 6 - The Book on the Two Eids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ ضَمْرَةَ بْنِ سَعِيدٍ بِهَذَا الْإِسْنَادِ نَحْوَهُ. قَالَ أَبُو عِيسَى: وَأَبُو وَاقِدٍ اللَّيْثِيُّ بن عوف
+::ZOR//FICHE_TIRMIDHI_535::

@@ -1,0 +1,15 @@
+textid: muslim:5157
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5157
+arabe: و حَدَّثَنِيهِ أَبُو بَكْرِ بْنُ إِسْحَقَ حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ حَدَّثَنَا حُسَيْنٌ الْمُعَلِّمُ حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ بِهَذَيْنِ الْإِسْنَادَيْنِ غَيْرَ أَنَّهُ قَالَ الرُّطَبَ وَالزَّهْوَ وَالتَّمْرَ وَالزَّبِيبَ
+traduction: This hadith has been narrated on the authority of Yahya b. Abu Kathir through these two chains of transmitters but with a slight variation of words.
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِيهِ أَبُو بَكْرِ بْنُ إِسْحَقَ حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ حَدَّثَنَا حُسَيْنٌ الْمُعَلِّمُ حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ بِهَذَيْنِ الْإِسْنَادَيْنِ غَيْرَ أَنَّهُ قَالَ الرُّطَبَ وَالزَّهْوَ وَالتَّمْرَ وَالزَّبِيبَ
+::ZOR//FICHE_MUSLIM_5157::

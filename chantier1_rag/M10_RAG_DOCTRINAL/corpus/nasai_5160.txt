@@ -1,0 +1,15 @@
+textid: nasai:5160
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5160
+arabe: وَأَخْبَرَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ بْنِ مَزْيَدٍ، عَنْ عُقْبَةَ، عَنْ الْأَوْزَاعِيِّ، حَدَّثَنِي يَحْيَى، قَالَ: حَدَّثَنِي أَبُو إِسْحَاق، قَالَ: حَدَّثَنِي أَبِي حِمَّانَ، قَالَ: حَجَّ مُعَاوِيَةُ فَدَعَا نَفَرًا مِنْ الْأَنْصَارِ فِي الْكَعْبَةِ، فَقَالَ: أَلَمْ تَسْمَعُوا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنِ الذَّهَبِ ؟ قَالُوا: نَعَمْ، قَالَ: وَأَنَا أَشْهَدُ.
+traduction: Ibn Himman said: Mu'awiyah went on Hajj and he called a group of Ansar to the Ka'bah. He said: 'Did you hear the Messenger of Allah [SAW] forbid gold?' They said: 'Yes.' He said: 'And I bear witness to that.'
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وَأَخْبَرَنَا الْعَبَّاسُ بْنُ الْوَلِيدِ بْنِ مَزْيَدٍ، عَنْ عُقْبَةَ، عَنْ الْأَوْزَاعِيِّ، حَدَّثَنِي يَحْيَى، قَالَ: حَدَّثَنِي أَبُو إِسْحَاق، قَالَ: حَدَّثَنِي أَبِي حِمَّانَ، قَالَ: حَجَّ مُعَاوِيَةُ فَدَعَا نَفَرًا مِنْ الْأَنْصَارِ فِي الْكَعْبَةِ، فَقَالَ: أَلَمْ تَسْمَعُوا رَسُولَ اللَّهِ
+::ZOR//FICHE_NASAI_5160::

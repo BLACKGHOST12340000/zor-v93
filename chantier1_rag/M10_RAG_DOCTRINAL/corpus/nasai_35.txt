@@ -1,0 +1,15 @@
+textid: nasai:35
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:35
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا اللَّيْثُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، أَنَّهُ نَهَى عَنِ الْبَوْلِ فِي الْمَاءِ الرَّاكِدِ .
+traduction: It was narrated from Jabir that the Messenger of Allah (ﷺ) forbade urinating into standing water.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا اللَّيْثُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، أَنَّهُ نَهَى عَنِ الْبَوْلِ فِي الْمَاءِ الرَّاكِدِ .
+::ZOR//FICHE_NASAI_35::

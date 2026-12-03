@@ -1,0 +1,15 @@
+textid: muslim:2823
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2823
+arabe: وحَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، وَأَحْمَدُ بْنُ عِيسَى، - قَالَ أَحْمَدُ: حَدَّثَنَا، وَقَالَ حَرْمَلَةُ: - أَخْبَرَنَا ابْنُ وَهْبٍ أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَنَّ عُبَيْدَ اللهِ بْنَ عَبْدِ اللهِ بْنِ عُمَرَ، أَخْبَرَهُ عَنْ عَبْدِ اللهِ بْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، أَنَّهُ قَالَ: «بَاتَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِذِي الْحُلَيْفَةِ مَبْدَأَهُ، وَصَلَّى فِي مَسْجِدِهَا»
+traduction: Abdullah b. 'Umar (Allah be pleased with them) reported that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) spent the night at Dhu'l-Hulaifa while commencing (the rites of) Pilgrimage and he observed prayer in the mosque.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، وَأَحْمَدُ بْنُ عِيسَى، - قَالَ أَحْمَدُ: حَدَّثَنَا، وَقَالَ حَرْمَلَةُ: - أَخْبَرَنَا ابْنُ وَهْبٍ أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَنَّ عُبَيْدَ اللهِ بْنَ عَبْدِ اللهِ بْنِ عُمَرَ، أَخْبَرَهُ عَنْ عَبْدِ اللهِ بْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، أَنّ
+::ZOR//FICHE_MUSLIM_2823::

@@ -1,0 +1,15 @@
+textid: muslim:1441
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1441
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ مِهْرَانَ الرَّازِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الْأَوْزَاعِيُّ، حَدَّثَنِي أَبُو النَّجَاشِيِّ، قَالَ: سَمِعْتُ رَافِعَ بْنَ خَدِيجٍ، يَقُولُ: «كُنَّا نُصَلِّي الْمَغْرِبَ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَيَنْصَرِفُ أَحَدُنَا، وَإِنَّهُ لَيُبْصِرُ مَوَاقِعَ نَبْلِهِ
+traduction: Rafi' b. Khadij reported: We used to observe the evening prayer with the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and then one of us would go away and he could see the (distant) place where his arrow would fall.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ مِهْرَانَ الرَّازِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا الْأَوْزَاعِيُّ، حَدَّثَنِي أَبُو النَّجَاشِيِّ، قَالَ: سَمِعْتُ رَافِعَ بْنَ خَدِيجٍ، يَقُولُ: «كُنَّا نُصَلِّي الْمَغْرِبَ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَيَنْصَرِفُ أَحَدُنَا، 
+::ZOR//FICHE_MUSLIM_1441::

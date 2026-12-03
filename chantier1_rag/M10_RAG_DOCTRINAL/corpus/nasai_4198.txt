@@ -1,0 +1,15 @@
+textid: nasai:4198
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4198
+arabe: أَخْبَرَنَا يُوسُفُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا حَجَّاجٌ، عَنِ ابْنِ جُرَيْجٍ، أَنَّ زِيَادَ بْنَ سَعْدٍ أَخْبَرَهُ، أَنَّ ابْنَ شِهَابٍ أَخْبَرَهُ، أَنَّ أَبَا سَلَمَةَ أَخْبَرَهُ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ أَطَاعَنِي فَقَدْ أَطَاعَ اللَّهَ، وَمَنْ عَصَانِي فَقَدْ عَصَى اللَّهَ، وَمَنْ أَطَاعَ أَمِيرِي فَقَدْ أَطَاعَنِي، وَمَنْ عَصَى أَمِيرِي فَقَدْ عَصَانِي .
+traduction: Abu Hurairah said: The Messenger of Allah said: 'Whoever obeys me, obeys Allah, and whoever disobeys me, disobeys Allah. Whoever obeys my governor (Amir), he has obeyed me, and whoever disobeys my governor, he has disobeyed me. '
+grade: sahih
+chapitre: 40 - The Book of al-Bay`ah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يُوسُفُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا حَجَّاجٌ، عَنِ ابْنِ جُرَيْجٍ، أَنَّ زِيَادَ بْنَ سَعْدٍ أَخْبَرَهُ، أَنَّ ابْنَ شِهَابٍ أَخْبَرَهُ، أَنَّ أَبَا سَلَمَةَ أَخْبَرَهُ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ أَطَاعَنِي
+::ZOR//FICHE_NASAI_4198::

@@ -1,0 +1,15 @@
+textid: nasai:2103
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2103
+arabe: أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ فِي حَدِيثِهِ، عَنِ ابْنِ وَهْبٍ، قَالَ: أَخْبَرَنِي يُونُسُ، عَنِ ابنِ شِهَابٍ، عَنِ ابْنِ أَبِي أَنَسٍ، أَنَّ أَبَاهُ حَدَّثَهُ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا كَانَ رَمَضَانُ، فُتِّحَتْ أَبْوَابُ الْجَنَّةِ، وَغُلِّقَتْ أَبْوَابُ جَهَنَّمَ، وَسُلْسِلَتِ الشَّيَاطِينُ ، رَوَاهُ ابْنُ إِسْحَاقَ، عَنِ الزُّهْرِيِّ.
+traduction: Abu Hurariah said; 'The Messenger of Allah said: 'When it is Ramadan, the gates of Paradise are opened, the gates of Hell are closed, and the devils are chained up. ' It was narrated by Ibn Ishaq from Az-Zuhri.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ فِي حَدِيثِهِ، عَنِ ابْنِ وَهْبٍ، قَالَ: أَخْبَرَنِي يُونُسُ، عَنِ ابنِ شِهَابٍ، عَنِ ابْنِ أَبِي أَنَسٍ، أَنَّ أَبَاهُ حَدَّثَهُ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا كَانَ رَمَضَانُ، فُتِّحَ
+::ZOR//FICHE_NASAI_2103::

@@ -1,0 +1,15 @@
+textid: tirmidhi:679
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:679
+arabe: حَدَّثَنَا الْقَاسِمُ بْنُ دِينَارٍ الْكُوفِيُّ، حَدَّثَنَا إِسْحَاق بْنُ مَنْصُورٍ، عَنْ إِسْرَائِيلَ، عَنْ الْحَجَّاجِ بْنِ دِينَارٍ، عَنْ الْحَكَمِ بْنِ جَحْلٍ، عَنْ حُجْرٍ الْعَدَوِيِّ، عَنْ عَلِيٍّ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لِعُمَرَ: إِنَّا قَدْ أَخَذْنَا زَكَاةَ الْعَبَّاسِ عَامَ الْأَوَّلِ لِلْعَامِ . قَالَ: وَفِي الْبَاب عَنْ ابْنِ عَبَّاسٍ. قَالَ أَبُو عِيسَى: لَا أَعْرِفُ حَدِيثَ تَعْجِيلِ الزَّكَاةِ مِنْ حَدِيثِ إِسْرَائِيلَ، عَنْ الْحَجَّاجِ بْنِ دِينَا
+traduction: Ali narrated that : the Prophet (PBUH) said to Umar: We have taken this year's Zakat from Al-Abbas in the previous year.
+grade: sahih
+chapitre: 8 - The Book on Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا الْقَاسِمُ بْنُ دِينَارٍ الْكُوفِيُّ، حَدَّثَنَا إِسْحَاق بْنُ مَنْصُورٍ، عَنْ إِسْرَائِيلَ، عَنْ الْحَجَّاجِ بْنِ دِينَارٍ، عَنْ الْحَكَمِ بْنِ جَحْلٍ، عَنْ حُجْرٍ الْعَدَوِيِّ، عَنْ عَلِيٍّ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لِعُمَرَ: إِنَّا قَدْ أَخَذْنَا زَكَاةَ 
+::ZOR//FICHE_TIRMIDHI_679::

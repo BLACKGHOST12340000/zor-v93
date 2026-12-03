@@ -1,0 +1,15 @@
+textid: muslim:2579
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2579
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو عَاصِمٍ، قَالَ: سَمِعْتُ ابْنَ عَوْنٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، قَالَ: انْطَلَقْتُ أَنَا وَمَسْرُوقٌ، إِلَى عَائِشَةَ رَضِيَ اللهُ عَنْهَا، فَقُلْنَا لَهَا: أَكَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُبَاشِرُ وَهُوَ صَائِمٌ؟ قَالَتْ: نَعَمْ، وَلَكِنَّهُ كَانَ أَمْلَكَكُمْ لِإِرْبِهِ أَوْ مِنْ أَمْلَكِكُمْ لِإِرْبِهِ شَكَّ أَبُو عَاصِمٍ.
+traduction: Aswad reported: I and Masruq went to 'A'isha (Allah be pleased with her) and asked. her if the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) embraced (his wives) while fasting. She said: Yes; but he had the greatest control over his desire among you: or he was one of those who had control over his desire.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو عَاصِمٍ، قَالَ: سَمِعْتُ ابْنَ عَوْنٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، قَالَ: انْطَلَقْتُ أَنَا وَمَسْرُوقٌ، إِلَى عَائِشَةَ رَضِيَ اللهُ عَنْهَا، فَقُلْنَا لَهَا: أَكَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُبَاشِرُ وَهُوَ صَا
+::ZOR//FICHE_MUSLIM_2579::

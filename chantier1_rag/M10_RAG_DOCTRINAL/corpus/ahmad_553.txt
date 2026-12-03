@@ -1,0 +1,15 @@
+textid: ahmad:553
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:553
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا مَعْمَرٌ، أَنْبَأَنَا الزُّهْرِيُّ، عَنْ أَبِي عُبَيْدٍ، مَوْلَى عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ قَالَ ثُمَّ شَهِدْتُ عَلِيَّ بْنَ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ بَعْدَ ذَلِكَ يَوْمَ عِيدٍ بَدَأَ بِالصَّلَاةِ قَبْلَ الْخُطْبَةِ وَصَلَّى بِلَا أَذَانٍ وَلَا إِقَامَةٍ ثُمَّ قَالَ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى أَنْ يُمْسِكَ أَحَدٌ مِنْ نُسُكِهِ شَيْئًا فَوْقَ ثَلَاثَةِ أَيَّامٍ‏.‏
+traduction: {'narrator': 'It was narrated that Abu `Ubaid, the freed slave of ‘Abdur Rahman bin `Awf, said:', 'text': 'Then I saw `Ali bin Abi Talib (رضي الله عنه) after that on the day of Eid; he started with the prayer before the khutbah and he prayed with no adhan or iqamah. Then he said: I heard the Messenger of Allah (ﷺ) forbidding (the people) to leave any of the meat of their sacrifice after three days.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا مَعْمَرٌ، أَنْبَأَنَا الزُّهْرِيُّ، عَنْ أَبِي عُبَيْدٍ، مَوْلَى عَبْدِ الرَّحْمَنِ بْنِ عَوْفٍ قَالَ ثُمَّ شَهِدْتُ عَلِيَّ بْنَ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ بَعْدَ ذَلِكَ يَوْمَ عِيدٍ بَدَأَ بِالصَّلَاةِ قَبْلَ الْخُطْبَةِ وَصَلَّى بِلَا أَذَان
+::ZOR//FICHE_AHMAD_553::

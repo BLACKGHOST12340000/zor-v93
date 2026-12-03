@@ -1,0 +1,15 @@
+textid: muslim:443
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:443
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ يَزِيدَ بْنِ إِبْرَاهِيمَ، عَنْ قَتَادَةَ، عَنْ عَبْدِ اللهِ بْنِ شَقِيقٍ، عَنْ أَبِي ذَرٍّ، قَالَ: سَأَلْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، هَلْ رَأَيْتَ رَبَّكَ؟ قَالَ: «نُورٌ أَنَّى أَرَاهُ»
+traduction: It is narrated on the authority of Abu Dharr: I asked the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ): Did you see thy Lord? He said: (He is) Light; how could I see Him?
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ يَزِيدَ بْنِ إِبْرَاهِيمَ، عَنْ قَتَادَةَ، عَنْ عَبْدِ اللهِ بْنِ شَقِيقٍ، عَنْ أَبِي ذَرٍّ، قَالَ: سَأَلْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، هَلْ رَأَيْتَ رَبَّكَ؟ قَالَ: «نُورٌ أَنَّى أَرَاهُ»
+::ZOR//FICHE_MUSLIM_443::

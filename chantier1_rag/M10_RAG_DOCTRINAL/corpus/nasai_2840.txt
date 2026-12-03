@@ -1,0 +1,15 @@
+textid: nasai:2840
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2840
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا دَاوُدُ وَهُوَ ابْنُ عَبْدِ الرَّحْمَنِ الْعَطَّارُ، عَنْ عَمْرٍو وَهُوَ ابْنُ دِينَارٍ، قَالَ: سَمِعْتُ أَبَا الشَّعْثَاءِ يُحَدِّثُ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: تَزَوَّجَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَيْمُونَةَ وَهُوَ مُحْرِمٌ .
+traduction: It was narrated that Ibn Abbas said: The Prophet married Maimunah when he was in Ihram.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا دَاوُدُ وَهُوَ ابْنُ عَبْدِ الرَّحْمَنِ الْعَطَّارُ، عَنْ عَمْرٍو وَهُوَ ابْنُ دِينَارٍ، قَالَ: سَمِعْتُ أَبَا الشَّعْثَاءِ يُحَدِّثُ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: تَزَوَّجَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَيْمُونَةَ وَهُوَ مُحْرِمٌ .
+::ZOR//FICHE_NASAI_2840::

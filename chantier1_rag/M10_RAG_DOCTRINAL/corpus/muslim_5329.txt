@@ -1,0 +1,15 @@
+textid: muslim:5329
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5329
+arabe: و حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ ح و حَدَّثَنِيهِ مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا يَحْيَى بْنُ حَمَّادٍ كِلَاهُمَا عَنْ شُعْبَةَ بِهَذَا الْإِسْنَادِ وَلَمْ يَشُكَّا فِي إِلْقَاءِ النَّوَى بَيْنَ الْإِصْبَعَيْنِ
+traduction: This hadith has been narrated on the authority of Shu'ba with the same chain of transmitters and they did not doubt about keeping the dates between his fingers (as is expressed in the previous hadith).
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ ح و حَدَّثَنِيهِ مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا يَحْيَى بْنُ حَمَّادٍ كِلَاهُمَا عَنْ شُعْبَةَ بِهَذَا الْإِسْنَادِ وَلَمْ يَشُكَّا فِي إِلْقَاءِ النَّوَى بَيْنَ الْإِصْبَعَيْنِ
+::ZOR//FICHE_MUSLIM_5329::

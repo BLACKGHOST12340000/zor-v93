@@ -1,0 +1,15 @@
+textid: ibnmajah:2542
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2542
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، قَالَ: سَمِعْتُ عَطِيَّةَ الْقُرَظِيَّ يَقُولُ: فَهَا أَنَا ذَا بَيْنَ أَظْهُرِكُمْ.
+traduction: It was narrated that 'Abdul-Malik bin 'Umair said: “I heard 'Atiyyah Al-Qurazi say: Here I am still among you,'
+grade: sahih
+chapitre: 22 - The Chapter on Legal Punishments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، قَالَ: سَمِعْتُ عَطِيَّةَ الْقُرَظِيَّ يَقُولُ: فَهَا أَنَا ذَا بَيْنَ أَظْهُرِكُمْ.
+::ZOR//FICHE_IBNMAJAH_2542::

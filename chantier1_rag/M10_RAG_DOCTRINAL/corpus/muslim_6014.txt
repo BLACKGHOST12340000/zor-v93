@@ -1,0 +1,15 @@
+textid: muslim:6014
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6014
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ نُمَيْرٍ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، حَدَّثَنَا زَكَرِيَّاءُ، حَدَّثَنِي سَعِيدٌ وَهُوَ ابْنُ أَبِي بُرْدَةَ، عَنْ أَنَسٍ، قَالَ: خَدَمْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ تِسْعَ سِنِينَ، فَمَا أَعْلَمُهُ قَالَ لِي قَطُّ: لِمَ فَعَلْتَ كَذَا وَكَذَا؟ وَلَا عَابَ عَلَيَّ شَيْئًا قَطُّ
+traduction: Anas reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: I served the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) for nine years, and I do not know (of any instance) when he said to me: Why you have done this and that, and he never found fault with me in anything.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ نُمَيْرٍ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ بِشْرٍ، حَدَّثَنَا زَكَرِيَّاءُ، حَدَّثَنِي سَعِيدٌ وَهُوَ ابْنُ أَبِي بُرْدَةَ، عَنْ أَنَسٍ، قَالَ: خَدَمْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ تِسْعَ سِنِينَ، فَمَا أَعْلَمُهُ قَالَ لِي قَطّ
+::ZOR//FICHE_MUSLIM_6014::

@@ -1,0 +1,15 @@
+textid: ahmad:1022
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1022
+arabe: قَالَ حَدَّثَنَاه إِسْحَاقُ بْنُ يُوسُفَ، أَخْبَرَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَاصِمٍ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ لَا تُصَلُّوا بَعْدَ الْعَصْرِ إِلَّا أَنْ تُصَلُّوا وَالشَّمْسُ مُرْتَفِعَةٌ قَالَ سُفْيَانُ فَمَا أَدْرِي بِمَكَّةَ يَعْنِي أَوْ بِغَيْرِهَا‏.‏
+traduction: {'narrator': 'It was narrated from `Ali (رضي الله عنه) from the Prophet (ﷺ) that he said:', 'text': '“Do not pray after ‘Asr unless you pray when the sun is still high.” Sufyan said: I do not know whether he meant in Makkah or anywhere close.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: قَالَ حَدَّثَنَاه إِسْحَاقُ بْنُ يُوسُفَ، أَخْبَرَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَاصِمٍ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ لَا تُصَلُّوا بَعْدَ الْعَصْرِ إِلَّا أَنْ تُصَلُّوا وَالشَّمْسُ مُرْتَفِعَةٌ قَالَ سُفْيَانُ فَمَا
+::ZOR//FICHE_AHMAD_1022::

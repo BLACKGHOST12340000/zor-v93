@@ -1,0 +1,15 @@
+textid: tirmidhi:2085
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2085
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي حَازِمٍ، قَالَ: سُئِلَ سَهْلُ بْنُ سَعْدٍ، وَأَنَا أَسْمَعُ، بِأَيِّ شَيْءٍ دُووِيَ جُرْحُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ؟ فَقَالَ: مَا بَقِيَ أَحَدٌ أَعْلَمُ بِهِ مِنِّي، كَانَ عَلِيٌّ يَأْتِي بِالْمَاءِ فِي تُرْسِهِ، وَفَاطِمَةُ تَغْسِلُ عَنْهُ الدَّمَ، وَأُحْرِقَ لَهُ حَصِيرٌ، فَحَشَا بِهِ جُرْحُهُ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Abu Hazim said: While I was listening, Sahl bin Sa'd was asked: 'What were the wounds of the Messenger of Allah (S.A.W) treated with?' He said: 'None is alive who is more knowledgeable of it than I. 'Ali would come with water in his shield, and Fatimah would use it to wash his blood off,and a mat was burnt for him and his wounds were filled with it(its ashes).
+grade: sahih
+chapitre: 29 - Chapter on Medicine
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي حَازِمٍ، قَالَ: سُئِلَ سَهْلُ بْنُ سَعْدٍ، وَأَنَا أَسْمَعُ، بِأَيِّ شَيْءٍ دُووِيَ جُرْحُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ؟ فَقَالَ: مَا بَقِيَ أَحَدٌ أَعْلَمُ بِهِ مِنِّي، كَانَ عَلِيٌّ يَأْتِي بِالْمَاءِ فِي تُرْسِه
+::ZOR//FICHE_TIRMIDHI_2085::

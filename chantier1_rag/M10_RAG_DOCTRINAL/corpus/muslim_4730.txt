@@ -1,0 +1,15 @@
+textid: muslim:4730
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4730
+arabe: وَحَدَّثَنَاهُ يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، قَالَ: دَخَلَ ابْنُ زِيَادٍ عَلَى مَعْقِلِ بْنِ يَسَارٍ وَهُوَ وَجِعٌ بِمِثْلِ حَدِيثِ أَبِي الْأَشْهَبِ، وَزَادَ قَالَ: أَلَّا كُنْتَ حَدَّثْتَنِي هَذَا قَبْلَ الْيَوْمِ؟ قَالَ: مَا حَدَّثْتُكَ، أَوْ لَمْ أَكُنْ لِأُحَدِّثَكَ
+traduction: It has been narrated through a different chain of transmitters on the authority of Hasan who said: Ibn, Ziyad paid a visit to Ma'qil b. Yasir who was seriously ill. Here follows the same tradition as has gone before with the addition that Ibn Ziyad asked: Why didn't you narrate this tradition to me before this day? Ma'qil reprimanded him and said: I did not narrate it to you or I was not going to narrate it to you.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ يُونُسَ، عَنِ الْحَسَنِ، قَالَ: دَخَلَ ابْنُ زِيَادٍ عَلَى مَعْقِلِ بْنِ يَسَارٍ وَهُوَ وَجِعٌ بِمِثْلِ حَدِيثِ أَبِي الْأَشْهَبِ، وَزَادَ قَالَ: أَلَّا كُنْتَ حَدَّثْتَنِي هَذَا قَبْلَ الْيَوْمِ؟ قَالَ: مَا حَدَّثْتُكَ، أَ
+::ZOR//FICHE_MUSLIM_4730::

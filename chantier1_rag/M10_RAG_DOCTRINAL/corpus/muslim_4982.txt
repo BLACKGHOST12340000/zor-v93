@@ -1,0 +1,15 @@
+textid: muslim:4982
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4982
+arabe: حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ الْمُبَارَكِ، أَخْبَرَنَا عَاصِمٌ، عَنِ الشَّعْبِيِّ، عَنْ عَدِيِّ بْنِ حَاتِمٍ، قَالَ: سَأَلْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنِ الصَّيْدِ، قَالَ: «إِذَا رَمَيْتَ سَهْمَكَ، فَاذْكُرِ اسْمَ اللهِ، فَإِنْ وَجَدْتَهُ قَدْ قَتَلَ فَكُلْ، إِلَّا أَنْ تَجِدَهُ قَدْ وَقَعَ فِي مَاءٍ، فَإِنَّكَ لَا تَدْرِي الْمَاءُ قَتَلَهُ أَوْ سَهْمُكَ»
+traduction: Adi b. Hatim reported: I asked Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) about hunting. He said: When you shoot your arrow, recite the name of Allah, and if you find it (the arrow) killed (that). then eat, except when you find it fallen into water, for in that case you do not know whether it is water that caused its death or your arrow.
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ الْمُبَارَكِ، أَخْبَرَنَا عَاصِمٌ، عَنِ الشَّعْبِيِّ، عَنْ عَدِيِّ بْنِ حَاتِمٍ، قَالَ: سَأَلْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنِ الصَّيْدِ، قَالَ: «إِذَا رَمَيْتَ سَهْمَكَ، فَاذْكُرِ اسْمَ اللهِ، فَإِنْ وَجَدْتَهُ قَدْ
+::ZOR//FICHE_MUSLIM_4982::

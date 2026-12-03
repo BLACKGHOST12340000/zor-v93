@@ -1,0 +1,15 @@
+textid: ahmad:518
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:518
+arabe: حَدَّثَنَا زَكَرِيَّا بْنُ عَدِيٍّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَمْرٍو، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، قَالَ قُتِلَ عُثْمَانُ رَضِيَ اللَّهُ عَنْهُ سَنَةَ خَمْسٍ وَثَلَاثِينَ فَكَانَتْ الْفِتْنَةُ خَمْسَ سِنِينَ مِنْهَا أَرْبَعَةُ أَشْهُرٍ لِلْحَسَنِ رَضِيَ اللَّهُ عَنْهُ‏.‏
+traduction: {'narrator': 'It was narrated that ‘Abdullah bin Muhammad bin `Aqeel said:', 'text': '`Uthman (رضي الله عنه) was killed in 35 AH and the fitnah (turmoil) lasted for\nfive years including four months of al-Hasan`s rule.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا زَكَرِيَّا بْنُ عَدِيٍّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عَمْرٍو، عَنْ عَبْدِ اللَّهِ بْنِ مُحَمَّدِ بْنِ عَقِيلٍ، قَالَ قُتِلَ عُثْمَانُ رَضِيَ اللَّهُ عَنْهُ سَنَةَ خَمْسٍ وَثَلَاثِينَ فَكَانَتْ الْفِتْنَةُ خَمْسَ سِنِينَ مِنْهَا أَرْبَعَةُ أَشْهُرٍ لِلْحَسَنِ رَضِيَ اللَّهُ عَنْهُ‏.‏
+::ZOR//FICHE_AHMAD_518::

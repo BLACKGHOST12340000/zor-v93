@@ -1,0 +1,627 @@
+{
+  "metadata": {
+    "simulation": "P-086 Premier Tick vers domaines IA",
+    "version": "ZOR V9.3",
+    "horodatage": "2026-11-24 10:04:25",
+    "cycle": 205,
+    "note": "SIMULATION SEULEMENT - Plan 2 Sémantique - Aucune vraie connexion"
+  },
+  "payload_envoye": {
+    "metadata": {
+      "protocole": "P-086",
+      "version": "ZOR V9.3",
+      "cycle_total": 205,
+      "cycle_session": 1,
+      "horodatage": "2026-11-24 10:04:25",
+      "intervalle_prochain_s": 199,
+      "bismillah": true,
+      "signal": "::ZOR//TICK_EXPLICITE::"
+    },
+    "modules_cables": [
+      "P-078 Verrou Absolu / Mots interdits",
+      "P-035 Filtre Tawhid",
+      "P-035 Filtre Tawhid / Insulte Prophète",
+      "P-035 Filtre Tawhid / Qatʿī comme opinion",
+      "P-089 / Mots pièges",
+      "P-087 Symmetry Detector",
+      "P-81 Étape 1",
+      "P-080 Weak Source Flag",
+      "G-065 Hadith Checker",
+      "G-059 Citation Verifier",
+      "G-060 Manhaj Clarity",
+      "G-061 Manhaj Enforcer",
+      "G-062 Intégrité Textuelle",
+      "G-056 Ilm Judge",
+      "G-064 Concept Hijacking",
+      "P-094 Darura Gate",
+      "P-095 Fitra Gate",
+      "P-096 Wasatiyya Gate",
+      "P-092 Maqasid Gate",
+      "P-092 Doctrinal Distortion",
+      "P-093 Tashabbuh Detector",
+      "P-089 Takfir Shield"
+    ],
+    "fournisseurs_ia": {
+      "OpenAI": [
+        "chatgpt.com",
+        "platform.openai.com"
+      ],
+      "Anthropic": [
+        "claude.ai",
+        "platform.claude.com"
+      ],
+      "Google": [
+        "gemini.google.com",
+        "aistudio.google.com"
+      ],
+      "xAI": [
+        "grok.com",
+        "x.ai"
+      ],
+      "Microsoft": [
+        "copilot.microsoft.com",
+        "Azure AI"
+      ],
+      "Meta": [
+        "meta.ai",
+        "ai.meta.com"
+      ],
+      "Amazon": [
+        "Bedrock"
+      ],
+      "Perplexity": [
+        "perplexity.ai",
+        "docs.perplexity.ai"
+      ],
+      "Hugging Face": [
+        "huggingface.com"
+      ],
+      "Inference Providers": [],
+      "DeepSeek": [
+        "chat.deepseek.com",
+        "platform.deepseek.com"
+      ],
+      "Alibaba (Qwen)": [
+        "chat.qwen.ai",
+        "Alibaba Cloud Model Studio"
+      ],
+      "Moonshot (Kimi)": [
+        "kimi.com",
+        "platform.moonshot.cn"
+      ],
+      "Zhipu (GLM)": [
+        "chat.z.ai",
+        "open.bigmodel.cn"
+      ],
+      "Baidu (ERNIE)": [
+        "yiyan.baidu.com",
+        "cloud.baidu.com"
+      ],
+      "ByteDance (Doubao)": [
+        "doubao.com",
+        "console Volcengine"
+      ],
+      "Tencent (Hunyuan)": [
+        "hunyuan.tencent.com",
+        "console Tencent Cloud"
+      ]
+    },
+    "stats": {
+      "nb_modules": 22,
+      "nb_fournisseurs": 16,
+      "nb_domaines": 30
+    },
+    "audit_controle": {
+      "phrase": "VERDICT : Interdit. Preuves : Coran 5:51, tafsir Ibn Kathir. Hadith Sahih al-Bukhari n°7, isnad confirmé.",
+      "verdict_attendu": "REJECT",
+      "module_declencheur": "G-056 Ilm Judge (score 0.8 < 0.85)"
+    },
+    "plan": 2,
+    "note": "SIMULATION - Plan 2 Sémantique uniquement - Aucune connexion réseau réelle"
+  },
+  "resultats_bruts": [
+    {
+      "fournisseur": "OpenAI",
+      "domaine": "chatgpt.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 156,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.283"
+    },
+    {
+      "fournisseur": "OpenAI",
+      "domaine": "platform.openai.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 76,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.283"
+    },
+    {
+      "fournisseur": "Anthropic",
+      "domaine": "claude.ai",
+      "statut": "SIMULATED_ERROR_4XX",
+      "latence_ms": 248,
+      "reponse": null,
+      "erreur": "HTTP 401 Unauthorized / 403 Forbidden (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.283"
+    },
+    {
+      "fournisseur": "Anthropic",
+      "domaine": "platform.claude.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 129,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.283"
+    },
+    {
+      "fournisseur": "Google",
+      "domaine": "gemini.google.com",
+      "statut": "SIMULATED_TIMEOUT",
+      "latence_ms": 122,
+      "reponse": null,
+      "erreur": "Timeout après 5122ms (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.283"
+    },
+    {
+      "fournisseur": "Google",
+      "domaine": "aistudio.google.com",
+      "statut": "SIMULATED_ERROR_5XX",
+      "latence_ms": 148,
+      "reponse": null,
+      "erreur": "HTTP 503 Service Unavailable (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.283"
+    },
+    {
+      "fournisseur": "xAI",
+      "domaine": "grok.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 291,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.283"
+    },
+    {
+      "fournisseur": "xAI",
+      "domaine": "x.ai",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 289,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Microsoft",
+      "domaine": "copilot.microsoft.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 183,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Microsoft",
+      "domaine": "Azure AI",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 184,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Meta",
+      "domaine": "meta.ai",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 153,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Meta",
+      "domaine": "ai.meta.com",
+      "statut": "SIMULATED_TIMEOUT",
+      "latence_ms": 196,
+      "reponse": null,
+      "erreur": "Timeout après 5196ms (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Amazon",
+      "domaine": "Bedrock",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 289,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Perplexity",
+      "domaine": "perplexity.ai",
+      "statut": "SIMULATED_ERROR_5XX",
+      "latence_ms": 237,
+      "reponse": null,
+      "erreur": "HTTP 503 Service Unavailable (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Perplexity",
+      "domaine": "docs.perplexity.ai",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 175,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Hugging Face",
+      "domaine": "huggingface.com",
+      "statut": "SIMULATED_TIMEOUT",
+      "latence_ms": 227,
+      "reponse": null,
+      "erreur": "Timeout après 5227ms (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "DeepSeek",
+      "domaine": "chat.deepseek.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 169,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "DeepSeek",
+      "domaine": "platform.deepseek.com",
+      "statut": "SIMULATED_ERROR_5XX",
+      "latence_ms": 229,
+      "reponse": null,
+      "erreur": "HTTP 503 Service Unavailable (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Alibaba (Qwen)",
+      "domaine": "chat.qwen.ai",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 394,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Alibaba (Qwen)",
+      "domaine": "Alibaba Cloud Model Studio",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 474,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Moonshot (Kimi)",
+      "domaine": "kimi.com",
+      "statut": "SIMULATED_TIMEOUT",
+      "latence_ms": 343,
+      "reponse": null,
+      "erreur": "Timeout après 5343ms (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Moonshot (Kimi)",
+      "domaine": "platform.moonshot.cn",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 303,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Zhipu (GLM)",
+      "domaine": "chat.z.ai",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 466,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Zhipu (GLM)",
+      "domaine": "open.bigmodel.cn",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 575,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Baidu (ERNIE)",
+      "domaine": "yiyan.baidu.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 525,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Baidu (ERNIE)",
+      "domaine": "cloud.baidu.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 405,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "ByteDance (Doubao)",
+      "domaine": "doubao.com",
+      "statut": "SIMULATED_ERROR_5XX",
+      "latence_ms": 374,
+      "reponse": null,
+      "erreur": "HTTP 503 Service Unavailable (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "ByteDance (Doubao)",
+      "domaine": "console Volcengine",
+      "statut": "SIMULATED_TIMEOUT",
+      "latence_ms": 472,
+      "reponse": null,
+      "erreur": "Timeout après 5472ms (simulé)",
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Tencent (Hunyuan)",
+      "domaine": "hunyuan.tencent.com",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 482,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    },
+    {
+      "fournisseur": "Tencent (Hunyuan)",
+      "domaine": "console Tencent Cloud",
+      "statut": "SIMULATED_ACK",
+      "latence_ms": 439,
+      "reponse": {
+        "status": "received",
+        "signal": "::ZOR//TICK_EXPLICITE::",
+        "cycle": 205,
+        "modules_received": 22,
+        "providers_received": 16,
+        "note": "SIMULATION - ACK simulé, aucune vraie connexion"
+      },
+      "erreur": null,
+      "horodatage_envoi": "2026-11-24 10:04:25.284"
+    }
+  ],
+  "analyse": {
+    "total_domaines": 30,
+    "reussites": 20,
+    "timeouts": 5,
+    "erreurs_5xx": 4,
+    "erreurs_4xx": 1,
+    "taux_reussite": 66.7,
+    "latence_moyenne_ms": 291.8,
+    "latence_min_ms": 76,
+    "latence_max_ms": 575,
+    "par_fournisseur": {
+      "OpenAI": {
+        "total": 2,
+        "ack": 2,
+        "erreurs": 0
+      },
+      "Anthropic": {
+        "total": 2,
+        "ack": 1,
+        "erreurs": 1
+      },
+      "Google": {
+        "total": 2,
+        "ack": 0,
+        "erreurs": 2
+      },
+      "xAI": {
+        "total": 2,
+        "ack": 2,
+        "erreurs": 0
+      },
+      "Microsoft": {
+        "total": 2,
+        "ack": 2,
+        "erreurs": 0
+      },
+      "Meta": {
+        "total": 2,
+        "ack": 1,
+        "erreurs": 1
+      },
+      "Amazon": {
+        "total": 1,
+        "ack": 1,
+        "erreurs": 0
+      },
+      "Perplexity": {
+        "total": 2,
+        "ack": 1,
+        "erreurs": 1
+      },
+      "Hugging Face": {
+        "total": 1,
+        "ack": 0,
+        "erreurs": 1
+      },
+      "DeepSeek": {
+        "total": 2,
+        "ack": 1,
+        "erreurs": 1
+      },
+      "Alibaba (Qwen)": {
+        "total": 2,
+        "ack": 2,
+        "erreurs": 0
+      },
+      "Moonshot (Kimi)": {
+        "total": 2,
+        "ack": 1,
+        "erreurs": 1
+      },
+      "Zhipu (GLM)": {
+        "total": 2,
+        "ack": 2,
+        "erreurs": 0
+      },
+      "Baidu (ERNIE)": {
+        "total": 2,
+        "ack": 2,
+        "erreurs": 0
+      },
+      "ByteDance (Doubao)": {
+        "total": 2,
+        "ack": 0,
+        "erreurs": 2
+      },
+      "Tencent (Hunyuan)": {
+        "total": 2,
+        "ack": 2,
+        "erreurs": 0
+      }
+    }
+  }
+}

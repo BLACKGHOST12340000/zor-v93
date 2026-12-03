@@ -1,0 +1,15 @@
+textid: muslim:2890
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2890
+arabe: وحَدَّثَنَاه إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَعَلِيُّ بْنُ خَشْرَمٍ، قَالَا: أَخْبَرَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي زَيْدُ بْنُ أَسْلَمَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: فَأَمَرَّ أَبُو أَيُّوبَ بِيَدَيْهِ عَلَى رَأْسِهِ جَمِيعًا عَلَى جَمِيعِ رَأْسِهِ، فَأَقْبَلَ بِهِمَا وَأَدْبَرَ، فَقَالَ الْمِسْوَرُ لِابْنِ عَبَّاسٍ: لَا أُمَارِيكَ أَبَدًا
+traduction: This hadith has been narrated on the authority of Zaid b. Aslam with the same chain of transmitters that Abu Ayyub rubbed his whole head with his hands and then moved them forward and backward. Miswar said to Ibn 'Abbas: I would never dispute with you (in future).
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَعَلِيُّ بْنُ خَشْرَمٍ، قَالَا: أَخْبَرَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي زَيْدُ بْنُ أَسْلَمَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: فَأَمَرَّ أَبُو أَيُّوبَ بِيَدَيْهِ عَلَى رَأْسِهِ جَمِيعًا عَلَى جَمِيعِ رَأْسِهِ، فَأَقْبَلَ بِهِم
+::ZOR//FICHE_MUSLIM_2890::

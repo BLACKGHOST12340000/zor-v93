@@ -1,0 +1,15 @@
+textid: muslim:2471
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2471
+arabe: و حَدَّثَنَاه أَبُو كَامِلٍ حَدَّثَنَا عَبْدُ الْوَاحِدِ حَدَّثَنَا سُلَيْمَانُ الشَّيْبَانِيُّ بِهَذَا الْإِسْنَادِ وَقَالَ يَخْرُجُ مِنْهُ أَقْوَامٌ
+traduction: This hadith had been transmitted by Sulaiman Shaibani with the same chain of narrators (and the words are), There would arise out of (this group) many a group
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَبُو كَامِلٍ حَدَّثَنَا عَبْدُ الْوَاحِدِ حَدَّثَنَا سُلَيْمَانُ الشَّيْبَانِيُّ بِهَذَا الْإِسْنَادِ وَقَالَ يَخْرُجُ مِنْهُ أَقْوَامٌ
+::ZOR//FICHE_MUSLIM_2471::

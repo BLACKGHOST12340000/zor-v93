@@ -1,0 +1,15 @@
+textid: nasai:4123
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4123
+arabe: أَخْبَرَنِي مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ إِبْرَاهِيمَ، عَنْ يَزِيدَ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ الْحَسَنِ، عَنْ أَبِي مُوسَى، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِذَا تَوَاجَهَ الْمُسْلِمَانِ بِسَيْفَيْهِمَا، فَقَتَلَ أَحَدُهُمَا صَاحِبَهُ، فَهُمَا فِي النَّارِ ، قِيلَ: يَا رَسُولَ اللَّهِ، هَذَا الْقَاتِلُ فَمَا بَالُ الْمَقْتُولِ ؟ قَالَ: أَرَادَ قَتْلَ صَاحِبِهِ .
+traduction: It was narrated from Abu Musa that: The Prophet [SAW] said: If two Muslims confront each other with swords, and one kills the other, they will both be in Hell. It was said: O Messenger of Allah, (we understand about) the killer, but what about the one who is killed? He said: He wanted to kill his companion.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ إِبْرَاهِيمَ، عَنْ يَزِيدَ، عَنْ سُلَيْمَانَ التَّيْمِيِّ، عَنْ الْحَسَنِ، عَنْ أَبِي مُوسَى، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِذَا تَوَاجَهَ الْمُسْلِمَانِ بِسَيْفَيْهِمَا، فَقَتَلَ أَحَدُهُمَا صَاحِبَهُ، فَهُمَا فِي النَّارِ ، قِ
+::ZOR//FICHE_NASAI_4123::

@@ -1,0 +1,15 @@
+textid: muslim:736
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:736
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، ح، وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الرَّحْمَنِ يَعْنِي ابْنَ مَهْدِيٍّ قَالَا: حَدَّثَنَا شُعْبَةُ، عَنْ عَبْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ جَبْرٍ، قَالَ: سَمِعْتُ أَنَسًا، يَقُولُ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَغْتَسِلُ بِخَمْسِ مَكَاكِيكَ وَيَتَوَضَّأُ بِمَكُّوكٍ» وَقَالَ ابْنُ الْمُثَنَّى: بِخَمْسِ مَكَاكِيَّ، وَقَالَ ابْنُ مُعَاذٍ، عَنْ عَبْدِ اللهِ بْنِ عَبْدِ اللهِ وَلَمْ يَذْكُرِ
+traduction: Anas reported that the Messenger of Allah (may peace he upon him) took a bath with five Makkuks of water and performed ablution with one Makkuk. Ibn Muthanna has used the words five Makakiyya, and Ibn Mu'adh narrated it from 'Abdullah b. 'Abdullah and he made no mention of Ibn Jabr.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، ح، وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الرَّحْمَنِ يَعْنِي ابْنَ مَهْدِيٍّ قَالَا: حَدَّثَنَا شُعْبَةُ، عَنْ عَبْدِ اللهِ بْنِ عَبْدِ اللهِ بْنِ جَبْرٍ، قَالَ: سَمِعْتُ أَنَسًا، يَقُولُ: «كَانَ رَسُولُ اللهِ صَلَّى الله
+::ZOR//FICHE_MUSLIM_736::

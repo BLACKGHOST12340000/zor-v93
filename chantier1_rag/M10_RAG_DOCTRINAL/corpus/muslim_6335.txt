@@ -1,0 +1,15 @@
+textid: muslim:6335
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6335
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، وَزُهَيْرُ بْنُ حَرْبٍ، وَعُثْمَانُ بْنُ أَبِي شَيْبَةَ، قَالُوا: حَدَّثَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، عَنْ أَبِي وَائِلٍ، عَنْ مَسْرُوقٍ، قَالَ: كُنَّا عِنْدَ عَبْدِ اللهِ بْنِ عَمْرٍو فَذَكَرْنَا حَدِيثًا، عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ، فَقَالَ: إِنَّ ذَاكَ الرَّجُلَ لَا أَزَالُ أُحِبُّهُ بَعْدَ شَيْءٍ سَمِعْتُهُ مِنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُهُ، سَمِعْتُهُ يَقُولُ: اقْرَءُوا الْقُرْآنَ مِنْ أَرْبَعَةِ نَفَرٍ: مِنِ ابْنِ أُمِّ
+traduction: Masruq reported: We were in the company of Abdullah b 'Amr that we made a mention of a hadith from Abdullah b. Mas'ud; thereupon he said: That is a person whose love ever remains (fresh in my heart) after I heard Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: Learn Qur'an from four persons: Ibn Umm 'Abd, i e. Abdullah b. Mas'ud and he started from his name-then Ubayy b. Ka'b and Mu'adh b Jabal. Zuhri did not make a mention of the words yaquluhu in his narration
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، وَزُهَيْرُ بْنُ حَرْبٍ، وَعُثْمَانُ بْنُ أَبِي شَيْبَةَ، قَالُوا: حَدَّثَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، عَنْ أَبِي وَائِلٍ، عَنْ مَسْرُوقٍ، قَالَ: كُنَّا عِنْدَ عَبْدِ اللهِ بْنِ عَمْرٍو فَذَكَرْنَا حَدِيثًا، عَنْ عَبْدِ اللهِ بْنِ مَسْعُودٍ، فَقَالَ: إِنَّ ذَاكَ 
+::ZOR//FICHE_MUSLIM_6335::

@@ -1,0 +1,15 @@
+textid: ibnmajah:52
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:52
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلاءِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ،  وَعَبْدَةُ،  وَأَبُو مُعَاوِيَةَ،  وَعَبْدُ اللَّهِ بْنُ نُمَيْرٍ، وَمُحَمَّدُ بْنُ بِشْرٍ . ح وحَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ،  وَمَالِكُ بْنُ أَنَسٍ،  وَحَفْصُ بْنُ مَيْسَرَةَ، وَشُعَيْبُ بْنُ إِسْحَاق، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرِو بْنِ الْعَاصِ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِنّ
+traduction: It was narrated from 'Abdullah bin 'Amr bin 'As that: the Messenger of Allah (ﷺ) said: 'Allah will not take away knowledge by removing it from people (from their hearts). Rather He will take away knowledge by taking away the scholars, then when there are no scholars left, the people will take the ignorant as their leaders. They will be asked questions and they will issue verdicts without knowledge, thus they will go astray and lead others astray.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلاءِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ،  وَعَبْدَةُ،  وَأَبُو مُعَاوِيَةَ،  وَعَبْدُ اللَّهِ بْنُ نُمَيْرٍ، وَمُحَمَّدُ بْنُ بِشْرٍ . ح وحَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ،  وَمَالِكُ بْنُ أَنَسٍ،  وَحَفْصُ 
+::ZOR//FICHE_IBNMAJAH_52::

@@ -1,0 +1,15 @@
+textid: muslim:2547
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2547
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ سَوَادَةَ، قَالَ: سَمِعْتُ سَمُرَةَ بْنَ جُنْدُبٍ رَضِيَ اللهُ عَنْهُ، وَهُوَ يَخْطُبُ يُحَدِّثُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، أَنَّهُ قَالَ: «لَا يَغُرَّنَّكُمْ نِدَاءُ بِلَالٍ، وَلَا هَذَا الْبَيَاضُ حَتَّى يَبْدُوَ الْفَجْرُ - أَوْ قَالَ - حَتَّى يَنْفَجِرَ الْفَجْرُ»
+traduction: Samura b. Jundub addressed and narrated from the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) having said (these words): Neither the call of Bilal should mislead you nor this whiteness (of false dawn) till (the true) dawn appears (or he said) till the dawn breaks.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ سَوَادَةَ، قَالَ: سَمِعْتُ سَمُرَةَ بْنَ جُنْدُبٍ رَضِيَ اللهُ عَنْهُ، وَهُوَ يَخْطُبُ يُحَدِّثُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، أَنَّهُ قَالَ: «لَا يَغُرَّنَّكُمْ نِدَاءُ بِلَالٍ، وَلَا هَذَا الْبَي
+::ZOR//FICHE_MUSLIM_2547::

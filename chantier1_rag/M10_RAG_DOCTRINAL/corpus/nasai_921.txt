@@ -1,0 +1,15 @@
+textid: nasai:921
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:921
+arabe: أَخْبَرَنَا هِشَامُ بْنُ عَمَّارٍ، عَنْ صَدَقَةَ، عَنْ زَيْدِ بْنِ وَاقِدٍ، عَنْ حَرَامِ بْنِ حَكِيمٍ، عَنْ نَافِعِ بْنِ مَحْمُودِ بْنِ رَبِيعَةَ، عَنْعُبَادَةَ بْنِ الصَّامِتِ، قال: صَلَّى بِنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَعْضَ الصَّلَوَاتِ الَّتِي يُجْهَرُ فِيهَا بِالْقِرَاءَةِ فَقَالَ: لَا يَقْرَأَنَّ أَحَدٌ مِنْكُمْ إِذَا جَهَرْتُ بِالْقِرَاءَةِ إِلَّا بِأُمِّ الْقُرْآنِ .
+traduction: It was narrated that Ubadah bin As-Samit said: The Messenger of Allah (ﷺ) led us in one of the prayers in which the recitation is done out loud, and he said: 'None of you should recite when I recite out loud, apart from the Umm Al_quran (Al Fatihah).'
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هِشَامُ بْنُ عَمَّارٍ، عَنْ صَدَقَةَ، عَنْ زَيْدِ بْنِ وَاقِدٍ، عَنْ حَرَامِ بْنِ حَكِيمٍ، عَنْ نَافِعِ بْنِ مَحْمُودِ بْنِ رَبِيعَةَ، عَنْعُبَادَةَ بْنِ الصَّامِتِ، قال: صَلَّى بِنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَعْضَ الصَّلَوَاتِ الَّتِي يُجْهَرُ فِيهَا بِالْقِرَا
+::ZOR//FICHE_NASAI_921::

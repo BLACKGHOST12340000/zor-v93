@@ -1,0 +1,15 @@
+textid: nasai:312
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:312
+arabe: أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، قال: حَدَّثَنَا شُعَيْبُ بْنُ اللَّيْثِ، عَنْ أَبِيهِ، عَنْ جَعْفَرِ بْنِ رَبِيعَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ هُرْمُزَ، عَنْ عُمَيْرٍ مَوْلَى ابْنُ عَبَّاسٍ، أَنَّهُ سَمِعَهُ، يَقُولُ: أَقْبَلْتُ أَنَا وَعَبْدُ اللَّهِ بْنُ يَسَارٍ مَوْلَى مَيْمُونَةَ حَتَّى دَخَلْنَا عَلَى أَبِي جُهَيْمِ بْنِ الْحَارِثِ بْنِ الصِّمَّةِ الْأَنْصَارِيِّ، فَقَالَ أَبُو جُهَيْمٍ: أَقْبَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ نَحْوِ بِئْرِ الْجَمَلِ وَلَ
+traduction: It was narrated from 'Umair the freed slave of Ibn 'Abbas that he heard him say: Abdullah bin Yasar the freed slave of Maimunah, and I came and entered upon Abu Juhaim bin Al-Harith bin Al-Sammah Al-Ansari. Abu Juhaim said: 'The Messenger of Allah (ﷺ) came back from the direction of Bi'r Al-jamal and was met by a man who greeted him with Salam, but the Messenger of Allah (ﷺ) did not return the greeting until he turned to the wall and wiped his face and hands, then he returned the greeting.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، قال: حَدَّثَنَا شُعَيْبُ بْنُ اللَّيْثِ، عَنْ أَبِيهِ، عَنْ جَعْفَرِ بْنِ رَبِيعَةَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ هُرْمُزَ، عَنْ عُمَيْرٍ مَوْلَى ابْنُ عَبَّاسٍ، أَنَّهُ سَمِعَهُ، يَقُولُ: أَقْبَلْتُ أَنَا وَعَبْدُ اللَّهِ بْنُ يَسَارٍ مَوْلَى مَيْمُونَةَ حَت
+::ZOR//FICHE_NASAI_312::

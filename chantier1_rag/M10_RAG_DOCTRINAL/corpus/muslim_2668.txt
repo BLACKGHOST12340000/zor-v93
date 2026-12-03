@@ -1,0 +1,15 @@
+textid: muslim:2668
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2668
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا حَاتِمٌ يَعْنِي ابْنَ إِسْمَاعِيلَ، عَنْ يَزِيدَ بْنِ أَبِي عُبَيْدٍ، عَنْ سَلَمَةَ بْنِ الْأَكْوَعِ رَضِيَ اللهُ عَنْهُ، أَنَّهُ قَالَ: بَعَثَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَجُلًا مِنْ أَسْلَمَ يَوْمَ عَاشُورَاءَ، فَأَمَرَهُ أَنْ يُؤَذِّنَ فِي النَّاسِ: «مَنْ كَانَ لَمْ يَصُمْ، فَلْيَصُمْ وَمَنْ كَانَ أَكَلَ، فَلْيُتِمَّ صِيَامَهُ إِلَى اللَّيْلِ»
+traduction: Salama b. al-Akwa' (Allah be pleased with him) reported that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) sent a person of the tribe of Aslam on the day of 'Ashura and commanded him to declare to the people to observe fast in case they had not observed it, and to complete fast till evening if they had taken food
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا حَاتِمٌ يَعْنِي ابْنَ إِسْمَاعِيلَ، عَنْ يَزِيدَ بْنِ أَبِي عُبَيْدٍ، عَنْ سَلَمَةَ بْنِ الْأَكْوَعِ رَضِيَ اللهُ عَنْهُ، أَنَّهُ قَالَ: بَعَثَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَجُلًا مِنْ أَسْلَمَ يَوْمَ عَاشُورَاءَ، فَأَمَرَهُ أَنْ يُؤَذ
+::ZOR//FICHE_MUSLIM_2668::

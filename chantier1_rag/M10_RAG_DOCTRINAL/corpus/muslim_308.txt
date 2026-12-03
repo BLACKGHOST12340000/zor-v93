@@ -1,0 +1,15 @@
+textid: muslim:308
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:308
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ، حَدَّثَنَا وَهْبُ بْنُ جَرِيرٍ، حَدَّثَنَا أَبِي، قَالَ: سَمِعْتُ الْحَسَنَ، يَقُولُ: حَدَّثَنَا جُنْدَبُ بْنُ عَبْدِ اللهِ الْبَجَلِيُّ فِي هَذَا الْمَسْجِدِ، فَمَا نَسِينَا، وَمَا نَخْشَى أَنْ يَكُونَ كَذَبَ عَلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: خَرَجَ بِرَجُلٍ فِيمَنْ كَانَ قَبْلَكُمْ خُرَّاجٌ، فَذَكَرَ نَحْوَهُ
+traduction: It is reported on the authority of Hasan: Jundab b. 'Abdullah al-Bajali narrated this hadith in this mosque which we can neither forget and at the same time we have no apprehension that Jundab could attribute a lie to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). He (the Holy Prophet (PBUH)) observed: A person belonging to the people of the past suffered from a boil, and then the rest of the hadith was narrated.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ أَبِي بَكْرٍ الْمُقَدَّمِيُّ، حَدَّثَنَا وَهْبُ بْنُ جَرِيرٍ، حَدَّثَنَا أَبِي، قَالَ: سَمِعْتُ الْحَسَنَ، يَقُولُ: حَدَّثَنَا جُنْدَبُ بْنُ عَبْدِ اللهِ الْبَجَلِيُّ فِي هَذَا الْمَسْجِدِ، فَمَا نَسِينَا، وَمَا نَخْشَى أَنْ يَكُونَ كَذَبَ عَلَى رَسُولِ اللهِ صَلَّى اللهُ
+::ZOR//FICHE_MUSLIM_308::

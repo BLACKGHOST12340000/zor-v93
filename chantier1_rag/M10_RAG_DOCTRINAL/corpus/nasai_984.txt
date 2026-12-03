@@ -1,0 +1,15 @@
+textid: nasai:984
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:984
+arabe: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْحَارِثِ، عَنِ الضَّحَّاكِ بْنِ عُثْمَانَ، عَنْ بُكَيْرِ بْنِ عَبْدِ اللَّهِ بْنِ الْأَشَجِّ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ، قال: مَا صَلَّيْتُ وَرَاءَ أَحَدٍ أَشْبَهَ صَلَاةً بِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ فُلَانٍ فَصَلَّيْنَا وَرَاءَ ذَلِكَ الْإِنْسَانِ وَكَانَ يُطِيلُ الْأُولَيَيْنِ مِنَ الظُّهْرِ وَيُخَفِّفُ فِي الْأُخْرَيَيْنِ وَيُخَفِّفُ فِي الْعَصْرِ وَيَقْرَأُ
+traduction: It was narrated that Abu Hurairah said: I have never prayed behind anyone whose prayer more closely resembled that of the Messenger of Allah (ﷺ) than so-and-so. We prayed behind that person and he used to make the first two rak'ahs of Zuhr lengthy and the last two shorter, and he would make 'Asr shorter; in Maghrib he would recite the short Mufassal surahs. In Isha' he recited: 'By the sun and its brightness and similar surahs, and in subh he recited two lengthy surahs.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ الْحَارِثِ، عَنِ الضَّحَّاكِ بْنِ عُثْمَانَ، عَنْ بُكَيْرِ بْنِ عَبْدِ اللَّهِ بْنِ الْأَشَجِّ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ، قال: مَا صَلَّيْتُ وَرَاءَ أَحَدٍ أَشْبَهَ صَلَاةً بِرَسُولِ اللَّهِ صَ
+::ZOR//FICHE_NASAI_984::

@@ -1,0 +1,15 @@
+textid: muslim:2992
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2992
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَخْبَرَنَا اللَّيْثُ، ح وحَدَّثَنَا قُتَيْبَةُ - وَاللَّفْظُ لَهُ - حَدَّثَنَا لَيْثٌ، عَنْ نَافِعٍ، أَنَّ ابْنَ عُمَرَ، أَرَادَ الْحَجَّ عَامَ نَزَلَ الْحَجَّاجُ بِابْنِ الزُّبَيْرِ، فَقِيلَ لَهُ: إِنَّ النَّاسَ كَائِنٌ بَيْنَهُمْ قِتَالٌ، وَإِنَّا نَخَافُ أَنْ يَصُدُّوكَ، فَقَالَ: {لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللهِ أُسْوَةٌ} [الأحزاب: 21] حَسَنَةٌ أَصْنَعُ كَمَا صَنَعَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِنِّي أُشْهِدُكُمْ أَنِّي قَدْ أَوْجَبْ
+traduction: Nafi' reported that Ibn Umar intended to go for Hajj during the year when Hajjaj attacked Ibn Zubair. It was said to him: There is a state of war between people and we fear that they would detain you, whereupon he ('Abdullah b. Umar) said: Verily in the Messenger of Allah there is a model pattern for you. I would do as Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) did. I call you as witness that I have undertaken to perform 'Umra. He then set out until, when he reached the rear side of al-Baida
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَخْبَرَنَا اللَّيْثُ، ح وحَدَّثَنَا قُتَيْبَةُ - وَاللَّفْظُ لَهُ - حَدَّثَنَا لَيْثٌ، عَنْ نَافِعٍ، أَنَّ ابْنَ عُمَرَ، أَرَادَ الْحَجَّ عَامَ نَزَلَ الْحَجَّاجُ بِابْنِ الزُّبَيْرِ، فَقِيلَ لَهُ: إِنَّ النَّاسَ كَائِنٌ بَيْنَهُمْ قِتَالٌ، وَإِنَّا نَخَافُ أَنْ ي
+::ZOR//FICHE_MUSLIM_2992::

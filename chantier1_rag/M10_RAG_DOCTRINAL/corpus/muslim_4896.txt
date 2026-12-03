@@ -1,0 +1,15 @@
+textid: muslim:4896
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4896
+arabe: حَدَّثَنَا عَبْدُ اللهِ بْنُ عَوْنٍ الْهِلَالِيُّ، حَدَّثَنَا أَبُو إِسْحَاقَ الْفَزَارِيُّ إِبْرَاهِيمُ بْنُ مُحَمَّدٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا يَجْتَمِعَانِ فِي النَّارِ اجْتِمَاعًا يَضُرُّ أَحَدُهُمَا الْآخَرَ»، قِيلَ: مَنْ هُمْ يَا رَسُولَ اللهِ؟ قَالَ: «مُؤْمِنٌ قَتَلَ كَافِرًا، ثُمَّ سَدَّدَ»
+traduction: It has been narrated on the authority of Abu Huraira that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: No two such persons shall be together in Hell as if one of them is such that his presence hurts the other. It was asked: Messenger of Allah, who are they? He said: A believer who killed a disbeliever and (then) kept to the right path.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَبْدُ اللهِ بْنُ عَوْنٍ الْهِلَالِيُّ، حَدَّثَنَا أَبُو إِسْحَاقَ الْفَزَارِيُّ إِبْرَاهِيمُ بْنُ مُحَمَّدٍ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا يَجْتَمِعَانِ فِي النَّارِ اجْتِمَاعًا يَضُ
+::ZOR//FICHE_MUSLIM_4896::

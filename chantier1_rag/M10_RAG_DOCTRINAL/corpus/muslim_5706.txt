@@ -1,0 +1,15 @@
+textid: muslim:5706
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5706
+arabe: و حَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ حَدَّثَنَا شُعْبَةُ سَمِعْتُ هِشَامَ بْنَ زَيْدٍ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يُحَدِّثُ أَنَّ يَهُودِيَّةً جَعَلَتْ سَمًّا فِي لَحْمٍ ثُمَّ أَتَتْ بِهِ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِنَحْوِ حَدِيثِ خَالِدٍ
+traduction: Anas b. Malik reported that a Jewess brought poisoned meat and then served it to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ )
+grade: sahih
+chapitre: 40 - The Book of Greetings
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ حَدَّثَنَا شُعْبَةُ سَمِعْتُ هِشَامَ بْنَ زَيْدٍ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يُحَدِّثُ أَنَّ يَهُودِيَّةً جَعَلَتْ سَمًّا فِي لَحْمٍ ثُمَّ أَتَتْ بِهِ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِنَحْوِ حَدِيثِ خَالِد
+::ZOR//FICHE_MUSLIM_5706::

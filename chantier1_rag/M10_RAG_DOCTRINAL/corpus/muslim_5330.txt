@@ -1,0 +1,15 @@
+textid: muslim:5330
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5330
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى التَّمِيمِيُّ وَعَبْدُ اللَّهِ بْنُ عَوْنٍ الْهِلَالِيُّ قَالَ يَحْيَى أَخْبَرَنَا و قَالَ ابْنُ عَوْنٍ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ عَنْ أَبِيهِ عَنْ عَبْدِ اللَّهِ بْنِ جَعْفَرٍ قَالَ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَأْكُلُ الْقِثَّاءَ بِالرُّطَبِ
+traduction: Abdullah b. Ja'far reported: I saw Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) eating cucumber with fresh dates.
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى التَّمِيمِيُّ وَعَبْدُ اللَّهِ بْنُ عَوْنٍ الْهِلَالِيُّ قَالَ يَحْيَى أَخْبَرَنَا و قَالَ ابْنُ عَوْنٍ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ عَنْ أَبِيهِ عَنْ عَبْدِ اللَّهِ بْنِ جَعْفَرٍ قَالَ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَأْكُلُ الْقِثّ
+::ZOR//FICHE_MUSLIM_5330::

@@ -1,0 +1,15 @@
+textid: muslim:5628
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5628
+arabe: حَدَّثَنِي أَبُو الطَّاهِرِ أَخْبَرَنِي عَبْدُ اللَّهِ بْنُ وَهْبٍ حَدَّثَنِي عَمْرُو بْنُ الْحَارِثِ عَنْ بُكَيْرِ بْنِ الْأَشَجِّ أَنَّ بُسْرَ بْنَ سَعِيدٍ حَدَّثَهُ أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ يَقُولُ كُنَّا فِي مَجْلِسٍ عِنْدَ أُبَيِّ بْنِ كَعْبٍ فَأَتَى أَبُو مُوسَى الْأَشْعَرِيُّ مُغْضَبًا حَتَّى وَقَفَ فَقَالَ أَنْشُدُكُمْ اللَّهَ هَلْ سَمِعَ أَحَدٌ مِنْكُمْ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ الِاسْتِئْذَانُ ثَلَاثٌ فَإِنْ أُذِنَ لَكَ وَإِلَّا فَارْجِع
+traduction: Abd Sa'id Khudri reported: We were in the company of Ubayy b. Ka'b that Abu Musa Ash'ari came there in a state of anger. He stood (before us) and said: I ask you to bear witness in the name of Allah whether anyone amongst you heard Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: Permission (for entering the house) should be sought three times and if permission is granted to you (then get in). otherwise go back. Ubayy b. Ka'b said: What is the iiiatter? He said: I sought permission yest
+grade: sahih
+chapitre: 39 - The Book of Manners and Etiquette
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَبُو الطَّاهِرِ أَخْبَرَنِي عَبْدُ اللَّهِ بْنُ وَهْبٍ حَدَّثَنِي عَمْرُو بْنُ الْحَارِثِ عَنْ بُكَيْرِ بْنِ الْأَشَجِّ أَنَّ بُسْرَ بْنَ سَعِيدٍ حَدَّثَهُ أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ يَقُولُ كُنَّا فِي مَجْلِسٍ عِنْدَ أُبَيِّ بْنِ كَعْبٍ فَأَتَى أَبُو مُوسَى الْأَشْعَرِيُّ
+::ZOR//FICHE_MUSLIM_5628::

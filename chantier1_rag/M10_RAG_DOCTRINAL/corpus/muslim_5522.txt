@@ -1,0 +1,15 @@
+textid: muslim:5522
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5522
+arabe: و حَدَّثَنِيهِ مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ وَعَبْدُ الْأَعْلَى بِهَذَا الْإِسْنَادِ قَالَ ابْنُ الْمُثَنَّى وَزَادَ فِيهِ يُرِيدُ عَبْدَ الْأَعْلَى فَلَمْ يَأْمُرْنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِقَطْعِهِ
+traduction: Same as Hadees 5521
+grade: sahih
+chapitre: 38 - The Book of Clothes and Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِيهِ مُحَمَّدُ بْنُ الْمُثَنَّى حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ وَعَبْدُ الْأَعْلَى بِهَذَا الْإِسْنَادِ قَالَ ابْنُ الْمُثَنَّى وَزَادَ فِيهِ يُرِيدُ عَبْدَ الْأَعْلَى فَلَمْ يَأْمُرْنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِقَطْعِهِ
+::ZOR//FICHE_MUSLIM_5522::

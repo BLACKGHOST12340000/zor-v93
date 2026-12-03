@@ -1,0 +1,15 @@
+textid: muslim:5024
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5024
+arabe: وحَدَّثَنِيهِ أَبُو الطَّاهِرِ، أَخْبَرَنَا ابْنُ وَهْبٍ، ح وحَدَّثَنِي يَعْقُوبُ الدَّوْرَقِيُّ، وَأَحْمَدُ بْنُ عُثْمَانَ النَّوْفَلِيُّ، قَالَا: حَدَّثَنَا أَبُو عَاصِمٍ، كِلَاهُمَا عَنِ ابْنِ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ
+traduction: This hadith has hen transmitted on the authority of Ibn Juraij.
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ أَبُو الطَّاهِرِ، أَخْبَرَنَا ابْنُ وَهْبٍ، ح وحَدَّثَنِي يَعْقُوبُ الدَّوْرَقِيُّ، وَأَحْمَدُ بْنُ عُثْمَانَ النَّوْفَلِيُّ، قَالَا: حَدَّثَنَا أَبُو عَاصِمٍ، كِلَاهُمَا عَنِ ابْنِ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ
+::ZOR//FICHE_MUSLIM_5024::

@@ -1,0 +1,15 @@
+textid: ibnmajah:3789
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3789
+arabe: حدثنا علي بن محمد حدثنا وكيع عن سفيان عن أبي قيس الأودي عن عمرو بن ميمون عن أبي مسعود الأنصاري قال: قال رسول الله صلى الله عليه وسلم: «الله أحد الواحد الصمد تعدل ثلث القرآن».
+traduction: It was narrated that Abu Masud Al Ansari said: The Messenger of Allah(ﷺ) said: Allahu ahad, Al-Wahidus-Samad [Allah (the) One, the One the Self-Sufficient Master] is equivalent to one third of the Quran.
+grade: sahih
+chapitre: 35 - Etiquette
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا علي بن محمد حدثنا وكيع عن سفيان عن أبي قيس الأودي عن عمرو بن ميمون عن أبي مسعود الأنصاري قال: قال رسول الله صلى الله عليه وسلم: «الله أحد الواحد الصمد تعدل ثلث القرآن».
+::ZOR//FICHE_IBNMAJAH_3789::

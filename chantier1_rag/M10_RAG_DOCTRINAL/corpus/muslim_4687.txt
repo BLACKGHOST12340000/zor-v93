@@ -1,0 +1,15 @@
+textid: muslim:4687
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4687
+arabe: وَحَدَّثَنَاهُ عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ الْعَبْدِيُّ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أُمَيَّةَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ يَزِيدَ بْنِ هُرْمُزَ، قَالَ: كَتَبَ نَجْدَةُ إِلَى ابْنِ عَبَّاسٍ، وَسَاقَ الْحَدِيثَ بِمِثْلِهِ. قَالَ أَبُو إِسْحَاقَ: حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ، حَدَّثَنَا سُفْيَانُ، بِهَذَا الْحَدِيثِ بِطُولِهِ
+traduction: This hadith has been narrated on the authority of Yazid b. Hurmuz through another chain of transmitters.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ الْعَبْدِيُّ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ أُمَيَّةَ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ يَزِيدَ بْنِ هُرْمُزَ، قَالَ: كَتَبَ نَجْدَةُ إِلَى ابْنِ عَبَّاسٍ، وَسَاقَ الْحَدِيثَ بِمِثْلِهِ. قَالَ أَبُو إِسْحَاقَ: حَدَّثَنِي عَبْدُ 
+::ZOR//FICHE_MUSLIM_4687::

@@ -1,0 +1,15 @@
+textid: muslim:6429
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6429
+arabe: حَدَّثَنَا هَدَّابُ بْنُ خَالِدٍ، حَدَّثَنَا سُلَيْمَانُ بْنُ الْمُغِيرَةِ، حَدَّثَنَا حُمَيْدُ بْنُ هِلَالٍ، عَنْ عَبْدِ اللهِ بْنِ الصَّامِتِ، قَالَ: قَالَ أَبُو ذَرٍّ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «غِفَارُ غَفَرَ اللهُ لَهَا، وَأَسْلَمُ سَالَمَهَا اللهُ»
+traduction: Abu Dharr reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: Go to your people and say that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) says: Ghifar (is a tribe) to whom Allah granted pardon, and Aslam (is the tribe) to whom Allah granted safety.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا هَدَّابُ بْنُ خَالِدٍ، حَدَّثَنَا سُلَيْمَانُ بْنُ الْمُغِيرَةِ، حَدَّثَنَا حُمَيْدُ بْنُ هِلَالٍ، عَنْ عَبْدِ اللهِ بْنِ الصَّامِتِ، قَالَ: قَالَ أَبُو ذَرٍّ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «غِفَارُ غَفَرَ اللهُ لَهَا، وَأَسْلَمُ سَالَمَهَا اللهُ»
+::ZOR//FICHE_MUSLIM_6429::

@@ -1,0 +1,15 @@
+textid: muslim:58
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:58
+arabe: وحَدَّثَنِي سَلَمَةُ بْنُ شَبِيبٍ، حَدَّثَنَا الْحُمَيْدِيُّ، حَدَّثَنَا سُفْيَانُ، قَالَ: سَمِعْتُ رَجُلًا سَأَلَ جَابِرًا عَنْ قَوْلِهِ عَزَّ وَجَلَّ [ص:21]: {فَلَنْ أَبْرَحَ الْأَرْضَ حَتَّى يَأْذَنَ لِي أَبِي أَوْ يَحْكُمَ اللهُ لِي وَهُوَ خَيْرُ الْحَاكِمِينَ} [يوسف: 80]، فَقَالَ جَابِرٌ: «لَمْ يَجِئْ تَأْوِيلُ هَذِهِ»، قَالَ سُفْيَانُ: وَكَذَبَ، فَقُلْنَا لِسُفْيَانَ: وَمَا أَرَادَ بِهَذَا؟ فَقَالَ: إِنَّ الرَّافِضَةَ تَقُولُ: إِنَّ عَلِيًّا فِي السَّحَابِ، فَلَا نَخْرُجُ مَعَ مَنْ خَرَجَ 
+traduction: Salamah bin Shabīb narrated to me, al-Humaydī narrated to us, Sufyān narrated to us, he said, I heard a man ask Jābir about the verse: {Thus I will never depart from the land until my father permits me or Allah decides for me, and He is the best of Judges}[Yūsuf: 80]. Jābir said: ‘An interpretation has not come to me about these [verses]’. Sufyān said: ‘He lied’. We said to Sufyān: ‘What did he mean by this?’ [Sufyān] said: ‘Indeed the Rāfiḍah say, ‘Alī is in the clouds and we will not emerge al
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي سَلَمَةُ بْنُ شَبِيبٍ، حَدَّثَنَا الْحُمَيْدِيُّ، حَدَّثَنَا سُفْيَانُ، قَالَ: سَمِعْتُ رَجُلًا سَأَلَ جَابِرًا عَنْ قَوْلِهِ عَزَّ وَجَلَّ [ص:21]: {فَلَنْ أَبْرَحَ الْأَرْضَ حَتَّى يَأْذَنَ لِي أَبِي أَوْ يَحْكُمَ اللهُ لِي وَهُوَ خَيْرُ الْحَاكِمِينَ} [يوسف: 80]، فَقَالَ جَابِرٌ: «لَمْ
+::ZOR//FICHE_MUSLIM_58::

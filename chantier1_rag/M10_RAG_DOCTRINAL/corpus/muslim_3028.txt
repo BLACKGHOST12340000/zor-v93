@@ -1,0 +1,15 @@
+textid: muslim:3028
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3028
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا هُشَيْمٌ، عَنْ يَحْيَى بْنِ أَبِي إِسْحَاقَ، وَعَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ، وَحُمَيْدٍ، أَنَّهُمْ سَمِعُوا أَنَسًا رَضِيَ اللهُ عَنْهُ، قَالَ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَهَلَّ بِهِمَا جَمِيعًا: لَبَّيْكَ عُمْرَةً وَحَجًّا، لَبَّيْكَ عُمْرَةً وَحَجًّا
+traduction: Anas (Allah be pleased with him) reported: I heard Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) pronouncing Talbiya for both simultaneously, Talbiya for 'Umra and Hajj. Talbiya for Uwra and Hajj (he performed both Hajj and Umra as a Qarin). In another version words are: I heard Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) pronouncing Talbiya for Umra and Hajj (simultaneously).
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا هُشَيْمٌ، عَنْ يَحْيَى بْنِ أَبِي إِسْحَاقَ، وَعَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ، وَحُمَيْدٍ، أَنَّهُمْ سَمِعُوا أَنَسًا رَضِيَ اللهُ عَنْهُ، قَالَ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَهَلَّ بِهِمَا جَمِيعًا: لَبَّيْكَ عُمْرَةً وَحَجًّا
+::ZOR//FICHE_MUSLIM_3028::

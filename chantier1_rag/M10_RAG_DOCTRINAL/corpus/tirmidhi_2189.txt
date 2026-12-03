@@ -1,0 +1,15 @@
+textid: tirmidhi:2189
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2189
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، حَدَّثَنَا أَنَسُ بْنُ مَالِكٍ، عَنِ أُسَيْدِ بْنِ حُضَيْرٍ، أَنَّ رَجُلًا مِنَ الْأَنْصَارِ، قَالَ: يَا رَسُولَ اللَّهِ، اسْتَعْمَلْتَ فُلَانًا وَلَمْ تَسْتَعْمِلْنِي، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّكُمْ سَتَرَوْنَ بَعْدِي أَثَرَةً، فَاصْبِرُوا حَتَّى تَلْقَوْنِي عَلَى الْحَوْضِ ، قَالَ أَبُو عِيسَى: وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Usaid bin Hudair said: A man from Ansar said, 'O Messenger of Allah! You appointed so-and-so and did not appoint me. So, the Prophet (PBUH)(s.a.w) said, 'After me you will see preferential treatment, so be patient till you meet me at Al-Hawd. '
+grade: sahih
+chapitre: 34 - Chapter on Al-Fitan
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، حَدَّثَنَا أَنَسُ بْنُ مَالِكٍ، عَنِ أُسَيْدِ بْنِ حُضَيْرٍ، أَنَّ رَجُلًا مِنَ الْأَنْصَارِ، قَالَ: يَا رَسُولَ اللَّهِ، اسْتَعْمَلْتَ فُلَانًا وَلَمْ تَسْتَعْمِلْنِي، فَقَالَ رَسُولُ اللَّهِ صَلَّى 
+::ZOR//FICHE_TIRMIDHI_2189::

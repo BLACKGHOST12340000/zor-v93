@@ -1,0 +1,15 @@
+textid: muslim:1322
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1322
+arabe: دَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ أَشْعَثَ، عَنْ أَبِيهِ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ بِهَذَا الْحَدِيثِ وَفِيهِ قَالَتْ: وَمَا صَلَّى صَلَاةً بَعْدَ ذَلِكَ إِلَّا سَمِعْتُهُ «يَتَعَوَّذُ مِنْ عَذَابِ الْقَبْرِ»
+traduction: Masruq reported this hadith on the authority of 'A'isha who said: Never did he (the Holy Prophet (PBUH)) say prayer after this in which I did not hear him seeking refuge from the torment of the grave.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: دَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ أَشْعَثَ، عَنْ أَبِيهِ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ بِهَذَا الْحَدِيثِ وَفِيهِ قَالَتْ: وَمَا صَلَّى صَلَاةً بَعْدَ ذَلِكَ إِلَّا سَمِعْتُهُ «يَتَعَوَّذُ مِنْ عَذَابِ الْقَبْرِ»
+::ZOR//FICHE_MUSLIM_1322::

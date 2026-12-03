@@ -1,0 +1,15 @@
+textid: muslim:6529
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6529
+arabe: حَدَّثَنَا أَبُو كَامِلٍ، حَدَّثَنَا يَزِيدُ يَعْنِي ابْنَ زُرَيْعٍ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، وَعَبْدُ بْنُ حُمَيْدٍ، كِلَاهُمَا عَنْ عَبْدِ الرَّزَّاقِ، جَمِيعًا عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ، أَمَّا رِوَايَةُ يَزِيدَ، عَنْهُ فَكَرِوَايَةِ سُفْيَانَ، عَنِ الزُّهْرِيِّ، يَذْكُرُ الْخِصَالَ الْأَرْبَعَةَ جَمِيعًا، وَأَمَّا حَدِيثُ عَبْدِ الرَّزَّاقِ «وَلَا تَحَاسَدُوا وَلَا تَقَاطَعُوا وَلَا تَدَابَرُوا»
+traduction: This hadith has been narrated through another chain of transmitters and the hadith transmitted on the authority of Abd al-Razziq (the words are): Neither nurse grudge nor sever (the ties of kinship), nor nurse enmity.
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كَامِلٍ، حَدَّثَنَا يَزِيدُ يَعْنِي ابْنَ زُرَيْعٍ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، وَعَبْدُ بْنُ حُمَيْدٍ، كِلَاهُمَا عَنْ عَبْدِ الرَّزَّاقِ، جَمِيعًا عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ، أَمَّا رِوَايَةُ يَزِيدَ، عَنْهُ فَكَرِوَايَةِ سُفْيَانَ، عَنِ الزّ
+::ZOR//FICHE_MUSLIM_6529::

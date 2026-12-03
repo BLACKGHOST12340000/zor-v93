@@ -1,0 +1,15 @@
+textid: nasai:2826
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2826
+arabe: أَخْبَرَنَا يُوسُفُ بْنُ حَمَّادٍ الْمَعْنِيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ بْنُ حَبِيبٍ، عَنْ شُعْبَةَ، عَنْ الْحَكَمِ، وَحَبِيبٌ وَهُوَ ابْنُ أَبِي ثَابِتٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ ابْنِ عَبَّاسٍ، أَنَّ الصَّعْبَ بْنَ جَثَّامَةَ أَهْدَى لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِمَارًا وَهُوَ مُحْرِمٌ فَرَدَّهُ عَلَيْهِ .
+traduction: It was narrated from Ibn Abbas: That As-Sab bin Jaththamah gave the Prophet some onager (meat) when he was in Ihram and he returned it to him.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يُوسُفُ بْنُ حَمَّادٍ الْمَعْنِيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ بْنُ حَبِيبٍ، عَنْ شُعْبَةَ، عَنْ الْحَكَمِ، وَحَبِيبٌ وَهُوَ ابْنُ أَبِي ثَابِتٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ ابْنِ عَبَّاسٍ، أَنَّ الصَّعْبَ بْنَ جَثَّامَةَ أَهْدَى لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِمَار
+::ZOR//FICHE_NASAI_2826::

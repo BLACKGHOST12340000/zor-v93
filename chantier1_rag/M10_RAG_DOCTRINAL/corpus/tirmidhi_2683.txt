@@ -1,0 +1,15 @@
+textid: tirmidhi:2683
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2683
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ سَعِيدِ بْنِ مَسْرُوقٍ، عَنِ ابْنِ أَشْوَعَ، عَنْ يَزِيدَ بْنِ سَلَمَةَ الْجُعْفِيِّ، قَالَ: قَالَ يَزِيدُ بْنُ سَلَمَةَ: يَا رَسُولَ اللَّهِ إِنِّي قَدْ سَمِعْتُ مِنْكَ حَدِيثًا كَثِيرًا أَخَافُ أَنْ يُنْسِيَنِي أَوَّلَهُ آخِرُهُ فَحَدِّثْنِي بِكَلِمَةٍ تَكُونُ جِمَاعًا، قَالَ: اتَّقِ اللَّهَ فِيمَا تَعْلَمُ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ لَيْسَ إِسْنَادُهُ بِمُتَّصِلٍ، وَهُوَ عِنْدِي مُرْسَلٌ، وَلَمْ يُدْرِكْ عِنْدِي ابْنُ أَشْوَعَ ي
+traduction: Narrated Ibn Ashwa: from Yazid bin Salamah Al-Ju'fi, he said: Yazid bin Salamah 'O Messenger of Allah! I heard so many narrations from you that I am afraid the last of them will cause me to forget the first of them. So narrate a statement to me that will encompass them.' So he said: 'Have Taqwa of Allah with what you learn.'
+grade: sahih
+chapitre: 42 - Chapter on Knowledge
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ سَعِيدِ بْنِ مَسْرُوقٍ، عَنِ ابْنِ أَشْوَعَ، عَنْ يَزِيدَ بْنِ سَلَمَةَ الْجُعْفِيِّ، قَالَ: قَالَ يَزِيدُ بْنُ سَلَمَةَ: يَا رَسُولَ اللَّهِ إِنِّي قَدْ سَمِعْتُ مِنْكَ حَدِيثًا كَثِيرًا أَخَافُ أَنْ يُنْسِيَنِي أَوَّلَهُ آخِرُهُ فَحَدِّثْنِي 
+::ZOR//FICHE_TIRMIDHI_2683::

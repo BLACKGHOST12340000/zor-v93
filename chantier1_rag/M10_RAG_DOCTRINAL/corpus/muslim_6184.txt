@@ -1,0 +1,15 @@
+textid: muslim:6184
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6184
+arabe: وحَدَّثَنِي عَبْدُ الْمَلِكِ بْنُ شُعَيْبِ بْنِ اللَّيْثِ، حَدَّثَنِي أَبِي، عَنْ جَدِّي، حَدَّثَنِي عُقَيْلُ بْنُ خَالِدٍ، عَنِ ابْنِ شِهَابٍ بِهَذَا الْإِسْنَادِ، قِصَّةَ الشَّاةِ وَالذِّئْبِ، وَلَمْ يَذْكُرْ قِصَّةَ الْبَقَرَةِ.
+traduction: This hadith has been narrated on the authority of Ibn Shihab with the same chain of transmitters, but there is no mention of the story pertaining to the ox.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي عَبْدُ الْمَلِكِ بْنُ شُعَيْبِ بْنِ اللَّيْثِ، حَدَّثَنِي أَبِي، عَنْ جَدِّي، حَدَّثَنِي عُقَيْلُ بْنُ خَالِدٍ، عَنِ ابْنِ شِهَابٍ بِهَذَا الْإِسْنَادِ، قِصَّةَ الشَّاةِ وَالذِّئْبِ، وَلَمْ يَذْكُرْ قِصَّةَ الْبَقَرَةِ.
+::ZOR//FICHE_MUSLIM_6184::

@@ -1,0 +1,15 @@
+textid: tirmidhi:1176
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1176
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ مَوْلَى آلِ طَلْحَةَ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّهُ طَلَّقَ امْرَأَتَهُ فِي الْحَيْضِ، فَسَأَلَ عُمَرُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: مُرْهُ فَلْيُرَاجِعْهَا ثُمَّ لِيُطَلِّقْهَا طَاهِرًا أَوْ حَامِلًا . قَالَ أَبُو عِيسَى: حَدِيثُ يُونُسَ بْنِ جُبَيْرٍ، عَنْ ابْنِ عُمَرَ، حَدِيثٌ حَسَنٌ صَحِيحٌ وَكَذَلِكَ حَدِيثُ سَالِمٍ، عَنْ ابْنِ عُمَرَ، وَقَدْ رُوِيَ هَذَا الْحَدِيثُ
+traduction: Salim narrated that: His father divorced his wife during her menses, so Umar asked the Prophet (PBUH) about that and he said: Tell him to take her back, then let him divorce her while she is pure or pregnant.
+grade: sahih
+chapitre: 14 - The Book on Divorce and Li'an
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ مَوْلَى آلِ طَلْحَةَ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنَّهُ طَلَّقَ امْرَأَتَهُ فِي الْحَيْضِ، فَسَأَلَ عُمَرُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: مُرْهُ فَلْيُرَاجِعْهَا ثُمَّ لِيُطَلِّق
+::ZOR//FICHE_TIRMIDHI_1176::

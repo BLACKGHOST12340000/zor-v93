@@ -1,0 +1,15 @@
+textid: muslim:2900
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2900
+arabe: حَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللهِ، حَدَّثَنَا الْأَسْوَدُ بْنُ عَامِرٍ، عَنْ زُهَيْرٍ، عَنْ أَبِي الزُّبَيْرِ، قَالَ: سَمِعْتُ سَعِيدَ بْنَ جُبَيْرٍ، يَقُولُ: قَالَ ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، وَقَصَتْ رَجُلًا رَاحِلَتُهُ، وَهُوَ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، «فَأَمَرَهُمْ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يَغْسِلُوهُ بِمَاءٍ وَسِدْرٍ وَأَنْ يَكْشِفُوا وَجْهَهُ - حَسِبْتُهُ قَالَ - وَرَأْسَهُ، فَإِنَّهُ يُبْعَثُ يَوْمَ الْقِيَامَةِ وَهُوَ يُه
+traduction: Sa`id b. Jubair reported on the authority of Ibn `Abbas (Allah be pleased with them) that the camel of a person broke his neck as he was in the company of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) commanded them (Companions) to wash him with water mixed (with the leaves of) the lote (tree) and to keep his face exposed; (he, the narrator) said: And his head (too), for he would be raised on the Day of Resurrection pronouncing Talbiya.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللهِ، حَدَّثَنَا الْأَسْوَدُ بْنُ عَامِرٍ، عَنْ زُهَيْرٍ، عَنْ أَبِي الزُّبَيْرِ، قَالَ: سَمِعْتُ سَعِيدَ بْنَ جُبَيْرٍ، يَقُولُ: قَالَ ابْنُ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، وَقَصَتْ رَجُلًا رَاحِلَتُهُ، وَهُوَ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، «فَ
+::ZOR//FICHE_MUSLIM_2900::

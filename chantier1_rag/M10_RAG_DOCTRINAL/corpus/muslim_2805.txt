@@ -1,0 +1,15 @@
+textid: muslim:2805
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2805
+arabe: وحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «يُهِلُّ أَهْلُ الْمَدِينَةِ، مِنْ ذِي الْحُلَيْفَةِ، وَأَهْلُ الشَّامِ، مِنَ الْجُحْفَةِ، وَأَهْلُ نَجْدٍ، مِنْ قَرْنٍ» قَالَ عَبْدُ اللهِ: وَبَلَغَنِي أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: «وَيُهِلُّ أَهْلُ الْيَمَنِ مِنْ يَلَمْلَمَ»
+traduction: Ibn 'Umar (Allah be pleased with them) reported that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: The people of Medina should enter upon the state of Ihram at Dhu'l-Hulaifa, and people of Syria at Juhfa, and people of Najd at Qarn (al-Manazil), and 'Abdullah (further) said: It has reached me that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) also caid: The people of Yemen should enter upon the state of Ihram at Yalamlam.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «يُهِلُّ أَهْلُ الْمَدِينَةِ، مِنْ ذِي الْحُلَيْفَةِ، وَأَهْلُ الشَّامِ، مِنَ الْجُحْفَةِ، وَأَهْلُ نَجْدٍ، مِنْ قَرْنٍ»
+::ZOR//FICHE_MUSLIM_2805::

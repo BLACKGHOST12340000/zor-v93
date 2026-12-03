@@ -1,0 +1,15 @@
+textid: nasai:5318
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5318
+arabe: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ وَهُوَ ابْنُ الْحَارِثِ، قَالَ: حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، أَنَّ خَالِدَ بْنَ مَعْدَانَ أَخْبَرَهُ، أَنَّ جُبَيْرَ بْنَ نُفَيْرٍ أَخْبَرَهُ: أَنَّ عَبْدَ اللَّهِ بْنَ عَمْرٍو، أخبَرهُ: أَنَّهُ رَآهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَعَلَيْهِ ثَوْبَانِ مُعَصْفَرَانِ، فَقَالَ: هَذِهِ ثِيَابُ الْكُفَّارِ، فَلَا تَلْبَسْهَا .
+traduction: Abdullah bin 'Amr narrated that: The Messenger of Allah [SAW] saw him wearing two garments dyed with safflower and he said: This is the clothing of disbelievers; do not wear it.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ وَهُوَ ابْنُ الْحَارِثِ، قَالَ: حَدَّثَنَا هِشَامٌ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، عَنْ مُحَمَّدِ بْنِ إِبْرَاهِيمَ، أَنَّ خَالِدَ بْنَ مَعْدَانَ أَخْبَرَهُ، أَنَّ جُبَيْرَ بْنَ نُفَيْرٍ أَخْبَرَهُ: أَنَّ عَبْدَ اللَّهِ بْنَ عَمْرٍو
+::ZOR//FICHE_NASAI_5318::

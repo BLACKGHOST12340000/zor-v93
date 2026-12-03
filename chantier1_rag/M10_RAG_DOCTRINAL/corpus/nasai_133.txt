@@ -1,0 +1,15 @@
+textid: nasai:133
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:133
+arabe: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، قال: حَدَّثَنَا عَلْقَمَةُ بْنُ مَرْثَدٍ، عَنْ ابْنِ بُرَيْدَةَ، عَنْأَبِيهِ، قال: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَوَضَّأُ لِكُلِّ صَلَاةٍ، فَلَمَّا كَانَ يَوْمُ الْفَتْحِ صَلَّى الصَّلَوَاتِ بِوُضُوءٍ وَاحِدٍ. فَقَالَ لَهُ عُمَرُ: فَعَلْتَ شَيْئًا لَمْ تَكُنْ تَفْعَلُهُ، قَالَ: عَمْدًا فَعَلْتُهُ يَا عُمَرُ .
+traduction: It was narrated from Ibn Buraidah that his father said: The Messenger of Allah (ﷺ) used to perform Wudu' for every prayer. One the day of the Conquest (of Makkah), he offered all the prayers with one Wudu'. 'Umar said to him: 'You have done something that you never did before.' He said: 'I did that deliberately, O 'Umar.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، قال: حَدَّثَنَا عَلْقَمَةُ بْنُ مَرْثَدٍ، عَنْ ابْنِ بُرَيْدَةَ، عَنْأَبِيهِ، قال: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَوَضَّأُ لِكُلِّ صَلَاةٍ، فَلَمَّا كَانَ يَوْمُ الْفَتْحِ صَلَّى الصَّلَوَ
+::ZOR//FICHE_NASAI_133::

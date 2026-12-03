@@ -1,0 +1,15 @@
+textid: nasai:1660
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1660
+arabe: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، قال: حَدَّثَنَا مَنْصُورٌ، عَنْ هِلَالِ بْنِ يَسَافٍ، عَنْ أَبِي يَحْيَى، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قال: رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي جَالِسًا، فَقُلْتُ: حُدِّثْتُ أَنَّكَ قُلْتَ: إِنَّ صَلَاةَ الْقَاعِدِ عَلَى النِّصْفِ مِنْ صَلَاةِ الْقَائِمِ ، وَأَنْتَ تُصَلِّي قَاعِدًا، قَالَ: أَجَلْ، وَلَكِنِّي لَسْتُ كَأَحَدٍ مِنْكُمْ .
+traduction: It was narrated that 'Abdullah bin 'Amr said: I saw the Prophet (ﷺ) praying sitting down and I said: 'I was told that you said that the prayer of one who is sitting down is worth half of the prayer of the one who is standing up.' He said: 'Yes indeed, but I am not like any one of you.'
+grade: sahih
+chapitre: 20 - The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، قال: حَدَّثَنَا مَنْصُورٌ، عَنْ هِلَالِ بْنِ يَسَافٍ، عَنْ أَبِي يَحْيَى، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قال: رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي جَالِسًا، فَقُلْتُ: حُدِّثْتُ أَنَّكَ قُ
+::ZOR//FICHE_NASAI_1660::

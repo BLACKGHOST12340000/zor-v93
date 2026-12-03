@@ -1,0 +1,15 @@
+textid: malik:805
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:805
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم بَعَثَ أَبَا رَافِعٍ وَرَجُلاً مِنَ الأَنْصَارِ فَزَوَّجَاهُ مَيْمُونَةَ بِنْتَ الْحَارِثِ وَرَسُولُ اللَّهِ صلى الله عليه وسلم بِالْمَدِينَةِ قَبْلَ أَنْ يَخْرُجَ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik, from Rabia ibn Abi Abd ar-Rahman,\nfrom Sulayman ibn Yasar, that the Messenger of Allah, may Allah bless\nhim and grant him peace, sent Abu Rafi and a man of the Ansar to\narrange his marriage to Maymuna bint al-Harith, and the Messenger of\nAllah, may Allah bless him and grant him peace, was in Madina before\nhe had left for umra.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ رَبِيعَةَ بْنِ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم بَعَثَ أَبَا رَافِعٍ وَرَجُلاً مِنَ الأَنْصَارِ فَزَوَّجَاهُ مَيْمُونَةَ بِنْتَ الْحَارِثِ وَرَسُولُ اللَّهِ صلى الله عليه وسلم بِالْمَدِينَةِ قَبْل
+::ZOR//FICHE_MALIK_805::

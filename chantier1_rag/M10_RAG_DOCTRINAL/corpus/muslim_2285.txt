@@ -1,0 +1,15 @@
+textid: muslim:2285
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2285
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ حَدَّثَنَا عَبْدُ الرَّزَّاقِ عَنْ مَعْمَرٍ عَنْ إِسْمَعِيلَ بْنِ أُمَيَّةَ قَالَ أَخْبَرَنِي عِيَاضُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ أَبِي سَرْحٍ أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ يَقُولُ كُنَّا نُخْرِجُ زَكَاةَ الْفِطْرِ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِينَا عَنْ كُلِّ صَغِيرٍ وَكَبِيرٍ حُرٍّ وَمَمْلُوكٍ مِنْ ثَلَاثَةِ أَصْنَافٍ صَاعًا مِنْ تَمْرٍ صَاعًا مِنْ أَقِطٍ صَاعًا مِنْ شَعِيرٍ فَلَمْ نَزَلْ نُخْرِجُهُ كَذَلِكَ حَتَّى 
+traduction: Sa'd b. Abu Sarh heard Abu Sa'id al-Khudri as saying: We, on behalf of young or old, free or slave, used to take out the Zakat of Fitr while the Messenger of Allah (may peace he upon him) was among us, in three kinds, one sa' of dates, one sa' of cheese, or one sa' of barley, and we continued to take that out till the time of Mu'awiya, for he saw that two mudds of wheat were equal to one sa' of dates. Abu Sa'id sald: I would continue to take that out as before (i e. one sa' of wheat).
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ حَدَّثَنَا عَبْدُ الرَّزَّاقِ عَنْ مَعْمَرٍ عَنْ إِسْمَعِيلَ بْنِ أُمَيَّةَ قَالَ أَخْبَرَنِي عِيَاضُ بْنُ عَبْدِ اللَّهِ بْنِ سَعْدِ بْنِ أَبِي سَرْحٍ أَنَّهُ سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ يَقُولُ كُنَّا نُخْرِجُ زَكَاةَ الْفِطْرِ وَرَسُولُ اللَّهِ صَلَّى اللَّ
+::ZOR//FICHE_MUSLIM_2285::

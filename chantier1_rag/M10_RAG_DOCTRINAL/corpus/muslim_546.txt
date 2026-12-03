@@ -1,0 +1,15 @@
+textid: muslim:546
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:546
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ جَمِيعًا عَنْ وَكِيعٍ قَالَ أَبُو كُرَيْبٍ: حَدَّثَنَا وَكِيعٌ، عَنْ مِسْعَرٍ، عَنْ جَامِعِ بْنِ شَدَّادٍ أَبِي صَخْرَةَ، قَالَ: سَمِعْتُ حُمْرَانَ بْنَ أَبَانَ، قَالَ: كُنْتُ أَضَعُ لِعُثْمَانَ طَهُورَهُ فَمَا أَتَى عَلَيْهِ يَوْمٌ إِلَّا وَهُوَ يُفِيضُ عَلَيْهِ نُطْفَةً وَقَالَ عُثْمَانُ: حَدَّثَنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عِنْدَ انْصِرَافِنَا مِنْ صَلَاتِنَا هَذِهِ - قَالَ مِسْعَرٌ: أُرَاه
+traduction: Humran b. Aban reported: I used to fetch water for 'Uthman for his purification. Never was there a day that he did not take a bath with a small quantity of water. And Uthman said: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) at the time of our returning from our prayer told us (certain things pertaining to purification). Mis'ar said: I find that it was afternoon prayer. He said: I do not know whether I should tell you a thing or keep quiet. We said: Messenger of Allah, tell us if it is go
+grade: sahih
+chapitre: 2 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ جَمِيعًا عَنْ وَكِيعٍ قَالَ أَبُو كُرَيْبٍ: حَدَّثَنَا وَكِيعٌ، عَنْ مِسْعَرٍ، عَنْ جَامِعِ بْنِ شَدَّادٍ أَبِي صَخْرَةَ، قَالَ: سَمِعْتُ حُمْرَانَ بْنَ أَبَانَ، قَالَ: كُنْتُ أَضَعُ لِعُثْمَانَ طَهُورَهُ فَمَا أَتَى 
+::ZOR//FICHE_MUSLIM_546::

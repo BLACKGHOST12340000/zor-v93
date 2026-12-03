@@ -1,0 +1,15 @@
+textid: muslim:3534
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3534
+arabe: وَفِي رِوَايَةِ ابْنِ نُمَيْرٍ قَالَ مَنْصُورٌ أُرَاهُ قَالَ   بِاسْمِ اللَّهِ   .
+traduction: This hadith is narrated through another chain of transmitters and there is no mention of (the words) Bismillah (In the name of Allah) in it.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَفِي رِوَايَةِ ابْنِ نُمَيْرٍ قَالَ مَنْصُورٌ أُرَاهُ قَالَ   بِاسْمِ اللَّهِ   .
+::ZOR//FICHE_MUSLIM_3534::

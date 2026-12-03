@@ -1,0 +1,15 @@
+textid: ibnmajah:1102
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1102
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، قَالَ: كُنَّا نُجَمِّعُ، ثُمَّ نَرْجِعُ فَنَقِيلُ .
+traduction: It was narrated that Anas said: “We used to perform the Friday (prayer), then we would return for a nap (Qailulah).”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، قَالَ: كُنَّا نُجَمِّعُ، ثُمَّ نَرْجِعُ فَنَقِيلُ .
+::ZOR//FICHE_IBNMAJAH_1102::

@@ -1,0 +1,15 @@
+textid: muslim:3639
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3639
+arabe: وَحَدَّثَنَاهُ قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، قَالَ: قَالَ لِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «هَلْ نَكَحْتَ يَا جَابِرُ؟» وَسَاقَ الْحَدِيثَ إِلَى قَوْلِهِ: امْرَأَةً تَقُومُ عَلَيْهِنَّ وَتَمْشُطُهُنَّ، قَالَ: «أَصَبْتَ» وَلَمْ يَذْكُرْ مَا بَعْدَهُ
+traduction: Jabir b. 'Abdullah (Allah be pleased with them) reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said to me: Jabir, have you married? The rest of the hadith is the same up to (the words): The woman would look after them and comb them. He (Allah's Messenger), said: You did well. But no mention is made of the subsequent portion.
+grade: sahih
+chapitre: 18 - The Book of Suckling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، قَالَ: قَالَ لِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «هَلْ نَكَحْتَ يَا جَابِرُ؟» وَسَاقَ الْحَدِيثَ إِلَى قَوْلِهِ: امْرَأَةً تَقُومُ عَلَيْهِنَّ وَتَمْشُطُهُنَّ، قَالَ: «أَصَبْتَ»
+::ZOR//FICHE_MUSLIM_3639::

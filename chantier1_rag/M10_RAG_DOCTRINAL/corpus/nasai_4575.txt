@@ -1,0 +1,15 @@
+textid: nasai:4575
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4575
+arabe: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، وَإِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَا: حَدَّثَنَا يَزِيدُ وَهُوَ ابْنُ زُرَيْعٍ، قَالَ: حَدَّثَنَا ابْنُ عَوْنٍ، عَنْ نَافِعٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: بَصُرَ عَيْنِي وَسَمِعَ أُذُنِي مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرَ النَّهْيَ عَنِ الذَّهَبِ بِالذَّهَبِ، وَالْوَرِقِ بِالْوَرِقِ، إِلَّا سَوَاءً بِسَوَاءٍ، مِثْلًا بِمِثْلٍ، وَلَا تَبِيعُوا غَائِبًا بِنَاجِزٍ، وَلَا تُشِفُّوا أَحَدَهُمَا عَلَى الْآخَرِ .
+traduction: It was narrated that Abu Saeed Al-Khudri said: My eyes saw and my ears heard the Messenger of Allah. And he mentioned the prohibition of (selling) gold for gold and silver for silver, unless it is equal amounts, like for like. And do not sell it in return for something to be paid later, and do not differentiate.
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، وَإِسْمَاعِيل بْنُ مَسْعُودٍ، قَالَا: حَدَّثَنَا يَزِيدُ وَهُوَ ابْنُ زُرَيْعٍ، قَالَ: حَدَّثَنَا ابْنُ عَوْنٍ، عَنْ نَافِعٍ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: بَصُرَ عَيْنِي وَسَمِعَ أُذُنِي مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرَ
+::ZOR//FICHE_NASAI_4575::

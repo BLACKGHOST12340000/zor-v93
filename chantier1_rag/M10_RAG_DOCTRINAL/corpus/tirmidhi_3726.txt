@@ -1,0 +1,15 @@
+textid: tirmidhi:3726
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3726
+arabe: حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ الْكُوفِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنِ الْأَجْلَحِ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: دَعَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلِيًّا يَوْمَ الطَّائِفِ فَانْتَجَاهُ، فَقَالَ النَّاسُ: لَقَدْ طَالَ نَجْوَاهُ مَعَ ابْنِ عَمِّهِ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا انْتَجَيْتُهُ وَلَكِنَّ اللَّهَ انْتَجَاهُ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ غَرِيبٌ، لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ الْأَجْلَ
+traduction: Narrated Jabir: The Messenger of Allah (ﷺ) called 'Ali on the Day (of the battle) of At-Ta'if, and spoke privately with him, so the people said: 'His private conversation with his cousin has grown lengthy.' So the Messenger of Allah (ﷺ) said: 'I did not speak privately with him, rather Allah spoke privately with him.'
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ الْكُوفِيُّ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنِ الْأَجْلَحِ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: دَعَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلِيًّا يَوْمَ الطَّائِفِ فَانْتَجَاهُ، فَقَالَ النَّاسُ: لَقَدْ طَالَ نَجْوَاهُ مَعَ ابْنِ عَم
+::ZOR//FICHE_TIRMIDHI_3726::

@@ -1,0 +1,15 @@
+textid: muslim:24
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:24
+arabe: حَدَّثَنَا حَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا ابْنُ إِدْرِيسَ، عَنِ الْأَعْمَشِ، عَنْ أَبِي إِسْحَاقَ، قَالَ: لَمَّا أَحْدَثُوا تِلْكَ الْأَشْيَاءَ بَعْدَ عَلِيٍّ رَضِيَ اللهُ عَنْهُ، قَالَ رَجُلٌ مِنْ أَصْحَابِ عَلِيٍّ: قَاتَلَهُمُ اللهُ، أَيَّ عِلْمٍ أَفْسَدُوا
+traduction: Who said: ‘When they narrated these things after Alī, may Allah be pleased with him, a man from the companions of Alī said: ‘May Allah curse them. Did they corrupt every [type of] knowledge!?’
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا حَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا ابْنُ إِدْرِيسَ، عَنِ الْأَعْمَشِ، عَنْ أَبِي إِسْحَاقَ، قَالَ: لَمَّا أَحْدَثُوا تِلْكَ الْأَشْيَاءَ بَعْدَ عَلِيٍّ رَضِيَ اللهُ عَنْهُ، قَالَ رَجُلٌ مِنْ أَصْحَابِ عَلِيٍّ: قَاتَلَهُمُ اللهُ، أَيَّ عِلْمٍ أَف
+::ZOR//FICHE_MUSLIM_24::

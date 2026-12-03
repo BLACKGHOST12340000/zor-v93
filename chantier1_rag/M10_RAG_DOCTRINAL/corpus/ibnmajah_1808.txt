@@ -1,0 +1,15 @@
+textid: ibnmajah:1808
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1808
+arabe: حَدَّثَنَا عِيسَى بْنُ حَمَّادٍ الْمِصْرِيُّ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ سَعْدِ بْنِ سِنَانٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْمُعْتَدِي فِي الصَّدَقَةِ كَمَانِعِهَا .
+traduction: Anas bin Malik narrated that: the Messenger of Allah said: “The one who is unjust in Sadaqah is like the one who withholds it.”
+grade: sahih
+chapitre: 10 - The Chapter Regarding Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عِيسَى بْنُ حَمَّادٍ الْمِصْرِيُّ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، عَنْ سَعْدِ بْنِ سِنَانٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْمُعْتَدِي فِي الصَّدَقَةِ كَمَانِعِهَا .
+::ZOR//FICHE_IBNMAJAH_1808::

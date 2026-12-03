@@ -1,0 +1,15 @@
+textid: muslim:5040
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5040
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنِ الشَّيْبَانِيِّ، عَنْ يَزِيدَ بْنِ الْأَصَمِّ، قَالَ: دَعَانَا عَرُوسٌ بِالْمَدِينَةِ فَقَرَّبَ إِلَيْنَا ثَلَاثَةَ عَشَرَ ضَبًّا، فَآكِلٌ وَتَارِكٌ، فَلَقِيتُ ابْنَ عَبَّاسٍ مِنَ الْغَدِ، فَأَخْبَرْتُهُ، فَأَكْثَرَ الْقَوْمُ حَوْلَهُ حَتَّى قَالَ بَعْضُهُمْ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ «لَا آكُلُهُ، وَلَا أَنْهَى عَنْهُ، وَلَا أُحَرِّمُهُ»، فَقَالَ ابْنُ عَبَّاسٍ: بِئْسَ مَا قُلْتُمْ، مَا
+traduction: Yazid b. al-Asamm reported: A newly wedded person of Medina invited us to a wedding feast, and he served us thirteen lizards. There were those who ate it and those who abandoned it. I met Ibn 'Abbas the next day, and informed him (about this) in the presence of many persons. Some of them said that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had observed: I neither eat it nor forbid (anyone) from eating it, nor declare it to be unlawful. Thereupon Ibn 'Abbas said: Sad it is what you say! 
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنِ الشَّيْبَانِيِّ، عَنْ يَزِيدَ بْنِ الْأَصَمِّ، قَالَ: دَعَانَا عَرُوسٌ بِالْمَدِينَةِ فَقَرَّبَ إِلَيْنَا ثَلَاثَةَ عَشَرَ ضَبًّا، فَآكِلٌ وَتَارِكٌ، فَلَقِيتُ ابْنَ عَبَّاسٍ مِنَ الْغَدِ، فَأَخْبَرْتُهُ، فَأَكْثَرَ 
+::ZOR//FICHE_MUSLIM_5040::

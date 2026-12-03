@@ -1,0 +1,15 @@
+textid: nasai:4283
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4283
+arabe: أَخْبَرَنَا وَهْبُ بْنُ بَيَانٍ، قَالَ: حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ: أَخْبَرَنِي يُونُسُ، قَالَ: قَالَ ابْنُ شِهَابٍ: حَدَّثَنِي سَالِمُ بْنُ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَافِعًا صَوْتَهُ: يَأْمُرُ بِقَتْلِ الْكِلَابِ، فَكَانَتِ الْكِلَابُ تُقْتَلُ إِلَّا كَلْبَ صَيْدٍ، أَوْ مَاشِيَةٍ .
+traduction: Salim bin 'Abdullah narrated that his father said: I heard the Messenger of Allah raise his voice with the command to kill dogs. All dogs were to be killed except dogs used for hunting or herding livestock.
+grade: sahih
+chapitre: 43 - The Book of Hunting and Slaughtering
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا وَهْبُ بْنُ بَيَانٍ، قَالَ: حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ: أَخْبَرَنِي يُونُسُ، قَالَ: قَالَ ابْنُ شِهَابٍ: حَدَّثَنِي سَالِمُ بْنُ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَافِعًا صَوْتَهُ: يَأْمُرُ بِقَتْلِ الْكِلَابِ، فَكَانَتِ 
+::ZOR//FICHE_NASAI_4283::

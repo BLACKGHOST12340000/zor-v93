@@ -1,0 +1,15 @@
+textid: muslim:6229
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6229
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ يَعْنِي ابْنَ أَبِي حَازِمٍ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، قَالَ: اسْتُعْمِلَ عَلَى الْمَدِينَةِ رَجُلٌ مِنْ آلِ مَرْوَانَ قَالَ: فَدَعَا سَهْلَ بْنَ سَعْدٍ، فَأَمَرَهُ أَنْ يَشْتِمَ عَلِيًّا قَالَ: فَأَبَى سَهْلٌ فَقَالَ لَهُ: أَمَّا إِذْ أَبَيْتَ فَقُلْ: لَعَنَ اللهُ أَبَا التُّرَابِ فَقَالَ سَهْلٌ: مَا كَانَ لِعَلِيٍّ اسْمٌ أَحَبَّ إِلَيْهِ مِنْ أَبِي التُّرَابِ، وَإِنْ كَانَ لَيَفْرَحُ إِذَا دُعِيَ بِهَا، فَقَالَ
+traduction: Sahl b. Sa`d reported that a person from the offspring of Marwan was appointed as the governor of Medina. He called Sahl b. Sa`d and ordered him to abuse `Ali. Sahl refused to do that. He (the governor) said to him: If you do not agree to it (at least) say: May Allah curse Abu Turab. Sahl said: There was no name dearer to `Ali than Abu Turab (for it was given to him by the Prophet (PBUH) himself) and he felt delighted when he was called by this name. He (the governor) said to him: Narrate to us 
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ الْعَزِيزِ يَعْنِي ابْنَ أَبِي حَازِمٍ، عَنْ أَبِي حَازِمٍ، عَنْ سَهْلِ بْنِ سَعْدٍ، قَالَ: اسْتُعْمِلَ عَلَى الْمَدِينَةِ رَجُلٌ مِنْ آلِ مَرْوَانَ قَالَ: فَدَعَا سَهْلَ بْنَ سَعْدٍ، فَأَمَرَهُ أَنْ يَشْتِمَ عَلِيًّا قَالَ: فَأَبَى سَهْلٌ فَقَال
+::ZOR//FICHE_MUSLIM_6229::

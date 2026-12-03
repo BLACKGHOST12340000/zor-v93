@@ -1,0 +1,15 @@
+textid: muslim:4503
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4503
+arabe: وحَدَّثَنِي إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا حَبَّانُ بْنُ هِلَالٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، وَرَبِيعَةُ الرَّأْيِ بْنُ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ يَزِيدَ، مَوْلَى الْمُنْبَعِثِ، عَنْ زَيْدِ بْنِ خَالِدٍ الْجُهَنِيِّ، أَنَّ رَجُلًا سَأَلَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، عَنْ ضَالَّةِ الْإِبِلِ، زَادَ رَبِيعَةُ: فَغَضِبَ حَتَّى احْمَرَّتْ وَجْنَتَاهُ، وَاقْتَصَّ الْحَدِيثَ بِنَحْوِ حَدِيثِهِمْ، وَزَادَ: فَإِنْ جَاءَ صَاحِبُهَا فَعَرَ
+traduction: Zaid b. Khalid al-Juhani reported: A person asked Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) about a lost camel; Rabi'a made this addition: He (the Holy Prophet (PBUH)) was so much annoyed that his cheeks became red. The rest of the hadith is the same. He (the narrator) made this addition: If its (that of the article) owner comes and he recognises the bag (which contained it) and its number, and the strap. then give that to them, but if not, then it is for you.
+grade: sahih
+chapitre: 32 - The Book Of Lost Property
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا حَبَّانُ بْنُ هِلَالٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، وَرَبِيعَةُ الرَّأْيِ بْنُ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ يَزِيدَ، مَوْلَى الْمُنْبَعِثِ، عَنْ زَيْدِ بْنِ خَالِدٍ الْجُهَنِيِّ، أَنَّ رَجُلًا سَأَلَ النَّبِيّ
+::ZOR//FICHE_MUSLIM_4503::

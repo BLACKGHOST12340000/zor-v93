@@ -1,0 +1,17 @@
+textid: malik:142
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:142
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ قَالَ دَخَلَ أَعْرَابِيٌّ الْمَسْجِدَ فَكَشَفَ عَنْ فَرْجِهِ لِيَبُولَ فَصَاحَ النَّاسُ بِهِ حَتَّى عَلاَ الصَّوْتُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ اتْرُكُوهُ ‏"‏ ‏.‏ فَتَرَكُوهُ فَبَالَ ثُمَّ أَمَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِذَنُوبٍ مِنْ مَاءٍ فَصُبَّ عَلَى ذَلِكَ الْمَكَانِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Yahya ibn Said said, "A\nBedouin came into the mosque and uncovered his private parts to\nurinate. The people called out to him and began to raise their voices\nbut the Messenger of Allah, may Allah bless him and grant him peace,\nsaid ,\'Let him be. \'So they let him be and he urinated. Then the\nMessenger of Allah, may Allah bless him and grant him peace, ordered a\nbucketful of water to be brought and it was poured on the place."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Purity
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ قَالَ دَخَلَ أَعْرَابِيٌّ الْمَسْجِدَ فَكَشَفَ عَنْ فَرْجِهِ لِيَبُولَ فَصَاحَ النَّاسُ بِهِ حَتَّى عَلاَ الصَّوْتُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ اتْرُكُوهُ ‏"‏ ‏.‏ فَتَرَكُوهُ فَبَالَ ثُمَّ أَمَرَ رَسُولُ اللَّهِ
+::ZOR//FICHE_MALIK_142::

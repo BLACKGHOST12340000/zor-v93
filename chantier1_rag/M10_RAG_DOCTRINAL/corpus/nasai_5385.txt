@@ -1,0 +1,15 @@
+textid: nasai:5385
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5385
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قَالَ: سَمِعْتُ أَنَسًا يُحَدِّثُ: عَنْ أُسَيْدِ بْنِ حُضَيْرٍ، أَنَّ رَجُلًا مِنَ الْأَنْصَارِ جَاءَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: أَلَا تَسْتَعْمِلُنِي كَمَا اسْتَعْمَلْتَ فُلَانًا ؟ قَالَ: إِنَّكُمْسَتَلْقَوْنَ بَعْدِي أَثَرَةً، فَاصْبِرُوا حَتَّى تَلْقَوْنِي عَلَى الْحَوْضِ .
+traduction: It was narrated from Usaid bin Hudair that: A man from among the Ansar came to the Messenger of Allah [SAW] and said: Will you not appoint me as you appointed so-and-so? He said: You will encounter selfishness after I am gone, so be patient until you meet me at the cistern (Al-Hawd).
+grade: sahih
+chapitre: 50 - The Book of the Etiquette of Judges
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قَالَ: سَمِعْتُ أَنَسًا يُحَدِّثُ: عَنْ أُسَيْدِ بْنِ حُضَيْرٍ، أَنَّ رَجُلًا مِنَ الْأَنْصَارِ جَاءَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: أَلَا تَسْتَعْمِلُنِي
+::ZOR//FICHE_NASAI_5385::

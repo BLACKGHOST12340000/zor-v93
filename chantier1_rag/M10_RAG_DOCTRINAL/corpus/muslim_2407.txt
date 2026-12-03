@@ -1,0 +1,15 @@
+textid: muslim:2407
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2407
+arabe: و حَدَّثَنِي أَبُو الطَّاهِرِ أَخْبَرَنَا ابْنُ وَهْبٍ قَالَ عَمْرٌو وَحَدَّثَنِي ابْنُ شِهَابٍ بِمِثْلِ ذَلِكَ عَنْ السَّائِبِ بْنِ يَزِيدَ عَنْ عَبْدِ اللَّهِ بْنِ السَّعْدِيِّ عَنْ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ
+traduction: This hadith has been narrated by Abdullah b. al-Sa'di from 'Umar b. al-Khattab who heard it from the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ).
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي أَبُو الطَّاهِرِ أَخْبَرَنَا ابْنُ وَهْبٍ قَالَ عَمْرٌو وَحَدَّثَنِي ابْنُ شِهَابٍ بِمِثْلِ ذَلِكَ عَنْ السَّائِبِ بْنِ يَزِيدَ عَنْ عَبْدِ اللَّهِ بْنِ السَّعْدِيِّ عَنْ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ
+::ZOR//FICHE_MUSLIM_2407::

@@ -1,0 +1,15 @@
+textid: muslim:7142
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7142
+arabe: قَالَ فَحَدَّثْتُ بِذَلِكَ النُّعْمَانَ بْنَ أَبِي عَيَّاشٍ فَقَالَ سَمِعْتُ أَبَا سَعِيدٍ الْخُدْرِيَّ يَقُولُ كَمَا تَرَاءَوْنَ الْكَوْكَبَ الدُّرِّيَّ فِي الْأُفُقِ الشَّرْقِيِّ أَوْ الْغَرْبِيِّ
+traduction: Abi 'Ayyash and he said: I heard Abu Sa'id al-Khudri as saying: As you see the shining planets in the eastern and western (sides of) horizon.
+grade: sahih
+chapitre: 52 - The Book of Paradise, its Description, its Bounties and its Inhabitants
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: قَالَ فَحَدَّثْتُ بِذَلِكَ النُّعْمَانَ بْنَ أَبِي عَيَّاشٍ فَقَالَ سَمِعْتُ أَبَا سَعِيدٍ الْخُدْرِيَّ يَقُولُ كَمَا تَرَاءَوْنَ الْكَوْكَبَ الدُّرِّيَّ فِي الْأُفُقِ الشَّرْقِيِّ أَوْ الْغَرْبِيِّ
+::ZOR//FICHE_MUSLIM_7142::

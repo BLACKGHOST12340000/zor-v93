@@ -1,0 +1,15 @@
+textid: tirmidhi:781
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:781
+arabe: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي الزِّنَادِ، عَنْ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا دُعِيَ أَحَدُكُمْ وَهُوَ صَائِمٌ فَلْيَقُلْ: إِنِّي صَائِمٌ . قَالَ أَبُو عِيسَى: وَكِلَا الْحَدِيثَيْنِ فِي هَذَا الْبَاب عَنْ أَبِي هُرَيْرَةَ حَسَنٌ صَحِيحٌ.
+traduction: Abu Hurairah narrated that : The Prophet (PBUH) said: When one of you is invited (to a meal) and he is fasting, then let him said: 'Indeed I am fasting.'
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي الزِّنَادِ، عَنْ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا دُعِيَ أَحَدُكُمْ وَهُوَ صَائِمٌ فَلْيَقُلْ: إِنِّي صَائِمٌ . قَالَ أَبُو عِيسَى: وَكِلَا الْحَدِيثَيْ
+::ZOR//FICHE_TIRMIDHI_781::

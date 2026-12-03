@@ -1,0 +1,15 @@
+textid: ibnmajah:1482
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1482
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ،  وَهِشَامُ بْنُ عَمَّارٍ،  وَسَهْلُ بْنُ أَبِي سَهْلٍ، قَالُوا: حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْأَبِيهِ، قَال: رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَبَا بَكْرٍ، وَعُمَرَ يَمْشُونَ أَمَامَ الْجِنَازَةِ .
+traduction: It was narrated from Salim that his father said: “I saw the Prophet (PBUH) (ﷺ), Abu Bakr and ‘Umar walking ahead of the funeral (procession).”
+grade: sahih
+chapitre: 8 - Chapter Regarding Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ،  وَهِشَامُ بْنُ عَمَّارٍ،  وَسَهْلُ بْنُ أَبِي سَهْلٍ، قَالُوا: حَدَّثَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْأَبِيهِ، قَال: رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَبَا بَكْرٍ، وَعُمَرَ يَمْشُونَ أَمَامَ الْجِنَازَةِ .
+::ZOR//FICHE_IBNMAJAH_1482::

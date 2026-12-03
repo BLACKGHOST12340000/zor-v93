@@ -1,0 +1,15 @@
+textid: nasai:112
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:112
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، قال: أَخْبَرَنِي الأَشْعَثُ، قال: سَمِعْتُ أَبِي يُحَدِّثُ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، وَذَكَرَتْ أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يُحِبُّ التَّيَامُنَ مَا اسْتَطَاعَ فِي طُهُورِهِ وَنَعْلِهِ وَتَرَجُّلِهِ . قَالَ شُعْبَةُ: ثُمَّ سَمِعْتُ الْأَشْعَثَ بِوَاسِطٍ، يَقُولُ: يَحِبُّ التَّيَامُنَ، فَذَكَرَ شَأْنَهُ كُلَّهُ. ثُمَّ سَمِعْتُهُ بِالْكُوفَ
+traduction: It was narrated that 'Aishah (may Allah be pleased with her) mentioned: The Messenger of Allah (ﷺ) used to like to start with the right whenever he could, when purifying himself and when putting on shoes or combing his hair. (One of the narrators) Shu'bah said: Then I heard Al-Ash'ath in Wasit, saying that he liked to start with the right, and he preferred that in all his affaris. Then I heard him in Al-Kufah saying that he liked to start with the right whenever he could.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا شُعْبَةُ، قال: أَخْبَرَنِي الأَشْعَثُ، قال: سَمِعْتُ أَبِي يُحَدِّثُ، عَنْ مَسْرُوقٍ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، وَذَكَرَتْ أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يُحِبُّ التَّيَا
+::ZOR//FICHE_NASAI_112::

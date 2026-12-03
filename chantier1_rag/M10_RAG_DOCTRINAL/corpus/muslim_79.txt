@@ -1,0 +1,15 @@
+textid: muslim:79
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:79
+arabe: وحَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، قَالَ: «سَمِعْتُ أَنَا وَحَمْزَةُ الزَّيَّاتُ مِنْ أَبَانَ بْنِ أَبِي عَيَّاشٍ نَحْوًا مِنْ أَلْفِ حَدِيثٍ»، قَالَ عَلِيٌّ: فَلَقِيتُ حَمْزَةَ، فَأَخْبَرَنِي «أَنَّهُ رَأَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الْمَنَامِ، فَعَرَضَ عَلَيْهِ مَا سَمِعَ مِنْ أَبَانَ، فَمَا عَرَفَ مِنْهَا إِلَّا شَيْئًا يَسِيرًا خَمْسَةً أَوْ سِتَّةً»
+traduction: Suwayd bin Sa’īd narrated to us, Alī bin Mus’hir narrated to us, he said: ‘Hamzah az-Zayyāt and I heard from Abān bin Abī Ayyāsh something like one thousand Ḥadīth’. Alī said: ‘So I met Hamzah then he informed me that he saw the Prophet (PBUH), peace and blessings of Allah upon him, [in a dream], and he produced for him what he heard from Abān. However he [the Prophet (PBUH)] didn’t recognize any except a small amount [like] five or six [Ḥadīth]’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، قَالَ: «سَمِعْتُ أَنَا وَحَمْزَةُ الزَّيَّاتُ مِنْ أَبَانَ بْنِ أَبِي عَيَّاشٍ نَحْوًا مِنْ أَلْفِ حَدِيثٍ»، قَالَ عَلِيٌّ: فَلَقِيتُ حَمْزَةَ، فَأَخْبَرَنِي «أَنَّهُ رَأَى النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي الْمَنَامِ،
+::ZOR//FICHE_MUSLIM_79::

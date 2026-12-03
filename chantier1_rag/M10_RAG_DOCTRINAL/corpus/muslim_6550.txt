@@ -1,0 +1,15 @@
+textid: muslim:6550
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6550
+arabe: قَالَ الشَّيْخُ أَبُو أَحْمَدَ: أَخْبَرَنِي أَبُو بَكْرٍ مُحَمَّدُ بْنُ زَنْجُويَةَ الْقُشَيْرِيُّ، حَدَّثَنَا عَبْدُ الْأَعْلَى بْنُ حَمَّادٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، بِهَذَا الْإِسْنَادِ نَحْوَهُ
+traduction: This hadith has been narrated on the authority of Hammid b. Salama with the same of transmitters.
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: قَالَ الشَّيْخُ أَبُو أَحْمَدَ: أَخْبَرَنِي أَبُو بَكْرٍ مُحَمَّدُ بْنُ زَنْجُويَةَ الْقُشَيْرِيُّ، حَدَّثَنَا عَبْدُ الْأَعْلَى بْنُ حَمَّادٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، بِهَذَا الْإِسْنَادِ نَحْوَهُ
+::ZOR//FICHE_MUSLIM_6550::

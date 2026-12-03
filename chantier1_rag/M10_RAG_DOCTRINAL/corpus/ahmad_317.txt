@@ -1,0 +1,15 @@
+textid: ahmad:317
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:317
+arabe: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنِ ابْنِ الْمُسَيَّبِ، قَالَ لَمَّا مَاتَ أَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ بُكِيَ عَلَيْهِ فَقَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ إِنَّ الْمَيِّتَ يُعَذَّبُ بِبُكَاءِ الْحَيِّ‏.‏
+traduction: {'narrator': 'It was narrated that Ibn al Musayyab said:', 'text': 'When Abu Bakr died, people wept for him. `Umar said: The Messenger of Allah (ﷺ) said: `The deceased is tormented because of the weeping of the living.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، حَدَّثَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنِ ابْنِ الْمُسَيَّبِ، قَالَ لَمَّا مَاتَ أَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ بُكِيَ عَلَيْهِ فَقَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ إِنَّ الْمَيِّتَ يُعَذَّبُ بِبُكَاء
+::ZOR//FICHE_AHMAD_317::

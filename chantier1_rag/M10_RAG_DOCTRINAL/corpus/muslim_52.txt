@@ -1,0 +1,15 @@
+textid: muslim:52
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:52
+arabe: حَدَّثَنَا أَبُو غَسَّانَ مُحَمَّدُ بْنُ عَمْرٍو الرَّازِيُّ، قَالَ: سَمِعْتُ جَرِيرًا، يَقُولُ: «لَقِيتُ جَابِرَ بْنَ يَزِيدَ الْجُعْفِيَّ فَلَمْ أَكْتُبْ عَنْهُ، كَانَ يُؤْمِنُ بِالرَّجْعَةِ
+traduction: Abū Ghassān Muhammad bin Amr ar-Rāzī narrated to us, he said, I heard Jarīr [bin Abd al-Hamīd bin Qurt aḍ-Ḍabbī] saying: ‘I met Jābir bin Yazīd al-Ju’fī and did not write [Ḥadīth] from him; he believed in ar-Raj’ah’ [A Rāfiḍī belief regarding Alī returning].
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو غَسَّانَ مُحَمَّدُ بْنُ عَمْرٍو الرَّازِيُّ، قَالَ: سَمِعْتُ جَرِيرًا، يَقُولُ: «لَقِيتُ جَابِرَ بْنَ يَزِيدَ الْجُعْفِيَّ فَلَمْ أَكْتُبْ عَنْهُ، كَانَ يُؤْمِنُ بِالرَّجْعَةِ
+::ZOR//FICHE_MUSLIM_52::

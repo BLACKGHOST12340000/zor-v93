@@ -1,0 +1,15 @@
+textid: ibnmajah:501
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:501
+arabe: حَدَّثَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ السَّوَّاقُ، حَدَّثَنَا الضَّحَّاكُ بْنُ مَخْلَدٍ، حَدَّثَنَا زَمْعَةُ بْنُ صَالِحٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: حَلَبَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَاةً وَشَرِبَ مِنْ لَبَنِهَا، ثُمَّ دَعَا بِمَاءٍ فَمَضْمَضَ فَاهُ، وَقَالَ: إِنَّ لَهُ دَسَمًا .
+traduction: It was narrated that Anas bin Malik said: The Messenger of Allah milked a sheep and drank some of its milk, then he called for water and rinsed his mouth and said: 'It has some greasiness in it.'
+grade: sahih
+chapitre: 2 - The Book of Purification and its Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ السَّوَّاقُ، حَدَّثَنَا الضَّحَّاكُ بْنُ مَخْلَدٍ، حَدَّثَنَا زَمْعَةُ بْنُ صَالِحٍ، عَنِ ابْنِ شِهَابٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: حَلَبَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَاةً وَشَرِبَ مِنْ لَبَنِهَا، ثُمَّ دَعَا بِمَاءٍ فَمَضْمَضَ فَاهُ
+::ZOR//FICHE_IBNMAJAH_501::

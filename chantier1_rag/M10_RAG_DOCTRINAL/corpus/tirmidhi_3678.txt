@@ -1,0 +1,15 @@
+textid: tirmidhi:3678
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3678
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ حُمَيْدٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُخْتَارِ، عَنْ إِسْحَاق بْنِ رَاشِدٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَمَرَ بِسَدِّ الْأَبْوَابِ إِلَّا بَابَ أَبِي بَكْرٍ . هَذَا غَرِيبٌ هَذَا الْوَجْهِ، وَفِي الْبَابِ، عَنْ أَبِي سَعِيدٍ.
+traduction: Narrated 'Aishah: that the Prophet (PBUH) (ﷺ) ordered the closing of all the gates, except for the gate of Abu Bakr. And there is a nation on this topic from Abu Sa'eed.
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ حُمَيْدٍ، حَدَّثَنَا إِبْرَاهِيمُ بْنُ الْمُخْتَارِ، عَنْ إِسْحَاق بْنِ رَاشِدٍ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَمَرَ بِسَدِّ الْأَبْوَابِ إِلَّا بَابَ أَبِي بَكْرٍ . هَذَا غَرِيبٌ هَذَا الْوَجْهِ، وَفِي 
+::ZOR//FICHE_TIRMIDHI_3678::

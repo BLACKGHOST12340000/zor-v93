@@ -1,0 +1,15 @@
+textid: tirmidhi:52
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:52
+arabe: وحَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ الْعَلَاءِ نَحْوَهُ، وقَالَ قُتَيْبَةُ فِي حَدِيثِهِ: فَذَلِكُمُ الرِّبَاطُ، فَذَلِكُمُ الرِّبَاطُ، فَذَلِكُمُ الرِّبَاطُ ثَلَاثًا . قَالَ أَبُو عِيسَى: وَفِي الْبَاب عَنْ عَلِيٍّ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو، وَابْنِ عَبَّاسٍ، وَعَبِيدَةَ، وَيُقَالُ: عُبَيْدَةُ بْنُ عَمْرٍو، وَعَائِشَةَ، وَعَبْدِ الرَّحْمَنِ بْنِ عَائِشٍ الْحَضْرَمِيِّ، وَأَنَسٍ. قَالَ أَبُو عِيسَى: وَحَدِيثُ أَبِي هُرَيْرَةَ فِي هَذَا الْبَابِ حَسَنٌ ص
+traduction: Qutaibah said in his narration: For that is the Ribat, that is the Ribat, that is the Ribat three times.
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وحَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ الْعَلَاءِ نَحْوَهُ، وقَالَ قُتَيْبَةُ فِي حَدِيثِهِ: فَذَلِكُمُ الرِّبَاطُ، فَذَلِكُمُ الرِّبَاطُ، فَذَلِكُمُ الرِّبَاطُ ثَلَاثًا . قَالَ أَبُو عِيسَى: وَفِي الْبَاب عَنْ عَلِيٍّ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو، وَابْنِ عَبَّا
+::ZOR//FICHE_TIRMIDHI_52::

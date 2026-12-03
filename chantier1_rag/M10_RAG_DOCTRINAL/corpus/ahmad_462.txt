@@ -1,0 +1,15 @@
+textid: ahmad:462
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:462
+arabe: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ حُمْرَانَ، مَوْلَى عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ أَنَّ عُثْمَانَ تَوَضَّأَ بِالْمَقَاعِدِ فَغَسَلَ ثَلَاثًا ثَلَاثًا وَقَالَ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ مَنْ تَوَضَّأَ وُضُوئِي هَذَا ثُمَّ قَامَ إِلَى الصَّلَاةِ سَقَطَتْ خَطَايَاهُ يَعْنِي مِنْ وَجْهِهِ وَيَدَيْهِ وَرِجْلَيْهِ وَرَأْسِهِ‏.‏
+traduction: {'narrator': 'It was narrated from Humran, the freed slave of `Uthman (رضي الله عنه) that `Uthman did wudoo’ in al-Maqa`id, he washed each part of the body three times and said:', 'text': 'I heard the Messenger of Allah (ﷺ) say:  “Whoever does wudoo’ as I have done then gets up to pray, his sins will fall away, i.e., from his face, his hands, his feet and his head.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ هِشَامٍ، عَنْ أَبِيهِ، عَنْ حُمْرَانَ، مَوْلَى عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ أَنَّ عُثْمَانَ تَوَضَّأَ بِالْمَقَاعِدِ فَغَسَلَ ثَلَاثًا ثَلَاثًا وَقَالَ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ مَنْ تَوَضَّأَ وُضُوئِي هَذَا ثُمَّ
+::ZOR//FICHE_AHMAD_462::

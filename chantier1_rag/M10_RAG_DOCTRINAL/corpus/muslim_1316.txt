@@ -1,0 +1,15 @@
+textid: muslim:1316
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1316
+arabe: حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرٍو، قَالَ: أَخْبَرَنِي بِذَا أَبُو مَعْبَدٍ، ثُمَّ أَنْكَرَهُ بَعْدُ عَنِ ابْنِ عَبَّاسٍ، قَالَ: «كُنَّا نَعْرِفُ انْقِضَاءَ صَلَاةِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِالتَّكْبِيرِ»
+traduction: Ibn 'Abbas said: We used to know that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had finished his prayer when we heard the takbir (Allah-O-Akbar).
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرٍو، قَالَ: أَخْبَرَنِي بِذَا أَبُو مَعْبَدٍ، ثُمَّ أَنْكَرَهُ بَعْدُ عَنِ ابْنِ عَبَّاسٍ، قَالَ: «كُنَّا نَعْرِفُ انْقِضَاءَ صَلَاةِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِالتَّكْبِيرِ»
+::ZOR//FICHE_MUSLIM_1316::

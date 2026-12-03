@@ -1,0 +1,15 @@
+textid: ibnmajah:1791
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1791
+arabe: حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ،  وَمُحَمَّدُ بْنُ يَحْيَى، قَالَا: حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، أَنْبَأَنَا إِبْرَاهِيمُ بْنُ إِسْمَاعِيل، عَنْعَبْدِ اللَّهِ بْنِ وَاقِدٍ، عَنِ ابْنِ عُمَرَ،  وَعَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: كَانَ يَأْخُذُ مِنْ كُلِّ عِشْرِينَ دِينَارًا فَصَاعِدًا نِصْفَ دِينَارٍ، وَمِنَ الْأَرْبَعِينَ دِينَارًا دِينَارًا .
+traduction: Ibn 'Umar and 'Aishah narrated that: that from every twenty Dinar or more. The Prophet (PBUH) used to take half a Dinar and from forty Dinar, one Dinar.
+grade: sahih
+chapitre: 10 - The Chapter Regarding Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ،  وَمُحَمَّدُ بْنُ يَحْيَى، قَالَا: حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، أَنْبَأَنَا إِبْرَاهِيمُ بْنُ إِسْمَاعِيل، عَنْعَبْدِ اللَّهِ بْنِ وَاقِدٍ، عَنِ ابْنِ عُمَرَ،  وَعَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: كَانَ يَأْخُذُ مِنْ كُلِّ عِشْرِي
+::ZOR//FICHE_IBNMAJAH_1791::

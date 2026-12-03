@@ -1,0 +1,15 @@
+textid: ibnmajah:1350
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1350
+arabe: حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ قُدَامَةَ بْنِ عَبْدِ اللَّهِ، عَنْ جَسْرَةَ بِنْتِ دَجَاجَةَ، قَالَتْ: سَمِعْتُ أَبَا ذَرٍّ، يَقُولُ: قَامَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِآيَةٍ حَتَّى أَصْبَحَ يُرَدِّدُهَا، وَالْآيَةُ إِنْ تُعَذِّبْهُمْ فَإِنَّهُمْ عِبَادُكَ وَإِنْ تَغْفِرْ لَهُمْ فَإِنَّكَ أَنْتَ الْعَزِيزُ الْحَكِيمُ سورة المائدة آية 118.
+traduction: It was narrated that Jasrah bint Dijajah said: “I heard Abu Dharr say: ‘The Prophet (PBUH) (ﷺ) stood reciting a Verse and repeating it until morning came. That Verse was: “If you punish them, they are Your slaves, and if You forgive them, verily You, only You, are the All- Mighty, the All-Wise.’”” [5:118]
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بَكْرُ بْنُ خَلَفٍ أَبُو بِشْرٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ قُدَامَةَ بْنِ عَبْدِ اللَّهِ، عَنْ جَسْرَةَ بِنْتِ دَجَاجَةَ، قَالَتْ: سَمِعْتُ أَبَا ذَرٍّ، يَقُولُ: قَامَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِآيَةٍ حَتَّى أَصْبَحَ يُرَدِّدُهَا، وَالْآيَةُ إِنْ تُعَذِّبْه
+::ZOR//FICHE_IBNMAJAH_1350::

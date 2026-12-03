@@ -1,0 +1,15 @@
+textid: tirmidhi:1097
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1097
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ مُوسَى الْبَصْرِيُّ، حَدَّثَنَا زِيَادُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا عَطَاءُ بْنُ السَّائِبِ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ ابْنِ مَسْعُودٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: طَعَامُ أَوَّلِ يَوْمٍ حَقٌّ، وَطَعَامُ يَوْمِ الثَّانِي سُنَّةٌ، وَطَعَامُ يَوْمِ الثَّالِثِ سُمْعَةٌ، وَمَنْ سَمَّعَ سَمَّعَ اللَّهُ بِهِ . قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ مَسْعُودٍ لَا نَعْرِفُهُ مَرْفُوعًا، إِلَّا مِنْ حَدِيثِ زِيَادِ بْنِ عَبْدِ اللَّهِ
+traduction: Ibn Mas'ud narrated that : The Messenger of Allah said: Having food on the first day is was is obligatory, and having food on the second day is Sunnah, and having food on the third day is to be heard of, and whoever wants to be heard of, Allah will make him heard of.
+grade: sahih
+chapitre: 12 - The Book on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ مُوسَى الْبَصْرِيُّ، حَدَّثَنَا زِيَادُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا عَطَاءُ بْنُ السَّائِبِ، عَنْ أَبِي عَبْدِ الرَّحْمَنِ، عَنْ ابْنِ مَسْعُودٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: طَعَامُ أَوَّلِ يَوْمٍ حَقٌّ، وَطَعَامُ يَوْمِ الثَّانِي سُن
+::ZOR//FICHE_TIRMIDHI_1097::

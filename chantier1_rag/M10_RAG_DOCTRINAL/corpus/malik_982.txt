@@ -1,0 +1,15 @@
+textid: malik:982
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:982
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ رَجُلاً، جَاءَ إِلَى عُمَرَ بْنِ الْخَطَّابِ فَسَأَلَهُ عَنْ جَرَادَاتٍ، قَتَلَهَا وَهُوَ مُحْرِمٌ فَقَالَ عُمَرُ لِكَعْبٍ تَعَالَ حَتَّى نَحْكُمَ ‏.‏ فَقَالَ كَعْبٌ دِرْهَمٌ ‏.‏ فَقَالَ عُمَرُ لِكَعْبٍ إِنَّكَ لَتَجِدُ الدَّرَاهِمَ لَتَمْرَةٌ خَيْرٌ مِنْ جَرَادَةٍ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Yahya ibn Said that a man\ncame to Umar ibn al-Khattab and asked him about some locusts he had\nkilled while he was in ihram. Umar said to Kab, "Come, let\'s decide."\nKab said, "A dirham," and Umar said to Kab, "You can find dirhams. A\ndate is better than a locust."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ رَجُلاً، جَاءَ إِلَى عُمَرَ بْنِ الْخَطَّابِ فَسَأَلَهُ عَنْ جَرَادَاتٍ، قَتَلَهَا وَهُوَ مُحْرِمٌ فَقَالَ عُمَرُ لِكَعْبٍ تَعَالَ حَتَّى نَحْكُمَ ‏.‏ فَقَالَ كَعْبٌ دِرْهَمٌ ‏.‏ فَقَالَ عُمَرُ لِكَعْبٍ إِنَّكَ لَتَجِدُ الدَّرَاهِمَ لَتَمْر
+::ZOR//FICHE_MALIK_982::

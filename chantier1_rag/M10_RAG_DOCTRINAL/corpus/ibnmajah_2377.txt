@@ -1,0 +1,15 @@
+textid: ibnmajah:2377
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2377
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ،  وَأَبُو بَكْرِ بْنُ خَلَّادٍ الْبَاهِلِيُّ، قَالَا: حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ حُسَيْنٍ الْمُعَلِّمِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ،  وَابْنِ عُمَرَ، يرفعان الحديث إلى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا يَحِلُّ لِلرَّجُلِ أَنْ يُعْطِيَ الْعَطِيَّةَ ثُمَّ يَرْجِعَ فِيهَا إِلَّا الْوَالِدَ فِيمَا يُعْطِي وَلَدَهُ .
+traduction: It was narrated from Ibn 'Abbas and Ibn 'Umar, who attributed the Hadith to the Prophet (PBUH) (ﷺ) that he said: “It is not permissible for a man to give a gift then take it back, except what a father gives to his child.”
+grade: sahih
+chapitre: 16 - The Chapter on Gifts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ،  وَأَبُو بَكْرِ بْنُ خَلَّادٍ الْبَاهِلِيُّ، قَالَا: حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ حُسَيْنٍ الْمُعَلِّمِ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ،  وَابْنِ عُمَرَ، يرفعان الحديث إلى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: ل
+::ZOR//FICHE_IBNMAJAH_2377::

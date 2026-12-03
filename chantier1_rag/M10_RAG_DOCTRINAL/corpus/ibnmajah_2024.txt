@@ -1,0 +1,15 @@
+textid: ibnmajah:2024
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2024
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ إِسْحَاق بْنِ أَبِي فَرْوَةَ، عَنْ أَبِي الزِّنَادِ، عَنْ عَامِرٍ الشَّعْبِيِّ، قَالَ: قُلْتُ لِفَاطِمَةَ بِنْتِ قَيْسٍ: حَدِّثِينِي عَنْ طَلَاقِكِ، قَالَتْ: طَلَّقَنِي زَوْجِي ثَلَاثًا وَهُوَ خَارِجٌ إِلَى الْيَمَنِ، فَأَجَازَ ذَلِكَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ .
+traduction: It was narrated that 'Amir Sha'bi said: I said to Fatimah bint Qais: 'Tell me about your divorce.' She said: 'My husband divorced me three times when he was leaving for Yemen, and the Messenger of Allah (ﷺ) allowed that. '
+grade: sahih
+chapitre: 12 - The Chapter on Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ إِسْحَاق بْنِ أَبِي فَرْوَةَ، عَنْ أَبِي الزِّنَادِ، عَنْ عَامِرٍ الشَّعْبِيِّ، قَالَ: قُلْتُ لِفَاطِمَةَ بِنْتِ قَيْسٍ: حَدِّثِينِي عَنْ طَلَاقِكِ، قَالَتْ: طَلَّقَنِي زَوْجِي ثَلَاثًا وَهُوَ خَارِجٌ إِلَى الْيَمَنِ، فَأَجَازَ
+::ZOR//FICHE_IBNMAJAH_2024::

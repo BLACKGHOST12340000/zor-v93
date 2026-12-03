@@ -1,0 +1,15 @@
+textid: muslim:490
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:490
+arabe: وَحَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَنَّ عَمْرَو بْنَ أَبِي سُفْيَانَ بْنِ أَسِيدِ بْنِ جَارِيَةَ الثَّقَفِيَّ، أَخْبَرَهُ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ لِكَعْبِ الْأَحْبَارِ: إِنَّ نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «لِكُلِّ نَبِيٍّ دَعْوَةٌ يَدْعُوهَا، فَأَنَا أُرِيدُ إِنْ شَاءَ اللهُ أَنْ أَخْتَبِئَ دَعْوَتِي شَفَاعَةً لِأُمَّتِي يَوْمَ الْقِيَامَةِ» فَقَالَ كَعْبٌ، لِأَبِي هُرَيْرَةَ: أَنْتَ سَمِعْتَ هَذ
+traduction: Amr b. Abu Sufyan reported: Abu Huraira said to Ka'b al-Ahbar that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had said: For every apostle there Is a (special) prayer by which he would pray (to his Lord). I, however, intend (if Allah so willed) that I would reserve my prayer for the intercession of my Ummah on the Day of Resurrection. Ka'b said to Abu Huraira: Did you hear this from the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ )? Abu Huraira said: Yes.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، أَنَّ عَمْرَو بْنَ أَبِي سُفْيَانَ بْنِ أَسِيدِ بْنِ جَارِيَةَ الثَّقَفِيَّ، أَخْبَرَهُ، أَنَّ أَبَا هُرَيْرَةَ، قَالَ لِكَعْبِ الْأَحْبَارِ: إِنَّ نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ق
+::ZOR//FICHE_MUSLIM_490::

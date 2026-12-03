@@ -1,0 +1,15 @@
+textid: muslim:2544
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2544
+arabe: حَدَّثَنَا شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنْ عَبْدِ اللهِ بْنِ سَوَادَةَ الْقُشَيْرِيِّ، حَدَّثَنِي وَالِدِي، أَنَّهُ سَمِعَ سَمُرَةَ بْنَ جُنْدُبٍ، يَقُولُ: سَمِعْتُ مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «لَا يَغُرَّنَّ أَحَدَكُمْ نِدَاءُ بِلَالٍ مِنَ السَّحُورِ، وَلَا هَذَا الْبَيَاضُ حَتَّى يَسْتَطِيرَ»
+traduction: Samura b. Jandub reported Muhammad ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying. The call of Bilal may not mislead any one of you (and he may, under the wrong impression gathered from it, refrain) from taking meal before the commencement of the fast (for the streaks) of this whiteness (which are vertical indicate the false dawn and the true dawn with which the fast commences is that when the streaks of light are) spread.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا عَبْدُ الْوَارِثِ، عَنْ عَبْدِ اللهِ بْنِ سَوَادَةَ الْقُشَيْرِيِّ، حَدَّثَنِي وَالِدِي، أَنَّهُ سَمِعَ سَمُرَةَ بْنَ جُنْدُبٍ، يَقُولُ: سَمِعْتُ مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «لَا يَغُرَّنَّ أَحَدَكُمْ نِدَاءُ بِلَالٍ مِنَ السَّحُ
+::ZOR//FICHE_MUSLIM_2544::

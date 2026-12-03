@@ -1,0 +1,15 @@
+textid: nasai:2678
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2678
+arabe: أَخْبَرَنَا أَبُو الْأَشْعَثِ أَحْمَدُ بْنُ الْمِقْدَامِ، قَالَ: حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، قَالَ: حَدَّثَنَا ابْنُ عَوْنٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: نَادَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَجُلٌ، فَقَالَ: مَا نَلْبَسُ إِذَا أَحْرَمْنَا ؟ قَالَ: لَا تَلْبَسْ الْقَمِيصَ، وَلَا الْعَمَائِمَ، وَلَا الْبَرَانِسَ، وَلَا السَّرَاوِيلَاتِ، وَلَا الْخِفَافَ إِلَّا أَنْ لَا يَكُونَ نِعَالٌ، فَإِنْ لَمْ يَكُنْ نِعَالٌ، فَخُفَّيْنِ دُونَ الْكَعْبَيْنِ وَلَا ثَوْبًا مَصْبُو
+traduction: It was narrated that Ibn 'Umar said: A man came to the Prophet and said: 'What should we wear when we enter Ihram?' He said: 'Do not wear shirts, or 'Imamahs, or burnouses, or pants, or Khuffs unless there are no sandals; if there are no sandals, then wear Khuffs that come beneath the ankles. And (do not wear) any garment that has been dyed with Wars or saffron, or has been touched by Wars or saffron.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو الْأَشْعَثِ أَحْمَدُ بْنُ الْمِقْدَامِ، قَالَ: حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، قَالَ: حَدَّثَنَا ابْنُ عَوْنٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: نَادَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَجُلٌ، فَقَالَ: مَا نَلْبَسُ إِذَا أَحْرَمْنَا ؟ قَالَ: لَا تَلْبَسْ الْقَمِ
+::ZOR//FICHE_NASAI_2678::

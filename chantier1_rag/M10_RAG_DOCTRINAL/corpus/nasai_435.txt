@@ -1,0 +1,15 @@
+textid: nasai:435
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:435
+arabe: أخبرنا محمد بن عبد الأعلى أنبأنا أمية بن خالد حدثنا شعبة أن مخارقا أخبرهم عن طارق بن شهاب أن رجلا أجنب فلم يصل فأتى النبي صلى الله عليه وسلم فذكر ذلك له فقال أصبت . فأجنب رجل آخر فتيمم وصلى فأتاه فقال نحوا مما قال للآخر يعني أصبت .
+traduction: It was narrated from Tariq bin Shaihab that a man became Junub and did not pray. He came to the Prophet (ﷺ) and told him about that, and he said: You did the right thing. Then another man became Junub so he performed Tayammum and prayed. He came (to the Prophet (ﷺ)) who said to him what he had said to the other man- meaning, You did the right thing.
+grade: sahih
+chapitre: 4 - The Book of Ghusl and Tayammum
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا محمد بن عبد الأعلى أنبأنا أمية بن خالد حدثنا شعبة أن مخارقا أخبرهم عن طارق بن شهاب أن رجلا أجنب فلم يصل فأتى النبي صلى الله عليه وسلم فذكر ذلك له فقال أصبت . فأجنب رجل آخر فتيمم وصلى فأتاه فقال نحوا مما قال للآخر يعني أصبت .
+::ZOR//FICHE_NASAI_435::

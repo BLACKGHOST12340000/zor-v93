@@ -1,0 +1,15 @@
+textid: muslim:2689
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2689
+arabe: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، بِهَذَا الْإِسْنَادِ، وَقَالَ: فَظَنَنْتُ أَنَّ ذَلِكَ لِمَكَانِهَا مِنَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَحْيَى يَقُولُهُ.
+traduction: In another version of the previous hadith, the words are: Yahya said: I think it was due to the regard for the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ).
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، حَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، بِهَذَا الْإِسْنَادِ، وَقَالَ: فَظَنَنْتُ أَنَّ ذَلِكَ لِمَكَانِهَا مِنَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَحْيَى يَقُولُهُ.
+::ZOR//FICHE_MUSLIM_2689::

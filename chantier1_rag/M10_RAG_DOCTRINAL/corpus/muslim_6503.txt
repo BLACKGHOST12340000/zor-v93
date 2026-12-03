@@ -1,0 +1,15 @@
+textid: muslim:6503
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6503
+arabe: حَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ حَدَّثَنَا شَبَابَةُ حَدَّثَنَا مُحَمَّدُ بْنُ طَلْحَةَ ح و حَدَّثَنِي أَحْمَدُ بْنُ خِرَاشٍ حَدَّثَنَا حَبَّانُ حَدَّثَنَا وُهَيْبٌ كِلَاهُمَا عَنْ ابْنِ شُبْرُمَةَ بِهَذَا الْإِسْنَادِ فِي حَدِيثِ وُهَيْبٍ مَنْ أَبَرُّ وَفِي حَدِيثِ مُحَمَّدِ بْنِ طَلْحَةَ أَيُّ النَّاسِ أَحَقُّ مِنِّي بِحُسْنِ الصُّحْبَةِ ثُمَّ ذَكَرَ بِمِثْلِ حَدِيثِ جَرِير
+traduction: This hadith has been narrated on the authority of Ibn Shubruma with the same chain of transmitters and the hadith transmitted on the authority of Wuhaib there is a slight variation of wording. Same is the case with the hadith transmitted on the authority of Muhammad b. Talha (and the words are): Who amongst the people deserves the best treatment from me
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ حَدَّثَنَا شَبَابَةُ حَدَّثَنَا مُحَمَّدُ بْنُ طَلْحَةَ ح و حَدَّثَنِي أَحْمَدُ بْنُ خِرَاشٍ حَدَّثَنَا حَبَّانُ حَدَّثَنَا وُهَيْبٌ كِلَاهُمَا عَنْ ابْنِ شُبْرُمَةَ بِهَذَا الْإِسْنَادِ فِي حَدِيثِ وُهَيْبٍ مَنْ أَبَرُّ وَفِي حَدِيثِ مُحَمَّدِ بْنِ طَلْحَةَ أَيُّ ا
+::ZOR//FICHE_MUSLIM_6503::

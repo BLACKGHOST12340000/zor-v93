@@ -1,0 +1,15 @@
+textid: tirmidhi:2022
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2022
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا يَزِيدُ بْنُ بَيَانٍ الْعُقَيْلِيُّ، حَدَّثَنَا أَبُو الرَّحَّالِ الْأَنْصَارِيُّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا أَكْرَمَ شَابٌّ شَيْخًا لِسِنِّهِ إِلَّا قَيَّضَ اللَّهُ لَهُ مَنْ يُكْرِمُهُ عِنْدَ سِنِّهِ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ، لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ هَذَا الشَّيْخِ يَزِيدَ بْنِ بَيَانٍ، وَأَبُو الرِّجَالِ الْأَنْصَارِيُّ آخَرُ.
+traduction: Anas bin Malik narrated that the Messenger of Allah said: No young person honors an elder due to his age, except that Allah appoints for him one who will honor him at that age.
+grade: sahih
+chapitre: 28 - Chapter on Righteousness And Maintaining Good Relations With Relatives
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا يَزِيدُ بْنُ بَيَانٍ الْعُقَيْلِيُّ، حَدَّثَنَا أَبُو الرَّحَّالِ الْأَنْصَارِيُّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا أَكْرَمَ شَابٌّ شَيْخًا لِسِنِّهِ إِلَّا قَيَّضَ اللَّهُ لَهُ مَنْ يُكْرِ
+::ZOR//FICHE_TIRMIDHI_2022::

@@ -1,0 +1,15 @@
+textid: muslim:5996
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5996
+arabe: وحَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا عَفَّانُ بْنُ مُسْلِمٍ الصَّفَّارُ، حَدَّثَنَا وُهَيْبٌ، قَالَ: سَمِعْتُ عَبْدَ الْعَزِيزِ بْنَ صُهَيْبٍ، يُحَدِّثُ قَالَ: حَدَّثَنَا أَنَسُ بْنُ مَالِكٍ، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَيَرِدَنَّ عَلَيَّ الْحَوْضَ رِجَالٌ مِمَّنْ صَاحَبَنِي، حَتَّى إِذَا رَأَيْتُهُمْ وَرُفِعُوا إِلَيَّ اخْتُلِجُوا دُونِي، فَلَأَقُولَنَّ: أَيْ رَبِّ أُصَيْحَابِي، أُصَيْحَابِي، فَلَيُقَالَنَّ لِي: إِنَّكَ لَا تَدْرِي مَا أَحْدَثُوا بَعْدَكَ
+traduction: Anas b. Malik reported Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: Some persons from amongst my associates would turn to my Cistern; when I would see them and they would be presented to me, they would be detained in the way while coming to me. I would say: My Lord, they are my companions, they are my companions, and it would be said to me: You don't know what innovations they made after you.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا عَفَّانُ بْنُ مُسْلِمٍ الصَّفَّارُ، حَدَّثَنَا وُهَيْبٌ، قَالَ: سَمِعْتُ عَبْدَ الْعَزِيزِ بْنَ صُهَيْبٍ، يُحَدِّثُ قَالَ: حَدَّثَنَا أَنَسُ بْنُ مَالِكٍ، أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَيَرِدَنَّ عَلَيَّ الْحَوْضَ رِجَالٌ مِمّ
+::ZOR//FICHE_MUSLIM_5996::

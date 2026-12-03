@@ -1,0 +1,15 @@
+textid: muslim:4857
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4857
+arabe: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، ح وحَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، جَمِيعًا عَنْ سُفْيَانَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَزَادَ فِي حَدِيثِ عَبْدِ الرَّزَّاقِ: وَالشِّكَالُ: أَنْ يَكُونَ الْفَرَسُ فِي رِجْلِهِ الْيُمْنَى بَيَاضٌ، وَفِي يَدِهِ الْيُسْرَى، أَوْ فِي يَدِهِ الْيُمْنَى وَرِجْلِهِ الْيُسْرَى،
+traduction: This tradition has been narrated on the authority of Sufyan with the addition from Abd ar-Razzaq (one of the narrators) explaining the meaning of shikal as a bone whose right back foot and left front foot or left back foot and right front foot are white.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، ح وحَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، جَمِيعًا عَنْ سُفْيَانَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَزَادَ فِي حَدِيثِ عَبْدِ الرَّزَّاقِ: وَالشِّكَالُ: أَنْ يَكُونَ الْفَرَسُ فِي رِجْلِهِ الْيُمْنَى بَيَاضٌ،
+::ZOR//FICHE_MUSLIM_4857::

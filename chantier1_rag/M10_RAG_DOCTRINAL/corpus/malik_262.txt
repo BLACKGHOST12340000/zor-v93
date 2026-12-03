@@ -1,0 +1,15 @@
+textid: malik:262
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:262
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ صَلاَةُ اللَّيْلِ وَالنَّهَارِ مَثْنَى مَثْنَى يُسَلِّمُ مِنْ كُلِّ رَكْعَتَيْنِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that Abdullah\nibn Umar used to say, "(Voluntary) prayer in both the day and night is\ntwo at a time with a taslim after every 2 raka\'ahs."\n\n\nMalik said,\n"That is the custom among us."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Tahajjud
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ صَلاَةُ اللَّيْلِ وَالنَّهَارِ مَثْنَى مَثْنَى يُسَلِّمُ مِنْ كُلِّ رَكْعَتَيْنِ ‏.‏
+::ZOR//FICHE_MALIK_262::

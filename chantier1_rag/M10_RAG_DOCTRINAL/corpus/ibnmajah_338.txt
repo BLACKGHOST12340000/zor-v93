@@ -1,0 +1,15 @@
+textid: ibnmajah:338
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:338
+arabe: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عُمَرَ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ الصَّبَّاحِ بِإِسْنَادِهِ، نَحْوَهُ وَزَادَ فِيهِ،  وَمَنِ اكْتَحَلَ فَلْيُوتِرْ مَنْ فَعَلَ فَقَدْ أَحْسَنَ، وَمَنْ لَا فَلَا حَرَجَ، وَمَنْ لَاكَ فَلْيَبْتَلِعْ .
+traduction: A similar report was narrated by 'Abdul-Malik bin As-Sabbah with a similar chain, with the additional words: Whoever applies kohl to his eyes, let him add it an odd number of times. Whoever does that has done well, and whoever does not, there is no harm in it. And whoever dislodges (a particle of food from between the teeth) by dislodging it with his tongue, let him swallow it.
+grade: sahih
+chapitre: 2 - The Book of Purification and its Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ عُمَرَ، حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ الصَّبَّاحِ بِإِسْنَادِهِ، نَحْوَهُ وَزَادَ فِيهِ،  وَمَنِ اكْتَحَلَ فَلْيُوتِرْ مَنْ فَعَلَ فَقَدْ أَحْسَنَ، وَمَنْ لَا فَلَا حَرَجَ، وَمَنْ لَاكَ فَلْيَبْتَلِعْ .
+::ZOR//FICHE_IBNMAJAH_338::

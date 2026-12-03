@@ -1,0 +1,15 @@
+textid: muslim:2498
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2498
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ ذَكَرَ رَمَضَانَ فَقَالَ: «لَا تَصُومُوا حَتَّى تَرَوُا الْهِلَالَ، وَلَا تُفْطِرُوا حَتَّى تَرَوْهُ، فَإِنْ أُغْمِيَ عَلَيْكُمْ فَاقْدِرُوا لَهُ»
+traduction: Ibn Umar (Allah be pleased with both of them) reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying in connection with Ramadan: Do not fast till you see the new moon, and do not break fast till you see it; but if the weather is cloudy calculate about it.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ ذَكَرَ رَمَضَانَ فَقَالَ: «لَا تَصُومُوا حَتَّى تَرَوُا الْهِلَالَ، وَلَا تُفْطِرُوا حَتَّى تَرَوْهُ، فَإِنْ أُغْمِيَ عَلَيْ
+::ZOR//FICHE_MUSLIM_2498::

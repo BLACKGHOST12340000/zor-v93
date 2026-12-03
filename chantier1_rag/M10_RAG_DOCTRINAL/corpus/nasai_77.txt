@@ -1,0 +1,15 @@
+textid: nasai:77
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:77
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، قال: أَنْبَأَنَا سُفْيَانُ، عَنْ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، قال: كُنَّا مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمْ يَجِدُوا مَاءً فَأُتِيَ بِتَوْرٍ فَأَدْخَلَ يَدَهُ، فَلَقَدْ رَأَيْتُ الْمَاءَ يَتَفَجَّرُ مِنْ بَيْنِ أَصَابِعِهِ، وَيَقُولُ: حَيَّ عَلَى الطَّهُورِ وَالْبَرَكَةِ مِنَ اللَّهِ عَزَّ وَجَلَّ . قَالَ الْأَعْمَشُ: فَحَدَّثَنِي سَالِمُ بْنُ أَبِي الْجَع
+traduction: It was narrated that 'Abdullah said: We were with the Prophet (ﷺ) and they could not find any water. A vessel was brought to him and he put his hand in it, and I saw water springing from between his fingers. He said: 'Come to a means of purification and a blessing from Allah, may He be glorified.' (One of the narrators) Al-A'mash said: Salim bin Abi Al-Ja'd told me: I said to Jabir: How many were you that day?' He said: One thousand five hundred.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا عَبْدُ الرَّزَّاقِ، قال: أَنْبَأَنَا سُفْيَانُ، عَنْ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، قال: كُنَّا مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمْ يَجِدُوا مَاءً فَأُتِيَ بِتَوْرٍ فَأَدْخَلَ يَدَهُ
+::ZOR//FICHE_NASAI_77::

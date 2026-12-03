@@ -1,0 +1,15 @@
+textid: tirmidhi:3338
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3338
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ الْهَمَذَانِيُّ، حَدَّثَنَا عَلِيُّ بْنُ أَبِي بَكْرٍ، عَنْ هَمَّامٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ حُوسِبَ عُذِّبَ . قال: هذا حديث غَرِيبٌ، لَا نَعْرِفُهُ مِنْ حَدِيثِ قَتَادَةَ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَّا مِنْ هَذَا الْوَجْهِ.
+traduction: Anas narrated that: The Prophet (PBUH) said: “Whoever is reckoned with, he will be punished.”
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ الْهَمَذَانِيُّ، حَدَّثَنَا عَلِيُّ بْنُ أَبِي بَكْرٍ، عَنْ هَمَّامٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ حُوسِبَ عُذِّبَ . قال: هذا حديث غَرِيبٌ، لَا نَعْرِفُهُ مِنْ حَدِيثِ قَتَادَةَ، عَنْ أَنَسٍ، عَنِ النَّ
+::ZOR//FICHE_TIRMIDHI_3338::

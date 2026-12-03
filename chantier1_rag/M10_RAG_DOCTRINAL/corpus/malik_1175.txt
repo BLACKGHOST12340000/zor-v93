@@ -1,0 +1,15 @@
+textid: malik:1175
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1175
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزُّبَيْرِ الْمَكِّيِّ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، أُتِيَ بِنِكَاحٍ لَمْ يَشْهَدْ عَلَيْهِ إِلاَّ رَجُلٌ وَامْرَأَةٌ فَقَالَ هَذَا نِكَاحُ السِّرِّ وَلاَ أُجِيزُهُ وَلَوْ كُنْتُ تَقَدَّمْتُ فِيهِ لَرَجَمْتُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Abu\'z-Zubayr al-Makki that a\ncase was brought to Umar about a marriage which had only been\nwitnessed by one man and one woman . He said, "This is a secret\nmarriage and I do not permit it. Had I been the first to come upon it,\nI would have ordered them to be stoned."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Marriage
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي الزُّبَيْرِ الْمَكِّيِّ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، أُتِيَ بِنِكَاحٍ لَمْ يَشْهَدْ عَلَيْهِ إِلاَّ رَجُلٌ وَامْرَأَةٌ فَقَالَ هَذَا نِكَاحُ السِّرِّ وَلاَ أُجِيزُهُ وَلَوْ كُنْتُ تَقَدَّمْتُ فِيهِ لَرَجَمْتُ ‏.‏
+::ZOR//FICHE_MALIK_1175::

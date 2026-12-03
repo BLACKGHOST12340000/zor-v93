@@ -1,0 +1,15 @@
+textid: nasai:4588
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4588
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ، حَدَّثَنَا وَكِيعٌ، قَالَ: أَنْبَأَنَا مُوسَى بْنُ نَافِعٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ: أَنَّهُ كَانَ يَكْرَهُ أَنْ يَأْخُذَ الدَّنَانِيرَ مِنَ الدَّرَاهِمِ، وَالدَّرَاهِمَ مِنَ الدَّنَانِيرِ .
+traduction: It was narrated from Saeed bin Jubair that: he did not like to exchange Dinars for Dirhams or Dirhams for Dinars.
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ، حَدَّثَنَا وَكِيعٌ، قَالَ: أَنْبَأَنَا مُوسَى بْنُ نَافِعٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ: أَنَّهُ كَانَ يَكْرَهُ أَنْ يَأْخُذَ الدَّنَانِيرَ مِنَ الدَّرَاهِمِ، وَالدَّرَاهِمَ مِنَ الدَّنَانِيرِ .
+::ZOR//FICHE_NASAI_4588::

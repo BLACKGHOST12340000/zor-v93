@@ -1,0 +1,15 @@
+textid: tirmidhi:280
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:280
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ الْحَكَمِ نَحْوَهُ. قَالَ أَبُو عِيسَى: حَدِيثُ الْبَرَاءِ حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالْعَمَلُ عَلَيْهِ عِنْدَ أَهْلِ الْعِلْمِ.
+traduction: Al-Bara bin Azib narrated: (Another chain) which is similar.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ الْحَكَمِ نَحْوَهُ. قَالَ أَبُو عِيسَى: حَدِيثُ الْبَرَاءِ حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالْعَمَلُ عَلَيْهِ عِنْدَ أَهْلِ الْعِلْمِ.
+::ZOR//FICHE_TIRMIDHI_280::

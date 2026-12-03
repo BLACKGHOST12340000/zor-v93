@@ -1,0 +1,15 @@
+textid: muslim:766
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:766
+arabe: وَحَدَّثَنَاهُ أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنِ الْوَلِيدِ بْنِ كَثِيرٍ، عَنْ سَعِيدِ بْنِ أَبِي هِنْدَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: فَسَتَرَتْهُ ابْنَتُهُ فَاطِمَةُ بِثَوْبِهِ فَلَمَّا اغْتَسَلَ أَخَذَهُ فَالْتَحَفَ بِهِ، ثُمَّ قَامَ فَصَلَّى ثَمَانَ سَجَدَاتٍ، وَذَلِكَ ضُحًى
+traduction: This hadith is narrated by Sa'id b. Abu Hind with the same chain of transmitters and said: His (the Holy Prophet (PBUH)'s) daughter Fatimah provided him privacy with the help of his cloth, and when he had taken a bath he took it up and wrapped it around him and then stood and offered eight rak'ahs of the forenoon prayer.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنِ الْوَلِيدِ بْنِ كَثِيرٍ، عَنْ سَعِيدِ بْنِ أَبِي هِنْدَ، بِهَذَا الْإِسْنَادِ، وَقَالَ: فَسَتَرَتْهُ ابْنَتُهُ فَاطِمَةُ بِثَوْبِهِ فَلَمَّا اغْتَسَلَ أَخَذَهُ فَالْتَحَفَ بِهِ، ثُمَّ قَامَ فَصَلَّى ثَمَانَ سَجَدَاتٍ، وَذَلِكَ ضُحًى
+::ZOR//FICHE_MUSLIM_766::

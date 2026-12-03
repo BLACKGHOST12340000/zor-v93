@@ -1,0 +1,15 @@
+textid: tirmidhi:596
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:596
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنِ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَمَرَ فَذَكَرَ نَحْوَهُ. وقَالَ سُفْيَانُ: قَوْلُهُ بِبِنَاءِ الْمَسَاجِدِ فِي الدُّورِ يَعْنِي الْقَبَائِلَ.
+traduction: (Another chain) from Hisham from Urwah, from his father: That the Prophet (PBUH) ordered. And he mentioned similarly
+grade: sahih
+chapitre: 7 - The Book on Traveling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنِ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَمَرَ فَذَكَرَ نَحْوَهُ. وقَالَ سُفْيَانُ: قَوْلُهُ بِبِنَاءِ الْمَسَاجِدِ فِي الدُّورِ يَعْنِي الْقَبَائِلَ.
+::ZOR//FICHE_TIRMIDHI_596::

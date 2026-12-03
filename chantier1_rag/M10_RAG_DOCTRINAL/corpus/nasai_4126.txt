@@ -1,0 +1,15 @@
+textid: nasai:4126
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4126
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا الْخَلِيلُ بْنُ عُمَرَ بْنِ إِبْرَاهِيمَ، قَالَ: حَدَّثَنِي أَبِي، قَالَ: حَدَّثَنِي قَتَادَةُ، عَنْ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا الْتَقَى الْمُسْلِمَانِ بِسَيْفَيْهِمَا، فَقَتَلَ أَحَدُهُمَا صَاحِبَهُ، فَالْقَاتِلُ وَالْمَقْتُولُ فِي النَّارِ .
+traduction: It was narrated that Abu Bakrah said: The Messenger [SAW] said: 'If two Muslims meet (and fight) with their swords and one of them kills the other, the killer and the slain will both be in Hell.'
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا الْخَلِيلُ بْنُ عُمَرَ بْنِ إِبْرَاهِيمَ، قَالَ: حَدَّثَنِي أَبِي، قَالَ: حَدَّثَنِي قَتَادَةُ، عَنْ الْحَسَنِ، عَنْ أَبِي بَكْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا الْتَقَى الْمُسْلِمَانِ بِسَيْفَيْهِمَا
+::ZOR//FICHE_NASAI_4126::

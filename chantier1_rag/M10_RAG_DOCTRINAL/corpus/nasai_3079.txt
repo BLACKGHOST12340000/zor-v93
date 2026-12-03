@@ -1,0 +1,15 @@
+textid: nasai:3079
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3079
+arabe: أَخْبَرَنِي يَحْيَى بْنُ مُوسَى الْبَلْخِيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ ابْنِ أَبِي نَجِيحٍ، قَالَ: قَالَ مُجَاهِدٌ، قَالَ سَعْدٌ: رَجَعْنَا فِي الْحَجَّةِ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَبَعْضُنَا يَقُولُ: رَمَيْتُ بِسَبْعِ حَصَيَاتٍ، وَبَعْضُنَا يَقُولُ: رَمَيْتُ بِسِتٍّ، فَلَمْ يَعِبْ بَعْضُهُمْ عَلَى بَعْضٍ .
+traduction: Sad said: We returned during the Hajj with the Prophet and some of us said that they had stoned (the Jamarat) with seven stones, and other said that they had done so with six, and no one denounced anyone else.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي يَحْيَى بْنُ مُوسَى الْبَلْخِيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ ابْنِ أَبِي نَجِيحٍ، قَالَ: قَالَ مُجَاهِدٌ، قَالَ سَعْدٌ: رَجَعْنَا فِي الْحَجَّةِ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَبَعْضُنَا يَقُولُ: رَمَيْتُ بِسَبْعِ حَصَيَاتٍ، وَبَعْضُنَا يَقُولُ:
+::ZOR//FICHE_NASAI_3079::

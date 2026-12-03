@@ -1,0 +1,15 @@
+textid: ibnmajah:1870
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1870
+arabe: حَدَّثَنِي إِسْمَاعِيل بْنُ مُوسَى السُّدِّيُّ، حَدَّثَنَا مَالِكُ بْنُ أَنسٍ، عَنْ عَبْدِ اللَّهِ بْنِ الْفَضْلِ الْهَاشِمِيِّ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَن ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْأَيِّمُ أَوْلَى بِنَفْسِهَا مِنْ وَلِيِّهَا، وَالْبِكْرُ تُسْتَأْمَرُ فِي نَفْسِهَا ، قِيلَ يَا رَسُولَ اللَّهِ: إِنَّ الْبِكْرَ تَسْتَحْيِي أَنْ تَتَكَلَّمَ، قَالَ: إِذْنُهَا سُكُوتُهَا .
+traduction: It was narrated from Ibn Abbas that: the Messenger of Allah said: “A widow has more right (to decide) concerning herself than her guardian, and a virgin should be consulted”. It was said: “O Messenger of Allah, a virgin may be too shy to speak.” He said: “Her consent is her silence.”
+grade: sahih
+chapitre: 11 - The Chapter on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنِي إِسْمَاعِيل بْنُ مُوسَى السُّدِّيُّ، حَدَّثَنَا مَالِكُ بْنُ أَنسٍ، عَنْ عَبْدِ اللَّهِ بْنِ الْفَضْلِ الْهَاشِمِيِّ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَن ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْأَيِّمُ أَوْلَى بِنَفْسِهَا مِنْ وَلِيِّهَ
+::ZOR//FICHE_IBNMAJAH_1870::

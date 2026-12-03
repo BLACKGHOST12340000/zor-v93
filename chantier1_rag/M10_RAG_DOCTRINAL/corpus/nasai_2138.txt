@@ -1,0 +1,15 @@
+textid: nasai:2138
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2138
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ إِسْمَاعِيلَ، عَنْ مُحَمَّدِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الشَّهْرُ هَكَذَا وَهَكَذَا وَهَكَذَا، يَعْنِي تِسْعَةً وَعِشْرِينَ ، رَوَاهُ يَحْيَى بْنُ سَعِيدٍ وَغَيْرُهُ، عَنْ إِسْمَاعِيلَ، عَنْ مُحَمَّدِ بْنِ سَعْدٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.
+traduction: It was narrated from Muhammad bin Sad that his father said: The Messenger of Allah said: The month is like this and like this and like this, ' meaning twenty-nine. Yahya bin Saeed and others narrated it from Ismail, from Muhammad bin Sad, from the Prophet.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ إِسْمَاعِيلَ، عَنْ مُحَمَّدِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الشَّهْرُ هَكَذَا وَهَكَذَا وَهَكَذَا، يَعْنِي تِسْعَةً وَعِشْرِينَ ، رَوَاهُ يَحْيَى بْنُ سَعِيدٍ وَغَيْر
+::ZOR//FICHE_NASAI_2138::

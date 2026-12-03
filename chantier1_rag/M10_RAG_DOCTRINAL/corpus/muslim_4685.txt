@@ -1,0 +1,15 @@
+textid: muslim:4685
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4685
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، كِلَاهُمَا عَنْ حَاتِمِ بْنِ إِسْمَاعِيلَ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ يَزِيدَ بْنِ هُرْمُزَ، أَنَّ نَجْدَةَ كَتَبَ إِلَى ابْنِ عَبَّاسٍ، يَسْأَلُهُ عَنْ خِلَالٍ بِمِثْلِ حَدِيثِ سُلَيْمَانَ بْنِ بِلَالٍ، غَيْرَ أَنَّ فِي حَدِيثِ حَاتِمٍ: وَإِنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَمْ يَكُنْ يَقْتُلُ الصِّبْيَانَ، فَلَا تَقْتُلِ الصِّبْيَانَ، إِلَّا أَنْ تَكُونَ تَعْلَمُ مَا عَلِمَ الْخَض
+traduction: This tradition has been narrated by the game authority (Yazid b. Hurmus) through a different chain of transmitters with the following difference in the elucidation of one of the points raised by Najda in his letter to Ibn Abas: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) used not to kill the children, so thou shouldst not kill them unless you could know what Khadir had known about the child he killed, or you could distinguish between a child who would grow up to he a believer (and a chil
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، كِلَاهُمَا عَنْ حَاتِمِ بْنِ إِسْمَاعِيلَ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ يَزِيدَ بْنِ هُرْمُزَ، أَنَّ نَجْدَةَ كَتَبَ إِلَى ابْنِ عَبَّاسٍ، يَسْأَلُهُ عَنْ خِلَالٍ بِمِثْلِ حَدِيثِ سُلَيْمَانَ بْنِ بِلَالٍ
+::ZOR//FICHE_MUSLIM_4685::

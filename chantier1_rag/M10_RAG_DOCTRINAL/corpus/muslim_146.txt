@@ -1,0 +1,15 @@
+textid: muslim:146
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:146
+arabe: حَدَّثَنَا الْقَاسِمُ بْنُ زَكَرِيَّاءَ، حَدَّثَنَا حُسَيْنٌ، عَنْ زَائِدَةَ، عَنْ أَبِي حَصِينٍ، عَنْ الْأَسْوَدِ بْنِ هِلَالٍ، قَالَ: سَمِعْتُ مُعَاذًا، يَقُولُ: دَعَانِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَأَجَبْتُهُ، فَقَالَ: «هَلْ تَدْرِي مَا حَقُّ اللهِ عَلَى النَّاسِ؟» نَحْوَ حَدِيثِهِمْ
+traduction: It is narrated on the authority of Aswad b. Hilal that he heard Mu'adh say this: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) called, me and I replied to him. He (the Holy Prophet (PBUH)) said: Do you know the right of Allah upon the people? and then followed the hadith (mentioned above).
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا الْقَاسِمُ بْنُ زَكَرِيَّاءَ، حَدَّثَنَا حُسَيْنٌ، عَنْ زَائِدَةَ، عَنْ أَبِي حَصِينٍ، عَنْ الْأَسْوَدِ بْنِ هِلَالٍ، قَالَ: سَمِعْتُ مُعَاذًا، يَقُولُ: دَعَانِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَأَجَبْتُهُ، فَقَالَ: «هَلْ تَدْرِي مَا حَقُّ اللهِ عَلَى النَّاسِ؟» نَحْوَ حَد
+::ZOR//FICHE_MUSLIM_146::

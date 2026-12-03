@@ -1,0 +1,15 @@
+textid: muslim:2951
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2951
+arabe: وحَدَّثَنَا عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا جَعْفَرُ بْنُ مُحَمَّدٍ، حَدَّثَنِي أَبِي، قَالَ: أَتَيْتُ جَابِرَ بْنَ عَبْدِ اللهِ، فَسَأَلْتُهُ عَنْ حَجَّةِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَسَاقَ الْحَدِيثَ بِنَحْوِ حَدِيثِ: حَاتِمِ بْنِ إِسْمَاعِيلَ، وَزَادَ فِي الْحَدِيثِ وَكَانَتِ الْعَرَبُ يَدْفَعُ بِهِمْ أَبُو سَيَّارَةَ عَلَى حِمَارٍ عُرْيٍ، فَلَمَّا أَجَازَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْمُزْدَلِفَةِ بِالْمَشْعَرِ الْحَرَا
+traduction: Ja'far b. Muhammad narrated on the authority of his father thus: I came to Jabir b. Abdullah and asked him about the (Farewell) Pilgrimage of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). The rest of the hadith is the same, but with the addition of this: There was one Abu Sayyara among the Arabs, (of pre-Islamic period) who carried (people from Muzdalifa to Mini). As the Messenger of Allah (May peace be upon him) set out from Muzdalifa to al-Mash'ar al-Haram, the Quraish were certain that he w
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عُمَرُ بْنُ حَفْصِ بْنِ غِيَاثٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا جَعْفَرُ بْنُ مُحَمَّدٍ، حَدَّثَنِي أَبِي، قَالَ: أَتَيْتُ جَابِرَ بْنَ عَبْدِ اللهِ، فَسَأَلْتُهُ عَنْ حَجَّةِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَسَاقَ الْحَدِيثَ بِنَحْوِ حَدِيثِ: حَاتِمِ بْنِ إِسْمَاعِيلَ، وَزَ
+::ZOR//FICHE_MUSLIM_2951::

@@ -1,0 +1,15 @@
+textid: nasai:253
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:253
+arabe: أَخْبَرَنَا أَحْمَدُ بْنُ عُثْمَانَ بْنِ حَكِيمٍ، قال: حَدَّثَنَا أَبِي، أَنْبَأَنَا الْحَسَنُ وَهُوَ ابْنُ صَالِحٍ، عَنْ أَبِي إِسْحَاقَ، ح وحَدَّثَنَاعَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قال: حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، عَنْ الْأَسْوَدِ، عَنْ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قالت: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يَتَوَضَّأُ بَعْدَ الْغُسْلِ .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah (ﷺ) used not to perform Wudu' after Ghusl.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَحْمَدُ بْنُ عُثْمَانَ بْنِ حَكِيمٍ، قال: حَدَّثَنَا أَبِي، أَنْبَأَنَا الْحَسَنُ وَهُوَ ابْنُ صَالِحٍ، عَنْ أَبِي إِسْحَاقَ، ح وحَدَّثَنَاعَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قال: حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي إِسْحَاقَ، عَنْ الْأَسْوَدِ، عَنْ عَائِشَةَ رَضِيَ الل
+::ZOR//FICHE_NASAI_253::

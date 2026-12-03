@@ -1,0 +1,15 @@
+textid: ibnmajah:4100
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4100
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَمْرُو بْنُ وَاقِدٍ الْقُرَشِيُّ، حَدَّثَنَا يُونُسُ بْنُ مَيْسَرَةَ بْنِ حَلْبَسٍ، عَنْ أَبِي إِدْرِيسَ الْخَوْلَانِيِّ، عَنْ أَبِي ذَرٍّ الْغِفَارِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَيْسَ الزَّهَادَةُ فِي الدُّنْيَا بِتَحْرِيمِ الْحَلَالِ، وَلَا فِي إِضَاعَةِ الْمَالِ، وَلَكِنْ الزَّهَادَةُ فِي الدُّنْيَا أَنْ لَا تَكُونَ بِمَا فِي يَدَيْكَ أَوْثَقَ مِنْكَ بِمَا فِي يَدِ اللَّهِ، وَأَنْ تَكُونَ فِي ثَوَابِ الْمُصِ
+traduction: It was narrated from Abu Dharr Al-Ghifari that the Messenger of Allah (ﷺ) said: “Indifference towards this world does not mean forbidding what is permitted, or squandering wealth, rather indifference towards this world means not thinking that what you have in your hand is more reliable than what is in Allah’s Hand, and it means feeling that the reward for a calamity that befalls you is greater than that which the calamity makes you miss out on.’”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عَمْرُو بْنُ وَاقِدٍ الْقُرَشِيُّ، حَدَّثَنَا يُونُسُ بْنُ مَيْسَرَةَ بْنِ حَلْبَسٍ، عَنْ أَبِي إِدْرِيسَ الْخَوْلَانِيِّ، عَنْ أَبِي ذَرٍّ الْغِفَارِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَيْسَ الزَّهَادَةُ فِي الدُّنْيَا ب
+::ZOR//FICHE_IBNMAJAH_4100::

@@ -1,0 +1,15 @@
+textid: ibnmajah:979
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:979
+arabe: حَدَّثَنَا بِشْرُ بْنُ هِلَالٍ الصَّوَّافُ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلَابَةَ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ، قَالَ: أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَا وَصَاحِبٌ لِي، فَلَمَّا أَرَدْنَا الِانْصِرَافَ قَالَ لَنَا: إِذَا حَضَرَتِ الصَّلَاةُ فَأَذِّنَا، وَأَقِيمَا، وَلْيَؤُمَّكُمَا أَكْبَرُكُمَا .
+traduction: It was narrated that Malik bin Huwairith said: “I came to the Prophet (PBUH) (ﷺ) with a friend of mine, and when we wanted to leave, he said to us: ‘When the time for prayer comes, say the Adhan and Iqamah, then let the older of you lead the prayer.’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بِشْرُ بْنُ هِلَالٍ الصَّوَّافُ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلَابَةَ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ، قَالَ: أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَا وَصَاحِبٌ لِي، فَلَمَّا أَرَدْنَا الِانْصِرَافَ قَالَ لَنَا: إِذَا حَضَرَت
+::ZOR//FICHE_IBNMAJAH_979::

@@ -1,0 +1,15 @@
+textid: muslim:4836
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4836
+arabe: حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ، وَابْنُ حُجْرٍ، وَاللَّفْظُ لِابْنِ أَيُّوبَ، قَالُوا: حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ جَعْفَرٍ، أَخْبَرَنِي عَبْدُ اللهِ بْنُ دِينَارٍ، أَنَّهُ سَمِعَ عَبْدَ اللهِ بْنَ عُمَرَ، يَقُولُ: كُنَّا نُبَايِعُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى السَّمْعِ وَالطَّاعَةِ، يَقُولُ لَنَا: «فِيمَا اسْتَطَعْتَ»
+traduction: It has been narrated on the authority of Abdullah b. 'Umar who said: We used to take oath to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) that we would listen to and obey his orders. He would tell us (to say in the oath): As far as it lies in my power.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ، وَابْنُ حُجْرٍ، وَاللَّفْظُ لِابْنِ أَيُّوبَ، قَالُوا: حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ جَعْفَرٍ، أَخْبَرَنِي عَبْدُ اللهِ بْنُ دِينَارٍ، أَنَّهُ سَمِعَ عَبْدَ اللهِ بْنَ عُمَرَ، يَقُولُ: كُنَّا نُبَايِعُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّ
+::ZOR//FICHE_MUSLIM_4836::

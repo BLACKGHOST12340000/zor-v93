@@ -1,0 +1,15 @@
+textid: tirmidhi:632
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:632
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، حَدَّثَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: مَنِ اسْتَفَادَ مَالًا فَلَا زَكَاةَ فِيهِ حَتَّى يَحُولَ عَلَيْهِ الْحَوْلُ عِنْدَ رَبِّهِ . قَالَ أَبُو عِيسَى: وَهَذَا أَصَحُّ مِنْ حَدِيثِ عَبْدِ الرَّحْمَنِ بْنِ زَيْدِ بْنِ أَسْلَمَ. قَالَ أَبُو عِيسَى: وَرَوَى أَيُّوبُ، وَعُبَيْدُ اللَّهِ بْنُ عُمَرَ، وَغَيْرُ وَاحِدٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ مَوْقُوفًا، وَعَبْدُ الرَّحْمَنِ بْنُ زَيْدِ بْنِ 
+traduction: Ibn Umar said: Whoever acquired wealth, then there is no Zakat on it until the Hawl has passed while it is in his possession.
+grade: sahih
+chapitre: 8 - The Book on Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، حَدَّثَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: مَنِ اسْتَفَادَ مَالًا فَلَا زَكَاةَ فِيهِ حَتَّى يَحُولَ عَلَيْهِ الْحَوْلُ عِنْدَ رَبِّهِ . قَالَ أَبُو عِيسَى: وَهَذَا أَصَحُّ مِنْ حَدِيثِ عَبْدِ الرَّحْمَ
+::ZOR//FICHE_TIRMIDHI_632::

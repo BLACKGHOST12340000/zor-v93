@@ -1,0 +1,15 @@
+textid: muslim:82
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:82
+arabe: وحَدَّثَنِي أَحْمَدُ بْنُ يُوسُفَ الْأَزْدِيُّ، قَالَ: سَمِعْتُ عَبْدَ الرَّزَّاقِ، يَقُولُ: مَا رَأَيْتُ ابْنَ الْمُبَارَكِ يُفْصِحُ بِقَوْلِهِ كَذَّابٌ إِلَّا لِعَبْدِ الْقُدُّوسِ، فَإِنِّي سَمِعْتُهُ يَقُولُ لَهُ: «كَذَّابٌ»
+traduction: Ahmad bin Yūsuf al-Azdī narrated to me, he said, I heard Abd ar-Razzāq saying: ‘I did not see Ibn al-Mubārak express so plainly the charge of ‘lying’ except towards Abd ul-Quddūs; for indeed I heard him saying to him ‘[You are] a liar’.’
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَحْمَدُ بْنُ يُوسُفَ الْأَزْدِيُّ، قَالَ: سَمِعْتُ عَبْدَ الرَّزَّاقِ، يَقُولُ: مَا رَأَيْتُ ابْنَ الْمُبَارَكِ يُفْصِحُ بِقَوْلِهِ كَذَّابٌ إِلَّا لِعَبْدِ الْقُدُّوسِ، فَإِنِّي سَمِعْتُهُ يَقُولُ لَهُ: «كَذَّابٌ»
+::ZOR//FICHE_MUSLIM_82::

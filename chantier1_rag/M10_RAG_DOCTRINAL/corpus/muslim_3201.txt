@@ -1,0 +1,15 @@
+textid: muslim:3201
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3201
+arabe: وحَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ: «لَقَدْ رَأَيْتُنِي أَفْتِلُ الْقَلَائِدَ لِهَدْيِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْغَنَمِ، فَيَبْعَثُ بِهِ، ثُمَّ يُقِيمُ فِينَا حَلَالًا»
+traduction: A'isha (Allah be pleased with her) reported: I recall how I wove garlands for the sacrificial animals (the goats) of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). He sent them and then stayed with us as a non-Muhrim.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، عَنْ عَائِشَةَ، قَالَتْ: «لَقَدْ رَأَيْتُنِي أَفْتِلُ الْقَلَائِدَ لِهَدْيِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْغَنَمِ، فَيَبْعَثُ بِهِ، ثُمَّ يُقِيمُ فِينَا حَلَالًا»
+::ZOR//FICHE_MUSLIM_3201::

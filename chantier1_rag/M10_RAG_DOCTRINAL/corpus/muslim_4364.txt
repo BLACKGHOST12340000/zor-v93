@@ -1,0 +1,15 @@
+textid: muslim:4364
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4364
+arabe: وحَدَّثَنِي إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا مُحَمَّدُ بْنُ بَكْرٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي مَعْمَرٌ، عَنْ أَيُّوبَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ
+traduction: This hadith has been narrated on the authority of Ayyub with the same chain of transmitters.
+grade: sahih
+chapitre: 29 - The Book of Oaths, Muharibin, Qasas (Retaliation), and Diyat (Blood Money)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا مُحَمَّدُ بْنُ بَكْرٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، أَخْبَرَنِي مَعْمَرٌ، عَنْ أَيُّوبَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ
+::ZOR//FICHE_MUSLIM_4364::

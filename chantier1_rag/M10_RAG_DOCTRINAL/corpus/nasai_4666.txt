@@ -1,0 +1,15 @@
+textid: nasai:4666
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4666
+arabe: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا دَاوُدُ، عَنْ عَمْرٍو، عَنْ أَبِي الْمِنْهَالِ، عَنْ إِيَاسٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى عَنْ بَيْعِ فَضْلِ الْمَاءِ .
+traduction: It was narrated from Iyas that: the Messenger of Allah forbade selling surplus water. The keeper of al-Wahat sold the surplus water of al-Wahat, and 'Abdullah bin 'Arm disapproved of that.
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا دَاوُدُ، عَنْ عَمْرٍو، عَنْ أَبِي الْمِنْهَالِ، عَنْ إِيَاسٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى عَنْ بَيْعِ فَضْلِ الْمَاءِ .
+::ZOR//FICHE_NASAI_4666::

@@ -1,0 +1,15 @@
+textid: muslim:6120
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6120
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ مَعْمَرِ بْنِ رِبْعِيٍّ الْقَيْسِيُّ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا شُعْبَةُ، أَخْبَرَنِي مُوسَى بْنُ أَنَسٍ، قَالَ: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ: قَالَ رَجُلٌ: يَا رَسُولَ اللهِ مَنْ أَبِي؟ قَالَ: «أَبُوكَ فُلَانٌ» وَنَزَلَتْ: {يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَسْأَلُوا عَنْ أَشْيَاءَ إِنْ تُبْدَ لَكُمْ تَسُؤْكُمْ} [المائدة: 101] تَمَامَ الْآيَةِ
+traduction: Anas b. Malik reported that a person said: Allah's Messenger, who is my father? And he said: Your father is so and so, and there was revealed this verse: Do not ask about matters which, if they were to be made manifest to you, might cause you harm (v. 101).
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ مَعْمَرِ بْنِ رِبْعِيٍّ الْقَيْسِيُّ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا شُعْبَةُ، أَخْبَرَنِي مُوسَى بْنُ أَنَسٍ، قَالَ: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ: قَالَ رَجُلٌ: يَا رَسُولَ اللهِ مَنْ أَبِي؟ قَالَ: «أَبُوكَ فُلَانٌ» وَنَزَلَتْ: {يَا أَيُّهَا الَّذِ
+::ZOR//FICHE_MUSLIM_6120::

@@ -1,0 +1,15 @@
+textid: tirmidhi:2206
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2206
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ سُفْيَانَ الثَّوْرِيِّ، عَنْ الزُّبَيْرِ بْنِ عَدِيٍّ، قَالَ: دَخَلْنَا عَلَى أَنَسِ بْنِ مَالِكٍ، قَالَ: فَشَكَوْنَا إِلَيْهِ مَا نَلْقَى مِنَ الْحَجَّاجِ، فَقَالَ: مَا مِنْ عَامٍ إِلَّا الَّذِي بَعْدَهُ شَرٌّ مِنْهُ حَتَّى تَلْقَوْا رَبَّكُمْ ، سَمِعْتُ هَذَا مِنْ نَبِيِّكُمْ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Az-Zubair bin 'Adi said: We entered upon Anas bin Malik. We complained to him about what we were experiencing from Al-Hajjaj. So he said: 'There will not be a year, except that the one that is after it will be more evil than it, until you meet your Lord. I heard this from your Prophet (PBUH)(s.a.w). '
+grade: sahih
+chapitre: 34 - Chapter on Al-Fitan
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ سُفْيَانَ الثَّوْرِيِّ، عَنْ الزُّبَيْرِ بْنِ عَدِيٍّ، قَالَ: دَخَلْنَا عَلَى أَنَسِ بْنِ مَالِكٍ، قَالَ: فَشَكَوْنَا إِلَيْهِ مَا نَلْقَى مِنَ الْحَجَّاجِ، فَقَالَ: مَا مِنْ عَامٍ إِلَّا الَّذِي بَعْدَهُ شَرٌّ مِنْهُ حَتَّى ت
+::ZOR//FICHE_TIRMIDHI_2206::

@@ -1,0 +1,15 @@
+textid: nasai:4118
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4118
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْعَلَاءِ، عَنْ أَبِي مُعَاوِيَةَ، عَنِ الْأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ، قَالَ: قِتَالُ الْمُؤْمِنِ كُفْرٌ، وَسِبَابُهُ فُسُوقٌ .
+traduction: It was narrated that 'Abdullah said: Fighting a believer is Kufr and defaming him is evildoing.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْعَلَاءِ، عَنْ أَبِي مُعَاوِيَةَ، عَنِ الْأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ، قَالَ: قِتَالُ الْمُؤْمِنِ كُفْرٌ، وَسِبَابُهُ فُسُوقٌ .
+::ZOR//FICHE_NASAI_4118::

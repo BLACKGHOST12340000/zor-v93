@@ -1,0 +1,15 @@
+textid: muslim:6166
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6166
+arabe: وَحَدَّثَنَا عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا مُحَمَّدُ بْنُ يُوسُفَ، ح وَحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عُبَيْدُ اللهِ بْنُ مُوسَى، كِلَاهُمَا، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، بِإِسْنَادِ التَّيْمِيِّ، عَنْ أَبِي إِسْحَاقَ، نَحْوَ حَدِيثِهِ
+traduction: This hadith has been transmitted on the authority of Abu Ishaq.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا مُحَمَّدُ بْنُ يُوسُفَ، ح وَحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عُبَيْدُ اللهِ بْنُ مُوسَى، كِلَاهُمَا، عَنْ إِسْرَائِيلَ، عَنْ أَبِي إِسْحَاقَ، بِإِسْنَادِ التَّيْمِيِّ، عَنْ أَبِي إِسْحَاقَ، نَحْوَ حَدِيثِهِ
+::ZOR//FICHE_MUSLIM_6166::

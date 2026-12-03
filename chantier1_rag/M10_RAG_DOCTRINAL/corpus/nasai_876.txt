@@ -1,0 +1,15 @@
+textid: nasai:876
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:876
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ، قال: حَدَّثَنَا حُصَيْنُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَاصِمِ بْنِ ضَمْرَةَ، قال: سَأَلْتُ عَلِيَّ بْنَ أَبِي طَالِبٍ، عَنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي النَّهَارِ قَبْلَ الْمَكْتُوبَةِ قَالَ: مَنْ يُطِيقُ ذَلِكَ، ثُمَّ أَخْبَرَنَا قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي حِينَ تَزِيغُ الشَّمْسُ رَكْعَتَيْنِ وَقَبْلَ نِص
+traduction: It was narrated from Abu Ishaq, that Asim bin Damrah said: I asked 'Ali bin Abi Talib about the prayer of the Messenger of Allah (ﷺ) during the day before the prescribed prayers. He said: 'Who is able to do that?' Then he told us:'The Messenger of Allah (ﷺ) used to pray two Rak'ahs when the sun had passed its zenith, and four Rak'ahs before the middle of the day, with the Taslim at the end. '
+grade: sahih
+chapitre: 10 - The Book of Leading the Prayer (Al-Imamah)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ، قال: حَدَّثَنَا حُصَيْنُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَاصِمِ بْنِ ضَمْرَةَ، قال: سَأَلْتُ عَلِيَّ بْنَ أَبِي طَالِبٍ، عَنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي 
+::ZOR//FICHE_NASAI_876::

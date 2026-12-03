@@ -1,0 +1,15 @@
+textid: tirmidhi:317
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:317
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ وَأَبُو عَمَّارٍ الْحُسَيْنُ بْنُ حُرَيْثٍ، قَالَا: حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ عَمْرِو بْنِ يَحْيَى، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْأَرْضُ كُلُّهَا مَسْجِدٌ إِلَّا الْمَقْبَرَةَ وَالْحَمَّامَ . قَالَ أَبُو عِيسَى: وَفِي الْبَاب عَنْ عَلِيٍّ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍ، وَأَبِي هُرَيْرَةَ، وَجَابِرٍ، وَابْنِ عَبَّاسٍ، وَحُذَيْفَةَ، وَأَنَسٍ، وَأَبِي أُمَامَةَ، 
+traduction: Abu Sa'eed Al-Khudri narrated that : Allah's Messenger said: All of the earth is a Masjid except for the graveyard and the washroom.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ وَأَبُو عَمَّارٍ الْحُسَيْنُ بْنُ حُرَيْثٍ، قَالَا: حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ عَمْرِو بْنِ يَحْيَى، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْأَرْضُ كُلُّهَا مَسْجِدٌ إِلَّا 
+::ZOR//FICHE_TIRMIDHI_317::

@@ -1,0 +1,15 @@
+textid: nasai:4095
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4095
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، وَقُتَيْبَةُ، وَاللَّفْظُ لِإِسْحَاقَ، قَالَا: أَنْبَأَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ طَلْحَةَ بْنِ عَبْدِ اللَّهِ بْنِ عَوْفٍ، عَنْ سَعِيدِ بْنِ زَيْدٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ .
+traduction: It was narrated from Sa'eed bin Zaid that: The Prophet [SAW] said: Whoever is killed defending his wealth, he is a martyr. This is an abridgement of it.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، وَقُتَيْبَةُ، وَاللَّفْظُ لِإِسْحَاقَ، قَالَا: أَنْبَأَنَا سُفْيَانُ، عَنِ الزُّهْرِيِّ، عَنْ طَلْحَةَ بْنِ عَبْدِ اللَّهِ بْنِ عَوْفٍ، عَنْ سَعِيدِ بْنِ زَيْدٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ قُتِلَ دُونَ مَالِهِ فَهُوَ شَهِيدٌ 
+::ZOR//FICHE_NASAI_4095::

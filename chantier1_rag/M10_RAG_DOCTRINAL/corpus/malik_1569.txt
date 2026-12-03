@@ -1,0 +1,15 @@
+textid: malik:1569
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1569
+arabe: حَدَّثَنِي مَالِكٌ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ سَمِعَهُ يَقُولُ مَضَتِ السُّنَّةُ أَنَّ الْعَبْدَ إِذَا عَتَقَ تَبِعَهُ مَالُهُ ‏.‏ قَالَ مَالِكٌ وَمِمَّا يُبَيِّنُ ذَلِكَ أَنَّ الْعَبْدَ إِذَا عَتَقَ تَبِعَهُ مَالُهُ أَنَّ الْمُكَاتَبَ إِذَا كُوتِبَ تَبِعَهُ مَالُهُ وَإِنْ لَمْ يَشْتَرِطْهُ وَذَلِكَ أَنَّ عَقْدَ الْكِتَابَةِ هُوَ عَقْدُ الْوَلاَءِ إِذَا تَمَّ ذَلِكَ وَلَيْسَ مَالُ الْعَبْدِ وَالْمُكَاتَبِ بِمَنْزِلَةِ مَا كَانَ لَهُمَا مِنْ وَلَدٍ إِنَّمَا أَوْلاَدُهُمَا بِمَنْزِلَةِ رِقَابِهِ
+traduction: {'narrator': '', 'text': 'Malik related to me that he heard Ibn Shihab say, "The precedent\nof the sunna is that when a slave is freed, his property follows him."\n\n\nMalik said, "One thing which makes clear that the property of\na slave follows him when he is freed is that when the contract\n(mukatab) is written for his freedom, his property follows him even if\nhe did not stipulate it. That is because the bond of kitaba is the\nbond of wala\' when it is complete. The property of a slave and a
+grade: Sahih (Muwatta authentique)
+chapitre: Setting Free and Wala'
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي مَالِكٌ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ سَمِعَهُ يَقُولُ مَضَتِ السُّنَّةُ أَنَّ الْعَبْدَ إِذَا عَتَقَ تَبِعَهُ مَالُهُ ‏.‏ قَالَ مَالِكٌ وَمِمَّا يُبَيِّنُ ذَلِكَ أَنَّ الْعَبْدَ إِذَا عَتَقَ تَبِعَهُ مَالُهُ أَنَّ الْمُكَاتَبَ إِذَا كُوتِبَ تَبِعَهُ مَالُهُ وَإِنْ لَمْ يَشْتَرِطْهُ وَذَلِ
+::ZOR//FICHE_MALIK_1569::

@@ -1,0 +1,15 @@
+textid: nasai:302
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:302
+arabe: أخبرنا محمد بن كامل المروزي قال حدثنا هشيم عن مغيرة عن إبراهيم عن الأسود عن عائشة قالت: لقد رأيتني أجده في ثوب رسول الله صلى الله عليه وسلم فأحته عنه .
+traduction: It was narrated that 'Aishah said: I remember finding it on the garment of the Messenger of Allah (ﷺ) and scratching it off.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا محمد بن كامل المروزي قال حدثنا هشيم عن مغيرة عن إبراهيم عن الأسود عن عائشة قالت: لقد رأيتني أجده في ثوب رسول الله صلى الله عليه وسلم فأحته عنه .
+::ZOR//FICHE_NASAI_302::

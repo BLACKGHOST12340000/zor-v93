@@ -1,0 +1,15 @@
+textid: tirmidhi:915
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:915
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، عَنْ هَمَّامٍ، عَنْ خِلَاسٍ نَحْوَهُ، وَلَمْ يَذْكُرْ فِيهِ عَنْ عَلِيٍّ. قَالَ أَبُو عِيسَى: حَدِيثُ عَلِيٍّ فِيهِ اضْطِرَابٌ، وَرُوِيَ هَذَا الْحَدِيثُ عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ قَتَادَةَ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى أَنْ تَحْلِقَ الْمَرْأَةُ رَأْسَهَا . وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَهْلِ الْعِلْمِ لَا يَرَوْنَ عَلَى الْمَرْأَةِ حَلْقًا، وَيَرَوْنَ أَنَّ عَلَيْهَا التَّقْصِيرَ.
+traduction: (Another chain) with similar (as no. 914) from Khilas: But he did not mention from Ali.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو دَاوُدَ، عَنْ هَمَّامٍ، عَنْ خِلَاسٍ نَحْوَهُ، وَلَمْ يَذْكُرْ فِيهِ عَنْ عَلِيٍّ. قَالَ أَبُو عِيسَى: حَدِيثُ عَلِيٍّ فِيهِ اضْطِرَابٌ، وَرُوِيَ هَذَا الْحَدِيثُ عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ قَتَادَةَ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى 
+::ZOR//FICHE_TIRMIDHI_915::

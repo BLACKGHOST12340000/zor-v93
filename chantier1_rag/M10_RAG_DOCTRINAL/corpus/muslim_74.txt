@@ -1,0 +1,15 @@
+textid: muslim:74
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:74
+arabe: وحَدَّثَنِا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا أَبُو دَاوُدَ، قَالَ: قَالَ لِي شُعْبَةُ: ائْتِ جَرِيرَ بْنَ حَازِمٍ، فَقُلْ لَهُ: «لَا يَحِلُّ لَكَ أَنْ تَرْوِيَ عَنِ الْحَسَنِ بْنِ عُمَارَةَ فَإِنَّهُ يَكْذِبُ»، قَالَ أَبُو دَاوُدَ: قُلْتُ لِشُعْبَةَ: وَكَيْفَ ذَاكَ؟ [ص:24] فَقَالَ: «حَدَّثَنَا عَنِ الْحَكَمِ بِأَشْيَاءَ لَمْ أَجِدْ لَهَا أَصْلًا»، قَالَ: قُلْتُ لَهُ: بِأَيِّ شَيْءٍ؟ قَالَ: قُلْتُ لِلْحَكَمِ: أَصَلَّى النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى قَتْلَى أُحُدٍ؟ فَقَالَ: ل
+traduction: Mahmūd bin Ghaylān narrated to us, Abū Dāwud narrated to us, he said, Shu’bah said to me: ‘Go to Jarīr bin Hāzim and say to him, ‘It is not allowed for you to transmit from al-Hasan bin Umārah for indeed he lies’.’ Abū Dāwud said, I said to Shu’bah: ‘And how do you know that?’ So [Shu’bah] said: ‘He narrated to us on authority of al-Hakam things that were not found to have any basis’. [Abū Dāwud] said: ‘What things?’ [Shu’bah] said, I said to al-Hakam: ‘Did the Prophet (PBUH), peace and blessing
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا أَبُو دَاوُدَ، قَالَ: قَالَ لِي شُعْبَةُ: ائْتِ جَرِيرَ بْنَ حَازِمٍ، فَقُلْ لَهُ: «لَا يَحِلُّ لَكَ أَنْ تَرْوِيَ عَنِ الْحَسَنِ بْنِ عُمَارَةَ فَإِنَّهُ يَكْذِبُ»، قَالَ أَبُو دَاوُدَ: قُلْتُ لِشُعْبَةَ: وَكَيْفَ ذَاكَ؟ [ص:24] فَقَالَ: «حَدَّثَنَا ع
+::ZOR//FICHE_MUSLIM_74::

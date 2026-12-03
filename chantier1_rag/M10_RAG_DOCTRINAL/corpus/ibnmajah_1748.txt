@@ -1,0 +1,15 @@
+textid: ibnmajah:1748
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1748
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ،  وَعَلِيُّ بْنُ مُحَمَّدٍ،  وَسَهْلٌ، قَالُوا: حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ حَبِيبِ بْنِ زَيْدٍ الْأَنْصَارِيِّ، عَنْ امْرَأَةٍ يُقَالُ لَهَا: لَيْلَى، عَنْ أُمِّ عُمَارَةَ، قَالَتْ: أَتَانَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَرَّبْنَا إِلَيْهِ طَعَامًا، فَكَانَ بَعْضُ مَنْ عِنْدَهُ صَائِمًا، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الصَّائِمُ إِذَا أُكِلَ عِنْدَهُ الطَّعَامُ صَلَّتْ عَلَيْهِ الْمَلَائِ
+traduction: It was narrated that Umm ‘Umarah said: “The Messenger of Allah (ﷺ) came to us and we brought food for him. Some of those who were with him were fasting, and the Messenger of Allah (ﷺ) said: ‘If food is eaten in the presence of one who is fasting, the angels send blessing upon him.’”
+grade: sahih
+chapitre: 9 - Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ،  وَعَلِيُّ بْنُ مُحَمَّدٍ،  وَسَهْلٌ، قَالُوا: حَدَّثَنَا وَكِيعٌ، عَنْ شُعْبَةَ، عَنْ حَبِيبِ بْنِ زَيْدٍ الْأَنْصَارِيِّ، عَنْ امْرَأَةٍ يُقَالُ لَهَا: لَيْلَى، عَنْ أُمِّ عُمَارَةَ، قَالَتْ: أَتَانَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، ف
+::ZOR//FICHE_IBNMAJAH_1748::

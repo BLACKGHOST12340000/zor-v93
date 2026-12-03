@@ -1,0 +1,15 @@
+textid: muslim:390
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:390
+arabe: وَحَدَّثَنَاهُ عَبْدُ الْأَعْلَى بْنُ حَمَّادٍ، وَأَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، قَالُوا: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، ح، وَحَدَّثَنِيهِ حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، قَالَ: حَدَّثَنِي يُونُسُ، ح، وَحَدَّثَنَا حَسَنٌ الْحُلْوَانِيُّ، وَعَبْدُ بْنُ حُمَيْدٍ، عَنْ يَعْقُوبَ بْنِ إِبْرَاهِيمَ بْنِ سَعْدٍ، حَدَّثَنَا أَبِي، عَنْ صَالِحٍ، كُلُّهُمْ عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ، وَفِي رِوَايَةِ ابْنِ عُيَيْنَةَ: «إِمَامًا مُقْسِطًا، و
+traduction: The same hadith is transmitted from Zuhri with the same chain of transmission. But in the tradition narrated by Ibn 'Uyaina the words are: impartial leader and just judge and in the tradition narrated by Yunus: the judge judging with justice and impartial leader are not mentioned. And in the hadith narrated by Salih like the one transmitted by Laith the words are: impartial judge . And in the hadith transmitted by Ziyad the words are: Till one sajda is better than the worldand what it contains. 
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ عَبْدُ الْأَعْلَى بْنُ حَمَّادٍ، وَأَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، قَالُوا: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، ح، وَحَدَّثَنِيهِ حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، قَالَ: حَدَّثَنِي يُونُسُ، ح، وَحَدَّثَنَا حَسَنٌ الْحُلْوَانِيُّ، وَعَبْدُ 
+::ZOR//FICHE_MUSLIM_390::

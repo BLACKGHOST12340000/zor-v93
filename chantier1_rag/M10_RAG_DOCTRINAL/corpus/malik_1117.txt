@@ -1,0 +1,15 @@
+textid: malik:1117
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1117
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ رَجُلٍ، مِنْ بَنِي ضَمْرَةَ عَنْ أَبِيهِ، أَنَّهُ قَالَ سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنِ الْعَقِيقَةِ فَقَالَ ‏"‏ لاَ أُحِبُّ الْعُقُوقَ ‏"‏ ‏.‏ وَكَأَنَّهُ إِنَّمَا كَرِهَ الاِسْمَ وَقَالَ ‏"‏ مَنْ وُلِدَ لَهُ وَلَدٌ فَأَحَبَّ أَنْ يَنْسُكَ عَنْ وَلَدِهِ فَلْيَفْعَلْ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Zayd ibn Aslam from a man of the Banu\nDamra that his father said, "The Messenger of Allah, may Allah bless\nhim and grant him peace, was asked about the Aqiqa. He said, \'I do not\nlike disobedience (uquq),\' as if he disliked the name. He said, \'If\nanyone has a child born to him, and wants to sacrifice for his child,\nthen let him do it.\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: The 'Aqiqa
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ زَيْدِ بْنِ أَسْلَمَ، عَنْ رَجُلٍ، مِنْ بَنِي ضَمْرَةَ عَنْ أَبِيهِ، أَنَّهُ قَالَ سُئِلَ رَسُولُ اللَّهِ صلى الله عليه وسلم عَنِ الْعَقِيقَةِ فَقَالَ ‏"‏ لاَ أُحِبُّ الْعُقُوقَ ‏"‏ ‏.‏ وَكَأَنَّهُ إِنَّمَا كَرِهَ الاِسْمَ وَقَالَ ‏"‏ مَنْ وُلِدَ لَهُ وَلَدٌ فَ
+::ZOR//FICHE_MALIK_1117::

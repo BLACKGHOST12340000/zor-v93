@@ -1,0 +1,15 @@
+textid: nasai:533
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:533
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ الْمَكِّيُّ، قال: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ عَطَاءٍ، عَنْ ابْنِ عَبَّاسٍ، وَعَنْ ابْنِ جُرَيْجٍ، عَنْ عَطَاءٍ، عَنْ ابْنِ عَبَّاسٍ، قال: أَخَّرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعِشَاءَ ذَاتَ لَيْلَةٍ حَتَّى ذَهَبَ مِنَ اللَّيْلِ، فَقَامَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ فَنَادَى: الصَّلَاةَ يَا رَسُولَ اللَّهِ، رَقَدَ النِّسَاءُ وَالْوِلْدَانُ، فَخَرَجَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَالْمَاءُ يَقْطُرُ مِنْ رَأْس
+traduction: It was narrated that Ibn 'Abbas said: The Prophet (ﷺ) delayed 'Isha' one night until part of the night had passed. Then 'Umar, may Allah be pleased with him, got up and called out: 'The prayer, O Messenger of Allah! The women and children have gone to sleep.' Then the Messenger of Allah (ﷺ) came out with water dripping from his head, saying: 'This is (the best) time (for 'Isha'), were it not that this would be too difficult for my Ummah.'
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ الْمَكِّيُّ، قال: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنْ عَطَاءٍ، عَنْ ابْنِ عَبَّاسٍ، وَعَنْ ابْنِ جُرَيْجٍ، عَنْ عَطَاءٍ، عَنْ ابْنِ عَبَّاسٍ، قال: أَخَّرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعِشَاءَ ذَاتَ لَيْلَةٍ حَتَّى ذَهَبَ مِنَ اللَّيْلِ، فَ
+::ZOR//FICHE_NASAI_533::

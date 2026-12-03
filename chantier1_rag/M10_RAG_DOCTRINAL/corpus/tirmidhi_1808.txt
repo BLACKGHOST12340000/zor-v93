@@ -1,0 +1,15 @@
+textid: tirmidhi:1808
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1808
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ مَدُّوَيْهِ، حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا الْجَرَّاحُ بْنُ مَلِيحٍ وَالِدُ وَكِيعٍ، عَنْ أَبِي إِسْحَاق، عَنْ شَرِيكِ بْنِ حَنْبَلٍ، عَنْ عَلِيٍّ أَنَّهُ قَالَ: نُهِيَ عَنْ أَكْلِ الثُّومِ إِلَّا مَطْبُوخًا .
+traduction: Narrated Sharik bin Hanbal: That 'Ali said: Eating garlic was prohibited except when cooked.
+grade: sahih
+chapitre: 26 - The Book on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ مَدُّوَيْهِ، حَدَّثَنَا مُسَدَّدٌ، حَدَّثَنَا الْجَرَّاحُ بْنُ مَلِيحٍ وَالِدُ وَكِيعٍ، عَنْ أَبِي إِسْحَاق، عَنْ شَرِيكِ بْنِ حَنْبَلٍ، عَنْ عَلِيٍّ أَنَّهُ قَالَ: نُهِيَ عَنْ أَكْلِ الثُّومِ إِلَّا مَطْبُوخًا .
+::ZOR//FICHE_TIRMIDHI_1808::

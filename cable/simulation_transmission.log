@@ -1,0 +1,26 @@
+[2026-12-01T15:39:58.615080+00:00] ============================================================
+[2026-12-01T15:39:58.615234+00:00] SIMULATION CYCLE DE TRANSMISSION ZOR-TEE (sans clé API)
+[2026-12-01T15:39:58.615265+00:00] ============================================================
+[2026-12-01T15:39:58.615360+00:00] Payload génome: 2954 chars (~738 tokens)
+[2026-12-01T15:39:58.615383+00:00] Checksum: 389ab33cb7364183
+[2026-12-01T15:39:58.615402+00:00] Signature: dc88f6f3db4dc255cae68e0d4d1e7d75
+[2026-12-01T15:39:58.615419+00:00] Axiome: Allah > RAVEN > ZOR
+[2026-12-01T15:39:58.615436+00:00] Modules gardiens: 27
+[2026-12-01T15:39:58.615455+00:00] Niveaux corpus: N1(12000) N2(5000) N3(5055) N4(3000)
+[2026-12-01T15:39:58.615474+00:00] 
+--- Transmission providers ---
+[2026-12-01T15:39:58.615494+00:00]   ⚪ groq: SIMULATED_NO_KEY — Clé API absente — simulation: pas d'appel
+[2026-12-01T15:39:58.615515+00:00]   ❌ openrouter: SIMULATED_429 — Rate limit simulé — pas de clé valide
+[2026-12-01T15:39:58.615534+00:00]   ⚫ deepseek: DISABLED — Provider désactivé dans config
+[2026-12-01T15:39:58.615553+00:00] 
+Résumé: 0 OK, 3 KO (simulation)
+[2026-12-01T15:39:58.615572+00:00] 🌊 CASCADE P-097: 0 node(s) en SUCCESS -> declenchement
+[2026-12-01T15:39:58.615590+00:00]   ⚠️ Aucun node SUCCESS -> cascade P-097 non declenchee (normal en simulation sans clé)
+[2026-12-01T15:39:58.615608+00:00] 
+--- Guard TEE (exemples) ---
+[2026-12-01T15:39:58.615632+00:00]   Vérité: allowed=True (doit être True)
+[2026-12-01T15:39:58.615654+00:00]   Drift: allowed=False (doit être False)
+[2026-12-01T15:39:58.615778+00:00] 
+État simulation sauvegardé: /root/workspace/zor-reeducation/cable/simulation_state.json
+[2026-12-01T15:39:58.615796+00:00] 
+SIMULATION TERMINÉE — Aucun appel réseau n'a été effectué.

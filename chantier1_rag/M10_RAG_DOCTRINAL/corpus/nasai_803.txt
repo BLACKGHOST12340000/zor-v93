@@ -1,0 +1,15 @@
+textid: nasai:803
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:803
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ سُلَيْمَانَ بْنِ الْمُغِيرَةِ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قال: دَخَلَ عَلَيْنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَمَا هُوَ إِلَّا أَنَا وَأُمِّي وَالْيَتِيمُ وَأُمُّ حِرَامٍ خَالَتِي فَقَالَ: قُومُوا فَلِأُصَلِّيَ بِكُمْ قَالَ: فِي غَيْرِ وَقْتِ صَلَاةٍ قَالَ: فَصَلَّى بِنَا.
+traduction: It was narrated that Anas said: The Messenger of Allah (ﷺ) entered upon us and the only people present were myself, my mother, the orphan and Umm Harh, my maternal aunt. He said: 'Stand up and I will lead you in prayer.' It was not the time for a (prescribed) prayer. And he led us in prayer.
+grade: sahih
+chapitre: 10 - The Book of Leading the Prayer (Al-Imamah)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ سُلَيْمَانَ بْنِ الْمُغِيرَةِ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قال: دَخَلَ عَلَيْنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَمَا هُوَ إِلَّا أَنَا وَأُمِّي وَالْيَتِيمُ وَأُمُّ حِرَامٍ خَالَتِي فَقَالَ: 
+::ZOR//FICHE_NASAI_803::

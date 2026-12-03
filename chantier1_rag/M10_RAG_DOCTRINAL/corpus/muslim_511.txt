@@ -1,0 +1,15 @@
+textid: muslim:511
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:511
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ عَبْدِ اللهِ بْنِ الْحَارِثِ، قَالَ: سَمِعْتُ الْعَبَّاسَ، يَقُولُ: قُلْتُ: يَا رَسُولَ اللهِ، إِنَّ أَبَا طَالِبٍ كَانَ يَحُوطُكَ وَيَنْصُرُكَ فَهَلْ نَفَعَهُ ذَلِكَ؟ قَالَ: «نَعَمْ، وَجَدْتُهُ فِي غَمَرَاتٍ مِنَ النَّارِ، فَأَخْرَجْتُهُ إِلَى ضَحْضَاحٍ».
+traduction: Abdullah b. al-Harith reported: I heard Abbas say: I said: Messenger of Allah, verily Abu Talib defended you and helped you; would it be beneficial for him? He (the Holy Prophet (PBUH)) said: Yes; I found him in the lowest part of the Fire and I brought him to the shallow part.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَبْدِ الْمَلِكِ بْنِ عُمَيْرٍ، عَنْ عَبْدِ اللهِ بْنِ الْحَارِثِ، قَالَ: سَمِعْتُ الْعَبَّاسَ، يَقُولُ: قُلْتُ: يَا رَسُولَ اللهِ، إِنَّ أَبَا طَالِبٍ كَانَ يَحُوطُكَ وَيَنْصُرُكَ فَهَلْ نَفَعَهُ ذَلِكَ؟ قَالَ: «نَعَمْ، وَجَدْتُهُ فِي غَمَرَ
+::ZOR//FICHE_MUSLIM_511::

@@ -1,0 +1,15 @@
+textid: muslim:2948
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2948
+arabe: وحَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا قَتَادَةُ بِهَذَا الْإِسْنَادِ، وَقَالَ فِي الْحَدِيثِ: فَافْصِلُوا حَجَّكُمْ مِنْ عُمْرَتِكُمْ، فَإِنَّهُ أَتَمُّ لِحَجِّكُمْ، وَأَتَمُّ لِعُمْرَتِكُمْ
+traduction: Qatada narrated this hadith with the same chain of transmitters saying: (That 'Umar also said): Separate your Hajj from 'Umra, for that is the most complete Hajj, and complete your Umra.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا هَمَّامٌ، حَدَّثَنَا قَتَادَةُ بِهَذَا الْإِسْنَادِ، وَقَالَ فِي الْحَدِيثِ: فَافْصِلُوا حَجَّكُمْ مِنْ عُمْرَتِكُمْ، فَإِنَّهُ أَتَمُّ لِحَجِّكُمْ، وَأَتَمُّ لِعُمْرَتِكُمْ
+::ZOR//FICHE_MUSLIM_2948::

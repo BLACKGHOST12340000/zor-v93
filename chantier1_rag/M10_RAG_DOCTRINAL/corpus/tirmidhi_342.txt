@@ -1,0 +1,15 @@
+textid: tirmidhi:342
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:342
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي مَعْشَرٍ، حَدَّثَنَا أَبِي، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ قِبْلَةٌ .
+traduction: Abu Hurairah narrated that : Allah's Messenger said: What is between the east and the west is Qiblah.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي مَعْشَرٍ، حَدَّثَنَا أَبِي، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ قِبْلَةٌ .
+::ZOR//FICHE_TIRMIDHI_342::

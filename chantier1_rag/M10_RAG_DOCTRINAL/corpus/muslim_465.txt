@@ -1,0 +1,15 @@
+textid: muslim:465
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:465
+arabe: حَدَّثَنَا سَعِيدُ بْنُ عَمْرٍو الْأَشْعَثِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُطَرِّفٍ، وَابْنِ أَبْجَرَ، عَنِ الشَّعْبِيِّ قَالَ: سَمِعْتُ الْمُغِيرَةَ بْنَ شُعْبَةَ رِوَايَةً - إِنْ شَاءَ اللهُ - ح، وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا مُطَرِّفُ بْنُ طَرِيفٍ، وَعَبْدُ الْمَلِكِ بْنُ سَعِيدٍ، سَمِعَا الشَّعْبِيَّ، يُخْبِرُ عَنِ الْمُغِيرَةِ بْنِ شُعْبَةَ، قَالَ: سَمِعْتُهُ عَلَى الْمِنْبَرِ يَرْفَعُهُ إِلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ
+traduction: The same hadith has been by AlMughirah bin Shu’bah attributing it to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ).
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا سَعِيدُ بْنُ عَمْرٍو الْأَشْعَثِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُطَرِّفٍ، وَابْنِ أَبْجَرَ، عَنِ الشَّعْبِيِّ قَالَ: سَمِعْتُ الْمُغِيرَةَ بْنَ شُعْبَةَ رِوَايَةً - إِنْ شَاءَ اللهُ - ح، وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا مُطَرِّفُ بْنُ طَرِ
+::ZOR//FICHE_MUSLIM_465::

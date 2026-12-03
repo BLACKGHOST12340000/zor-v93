@@ -1,0 +1,15 @@
+textid: malik:1282
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1282
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ ابْنَ شِهَابٍ، يَقُولُ الْمَبْتُوتَةُ لاَ تَخْرُجُ مِنْ بَيْتِهَا حَتَّى تَحِلَّ وَلَيْسَتْ لَهَا نَفَقَةٌ إِلاَّ أَنْ تَكُونَ حَامِلاً فَيُنْفَقُ عَلَيْهَا حَتَّى تَضَعَ حَمْلَهَا ‏.‏ قَالَ مَالِكٌ وَهَذَا الأَمْرُ عِنْدَنَا ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he heard Ibn Shihab say, "The\nwoman who is absolutely divorced does not leave her house until she is\nfree to remarry. She has no maintenance unless she is pregnant. In\nthat circumstance the husband spends on her until she gives birth."\n\n\nMalik said, "This is what is done among us."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَمِعَ ابْنَ شِهَابٍ، يَقُولُ الْمَبْتُوتَةُ لاَ تَخْرُجُ مِنْ بَيْتِهَا حَتَّى تَحِلَّ وَلَيْسَتْ لَهَا نَفَقَةٌ إِلاَّ أَنْ تَكُونَ حَامِلاً فَيُنْفَقُ عَلَيْهَا حَتَّى تَضَعَ حَمْلَهَا ‏.‏ قَالَ مَالِكٌ وَهَذَا الأَمْرُ عِنْدَنَا ‏.‏
+::ZOR//FICHE_MALIK_1282::

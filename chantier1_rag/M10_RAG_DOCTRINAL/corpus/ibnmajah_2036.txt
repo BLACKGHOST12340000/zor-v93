@@ -1,0 +1,15 @@
+textid: ibnmajah:2036
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2036
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنْ الشَّعْبِيِّ، قَالَ: قَالَتْ فَاطِمَةُ بِنْتُ قَيْسٍ: طَلَّقَنِي زَوْجِي عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ثَلَاثًا، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا سُكْنَى لَكِ وَلَا نَفَقَةَ .
+traduction: It was narrated that Sha'bi said: Fatimah bint Qais said: “My husband divorced me at the time of the Messenger of Allah (ﷺ) three times. The Messenger of Allah (ﷺ) said: 'You have no right to accommodation or to maintenance.'”
+grade: sahih
+chapitre: 12 - The Chapter on Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنْ الشَّعْبِيِّ، قَالَ: قَالَتْ فَاطِمَةُ بِنْتُ قَيْسٍ: طَلَّقَنِي زَوْجِي عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ثَلَاثًا، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا سُكْن
+::ZOR//FICHE_IBNMAJAH_2036::

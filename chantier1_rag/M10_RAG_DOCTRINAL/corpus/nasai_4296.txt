@@ -1,0 +1,15 @@
+textid: nasai:4296
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4296
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: حَدَّثَنَا إِسْمَاعِيل يَعْنِي ابْنَ جَعْفَرٍ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي حَرْمَلَةَ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنِ اقْتَنَى كَلْبًا إِلَّا كَلْبَ مَاشِيَةٍ، أَوْ كَلْبَ صَيْدٍ نَقَصَ مِنْ عَمَلِهِ كُلَّ يَوْمٍ قِيرَاطٌ . قَالَ عَبْدُ اللَّهِ: وَقَالَ أَبُو هُرَيْرَةَ: أَوْ كَلْبَ حَرْثٍ .
+traduction: It was narrated from Salim bin 'Abdullah that his father said: The Messenger of Allah said: Whoever keeps a dog for herding livestock or a dog for hunting, one Qirat Will be deducted from his reward each day. 'Abdullah said: Abu Hurairah said: 'Or a dog for farming. '
+grade: sahih
+chapitre: 43 - The Book of Hunting and Slaughtering
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: حَدَّثَنَا إِسْمَاعِيل يَعْنِي ابْنَ جَعْفَرٍ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي حَرْمَلَةَ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنِ اقْتَنَى كَلْبًا إِلَّا كَلْبَ مَاشِيَةٍ، أَو
+::ZOR//FICHE_NASAI_4296::

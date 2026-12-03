@@ -1,0 +1,15 @@
+textid: ahmad:186
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:186
+arabe: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عُرْوَةَ عَنْ عَاصِمِ بْنِ عُمَرَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أَقْبَلَ اللَّيْلُ وَقَالَ مَرَّةً جَاءَ اللَّيْلُ مِنْ هَهُنَا وَذَهَبَ النَّهَارُ مِنْ هَهُنَا فَقَدْ أَفْطَرَ الصَّائِمُ يَعْنِي الْمَشْرِقَ وَالْمَغْرِبَ‏.‏
+traduction: {'narrator': "It was narrated from 'Asim bin 'Umar that his father said:", 'text': 'The Messenger of Allah ﷺ said: “When the night comes from here and the day departs from here, it is time for the fasting person to break his fast,” meaning the east and the west,'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عُرْوَةَ عَنْ عَاصِمِ بْنِ عُمَرَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أَقْبَلَ اللَّيْلُ وَقَالَ مَرَّةً جَاءَ اللَّيْلُ مِنْ هَهُنَا وَذَهَبَ النَّهَارُ مِنْ هَهُنَا فَقَدْ أَفْطَرَ ال
+::ZOR//FICHE_AHMAD_186::

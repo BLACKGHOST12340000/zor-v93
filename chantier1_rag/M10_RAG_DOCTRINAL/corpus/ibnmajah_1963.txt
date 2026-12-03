@@ -1,0 +1,15 @@
+textid: ibnmajah:1963
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1963
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ خَلَفٍ الْعَسْقَلَانِيُّ، حَدَّثَنَا الْفِرْيَابِيُّ، عَنْ أَبَانَ بْنِ أَبِي حَازِمٍ، عَنْ أَبِي بَكْرِ بْنِ حَفْصٍ، عَنْ ابْنِ عُمَرَ، قَالَ: لَمَّا وَلِيَ عُمَرُ بْنُ الْخَطَّابِ خَطَبَ النَّاسَ، فَقَالَ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَذِنَ لَنَا فِي الْمُتْعَةِ ثَلَاثًا، ثُمَّ حَرَّمَهَا، وَاللَّهِ لَا أَعْلَمُ أَحَدًا تَمَتَّعَ وَهُوَ مُحْصَنٌ إِلَّا رَجَمْتُهُ بِالْحِجَارَةِ، إِلَّا أَنْ يَأْتِيَنِي بِأَرْبَعَةٍ يَشْهَدُونَ أَنَّ رَسُولَ
+traduction: It was narrated that Ibn 'Umar said: When 'Umar bin Khattab was appointed caliph, he addressed the people and said: 'The Messenger of Allah permitted temporary marriage for us three times, then he forbade it. By Allah, If I hear of any married person entering a temporary marriage, I will stone him to death, unless he can bring me four witnesses who will testify that the Messenger of Allah, allowed it after he forbade it'.
+grade: sahih
+chapitre: 11 - The Chapter on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ خَلَفٍ الْعَسْقَلَانِيُّ، حَدَّثَنَا الْفِرْيَابِيُّ، عَنْ أَبَانَ بْنِ أَبِي حَازِمٍ، عَنْ أَبِي بَكْرِ بْنِ حَفْصٍ، عَنْ ابْنِ عُمَرَ، قَالَ: لَمَّا وَلِيَ عُمَرُ بْنُ الْخَطَّابِ خَطَبَ النَّاسَ، فَقَالَ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَذِنَ لَن
+::ZOR//FICHE_IBNMAJAH_1963::

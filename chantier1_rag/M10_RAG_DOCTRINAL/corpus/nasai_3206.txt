@@ -1,0 +1,15 @@
+textid: nasai:3206
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3206
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، عَنْ سُفْيَانَ، قَالَ: حَفِظْنَاهُ مِنْ عَمْرٍو، عَنْ عَطَاءٍ، قَالَ: قَالَتْ عَائِشَةُ: مَا مَاتَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَتَّى أُحِلَّ لَهُ النِّسَاءُ .
+traduction: Narrated 'Ata': It was narrated that 'Ata' said: Aishah said: 'The Messenger of Allah did not die until women had been made lawful to him.'
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، عَنْ سُفْيَانَ، قَالَ: حَفِظْنَاهُ مِنْ عَمْرٍو، عَنْ عَطَاءٍ، قَالَ: قَالَتْ عَائِشَةُ: مَا مَاتَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَتَّى أُحِلَّ لَهُ النِّسَاءُ .
+::ZOR//FICHE_NASAI_3206::

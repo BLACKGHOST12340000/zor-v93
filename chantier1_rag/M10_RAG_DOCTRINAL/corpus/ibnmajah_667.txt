@@ -1,0 +1,15 @@
+textid: ibnmajah:667
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:667
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ،  وَأَحْمَدُ بْنُ سِنَانٍ، قَالَا: حَدَّثَنَا إِسْحَاق بْنُ يُوسُفَ الْأَزْرَقُ، أَنْبَأَنَا سُفْيَانُ . ح وَحَدَّثَنَاعَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا مَخْلَدُ بْنُ يَزِيدَ، عَنْ سُفْيَانَ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، عَنْ سُلَيْمَانَ بْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ: جَاءَ رَجُلٌ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَسَأَلَهُ عَنْ وَقْتِ الصَّلَاةِ؟ فَقَالَ: صَلِّ مَعَنَا هَذَيْنِ الْيَوْمَيْنِ، فَلَمَّا زَالَتِ الشَّمْس
+traduction: It was narrated from Sulaiman bin Buraidah that his father said: A man came to the Prophet (PBUH) and asked him about the times of the prayer. He said: 'Pray with us for two days.' When the sun passed its zenith he commanded Bilal to call the Adhan, then he commanded him to give the Iqamah for Zuhr; then he commanded him to give the Iqamah for 'Asr when the sun was high and clearly white. Then he commanded him to give the Iqamah for Maghrib when the sun had set; then he commanded him to give the
+grade: sahih
+chapitre: 4 - The Book of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ،  وَأَحْمَدُ بْنُ سِنَانٍ، قَالَا: حَدَّثَنَا إِسْحَاق بْنُ يُوسُفَ الْأَزْرَقُ، أَنْبَأَنَا سُفْيَانُ . ح وَحَدَّثَنَاعَلِيُّ بْنُ مَيْمُونٍ الرَّقِّيُّ، حَدَّثَنَا مَخْلَدُ بْنُ يَزِيدَ، عَنْ سُفْيَانَ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، عَنْ سُلَيْمَانَ بْنِ بُرَ
+::ZOR//FICHE_IBNMAJAH_667::

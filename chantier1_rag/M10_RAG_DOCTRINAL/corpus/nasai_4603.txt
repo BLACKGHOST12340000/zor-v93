@@ -1,0 +1,15 @@
+textid: nasai:4603
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4603
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ ابْنِ طَاوُسٍ، عَنْ طَاوُسٍ، قَالَ: سَمِعْتُ ابْنَ عَبَّاسٍ، يَقُولُ: أَمَّا الَّذِي نَهَى عَنْهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَنْ يُبَاعَ حَتَّى يُسْتَوْفَى الطَّعَامُ .
+traduction: It was narrated that Tawus said: I heard Ibn 'Abbas say: 'As for that which the Messenger of Allah forbade, (it is) selling before taking possession of food. '
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ ابْنِ طَاوُسٍ، عَنْ طَاوُسٍ، قَالَ: سَمِعْتُ ابْنَ عَبَّاسٍ، يَقُولُ: أَمَّا الَّذِي نَهَى عَنْهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَنْ يُبَاعَ حَتَّى يُسْتَوْفَى الطَّعَامُ .
+::ZOR//FICHE_NASAI_4603::

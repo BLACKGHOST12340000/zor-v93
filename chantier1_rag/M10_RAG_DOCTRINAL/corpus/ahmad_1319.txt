@@ -1,0 +1,15 @@
+textid: ahmad:1319
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1319
+arabe: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنْ أَبِيهِ، قَالَ سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا يَسْتُرُ الْمُصَلِّيَ قَالَ مِثْلُ آخِرَةِ الرَّحْلِ حَدَّثَنَا وَكِيعٌ عَنْ إِسْرَائِيلَ عَنْ سِمَاكِ بْنِ حَرْبٍ عَنْ مُوسَى بْنِ طَلْحَةَ عَنْ أَبِيهِ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِثْلَهُ‏.‏
+traduction: {'narrator': 'It was narrated from Moosa bin Talhah that his father said:', 'text': '“The Messenger of Allah (ﷺ) was asked: “What will serve as a screen (sutrah) for one who is praying?” He said: `Something the height of the back of a saddle.”\n\n\nA similar report was narrated from Moosa bin Talhah, from his father, from the Prophet (ﷺ).  a  similar report'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad of Abu Muhammad Talhah bin 'Ubaidullah
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنْ أَبِيهِ، قَالَ سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا يَسْتُرُ الْمُصَلِّيَ قَالَ مِثْلُ آخِرَةِ الرَّحْلِ حَدَّثَنَا وَكِيعٌ عَنْ إِسْرَائِيلَ عَنْ سِمَاكِ بْنِ حَرْبٍ عَنْ مُوسَى بْن
+::ZOR//FICHE_AHMAD_1319::

@@ -1,0 +1,15 @@
+textid: nasai:3264
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3264
+arabe: أَخْبَرَنِي أَحْمَدُ بْنُ سَعِيدٍ الرِّبَاطِيُّ، قَالَ: حَدَّثَنَا يَعْقُوبُ، قَالَ: حَدَّثَنِي أَبِي، عَنْ ابْنِ إِسْحَاق، قَالَ: حَدَّثَنِي صَالِحُ بْنُ كَيْسَانَ، عَنْ عَبْدِ اللَّهِ بْنِ الْفَضْلِ بْنِ عَبَّاسِ بْنِ رَبِيعَةَ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ ابْنِ عَبَّاسٍ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الْأَيِّمُ أَوْلَى بِأَمْرِهَا، وَالْيَتِيمَةُ تُسْتَأْمَرُ فِي نَفْسِهَا، وَإِذْنُهَا صُمَاتُهَا .
+traduction: It was narrated from Ibn 'Abbas that the Messenger of Allah said: A previously married woman has more right (to decide) about herself (with regard to marriage) than her guardian, and an orphan girl should be consulted with regard to marriage, and her permission is her silence.
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي أَحْمَدُ بْنُ سَعِيدٍ الرِّبَاطِيُّ، قَالَ: حَدَّثَنَا يَعْقُوبُ، قَالَ: حَدَّثَنِي أَبِي، عَنْ ابْنِ إِسْحَاق، قَالَ: حَدَّثَنِي صَالِحُ بْنُ كَيْسَانَ، عَنْ عَبْدِ اللَّهِ بْنِ الْفَضْلِ بْنِ عَبَّاسِ بْنِ رَبِيعَةَ، عَنْ نَافِعِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، عَنْ ابْنِ عَبَّاسٍ، أَنّ ر
+::ZOR//FICHE_NASAI_3264::

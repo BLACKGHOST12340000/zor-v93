@@ -1,0 +1,15 @@
+textid: muslim:38
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:38
+arabe: وحَدَّثَنِي مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ قُهْزَاذَ، مِنْ أَهْلِ مَرْوَ، قَالَ: أَخْبَرَنِي عَلِيُّ بْنُ حُسَيْنِ بْنِ وَاقِدٍ، قَالَ: قَالَ عَبْدُ اللهِ بْنُ الْمُبَارَكِ: قُلْتُ لِسُفْيَانَ الثَّوْرِيِّ: إِنَّ عَبَّادَ بْنَ كَثِيرٍ مَنْ تَعْرِفُ حَالَهُ، وَإِذَا حَدَّثَ جَاءَ بِأَمْرٍ عَظِيمٍ، فَتَرَى أَنْ أَقُولَ لِلنَّاسِ: لَا تَأْخُذُوا عَنْهُ؟ قَالَ سُفْيَانُ: «بَلَى»، قَالَ عَبْدُ اللهِ: فَكُنْتُ إِذَا كُنْتُ فِي مَجْلِسٍ ذُكِرَ فِيهِ عَبَّادٌ، أَثْنَيْتُ عَلَيْهِ فِي دِينِهِ، وَأَقُول
+traduction: Muhammad bin Abd Allah bin Quhzādh, from the people of Marw, narrated to me, he said Alī bin Husayn bin Wāqid informed me, he said Abd Allah bin al-Mubārak said, I said to Sufyān ath-Thawrī: ‘Indeed Abbād bin Kathīr, about whose condition you are aware, when he related [narrations] he introduced a grave matter- do you believe that it should be said to the people ‘Do not take from him?’ Sufyān said: ‘Indeed!’ Abd Allah [bin al-Mubārak] said: ‘So when I was in an assembly and Abbād was mentioned t
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ قُهْزَاذَ، مِنْ أَهْلِ مَرْوَ، قَالَ: أَخْبَرَنِي عَلِيُّ بْنُ حُسَيْنِ بْنِ وَاقِدٍ، قَالَ: قَالَ عَبْدُ اللهِ بْنُ الْمُبَارَكِ: قُلْتُ لِسُفْيَانَ الثَّوْرِيِّ: إِنَّ عَبَّادَ بْنَ كَثِيرٍ مَنْ تَعْرِفُ حَالَهُ، وَإِذَا حَدَّثَ جَاءَ بِأَمْرٍ عَظِيمٍ، 
+::ZOR//FICHE_MUSLIM_38::

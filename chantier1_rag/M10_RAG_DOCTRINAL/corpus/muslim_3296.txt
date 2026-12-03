@@ -1,0 +1,15 @@
+textid: muslim:3296
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3296
+arabe: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي حَفْصَةَ، وَزَمْعَةُ بْنُ صَالِح قَالَا: حَدَّثَنَا ابْنُ شِهَابٍ، عَنْ عَلِيِّ بْنِ حُسَيْنٍ، عَنْ عَمْرِو بْنِ عُثْمَانَ، عَنْ أُسَامَةَ بْنِ زَيْدٍ؛ أَنَّهُ قَالَ: يَا رَسُولَ اللهِ، أَيْنَ تَنْزِلُ غَدًا إِنْ شَاءَ اللهُ؟ وَذَلِكَ زَمَنَ الْفَتْحِ، قَالَ: «وَهَلْ تَرَكَ لَنَا عَقِيلٌ مِنْ مَنْزِلٍ»
+traduction: Narrated Usama b. Zaid : Usama b. Zaid (Allah be pleased with him) said: Allah's Messenger, God willing, where will you stay tomorrow? Thereupon he (the Holy Prophet (PBUH)) said: Has 'Aqil left any accommodation for us?
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي حَفْصَةَ، وَزَمْعَةُ بْنُ صَالِح قَالَا: حَدَّثَنَا ابْنُ شِهَابٍ، عَنْ عَلِيِّ بْنِ حُسَيْنٍ، عَنْ عَمْرِو بْنِ عُثْمَانَ، عَنْ أُسَامَةَ بْنِ زَيْدٍ؛ أَنَّهُ قَالَ: يَا رَسُولَ اللهِ، أَيْنَ تَن
+::ZOR//FICHE_MUSLIM_3296::

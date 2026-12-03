@@ -1,0 +1,15 @@
+textid: muslim:5884
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5884
+arabe: حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ، وَأَبُو طَاهِرٍ، وَأَحْمَدُ بْنُ عِيسَى، - قَالَ أَحْمَدُ: حَدَّثَنَا، وقَالَ الْآخَرَانِ - أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي مَخْرَمَةُ، عَنْ أَبِيهِ، عَنْ نَافِعٍ، قَالَ: كَانَ ابْنُ عُمَرَ «إِذَا اسْتَجْمَرَ اسْتَجْمَرَ بِالْأَلُوَّةِ، غَيْرَ مُطَرَّاةٍ وَبِكَافُورٍ، يَطْرَحُهُ مَعَ الْأَلُوَّةِ» ثُمَّ قَالَ: «هَكَذَا كَانَ يَسْتَجْمِرُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ»
+traduction: Nafi' reported that when Ibn Umar wanted fumigation he got it from aloeswood without mixing anything with it, or he put camphor along with aloeswood and then said: This is how Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) fumigated.
+grade: sahih
+chapitre: 41 - The Book Concerning the use of Correct Words
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ، وَأَبُو طَاهِرٍ، وَأَحْمَدُ بْنُ عِيسَى، - قَالَ أَحْمَدُ: حَدَّثَنَا، وقَالَ الْآخَرَانِ - أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي مَخْرَمَةُ، عَنْ أَبِيهِ، عَنْ نَافِعٍ، قَالَ: كَانَ ابْنُ عُمَرَ «إِذَا اسْتَجْمَرَ اسْتَجْمَرَ بِالْأَلُوَّةِ، غَيْرَ مُط
+::ZOR//FICHE_MUSLIM_5884::

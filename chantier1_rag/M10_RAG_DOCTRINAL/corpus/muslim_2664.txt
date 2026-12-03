@@ -1,0 +1,15 @@
+textid: muslim:2664
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2664
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعُ بْنُ الْجَرَّاحِ، عَنْ حَاجِبِ بْنِ عُمَرَ، عَنِ الْحَكَمِ بْنِ الْأَعْرَجِ، قَالَ: انْتَهَيْتُ إِلَى ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، وَهُوَ مُتَوَسِّدٌ رِدَاءَهُ فِي زَمْزَمَ، فَقُلْتُ لَهُ: أَخْبِرْنِي عَنْ صَوْمِ عَاشُورَاءَ، فَقَالَ: «إِذَا رَأَيْتَ هِلَالَ الْمُحَرَّمِ فَاعْدُدْ، وَأَصْبِحْ يَوْمَ التَّاسِعِ صَائِمًا»، قُلْتُ: هَكَذَا كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَصُومُهُ قَالَ: «نَعَمْ»
+traduction: Hakam b. al-'Araj reported: I went to Ibn 'Abbas (Allah be Pleased with both of them) and he was reclining using his mantle as a pillow near the fountain of Zamzam. I said to him: Tell me about fasting on Ashura. He said: When you see the new moon of Muharram then count the (days) and observe fast on the 9th. I said to him: Is it how the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) observed the fast? He said: Yes.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعُ بْنُ الْجَرَّاحِ، عَنْ حَاجِبِ بْنِ عُمَرَ، عَنِ الْحَكَمِ بْنِ الْأَعْرَجِ، قَالَ: انْتَهَيْتُ إِلَى ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، وَهُوَ مُتَوَسِّدٌ رِدَاءَهُ فِي زَمْزَمَ، فَقُلْتُ لَهُ: أَخْبِرْنِي عَنْ صَوْمِ عَاشُورَاءَ،
+::ZOR//FICHE_MUSLIM_2664::

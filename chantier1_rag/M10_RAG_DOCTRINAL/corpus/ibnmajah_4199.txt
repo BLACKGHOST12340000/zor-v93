@@ -1,0 +1,15 @@
+textid: ibnmajah:4199
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4199
+arabe: حَدَّثَنَا عُثْمَانُ بْنُ إِسْمَاعِيل بْنِ عِمْرَانَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ يَزِيدَ بْنِ جَابِرٍ، حَدَّثَنِي أَبُو عَبْدِ رَبٍّ، قَالَ: سَمِعْتُ مُعَاوِيَةَ بْنَ أَبِي سُفْيَانَ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: إِنَّمَا الْأَعْمَالُ كَالْوِعَاءِ، إِذَا طَابَ أَسْفَلُهُ طَابَ أَعْلَاهُ، وَإِذَا فَسَدَ أَسْفَلُهُ فَسَدَ أَعْلَاهُ .
+traduction: Mu’awiyah bin Abu Sufyan said: “I heard the Messenger of Allah (ﷺ) say: ‘Deeds are like vessels. If the lower part is good then the upper part will be good, and if the lower part is bad then the upper part will be bad.’”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عُثْمَانُ بْنُ إِسْمَاعِيل بْنِ عِمْرَانَ الدِّمَشْقِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ يَزِيدَ بْنِ جَابِرٍ، حَدَّثَنِي أَبُو عَبْدِ رَبٍّ، قَالَ: سَمِعْتُ مُعَاوِيَةَ بْنَ أَبِي سُفْيَانَ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْه
+::ZOR//FICHE_IBNMAJAH_4199::

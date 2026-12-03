@@ -1,0 +1,15 @@
+textid: muslim:76
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:76
+arabe: وحَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، قَالَ: قُلْتُ لِأَبِي دَاوُدَ الطَّيَالِسِيِّ: قَدْ أَكْثَرْتَ عَنْ عَبَّادِ بْنِ مَنْصُورٍ، فَمَا لَكَ لَمْ تَسْمَعْ مِنْهُ حَدِيثَ الْعَطَّارَةِ الَّذِي رَوَى لَنَا النَّضْرُ بْنُ شُمَيْلٍ؟ قَالَ لِيَ: اسْكُتْ، فَأَنَا لَقِيتُ زِيَادَ بْنَ مَيْمُونٍ، وَعَبْدَ الرَّحْمَنِ بْنَ مَهْدِيٍّ، فَسَأَلْنَاهُ، فَقُلْنَا لَهُ: هَذِهِ الْأَحَادِيثُ الَّتِي تَرْوِيهَا عَنْ أَنَسٍ؟ فَقَالَ: أَرَأَيْتُمَا رَجُلًا يُذْنِبُ فَيَتُوبُ، أَلَيْسَ يَتُوبُ اللهُ عَلَيْهِ؟ قَال
+traduction: Mahmūd bin Ghaylān narrated to us, he said, I said to Abū Dāwud at-Tayālisī: ‘You transmit a great deal on authority of Abbād bin Mansūr - so how is it that you did not hear the Ḥadīth of ‘the lady perfume seller’ from him which an-Naḍr bin Shumayl transmitted to us?’ [Abū Dāwud] said to me: ‘Be quiet, for Abd ar-Rahma bin Mahdī and I met Ziyād bin Maymūn and asked him, saying to him, ‘Are these Ḥadīth you transmit on authority of Anas?’ [Ziyād] said: ‘Have you seen a man sin and then repent- do
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، قَالَ: قُلْتُ لِأَبِي دَاوُدَ الطَّيَالِسِيِّ: قَدْ أَكْثَرْتَ عَنْ عَبَّادِ بْنِ مَنْصُورٍ، فَمَا لَكَ لَمْ تَسْمَعْ مِنْهُ حَدِيثَ الْعَطَّارَةِ الَّذِي رَوَى لَنَا النَّضْرُ بْنُ شُمَيْلٍ؟ قَالَ لِيَ: اسْكُتْ، فَأَنَا لَقِيتُ زِيَادَ بْنَ مَيْمُونٍ، وَعَبْدَ 
+::ZOR//FICHE_MUSLIM_76::

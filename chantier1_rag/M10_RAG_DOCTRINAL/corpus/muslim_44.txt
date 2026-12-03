@@ -1,0 +1,15 @@
+textid: muslim:44
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:44
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنِ الشَّعْبِيِّ، قَالَ: حَدَّثَنِي الْحَارِثُ الْأَعْوَرُ الْهَمْدَانِيُّ، وَكَانَ كَذَّابًا
+traduction: Qutaybah bin Sa’īd narrated to us, Jarīr narrated to us, on authority of Mughīrah, on authority of ash-Sha’bī, he said: ‘al-Hārith al-A’war ul-Hamdānī narrated to me, and he is a liar’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَرِيرٌ، عَنْ مُغِيرَةَ، عَنِ الشَّعْبِيِّ، قَالَ: حَدَّثَنِي الْحَارِثُ الْأَعْوَرُ الْهَمْدَانِيُّ، وَكَانَ كَذَّابًا
+::ZOR//FICHE_MUSLIM_44::

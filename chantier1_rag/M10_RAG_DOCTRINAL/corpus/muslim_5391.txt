@@ -1,0 +1,15 @@
+textid: muslim:5391
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5391
+arabe: و حَدَّثَنَاه أَبُو كُرَيْبٍ حَدَّثَنَا ابْنُ إِدْرِيسَ أَخْبَرَنَا أَبُو إِسْحَقَ الشَّيْبَانِيُّ وَلَيْثُ بْنُ أَبِي سُلَيْمٍ عَنْ أَشْعَثَ بْنِ أَبِي الشَّعْثَاءِ بِإِسْنَادِهِمْ وَلَمْ يَذْكُرْ زِيَادَةَ جَرِيرٍ وَابْنِ مُسْهِرٍ
+traduction: This hadith has been narrated on the authority of Ash'ath b. Sulaim with the same chain of transmitters but with this difference that instead of the words: Ifsha as-Salam (spreading the salutations), he substituted the words Radd as-Saldm (i. e. responding to the words of salutation) and he said: He forbade (the use of) gold ring.
+grade: sahih
+chapitre: 38 - The Book of Clothes and Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَبُو كُرَيْبٍ حَدَّثَنَا ابْنُ إِدْرِيسَ أَخْبَرَنَا أَبُو إِسْحَقَ الشَّيْبَانِيُّ وَلَيْثُ بْنُ أَبِي سُلَيْمٍ عَنْ أَشْعَثَ بْنِ أَبِي الشَّعْثَاءِ بِإِسْنَادِهِمْ وَلَمْ يَذْكُرْ زِيَادَةَ جَرِيرٍ وَابْنِ مُسْهِرٍ
+::ZOR//FICHE_MUSLIM_5391::

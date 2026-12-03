@@ -1,0 +1,15 @@
+textid: nasai:3044
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3044
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ الْحُسَيْنِ، قَالَ: حَدَّثَنَا أُمَيَّةُ، عَنْ شُعْبَةَ، عَنْ سَيَّارٍ، عَنْ الشَّعْبِيِّ، عَنْ عُرْوَةَ بْنِ مُضَرِّسٍ، قَالَ: أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِجَمْعٍ، فَقُلْتُ: يَا رَسُولَ اللَّهِ إِنِّي أَقْبَلْتُ مِنْ جَبَلَيْ طَيِّئٍ لَمْ أَدَعْ حَبْلًا إِلَّا وَقَفْتُ عَلَيْهِ، فَهَلْ لِي مِنْ حَجٍّ ؟ فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ صَلَّى هَذِهِ الصَّلَاةَ مَعَنَا، وَقَدْ وَقَفَ قَبْلَ ذَلِكَ بِعَرَفَةَ لَيْلً
+traduction: It was narrated that Urwah bin Mudarris said: I came to the Prohet in Jam (Al-Muzdalifah) and said: 'O Messenger of Allah, I have come from the two mountains of Tai and I did not leave any mountain but I stood on it; is there Hajj for me?' The Messenger of Allah said: 'Whoever offers this prayer with us, and stood before that in Arafatat by night or by day, his Hajj is complete, and he has completed the prescribed duties.'
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ الْحُسَيْنِ، قَالَ: حَدَّثَنَا أُمَيَّةُ، عَنْ شُعْبَةَ، عَنْ سَيَّارٍ، عَنْ الشَّعْبِيِّ، عَنْ عُرْوَةَ بْنِ مُضَرِّسٍ، قَالَ: أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِجَمْعٍ، فَقُلْتُ: يَا رَسُولَ اللَّهِ إِنِّي أَقْبَلْتُ مِنْ جَبَلَيْ طَيِّئٍ لَمْ أَدَعْ ح
+::ZOR//FICHE_NASAI_3044::

@@ -1,0 +1,15 @@
+textid: ibnmajah:3768
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3768
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ عَاصِمِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَوْ يَعْلَمُ أَحَدُكُمْ مَا فِي الْوَحْدَةِ، مَا سَارَ أَحَدٌ بِلَيْلٍ وَحْدَهُ .
+traduction: It was narrated from Ibn 'Umar that the Messenger of Allah(ﷺ) said: If anyone of you knew what is wrong with being alone, no one would travel at night by himself.
+grade: sahih
+chapitre: 35 - Etiquette
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ عَاصِمِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَوْ يَعْلَمُ أَحَدُكُمْ مَا فِي الْوَحْدَةِ، مَا سَارَ أَحَدٌ بِلَيْلٍ وَحْدَهُ .
+::ZOR//FICHE_IBNMAJAH_3768::

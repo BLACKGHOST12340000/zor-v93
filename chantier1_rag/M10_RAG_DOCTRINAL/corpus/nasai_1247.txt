@@ -1,0 +1,15 @@
+textid: nasai:1247
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1247
+arabe: أخبرنا سويد بن نصر قال أنبأنا عبد الله عن مسعر عن الحكم عن أبي وائل عن عبد الله قال: من شك أو أوهم فليتحر الصواب ثم ليسجد سجدتين .
+traduction: It was narrated that 'Abdullah said: Whoever has doubt, or is not sure, let him estimate what is correct, then let him prostrate twice.
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا سويد بن نصر قال أنبأنا عبد الله عن مسعر عن الحكم عن أبي وائل عن عبد الله قال: من شك أو أوهم فليتحر الصواب ثم ليسجد سجدتين .
+::ZOR//FICHE_NASAI_1247::

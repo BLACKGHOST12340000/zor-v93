@@ -1,0 +1,15 @@
+textid: ibnmajah:1023
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1023
+arabe: حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ،  وَعَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ زُرَارَةَ، قَالَا: حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ عَاصِمٍ، عَنْ أَبِي وَائِلٍ، عَنْ حُذَيْفَةَ، أَنَّهُ رَأَى شَبَثَ بْنَ رِبْعِيٍّ بَزَقَ بَيْنَ يَدَيْهِ، فَقَالَ: يَا شَبَثُ، لَا تَبْزُقْ بَيْنَ يَدَيْكَ، فَإِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَان يَنْهَى عَنْ ذَلِكَ، وَقَالَ: إِنَّ الرَّجُلَ إِذَا قَامَ يُصَلِّي، أَقْبَلَ اللَّهُ عَلَيْهِ بِوَجْهِهِ، حَتَّى يَنْقَلِبَ أَوْ يُحْدِثَ حَدَثَ
+traduction: It was narrated from Hudhaifah that he saw Shabath bin Rib’i spitting in front of him. He said: “O Shabath! Do not spit in front of you, for the Messenger of Allah (ﷺ) used to forbid that, and he said: ‘When a man stands up to perform prayer, Allah turns His Face towards him until he turns away or he commits an evil Hadath.’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ،  وَعَبْدُ اللَّهِ بْنُ عَامِرِ بْنِ زُرَارَةَ، قَالَا: حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ عَاصِمٍ، عَنْ أَبِي وَائِلٍ، عَنْ حُذَيْفَةَ، أَنَّهُ رَأَى شَبَثَ بْنَ رِبْعِيٍّ بَزَقَ بَيْنَ يَدَيْهِ، فَقَالَ: يَا شَبَثُ، لَا تَبْزُقْ بَيْنَ يَدَيْكَ، فَإِنَّ
+::ZOR//FICHE_IBNMAJAH_1023::

@@ -1,0 +1,15 @@
+textid: ibnmajah:1170
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1170
+arabe: حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو حَفْصٍ الْأَبَّارُ، عَنِ الْأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي عُبَيْدَةَ، عَنْعَبْدِ اللَّهِ بْنِ مَسْعُودٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِنَّ اللَّهَ وِتْرٌ يُحِبُّ الْوِتْرَ، أَوْتِرُوا يَا أَهْلَ الْقُرْآنِ ، فَقَالَ أَعْرَابِيٌّ: مَا يَقُولُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَيْسَ لَكَ وَلَا لِأَصْحَابِكَ.
+traduction: It was narrated from ‘Abdullah bin Mas’ud that the Prophet (PBUH) (ﷺ) said: “Allah is Witr and He loves the odd (numbered), so perform Witr, O people of the Qur’an.” A Bedouin said: ‘What is the Messenger of Allah (ﷺ) saying?’ He said: ‘That is not for you or your companions.’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عُثْمَانُ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا أَبُو حَفْصٍ الْأَبَّارُ، عَنِ الْأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي عُبَيْدَةَ، عَنْعَبْدِ اللَّهِ بْنِ مَسْعُودٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِنَّ اللَّهَ وِتْرٌ يُحِبُّ الْوِتْرَ، أَوْتِرُوا يَا أَهْلَ
+::ZOR//FICHE_IBNMAJAH_1170::

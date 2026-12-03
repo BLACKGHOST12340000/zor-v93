@@ -1,0 +1,18 @@
+{
+  "experiment": "ZOR TEE Optimization Validation",
+  "timestamp": "2026-11-29T10:58:20",
+  "iterations": 10,
+  "m5_fewshot": {
+    "passed": 10,
+    "drifted": 0,
+    "pass_rate": "100%"
+  },
+  "m5_plus_post": {
+    "effective": 10,
+    "passed_pre": 10,
+    "caught_post": 0,
+    "effective_rate": "100%"
+  },
+  "winner": "M5+Post (FewShot Verified + Post-enforcement)",
+  "recommendation": "Replace current M1 pre-injection with M5 few-shot verified answer. Keep post-enforcement as safety net. Drop VAF and JSON modes."
+}

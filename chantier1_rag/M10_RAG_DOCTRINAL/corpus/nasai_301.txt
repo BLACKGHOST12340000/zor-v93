@@ -1,0 +1,15 @@
+textid: nasai:301
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:301
+arabe: أخبرنا قتيبة قال حدثنا حماد بن زيد عن هشام بن حسان عن أبي معشر عن إبراهيم عن الأسود عن عائشة قالت: لقد رأيتني أفرك الجنابة من ثوب رسول الله صلى الله عليه وسلم .
+traduction: It was narrated that 'Aishah said: I remember rubbing the Janabah from the garment of the Messenger of Allah (ﷺ).
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا قتيبة قال حدثنا حماد بن زيد عن هشام بن حسان عن أبي معشر عن إبراهيم عن الأسود عن عائشة قالت: لقد رأيتني أفرك الجنابة من ثوب رسول الله صلى الله عليه وسلم .
+::ZOR//FICHE_NASAI_301::

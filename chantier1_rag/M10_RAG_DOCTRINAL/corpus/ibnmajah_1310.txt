@@ -1,0 +1,15 @@
+textid: ibnmajah:1310
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1310
+arabe: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا أَبُو أَحْمَدَ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ عُثْمَانَ بْنِ الْمُغِيرَةِ، عَنْ إِيَاسِ بْنِ أَبِي رَمْلَةَ الشَّامِيِّ، قَالَ: سَمِعْتُ رَجُلًا سَأَلَ زَيْدَ بْنَ أَرْقَمَ: هَلْ شَهِدْتَ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عِيدَيْنِ فِي يَوْمٍ؟، قَالَ: نَعَمْ، قَالَ: فَكَيْفَ كَانَ يَصْنَعُ؟، قَالَ: صَلَّى الْعِيدَ، ثُمَّ رَخَّصَ فِي الْجُمُعَةِ ، ثُمَّ قَالَ: مَنْ شَاءَ أَنْ يُصَلِّيَ فَلْيُصَلِّ .
+traduction: It was narrated that Iyas bin Abi Ramlah Ash-Shami said: “I heard a man asking Zaid bin Arqam: ‘Were you present with the Messenger of Allah (ﷺ) when there were two ‘Eid on one day?’ He said: ‘Yes.’ He said: ‘What did he do?’ He said: ‘He prayed the ‘Eid prayer, then he granted a concession not to pray the Friday, then he said: “Whoever wants to pray (Friday), let him do so.”’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا أَبُو أَحْمَدَ، حَدَّثَنَا إِسْرَائِيلُ، عَنْ عُثْمَانَ بْنِ الْمُغِيرَةِ، عَنْ إِيَاسِ بْنِ أَبِي رَمْلَةَ الشَّامِيِّ، قَالَ: سَمِعْتُ رَجُلًا سَأَلَ زَيْدَ بْنَ أَرْقَمَ: هَلْ شَهِدْتَ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ
+::ZOR//FICHE_IBNMAJAH_1310::

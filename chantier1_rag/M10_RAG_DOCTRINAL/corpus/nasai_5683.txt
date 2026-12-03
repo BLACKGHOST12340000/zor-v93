@@ -1,0 +1,15 @@
+textid: nasai:5683
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5683
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَخْبَرَنَا عَبْدُ اللَّهِ، عَنْ قُدَامَةَ الْعَامِرِيِّ، أَنَّ جَسْرَةَ بِنْتَ دَجَاجَةَ الْعَامِرِيَّةَ حَدَّثَتْهُ، قَالَتْ: سَمِعْتُ عَائِشَةَ سَأَلَهَا أُنَاسٌ كُلُّهُمْ يَسْأَلُ عَنِ النَّبِيذِ، يَقُولُ: نَنْبِذُ التَّمْرَ غُدْوَةً وَنَشْرَبُهُ عَشِيًّا، وَنَنْبِذُهُ عَشِيًّا وَنَشْرَبُهُ غُدْوَةً ؟ قَالَتْ: لَا أُحِلُّ مُسْكِرًا، وَإِنْ كَانَ خُبْزًا، وَإِنْ كَانَتْ مَاءً ، قَالَتْهَا ثَلَاثَ مَرَّاتٍ.
+traduction: It was narrated from Qudamah Al-'Amiri that Jasrah bint Dijajah Al-'Amiriyyah told him: I heard 'Aishah when some people asked her about Nabidh, saying we soak dates in the morning and drink it in the evening, or we soak them in the evening and drink them in the morning. She said: 'I do not permit any intoxicant even if it were bread or even if it were water.' She said that three times.
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَخْبَرَنَا عَبْدُ اللَّهِ، عَنْ قُدَامَةَ الْعَامِرِيِّ، أَنَّ جَسْرَةَ بِنْتَ دَجَاجَةَ الْعَامِرِيَّةَ حَدَّثَتْهُ، قَالَتْ: سَمِعْتُ عَائِشَةَ سَأَلَهَا أُنَاسٌ كُلُّهُمْ يَسْأَلُ عَنِ النَّبِيذِ، يَقُولُ: نَنْبِذُ التَّمْرَ غُدْوَةً وَنَشْرَبُهُ عَشِيًّا
+::ZOR//FICHE_NASAI_5683::

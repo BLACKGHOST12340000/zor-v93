@@ -1,0 +1,15 @@
+textid: nasai:669
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:669
+arabe: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ تَمِيمٍ، قال: حَدَّثَنَا حَجَّاجٌ، عَنْ شُعْبَةَ، قال: سَمِعْتُ أَبَا جَعْفَرٍ مُؤَذِّنَ مَسْجِدِ الْعُرْيَانِ، عَنْ أَبِي الْمُثَنَّى مُؤَذِّنِ مَسْجِدِ الْجَامِعِ قال: سَأَلْتُ ابْنَ عُمَرَ عَنِ الْأَذَانِ، فَقَالَ: كَانَ الْأَذَانُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَثْنَى مَثْنَى، وَالْإِقَامَةُ مَرَّةً مَرَّةً، إِلَّا أَنَّكَ إِذَا قُلْتَ: قَدْ قَامَتِ الصَّلَاةُ، قَالَهَا مَرَّتَيْنِ، فَإِذَا سَمِعْنَا: قَدْ قَامَت
+traduction: It was narrated that Abu Al-Muthanna, the Mu'adhdhin of the Jami' Masjid, said: I asked Ibn 'Umar about the Adhan and he said: 'At the time of the Messenger of Allah (ﷺ), the phrases of the Adhan were recited twice and the phrases of Iqamah once, except that you should say (the phrase) Qad qamat is-salah (prayer is about to begin)twice. When we heard 'prayer is about to begin' we would perform Wudu' and go out to pray.'
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ تَمِيمٍ، قال: حَدَّثَنَا حَجَّاجٌ، عَنْ شُعْبَةَ، قال: سَمِعْتُ أَبَا جَعْفَرٍ مُؤَذِّنَ مَسْجِدِ الْعُرْيَانِ، عَنْ أَبِي الْمُثَنَّى مُؤَذِّنِ مَسْجِدِ الْجَامِعِ قال: سَأَلْتُ ابْنَ عُمَرَ عَنِ الْأَذَانِ، فَقَالَ: كَانَ الْأَذَانُ عَلَى عَهْدِ رَسُو
+::ZOR//FICHE_NASAI_669::

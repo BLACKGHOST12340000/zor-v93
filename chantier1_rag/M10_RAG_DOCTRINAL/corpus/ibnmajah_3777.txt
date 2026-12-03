@@ -1,0 +1,15 @@
+textid: ibnmajah:3777
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3777
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، قَالَ: قُلْتُ لِعَمْرِو بْنِ دِينَارٍ: أَسَمِعْتَ جَابِرَ بْنَ عَبْدِ اللَّهِ، يَقُولُ: مَرَّ رَجُلٌ بِسِهَامٍ فِي الْمَسْجِدِ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَمْسِكْ بِنِصَالِهَا ، قَالَ: نَعَمْ.
+traduction: Jabir bin 'Abdullah said: A man passed through the masjid with some arrows, and the Messenger of Allah(ﷺ) said: 'Hold them by their heads!' He said: 'Yes(ok).'
+grade: sahih
+chapitre: 35 - Etiquette
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، قَالَ: قُلْتُ لِعَمْرِو بْنِ دِينَارٍ: أَسَمِعْتَ جَابِرَ بْنَ عَبْدِ اللَّهِ، يَقُولُ: مَرَّ رَجُلٌ بِسِهَامٍ فِي الْمَسْجِدِ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَمْسِكْ بِنِصَالِهَا ، قَالَ: نَعَمْ.
+::ZOR//FICHE_IBNMAJAH_3777::

@@ -1,0 +1,15 @@
+textid: muslim:442
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:442
+arabe: وَحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا زَكَرِيَّاءُ، عَنِ ابْنِ أَشْوَعَ، عَنْ عَامِرٍ، عَنْ مَسْرُوقٍ، قَالَ: قُلْتُ لِعَائِشَةَ: فَأَيْنَ قَوْلُهُ؟ {ثُمَّ دَنَا فَتَدَلَّى فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَى فَأَوْحَى إِلَى عَبْدِهِ مَا أَوْحَى} [النجم: 9] قَالَتْ: إِنَّمَا ذَاكَ جِبْرِيلُ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَأْتِيهِ فِي صُورَةِ الرِّجَالِ، وَإِنَّهُ أَتَاهُ فِي هَذِهِ الْمَرَّةِ فِي صُورَتِهِ الَّتِي هِيَ صُورَتُهُ فَسَدَّ أُفُقَ السَّمَاءِ
+traduction: Masruq reported: I said to 'A'isha: What about the words of Allah: Then he drew nigh and came down, so he was at a distance of two bows or closer still: so He revealed to His servant what He revealed (al-Qur'an, liii. 8-10)? She said: It implies Gabriel. He used to come to him (the Holy Prophet (PBUH)) in the shape of men; but he came at this time in his true form and blocked up the horizon of the sky.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبُو أُسَامَةَ، حَدَّثَنَا زَكَرِيَّاءُ، عَنِ ابْنِ أَشْوَعَ، عَنْ عَامِرٍ، عَنْ مَسْرُوقٍ، قَالَ: قُلْتُ لِعَائِشَةَ: فَأَيْنَ قَوْلُهُ؟ {ثُمَّ دَنَا فَتَدَلَّى فَكَانَ قَابَ قَوْسَيْنِ أَوْ أَدْنَى فَأَوْحَى إِلَى عَبْدِهِ مَا أَوْحَى} [النجم: 9] قَالَتْ: إ
+::ZOR//FICHE_MUSLIM_442::

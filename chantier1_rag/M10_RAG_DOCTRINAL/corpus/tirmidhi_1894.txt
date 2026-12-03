@@ -1,0 +1,15 @@
+textid: tirmidhi:1894
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1894
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ رَبَاحٍ، عَنْ أَبِي قَتَادَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: سَاقِي الْقَوْمِ آخِرُهُمْ شُرْبًا ، قَالَ: وَفِي الْبَاب عَنْ ابْنِ أَبِي أَوْفَى، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Narrated Abu Qatadah: That the Prophet (PBUH) (ﷺ) said: The one providing water for people is the last of them to drink. He said: There is something on this topic from Ibn Abi Awfa. [Abu 'Eisa said:] This Hadith is Hasan Sahih.
+grade: sahih
+chapitre: 27 - The Book on Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ رَبَاحٍ، عَنْ أَبِي قَتَادَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: سَاقِي الْقَوْمِ آخِرُهُمْ شُرْبًا ، قَالَ: وَفِي الْبَاب عَنْ ابْنِ أَبِي أَوْفَى، قَالَ أَبُو عِيسَى:
+::ZOR//FICHE_TIRMIDHI_1894::

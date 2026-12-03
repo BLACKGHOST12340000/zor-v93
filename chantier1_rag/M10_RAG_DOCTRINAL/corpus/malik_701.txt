@@ -1,0 +1,15 @@
+textid: malik:701
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:701
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، وَأَبَا، هُرَيْرَةَ اخْتَلَفَا فِي قَضَاءِ رَمَضَانَ فَقَالَ أَحَدُهُمَا يُفَرِّقُ بَيْنَهُ ‏.‏ وَقَالَ الآخَرُ لاَ يُفَرِّقُ بَيْنَهُ ‏.‏ لاَ أَدْرِي أَيَّهُمَا قَالَ يُفَرِّقُ بَيْنَهُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ibr Shihab that Abdullah ibn\nAbbas and Abu Hurayra differed about making up days missed in Ramadan.\nOne of them said that they were done separately and the other said\nthat they were done consecutively. He did not know which one of them\nit was who said that they were done separately.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Fasting
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، وَأَبَا، هُرَيْرَةَ اخْتَلَفَا فِي قَضَاءِ رَمَضَانَ فَقَالَ أَحَدُهُمَا يُفَرِّقُ بَيْنَهُ ‏.‏ وَقَالَ الآخَرُ لاَ يُفَرِّقُ بَيْنَهُ ‏.‏ لاَ أَدْرِي أَيَّهُمَا قَالَ يُفَرِّقُ بَيْنَهُ ‏.‏
+::ZOR//FICHE_MALIK_701::

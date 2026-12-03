@@ -1,0 +1,15 @@
+textid: muslim:4806
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4806
+arabe: وحَدَّثَنَا إِسْحَاقُ بْنُ مُوسَى الْأَنْصَارِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا ابْنُ جَابِرٍ، بِهَذَا الْإِسْنَادِ، وَقَالَ رُزَيْقٌ، مَوْلَى بَنِي فَزَارَةَ، قَالَ مُسْلِمٌ: وَرَوَاهُ مُعَاوِيَةُ بْنُ صَالِحٍ، عَنْ رَبِيعَةَ بْنِ يَزِيدَ، عَنْ مُسْلِمِ بْنِ قَرَظَةَ، عَنْ عَوْفِ بْنِ مَالِكٍ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمِثْلِهِ
+traduction: The above hadith has been narrated through addtional chains of transmitters.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا إِسْحَاقُ بْنُ مُوسَى الْأَنْصَارِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنَا ابْنُ جَابِرٍ، بِهَذَا الْإِسْنَادِ، وَقَالَ رُزَيْقٌ، مَوْلَى بَنِي فَزَارَةَ، قَالَ مُسْلِمٌ: وَرَوَاهُ مُعَاوِيَةُ بْنُ صَالِحٍ، عَنْ رَبِيعَةَ بْنِ يَزِيدَ، عَنْ مُسْلِمِ بْنِ قَرَظَةَ، عَنْ عَوْفِ
+::ZOR//FICHE_MUSLIM_4806::

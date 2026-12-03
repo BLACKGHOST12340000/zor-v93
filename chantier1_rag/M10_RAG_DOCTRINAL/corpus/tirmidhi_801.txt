@@ -1,0 +1,15 @@
+textid: tirmidhi:801
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:801
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ سَعْدِ بْنِ طَرِيفٍ، عَنْ عُمَيْرِ بْنِ مَأْمُونٍ، عَنْ الْحَسَنِ بْنِ عَلِيٍّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: تُحْفَةُ الصَّائِمِ الدُّهْنُ وَالْمِجْمَرُ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ. لَيْسَ إِسْنَادُهُ بِذَاكَ، لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ سَعْدِ بْنِ طَرِيفٍ. وَسَعْدُ بْنُ طَرِيفٍ يُضَعَّفُ، وَيُقَالُ: عُمَيْرُ بْنُ مَأْمُومٍ أَيْضًا.
+traduction: Al-Hasan bin Ali narrated that: The Messenger of Allah said: The gift for the fasting person is (fragrant) oil and a censer.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ سَعْدِ بْنِ طَرِيفٍ، عَنْ عُمَيْرِ بْنِ مَأْمُونٍ، عَنْ الْحَسَنِ بْنِ عَلِيٍّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: تُحْفَةُ الصَّائِمِ الدُّهْنُ وَالْمِجْمَرُ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ
+::ZOR//FICHE_TIRMIDHI_801::

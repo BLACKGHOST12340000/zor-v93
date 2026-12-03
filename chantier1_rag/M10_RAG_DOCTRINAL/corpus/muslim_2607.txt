@@ -1,0 +1,15 @@
+textid: muslim:2607
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2607
+arabe: وحَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، بِهَذَا الْإِسْنَادِ، مِثْلَ حَدِيثِ اللَّيْثِ. قَالَ ابْنُ شِهَابٍ: فَكَانُوا يَتَّبِعُونَ الْأَحْدَثَ فَالْأَحْدَثَ مِنْ أَمْرِهِ، وَيَرَوْنَهُ النَّاسِخَ الْمُحْكَمَ
+traduction: A hadlth like this has been transmitted on the authority of Ibn Shibab who said that they (the Compnions of the Holy Prophet (PBUH)) followed the latest of his commands and looked upon it as one abrogating (the previous ones) and the most firm.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، بِهَذَا الْإِسْنَادِ، مِثْلَ حَدِيثِ اللَّيْثِ. قَالَ ابْنُ شِهَابٍ: فَكَانُوا يَتَّبِعُونَ الْأَحْدَثَ فَالْأَحْدَثَ مِنْ أَمْرِهِ، وَيَرَوْنَهُ النَّاسِخَ الْمُحْكَمَ
+::ZOR//FICHE_MUSLIM_2607::

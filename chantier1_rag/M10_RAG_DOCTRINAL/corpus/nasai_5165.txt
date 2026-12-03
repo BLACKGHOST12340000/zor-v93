@@ -1,0 +1,15 @@
+textid: nasai:5165
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5165
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ أَبِي الْأَشْهَبِ، قَالَ: حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ طَرَفَةَ، عَنْ عَرْفَجَةَ بْنِ أَسْعَدَ بْنِ كُرَيْبٍ، قَالَ: وَكَانَ جَدُّهُ، قَالَ: حَدَّثَنِي أَنَّهُ رَأَى جَدَّهُ أُصِيبَ أَنْفُهُ يَوْمَ الْكُلَابِ فِي الْجَاهِلِيَّةِ، قَالَ: فَاتَّخَذَ أَنْفًا مِنْ فِضَّةٍ، فَأَنْتَنَ عَلَيْهِ، فَأَمَرَهُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يَتَّخِذَهُ مِنْ ذَهَبٍ .
+traduction: It was narrated from 'Abdur-Rahman bin Tarafah, from 'Arafah bin As'ad bin Karib, who was his grandfather- saying that he saw his grandfather, and he said: His nose had been cut off at the battle of Al-Kulab during the Jahiliyyah, so he wore a nose made of silver, but it began to rot on him, so the Prophet [SAW] told him to wear a nose made of gold.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، عَنْ أَبِي الْأَشْهَبِ، قَالَ: حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ طَرَفَةَ، عَنْ عَرْفَجَةَ بْنِ أَسْعَدَ بْنِ كُرَيْبٍ، قَالَ: وَكَانَ جَدُّهُ، قَالَ: حَدَّثَنِي أَنَّهُ رَأَى جَدَّهُ أُصِيبَ أَنْفُهُ يَوْمَ الْكُلَابِ فِي الْجَاهِلِي
+::ZOR//FICHE_NASAI_5165::

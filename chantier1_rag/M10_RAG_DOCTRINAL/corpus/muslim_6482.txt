@@ -1,0 +1,15 @@
+textid: muslim:6482
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6482
+arabe: حَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ: قَبْلَ مَوْتِهِ بِشَهْرٍ
+traduction: This hadith has been narrated on the authority of Ibn Juraij with the same chain of transmitters, but there is no mention of the words: one month before his death .
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ: قَبْلَ مَوْتِهِ بِشَهْرٍ
+::ZOR//FICHE_MUSLIM_6482::

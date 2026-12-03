@@ -1,0 +1,15 @@
+textid: tirmidhi:98
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:98
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي الزِّنَادِ، عَنْ أَبِيهِ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ الْمُغِيرَةِ بْنِ شُعْبَةَ، قَالَ: رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْسَحُ عَلَى الْخُفَّيْنِ عَلَى ظَاهِرِهِمَا . قَالَ أَبُو عِيسَى: حَدِيثُ الْمُغِيرَةِ حَسَنٌ، وَهُوَ حَدِيثُ عَبْدِ الرَّحْمَنِ بْنِ أَبِي الزِّنَادِ، عَنْ أَبِيهِ، عَنْ عُرْوَةَ، عَنْ الْمُغِيرَةِ، وَلَا نَعْلَمُ أَحَدًا يَذْكُرُ، عَنْ عُرْوَةَ، عَنْ الْمُغِيرَةِ
+traduction: I saw the Prophet (PBUH) wiping over the Khuff: on the tops of them.
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ أَبِي الزِّنَادِ، عَنْ أَبِيهِ، عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ، عَنْ الْمُغِيرَةِ بْنِ شُعْبَةَ، قَالَ: رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْسَحُ عَلَى الْخُفَّيْنِ عَلَى ظَاهِرِهِمَا . قَالَ أَبُو عِيسَى:
+::ZOR//FICHE_TIRMIDHI_98::

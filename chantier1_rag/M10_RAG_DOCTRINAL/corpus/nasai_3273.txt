@@ -1,0 +1,15 @@
+textid: nasai:3273
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3273
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، عَنْ مُحَمَّدِ بْنِ سَوَاءٍ، قَالَ: حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، وَيَعْلَى بْنُ حَكِيمٍ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: تَزَوَّجَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَيْمُونَةَ بِنْتَ الْحَارِثِ وَهُوَ مُحْرِمٌ ، وَفِي حَدِيثِ يَعْلَى بِسَرِفَ.
+traduction: It was narrated that Ibn 'Abbas said: The Messenger of Allah married Maimunah bint Al-Harith when he was a Muhrim. According to the Hadith of Ya'la (one of the narrators): In Sarif.
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، عَنْ مُحَمَّدِ بْنِ سَوَاءٍ، قَالَ: حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، وَيَعْلَى بْنُ حَكِيمٍ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: تَزَوَّجَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَيْمُونَةَ بِنْتَ الْحَارِثِ وَهُوَ مُحْرِمٌ ، وَفِي حَدِيثِ يَع
+::ZOR//FICHE_NASAI_3273::

@@ -1,0 +1,15 @@
+textid: nasai:593
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:593
+arabe: أَخْبَرَنِي عَمْرُو بْنُ عُثْمَانَ، قال: حَدَّثَنَا بَقِيَّةُ، عَنْ ابْنِ أَبِي حَمْزَةَ، ح وَأَنْبَأَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ الْمُغِيرَةِ، قال: حَدَّثَنَاعُثْمَانُ وَاللَّفْظُ لَهُ، عَنْ شُعَيْبٍ، عَنْ الزُّهْرِيِّ، قال: أَخْبَرَنِي سَالِمٌ، عَنْ أَبِيهِ، قال: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا عَجِلَهُ السَّيْرُ فِي السَّفَرِ، يُؤَخِّرُ صَلَاةَ الْمَغْرِبِ حَتَّى يَجْمَعَ بَيْنَهَا وَبَيْنَ الْعِشَاءِ .
+traduction: It was narrated that Az-Zuhri said: Salim told me that his father said: 'I saw the Messenger of Allah (ﷺ), when he was in a hurry to travel, delaying Maghrib so that he could combine it with 'Isha'.'
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي عَمْرُو بْنُ عُثْمَانَ، قال: حَدَّثَنَا بَقِيَّةُ، عَنْ ابْنِ أَبِي حَمْزَةَ، ح وَأَنْبَأَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ الْمُغِيرَةِ، قال: حَدَّثَنَاعُثْمَانُ وَاللَّفْظُ لَهُ، عَنْ شُعَيْبٍ، عَنْ الزُّهْرِيِّ، قال: أَخْبَرَنِي سَالِمٌ، عَنْ أَبِيهِ، قال: رَأَيْتُ رَسُولَ اللَّهِ صَلّ
+::ZOR//FICHE_NASAI_593::

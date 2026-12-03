@@ -1,0 +1,15 @@
+textid: muslim:4778
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4778
+arabe: وحَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا أَبُو الْمُنْذِرِ إِسْمَاعِيلُ بْنُ عُمَرَ، حَدَّثَنَا يُونُسُ بْنُ أَبِي إِسْحَاقَ الْهَمْدَانِيُّ، حَدَّثَنَا عَبْدُ اللهِ بْنُ أَبِي السَّفَرِ، عَنْ عَامِرٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدِ رَبِّ الْكَعْبَةِ الصَّائِدِيِّ، قَالَ: رَأَيْتُ جَمَاعَةً عِنْدَ الْكَعْبَةِ، فَذَكَرَ نَحْوَ حَدِيثِ الْأَعْمَشِ
+traduction: It has been narrated on the authority of 'Abd Rabb al-Ka'ba as-Sa'idl who said: I saw a group of people near the Ka'ba.... Then he narrated the tradition as narrated by A'mash.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا أَبُو الْمُنْذِرِ إِسْمَاعِيلُ بْنُ عُمَرَ، حَدَّثَنَا يُونُسُ بْنُ أَبِي إِسْحَاقَ الْهَمْدَانِيُّ، حَدَّثَنَا عَبْدُ اللهِ بْنُ أَبِي السَّفَرِ، عَنْ عَامِرٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ عَبْدِ رَبِّ الْكَعْبَةِ الصَّائِدِيِّ، قَالَ: رَأَيْتُ جَمَاعَ
+::ZOR//FICHE_MUSLIM_4778::

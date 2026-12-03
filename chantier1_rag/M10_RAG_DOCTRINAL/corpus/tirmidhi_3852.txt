@@ -1,0 +1,15 @@
+textid: tirmidhi:3852
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3852
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا بِشْرُ بْنُ السَّرِيِّ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: اسْتَغْفَرَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَيْلَةَ الْبَعِيرِ خَمْسًا وَعِشْرِينَ مَرَّةً . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ، وَمَعْنَى قَوْلِهِ: لَيْلَةَ الْبَعِيرِ مَا رُوِيَ عَنْ جَابِرٍ مِنْ غَيْرِ وَجْهٍ أَنَّهُ كَانَ مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي سَفَرٍ، فَبَاعَ بَعِيرَهُ مِنَ النّ
+traduction: Narrated Jabir: The Messenger of Allah (ﷺ) supplicated for forgiveness for me on the Night of the Camel, twenty-five times.
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا بِشْرُ بْنُ السَّرِيِّ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: اسْتَغْفَرَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَيْلَةَ الْبَعِيرِ خَمْسًا وَعِشْرِينَ مَرَّةً . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَح
+::ZOR//FICHE_TIRMIDHI_3852::

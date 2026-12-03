@@ -1,0 +1,15 @@
+textid: muslim:1609
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1609
+arabe: و حَدَّثَنَاه عَبْدُ بْنُ حُمَيْدٍ حَدَّثَنَا أَحْمَدُ بْنُ إِسْحَقَ الْحَضْرَمِيُّ حَدَّثَنَا وُهَيْبٌ حَدَّثَنَا أَيُّوبُ عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ قَالَ وُهَيْبٌ لَمْ يَسْمَعْهُ مِنْهُ قَالَ أَمَرَ ابْنُ عَبَّاسٍ مُؤَذِّنَهُ فِي يَوْمِ جُمُعَةٍ فِي يَوْمٍ مَطِيرٍ بِنَحْوِ حَدِيثِهِم
+traduction: A hadith like this that Ibn 'Abbas ordered his Mu'adhdhin (to summon people to prayer and then make announcement to say prayer in their houses) on Friday which was a rainy day, has been transmitted by 'Abdullah b. Harith. Wuhaib, however, says that he did not hear it from him.
+grade: sahih
+chapitre: 6 - The Book of Prayer - Travellers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه عَبْدُ بْنُ حُمَيْدٍ حَدَّثَنَا أَحْمَدُ بْنُ إِسْحَقَ الْحَضْرَمِيُّ حَدَّثَنَا وُهَيْبٌ حَدَّثَنَا أَيُّوبُ عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ قَالَ وُهَيْبٌ لَمْ يَسْمَعْهُ مِنْهُ قَالَ أَمَرَ ابْنُ عَبَّاسٍ مُؤَذِّنَهُ فِي يَوْمِ جُمُعَةٍ فِي يَوْمٍ مَطِيرٍ بِنَحْوِ حَدِيثِهِم
+::ZOR//FICHE_MUSLIM_1609::

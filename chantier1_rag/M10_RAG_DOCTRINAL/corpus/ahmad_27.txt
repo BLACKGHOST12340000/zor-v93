@@ -1,0 +1,15 @@
+textid: ahmad:27
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:27
+arabe: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ أَخْبَرَنِي ابْنُ جُرَيْجٍ، قَالَ أَخْبَرَنِي أَبِي أَنَّ أَصْحَابَ النَّبِيِّ، صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَمْ يَدْرُوا أَيْنَ يَقْبُرُونَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَتَّى قَالَ أَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ لَنْ يُقْبَرَ نَبِيٌّ إِلَّا حَيْثُ يَمُوتُ فَأَخَّرُوا فِرَاشَهُ وَحَفَرُوا لَهُ تَحْتَ فِرَاشِهِ‏.‏
+traduction: {'narrator': 'Ibn Juraij said:', 'text': 'My father told me that the Companions of the Prophet (ﷺ) did not know where to bury the Prophet (ﷺ) until Abu Bakr said: I heard the Messenger of Allah (ﷺ) say: `A Prophet is not to be buried except where he died.” So they removed his bed and dug a grave for him beneath'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Abu Bakr as-Siddiq (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ أَخْبَرَنِي ابْنُ جُرَيْجٍ، قَالَ أَخْبَرَنِي أَبِي أَنَّ أَصْحَابَ النَّبِيِّ، صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَمْ يَدْرُوا أَيْنَ يَقْبُرُونَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَتَّى قَالَ أَبُو بَكْرٍ رَضِيَ اللَّهُ عَنْهُ سَمِعْتُ رَسُولَ اللَّه
+::ZOR//FICHE_AHMAD_27::

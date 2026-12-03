@@ -1,0 +1,15 @@
+textid: nasai:4039
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4039
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ نَافِعٍ أَبُو بَكْرٍ، قَالَ: حَدَّثَنَا بَهْزٌ، قَالَ: حَدَّثَنَا حَمَّادٌ، قَالَ: حَدَّثَنَا قَتَادَةُ، وَثَابِتٌ، عَنْ أَنَسٍ: أَنَّ نَفَرًا مِنْ عُرَيْنَةَ نَزَلُوا فِي الْحَرَّةِ، فَأَتَوْا النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَاجْتَوَوْا الْمَدِينَةَ،  فَأَمَرَهُمْ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يَكُونُوا فِي إِبِلِ الصَّدَقَةِ، وَأَنْ يَشْرَبُوا مِنْ أَلْبَانِهَا وَأَبْوَالِهَا ، فَقَتَلُوا الرَّاعِيَ، وَارْتَدُّوا عَنِ الْإِسْلَ
+traduction: It was narrated from Anas that : Some people from 'Uraynah camped in Al-Harrah and came to the Messenger of Allah [SAW]. The climate of Al-Madinah did not suit them, so the Messenger of Allah [SAW] told them to go and stay near the camels that had been given in Sadaqah, and to drink their milk and urine. Then they killed the herdsman and apostatized from Islam, and drove off the camels. The Messenger of Allah [SAW] sent (men) after them, who brought them, then he had their hands and feet cut off
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ نَافِعٍ أَبُو بَكْرٍ، قَالَ: حَدَّثَنَا بَهْزٌ، قَالَ: حَدَّثَنَا حَمَّادٌ، قَالَ: حَدَّثَنَا قَتَادَةُ، وَثَابِتٌ، عَنْ أَنَسٍ: أَنَّ نَفَرًا مِنْ عُرَيْنَةَ نَزَلُوا فِي الْحَرَّةِ، فَأَتَوْا النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَاجْتَوَوْا الْمَدِينَةَ،  فَأَم
+::ZOR//FICHE_NASAI_4039::

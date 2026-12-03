@@ -1,0 +1,15 @@
+textid: nasai:1330
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1330
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ آدَمَ، عَنْ حَفْصٍ، عَنِ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: سَلَّمَ، ثُمَّ تَكَلَّمَ، ثُمَّ سَجَدَ سَجْدَتَيِ السَّهْوِ .
+traduction: It was narrated from 'Abdullah that: The Prophet (ﷺ) said the salam, then he spoke, then he performed two prostrations of forgetfulness.
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ آدَمَ، عَنْ حَفْصٍ، عَنِ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَلْقَمَةَ، عَنْ عَبْدِ اللَّهِ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: سَلَّمَ، ثُمَّ تَكَلَّمَ، ثُمَّ سَجَدَ سَجْدَتَيِ السَّهْوِ .
+::ZOR//FICHE_NASAI_1330::

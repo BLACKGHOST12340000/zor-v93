@@ -1,0 +1,15 @@
+textid: muslim:4825
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4825
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا حَاتِمٌ يَعْنِي ابْنَ إِسْمَاعِيلَ، عَنْ يَزِيدَ بْنِ أَبِي عُبَيْدٍ، عَنْ سَلَمَةَ بْنِ الْأَكْوَعِ، أَنَّهُ دَخَلَ عَلَى الْحَجَّاجِ، فَقَالَ: يَا ابْنَ الْأَكْوَعِ، ارْتَدَدْتَ عَلَى عَقِبَيْكَ؟ تَعَرَّبْتَ؟ قَالَ: «لَا، وَلَكِنْ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَذِنَ لِي فِي الْبَدْوِ»
+traduction: It has been narrated by Salama b. al-Akwa' that he visited al-Hajjaj who said to him: O son of al-Akwa', you have turned apostate and have come to live again in the desert with the Bedouins (after your migration). He said: No, but the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) has permitted me to live in the desert.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا حَاتِمٌ يَعْنِي ابْنَ إِسْمَاعِيلَ، عَنْ يَزِيدَ بْنِ أَبِي عُبَيْدٍ، عَنْ سَلَمَةَ بْنِ الْأَكْوَعِ، أَنَّهُ دَخَلَ عَلَى الْحَجَّاجِ، فَقَالَ: يَا ابْنَ الْأَكْوَعِ، ارْتَدَدْتَ عَلَى عَقِبَيْكَ؟ تَعَرَّبْتَ؟ قَالَ: «لَا، وَلَكِنْ رَسُولُ اللهِ صَلَّى
+::ZOR//FICHE_MUSLIM_4825::

@@ -1,0 +1,15 @@
+textid: muslim:399
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:399
+arabe: حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، جَمِيعًا عَنِ ابْنِ عُلَيَّةَ، قَالَ ابْنُ أَيُّوبَ: حَدَّثَنَا ابْنُ عُلَيَّةَ، حَدَّثَنَا يُونُسُ، عَنْ إِبْرَاهِيمَ بْنِ يَزِيدَ التَّيْمِيِّ، - سَمِعَهُ فِيمَا أَعْلَمُ - عَنْ أَبِيهِ، عَنْ أَبِي ذَرٍّ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ يَوْمًا: «أَتَدْرُونَ أَيْنَ تَذْهَبُ هَذِهِ الشَّمْسُ؟» قَالُوا: اللهُ وَرَسُولُهُ أَعْلَمُ قَالَ: إِنَّ هَذِهِ تَجْرِي حَتَّى تَنْتَهِيَ إِلَى مُسْتَقَرِّهَا تَحْتَ الْعَرْ
+traduction: It is narrated on the authority of Abu Dharr that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) one day said: Do you know where the sun goes? They replied: Allah and His Apostle know best. He (the Holy Prophet (PBUH)) observed: Verily it (the sun) glides till it reaches its resting place under the Throne. Then it falls prostrate and remains there until it is asked: Rise up and go to the place whence you came, and it goes back and continues emerging out from its rising place and then glides
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، جَمِيعًا عَنِ ابْنِ عُلَيَّةَ، قَالَ ابْنُ أَيُّوبَ: حَدَّثَنَا ابْنُ عُلَيَّةَ، حَدَّثَنَا يُونُسُ، عَنْ إِبْرَاهِيمَ بْنِ يَزِيدَ التَّيْمِيِّ، - سَمِعَهُ فِيمَا أَعْلَمُ - عَنْ أَبِيهِ، عَنْ أَبِي ذَرٍّ أَنَّ النَّبِيَّ صَلَّى اللهُ
+::ZOR//FICHE_MUSLIM_399::

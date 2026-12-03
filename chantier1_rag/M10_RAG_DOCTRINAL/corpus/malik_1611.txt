@@ -1,0 +1,15 @@
+textid: malik:1611
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1611
+arabe: وَحَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، كَانَ يَقُولُ إِذَا دَبَّرَ الرَّجُلُ  جَارِيَتَهُ فَإِنَّ لَهُ أَنْ يَطَأَهَا وَلَيْسَ لَهُ أَنْ يَبِيعَهَا وَلاَ يَهَبَهَا وَوَلَدُهَا بِمَنْزِلَتِهَا ‏.‏
+traduction: {'narrator': '', 'text': 'Malik related to me from Yahya ibn Said that Said ibn al-Musayyab\nused to say, "When a man makes his slave-girl mudabbara, he can have\nintercourse with her. He cannot sell her or give her away and her\nchildren are in the same position as her."'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Mudabbar
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، كَانَ يَقُولُ إِذَا دَبَّرَ الرَّجُلُ  جَارِيَتَهُ فَإِنَّ لَهُ أَنْ يَطَأَهَا وَلَيْسَ لَهُ أَنْ يَبِيعَهَا وَلاَ يَهَبَهَا وَوَلَدُهَا بِمَنْزِلَتِهَا ‏.‏
+::ZOR//FICHE_MALIK_1611::

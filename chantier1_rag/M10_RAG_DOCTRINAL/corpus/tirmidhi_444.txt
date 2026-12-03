@@ -1,0 +1,15 @@
+textid: tirmidhi:444
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:444
+arabe: وَرَوَاهُ سفيان الثوري، عَنْ الْأَعْمَشِ نَحْوَ هَذَا، حَدَّثَنَا بِذَلِكَ مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، عَنْ سُفْيَانَ، عَنْ الْأَعْمَشِ، قَالَ أَبُو عِيسَى: وَأَكْثَرُ مَا رُوِي عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي صَلَاةِ اللَّيْلِ ثَلَاثَ عَشْرَةَ رَكْعَةً مَعَ الْوِتْرِ، وَأَقَلُّ مَا وُصِفَ مِنْ صَلَاتِهِ بِاللَّيْلِ تِسْعُ رَكَعَاتٍ .
+traduction: Narrator not mentioned: (Another chain with similar narration)
+grade: sahih
+chapitre: 3 - The Book on Rulings and issues related to forgetfulness in prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وَرَوَاهُ سفيان الثوري، عَنْ الْأَعْمَشِ نَحْوَ هَذَا، حَدَّثَنَا بِذَلِكَ مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، عَنْ سُفْيَانَ، عَنْ الْأَعْمَشِ، قَالَ أَبُو عِيسَى: وَأَكْثَرُ مَا رُوِي عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي صَلَاةِ اللَّيْلِ ثَلَاثَ عَشْرَةَ رَكْ
+::ZOR//FICHE_TIRMIDHI_444::

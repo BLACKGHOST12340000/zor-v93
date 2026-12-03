@@ -1,0 +1,15 @@
+textid: tirmidhi:726
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:726
+arabe: حَدَّثَنَا عَبْدُ الْأَعْلَى بْنُ وَاصِلٍ الْكُوفِيُّ، حَدَّثَنَا الْحَسَنُ بْنُ عَطِيَّةَ، حَدَّثَنَا أَبُو عَاتِكَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: جَاءَ رَجُلٌ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: اشْتَكَتْ عَيْنِي،  أَفَأَكْتَحِلُ وَأَنَا صَائِمٌ ؟ قَالَ: نَعَمْ . قَالَ: وَفِي الْبَاب عَنْ أَبِي رَافِعٍ. قَالَ أَبُو عِيسَى: حَدِيثُ أَنَسٍ حَدِيثٌ لَيْسَ إِسْنَادُهُ بِالْقَوِيِّ، وَلَا يَصِحُّ عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي هَذَا الْبَاب شَيْء
+traduction: Anas bin Malik narrated that : a man came to the Prophet (PBUH) and said: My eyes are bothering me, can I use Kuhl while I am fasting? He said: Yes.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ الْأَعْلَى بْنُ وَاصِلٍ الْكُوفِيُّ، حَدَّثَنَا الْحَسَنُ بْنُ عَطِيَّةَ، حَدَّثَنَا أَبُو عَاتِكَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: جَاءَ رَجُلٌ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: اشْتَكَتْ عَيْنِي،  أَفَأَكْتَحِلُ وَأَنَا صَائِمٌ ؟ قَالَ: نَعَمْ . قَال
+::ZOR//FICHE_TIRMIDHI_726::

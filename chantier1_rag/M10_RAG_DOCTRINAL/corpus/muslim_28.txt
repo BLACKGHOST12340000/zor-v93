@@ -1,0 +1,15 @@
+textid: muslim:28
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:28
+arabe: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ الْحَنْظَلِيُّ، أَخْبَرَنَا عِيسَى وَهُوَ ابْنُ يُونُسَ، حَدَّثَنَا الْأَوْزَاعِيُّ، عَنْ سُلَيْمَانَ بْنِ مُوسَى، قَالَ: لَقِيتُ طَاوُسًا فَقُلْتُ: حَدَّثَنِي فُلَانٌ كَيْتَ وَكَيْتَ، قَالَ: «إِنْ كَانَ صَاحِبُكَ مَلِيًّا، فَخُذْ عَنْهُ»
+traduction: He said: ‘I came across Tāwus and said: ‘So-and-so narrated to me such-and-such’. Then he said: ‘If your companion is trustworthy, then take from him.’
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ الْحَنْظَلِيُّ، أَخْبَرَنَا عِيسَى وَهُوَ ابْنُ يُونُسَ، حَدَّثَنَا الْأَوْزَاعِيُّ، عَنْ سُلَيْمَانَ بْنِ مُوسَى، قَالَ: لَقِيتُ طَاوُسًا فَقُلْتُ: حَدَّثَنِي فُلَانٌ كَيْتَ وَكَيْتَ، قَالَ: «إِنْ كَانَ صَاحِبُكَ مَلِيًّا، فَخُذْ عَنْهُ»
+::ZOR//FICHE_MUSLIM_28::

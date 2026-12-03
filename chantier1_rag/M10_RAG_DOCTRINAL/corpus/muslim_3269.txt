@@ -1,0 +1,15 @@
+textid: muslim:3269
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3269
+arabe: حَدَّثَنَا أَبُو كَامِلٍ الْجَحْدَرِيُّ، حَدَّثَنَا بِشْرٌ يَعْنِي ابْنَ مُفَضَّلٍ، حَدَّثَنَا سُهَيْلُ بْنُ أَبِي صَالِح، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا يَحِلُّ لِامْرَأَةٍ أَنْ تُسَافِرَ ثَلَاثًا إِلَّا وَمَعَهَا ذُو مَحْرَمٍ مِنْهَا»
+traduction: Abu Huraira (Allah be pleased with him) reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: It is not lawful for a woman to undertake three (days, ) journey except when there is a Mahram with her.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كَامِلٍ الْجَحْدَرِيُّ، حَدَّثَنَا بِشْرٌ يَعْنِي ابْنَ مُفَضَّلٍ، حَدَّثَنَا سُهَيْلُ بْنُ أَبِي صَالِح، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا يَحِلُّ لِامْرَأَةٍ أَنْ تُسَافِرَ ثَلَاثًا إِلَّا وَمَعَهَا ذُو مَحْرَمٍ م
+::ZOR//FICHE_MUSLIM_3269::

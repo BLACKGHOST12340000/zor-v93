@@ -1,0 +1,15 @@
+textid: tirmidhi:591
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:591
+arabe: حَدَّثَنَا هِشَامُ بْنُ يُونُسَ الْكُوفِيُّ، حَدَّثَنَا الْمُحَارِبِيُّ، عَنْ الْحَجَّاجِ بْنِ أَرْطَاةَ، عَنْ أَبِي إِسْحَاق، عَنْ هُبَيْرَةَ بْنِ يَرِيمَ، عَنْ عَلِيٍّ، وَعَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ ابْنِ أَبِي لَيْلَى، عَنْ مُعَاذِ بْنِ جَبَلٍ، قَالَا: قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا أَتَى أَحَدُكُمُ الصَّلَاةَ وَالْإِمَامُ عَلَى حَالٍ فَلْيَصْنَعْ كَمَا يَصْنَعُ الْإِمَامُ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ لَا نَعْلَمُ أَحَدًا أَسْنَدَهُ، إِلَّا مَا رُ
+traduction: Mu'adh bin Jabal narrated that : the Messenger of Allah said: When one of you comes to the Salat and (finds) the Imam is in a position, then do as the Imam is doing.
+grade: sahih
+chapitre: 7 - The Book on Traveling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ يُونُسَ الْكُوفِيُّ، حَدَّثَنَا الْمُحَارِبِيُّ، عَنْ الْحَجَّاجِ بْنِ أَرْطَاةَ، عَنْ أَبِي إِسْحَاق، عَنْ هُبَيْرَةَ بْنِ يَرِيمَ، عَنْ عَلِيٍّ، وَعَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ ابْنِ أَبِي لَيْلَى، عَنْ مُعَاذِ بْنِ جَبَلٍ، قَالَا: قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ
+::ZOR//FICHE_TIRMIDHI_591::

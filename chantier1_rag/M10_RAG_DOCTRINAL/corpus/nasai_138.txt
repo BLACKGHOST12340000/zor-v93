@@ -1,0 +1,15 @@
+textid: nasai:138
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:138
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، عَنْ سُفْيَانَ، قال: سَمِعْتُ ابْنَ الْمُنْكَدِرِ، يَقُولُ: سَمِعْتُ جَابِرًا، يَقُولُ: مَرِضْتُ فَأَتَانِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَبُو بَكْرٍ يَعُودَانِي فَوَجَدَانِي قَدْ أُغْمِيَ عَلَيَّ فَتَوَضَّأَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَصَبَّ عَلَيَّ وَضُوءَهُ .
+traduction: Ibn Al-Munkadir said: I heard Jabir say: 'I fell sick, and the Messenger of Allah (ﷺ) and Abu Bakr came to visit me. They found me unconscious, so the Messenger of Allah (ﷺ) performed Wudu' and poured his Wudu' water over me.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، عَنْ سُفْيَانَ، قال: سَمِعْتُ ابْنَ الْمُنْكَدِرِ، يَقُولُ: سَمِعْتُ جَابِرًا، يَقُولُ: مَرِضْتُ فَأَتَانِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَبُو بَكْرٍ يَعُودَانِي فَوَجَدَانِي قَدْ أُغْمِيَ عَلَيَّ فَتَوَضَّأَ رَسُولُ اللَّهِ صَلَّى اللَّهُ
+::ZOR//FICHE_NASAI_138::

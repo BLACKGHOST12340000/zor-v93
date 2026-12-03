@@ -1,0 +1,15 @@
+textid: tirmidhi:256
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:256
+arabe: قَالَ أَبُو عِيسَى: حَدَّثَنَا الْفَضْلُ بْنُ الصَّبَّاحِ الْبَغْدَادِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، حَدَّثَنَا الزُّهْرِيُّ بِهَذَا الْإِسْنَادِ، نَحْوَ حَدِيثِ ابْنِ أَبِي عُمَرَ. قَالَ: وَفِي الْبَاب عَنْ عُمَرَ، وَعَلِيٍّ، وَوَائِلِ بْنِ حُجْرٍ، وَمَالِكِ بْنِ الْحُوَيْرِثِ، وَأَنَسٍ، وأبي هريرةَ، وأبي حُمْيدٍ، وَأبي أُسَيْدٍ، وسَهْلِ بن سعدٍ، وَمُحَمَّدِ بْنِ مَسْلَمَةَ، وأبي قتادةَ، وَأبي موسى الأشعري، وجابرِ، وعُمَيْرٍ اللَّيْثِيِّ. قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَرَ حَد
+traduction: Salim narrated: Same as 255 (above) with a different chain
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: قَالَ أَبُو عِيسَى: حَدَّثَنَا الْفَضْلُ بْنُ الصَّبَّاحِ الْبَغْدَادِيُّ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، حَدَّثَنَا الزُّهْرِيُّ بِهَذَا الْإِسْنَادِ، نَحْوَ حَدِيثِ ابْنِ أَبِي عُمَرَ. قَالَ: وَفِي الْبَاب عَنْ عُمَرَ، وَعَلِيٍّ، وَوَائِلِ بْنِ حُجْرٍ، وَمَالِكِ بْنِ الْحُوَيْرِثِ، وَأَنَسٍ
+::ZOR//FICHE_TIRMIDHI_256::

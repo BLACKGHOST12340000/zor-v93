@@ -1,0 +1,15 @@
+textid: muslim:3580
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3580
+arabe: وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ الْعَنْبَرِيُّ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، عَنْ عِرَاكِ بْنِ مَالِكٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: اسْتَأْذَنَ عَلَيَّ أَفْلَحُ بْنُ قُعَيْسٍ، فَأَبَيْتُ أَنْ آذَنَ لَهُ، فَأَرْسَلَ: إِنِّي عَمُّكِ، أَرْضَعَتْكِ امْرَأَةُ أَخِي، فَأَبَيْتُ أَنْ آذَنَ لَهُ، فَجَاءَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرْتُ ذَلِكَ لَهُ، فَقَالَ: «لِيَدْخُلْ عَلَيْكِ فَإِنَّهُ عَمُّكِ
+traduction: A'isha (Allah be pleased with her) reported: Aflah b. Qu'ais sought permission from me (to enter the house), but I refused to grant him the permission, and he sent me (the message saying): I am your uncle (in the sense) that the wife of my brother has suckled you, (but still) I refused to grant him permission. There came the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and I made a mention of it to him, and he said: He can enter (your house), for he is your uncle.
+grade: sahih
+chapitre: 18 - The Book of Suckling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ الْعَنْبَرِيُّ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنِ الْحَكَمِ، عَنْ عِرَاكِ بْنِ مَالِكٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: اسْتَأْذَنَ عَلَيَّ أَفْلَحُ بْنُ قُعَيْسٍ، فَأَبَيْتُ أَنْ آذَنَ لَهُ، فَأَرْسَلَ: إِنِّي عَمُّكِ، أَرْضَعَتْكِ امْرَأَةُ
+::ZOR//FICHE_MUSLIM_3580::

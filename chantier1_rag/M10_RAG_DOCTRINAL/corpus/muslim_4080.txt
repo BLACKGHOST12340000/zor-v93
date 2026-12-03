@@ -1,0 +1,15 @@
+textid: muslim:4080
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4080
+arabe: حَدَّثَنَا هَارُونُ بْنُ مَعْرُوفٍ، حَدَّثَنَا عَبْدُ اللهِ بْنُ وَهْبٍ، أَخْبَرَنِي عَمْرٌو، ح وحَدَّثَنِي أَبُو الطَّاهِرِ، أَخْبَرَنَا ابْنُ وَهْبٍ، عَنْ عَمْرِو بْنِ الْحَارِثِ، أَنَّ أَبَا النَّضْرِ، حَدَّثَهُ أَنَّ بُسْرَ بْنَ سَعِيدٍ، حَدَّثَهُ، عَنْ مَعْمَرِ بْنِ عَبْدِ اللهِ، أَنَّهُ أَرْسَلَ غُلَامَهُ بِصَاعِ قَمْحٍ، فَقَالَ: بِعْهُ، ثُمَّ اشْتَرِ بِهِ شَعِيرًا، فَذَهَبَ الْغُلَامُ، فَأَخَذَ صَاعًا وَزِيَادَةَ بَعْضِ صَاعٍ، فَلَمَّا جَاءَ مَعْمَرًا أَخْبَرَهُ بِذَلِكَ، فَقَالَ لَهُ مَع
+traduction: Ma'mar b. Abdullah reported that he sent his slave with a sa' of wheat and said to him: Sell it, and then buy with it barley. The slave went away and he got a sa' (of barley) and a part of sa' over and above that. When he came to Ma'mar he informed him about that, whereupon Ma'mar said to him: Why did you do that? Go back and return that, and do not accept but weight, for weight, for I used to hear from Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: Wheat for wheat and like for like. He
+grade: sahih
+chapitre: 23 - The Book Of Musaqah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا هَارُونُ بْنُ مَعْرُوفٍ، حَدَّثَنَا عَبْدُ اللهِ بْنُ وَهْبٍ، أَخْبَرَنِي عَمْرٌو، ح وحَدَّثَنِي أَبُو الطَّاهِرِ، أَخْبَرَنَا ابْنُ وَهْبٍ، عَنْ عَمْرِو بْنِ الْحَارِثِ، أَنَّ أَبَا النَّضْرِ، حَدَّثَهُ أَنَّ بُسْرَ بْنَ سَعِيدٍ، حَدَّثَهُ، عَنْ مَعْمَرِ بْنِ عَبْدِ اللهِ، أَنَّهُ أَرْسَ
+::ZOR//FICHE_MUSLIM_4080::

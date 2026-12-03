@@ -1,0 +1,15 @@
+textid: tirmidhi:2327
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2327
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، وَالْأَعْمَشِ، عَنْ أَبِي وَائِلٍ، قَالَ: جَاءَ مُعَاوِيَةُ إِلَى أَبِي هَاشِمِ بْنِ عُتْبَةَ وَهُوَ مَرِيضٌ يَعُودُهُ، فَقَالَ: يَا خَالُ، مَا يُبْكِيكَ أَوَجَعٌ يُشْئِزُكَ أَمْ حِرْصٌ عَلَى الدُّنْيَا، قَالَ: كُلٌّ لَا، وَلَكِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَهِدَ إِلَيَّ عَهْدًا لَمْ آخُذْ بِهِ، قَالَ: إِنَّمَا يَكْفِيكَ مِنْ جَمْعِ الْمَالِ خَادِمٌ وَمَرْكَبٌ فِي س
+traduction: Abu Wail narrated: Mu'awiyah came to Abu Hashim bin 'Uthbah to visit him when he was ill (and dying). He said: 'O Uncle! Why do you cry? Is it from the pangs of death or desire for this world?' He said: 'Neither of these. But the Messenger of Allah (s.a.w) had commissioned me with an obligation that I did not abide by. He (s.a.w) said: It suffices you to gather the wealth of a servant or a rider in the cause of Allah. And (it is only) today I find that I have gathered it.'
+grade: sahih
+chapitre: 37 - Chapter on Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، وَالْأَعْمَشِ، عَنْ أَبِي وَائِلٍ، قَالَ: جَاءَ مُعَاوِيَةُ إِلَى أَبِي هَاشِمِ بْنِ عُتْبَةَ وَهُوَ مَرِيضٌ يَعُودُهُ، فَقَالَ: يَا خَالُ، مَا يُبْكِيكَ أَوَجَعٌ يُشْئِزُكَ أَمْ حِرْصٌ عَلَى ا
+::ZOR//FICHE_TIRMIDHI_2327::

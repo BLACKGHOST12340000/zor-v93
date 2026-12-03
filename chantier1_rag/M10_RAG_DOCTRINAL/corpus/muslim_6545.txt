@@ -1,0 +1,15 @@
+textid: muslim:6545
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6545
+arabe: حَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، ح وَحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، وَأَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، عَنْ عَبْدِ الْعَزِيزِ الدَّرَاوَرْدِيِّ، كِلَاهُمَا عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، بِإِسْنَادِ مَالِكٍ، نَحْوَ حَدِيثِهِ، غَيْرَ أَنَّ فِي حَدِيثِ الدَّرَاوَرْدِيِّ» إِلَّا الْمُتَهَاجِرَيْنِ مِنْ رِوَايَةِ ابْنِ عَبْدَةَ، وقَالَ قُتَيْبَةُ: «إِلَّا الْمُهْتَجِرَيْنِ»
+traduction: Abu Huraira reported it as a marfu' hadith (and the words are): The deeds are presented on every Thursday and Monday and Allah, the Exalted and Glorious. grants pardon to every person who does not associate anything with Allah except the person in whose (heart) there is rancour against his brother. It would be said: Put both of them off until they are reconciled.
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، ح وَحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، وَأَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، عَنْ عَبْدِ الْعَزِيزِ الدَّرَاوَرْدِيِّ، كِلَاهُمَا عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، بِإِسْنَادِ مَالِكٍ، نَحْوَ حَدِيثِهِ، غَيْرَ أَنَّ فِي حَدِيثِ الدَّرَاوَرْدِيِّ» إِ
+::ZOR//FICHE_MUSLIM_6545::

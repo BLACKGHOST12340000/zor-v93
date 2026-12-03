@@ -1,0 +1,15 @@
+textid: muslim:6042
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6042
+arabe: حَدَّثَنَا مُجَاهِدُ بْنُ مُوسَى، وَأَبُو بَكْرِ بْنُ النَّضْرِ بْنِ أَبِي النَّضْرِ، وَهَارُونُ بْنُ عَبْدِ اللهِ، جَمِيعًا، عَنْ أَبِي النَّضْرِ، قَالَ: أَبُو بَكْرٍ، حَدَّثَنَا أَبُو النَّضْرِ يَعْنِي هَاشِمَ بْنَ الْقَاسِمِ، حَدَّثَنَا سُلَيْمَانُ بْنُ الْمُغِيرَةِ، عَنْ ثَابِتٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِذَا صَلَّى الْغَدَاةَ جَاءَ خَدَمُ الْمَدِينَةِ بِآنِيَتِهِمْ فِيهَا الْمَاءُ، فَمَا يُؤْتَى بِإِنَاءٍ إِلَّا غَمَسَ يَدَهُ فِي
+traduction: Anas b. Malik reported that when Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had completed his dawn prayer, the servants of Medina came to him with utensils containing water, and no utensil was brought in which he did not dip his hand; and sometime they came in the cold dawn (and he did not feel reluctant in acceding to their request even in the cold weather) and dipped his hand in them.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُجَاهِدُ بْنُ مُوسَى، وَأَبُو بَكْرِ بْنُ النَّضْرِ بْنِ أَبِي النَّضْرِ، وَهَارُونُ بْنُ عَبْدِ اللهِ، جَمِيعًا، عَنْ أَبِي النَّضْرِ، قَالَ: أَبُو بَكْرٍ، حَدَّثَنَا أَبُو النَّضْرِ يَعْنِي هَاشِمَ بْنَ الْقَاسِمِ، حَدَّثَنَا سُلَيْمَانُ بْنُ الْمُغِيرَةِ، عَنْ ثَابِتٍ، عَنْ أَنَسِ بْن
+::ZOR//FICHE_MUSLIM_6042::

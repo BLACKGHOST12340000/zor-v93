@@ -1,0 +1,15 @@
+textid: tirmidhi:850
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:850
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا وَكِيعٌ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ أَبِي الْمُهَزِّمِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: خَرَجْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي حَجٍّ أَوْ عُمْرَةٍ، فَاسْتَقْبَلَنَا رِجْلٌ مِنْ جَرَادٍ، فَجَعَلْنَا نَضْرِبُهُ بِسِيَاطِنَا وَعِصِيِّنَا، فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: كُلُوهُ فَإِنَّهُ مِنْ صَيْدِ الْبَحْرِ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ، لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ أَبِي الْمُهَزِّم
+traduction: Abu Hurairah narrated: We went with the Messenger of Allah during Hajj or Umrah and we encountered a swarm of locusts. We began striking at them with our whips and set our staffs, and the Prophet (PBUH) said: Eat it, for indeed it is game of the sea.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا وَكِيعٌ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ أَبِي الْمُهَزِّمِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: خَرَجْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي حَجٍّ أَوْ عُمْرَةٍ، فَاسْتَقْبَلَنَا رِجْلٌ مِنْ جَرَادٍ، فَجَعَلْنَا نَضْرِبُهُ بِسِيَاطِنَا وَعِص
+::ZOR//FICHE_TIRMIDHI_850::

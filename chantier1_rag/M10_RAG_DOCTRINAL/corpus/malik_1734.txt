@@ -1,0 +1,15 @@
+textid: malik:1734
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1734
+arabe: وَحَدَّثَنِي مَالِكٌ، عَنْ يُونُسَ بْنِ يُوسُفَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي أَيُّوبَ الأَنْصَارِيِّ، أَنَّهُ وَجَدَ غِلْمَانًا قَدْ أَلْجَئُوا ثَعْلَبًا إِلَى زَاوِيَةٍ فَطَرَدَهُمْ عَنْهُ ‏.‏ قَالَ مَالِكٌ لاَ أَعْلَمُ إِلاَّ أَنَّهُ قَالَ أَفِي حَرَمِ رَسُولِ اللَّهِ صلى الله عليه وسلم يُصْنَعُ هَذَا
+traduction: {'narrator': '', 'text': 'Malik related to me from Yunus ibn Yusuf from Ata ibn Yasar that\nAbu Ayyub al-Ansari found some boys who had driven a fox into a\ncorner, and he chased them away from it.\n\n\nMalik said, "I only\nknow that he said, \'Is this done in the Haram of the Messenger of\nAllah, may Allah bless him and grant him peace?\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: Madina
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي مَالِكٌ، عَنْ يُونُسَ بْنِ يُوسُفَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ أَبِي أَيُّوبَ الأَنْصَارِيِّ، أَنَّهُ وَجَدَ غِلْمَانًا قَدْ أَلْجَئُوا ثَعْلَبًا إِلَى زَاوِيَةٍ فَطَرَدَهُمْ عَنْهُ ‏.‏ قَالَ مَالِكٌ لاَ أَعْلَمُ إِلاَّ أَنَّهُ قَالَ أَفِي حَرَمِ رَسُولِ اللَّهِ صلى الله عليه وسلم 
+::ZOR//FICHE_MALIK_1734::

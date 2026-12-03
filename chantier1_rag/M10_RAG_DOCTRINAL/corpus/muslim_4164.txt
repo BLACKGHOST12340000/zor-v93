@@ -1,0 +1,15 @@
+textid: muslim:4164
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4164
+arabe: وحَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ يَعْنِي ابْنَ مَهْدِيٍّ، عَنْ مَالِكِ بْنِ أَنَسٍ، بِهَذَا الْإِسْنَادِ، وَزَادَ:لَا تَبْتَعْهُ وَإِنْ أَعْطَاكَهُ بِدِرْهَمٍ
+traduction: This hadith has been narrated on the authority of Malik b. Anas with the same chain of transmitters but with this addition: Don't buy that even if he gives you for one dirham.
+grade: sahih
+chapitre: 25 - The Book Of Gifts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ يَعْنِي ابْنَ مَهْدِيٍّ، عَنْ مَالِكِ بْنِ أَنَسٍ، بِهَذَا الْإِسْنَادِ، وَزَادَ:لَا تَبْتَعْهُ وَإِنْ أَعْطَاكَهُ بِدِرْهَمٍ
+::ZOR//FICHE_MUSLIM_4164::

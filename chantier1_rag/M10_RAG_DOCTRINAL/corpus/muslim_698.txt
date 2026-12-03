@@ -1,0 +1,15 @@
+textid: muslim:698
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:698
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ، قَالَا: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ: «أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَامَ مِنَ اللَّيْلِ، فَقَضَى حَاجَتَهُ، ثُمَّ غَسَلَ وَجْهَهُ وَيَدَيْهِ، ثُمَّ نَامَ»
+traduction: Ibn 'Abbas reported: The Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) woke up at night; relieved himself, and then washed his face and hands and then again slept.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ، قَالَا: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ: «أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَامَ مِنَ اللَّيْلِ، فَقَضَى حَاجَتَهُ، ثُمَّ غَسَلَ وَجْهَهُ وَيَدَيْهِ، ثُم
+::ZOR//FICHE_MUSLIM_698::

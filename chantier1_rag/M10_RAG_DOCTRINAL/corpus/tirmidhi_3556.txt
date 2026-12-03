@@ -1,0 +1,15 @@
+textid: tirmidhi:3556
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3556
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، قَالَ: أَنْبَأَنَا جَعْفَرُ بْنُ مَيْمُونٍ صَاحِبُ الْأَنْمَاطِ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ سَلْمَانَ الْفَارِسِيِّ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنَّ اللَّهَ حَيِيٌّ كَرِيمٌ يَسْتَحْيِي إِذَا رَفَعَ الرَّجُلُ إِلَيْهِ يَدَيْهِ أَنْ يَرُدَّهُمَا صِفْرًا خَائِبَتَيْنِ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ، وَرَوَاهُ بَعْضُهُمْ وَلَمْ يَرْفَعْهُ.
+traduction: Salman Al-Farsi narrated that the Prophet (PBUH) (ﷺ) said: “Indeed, Allah, is Hayy, Generous, when a man raises his hands to Him, He feels too shy to return them to him empty and rejected.”
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، قَالَ: أَنْبَأَنَا جَعْفَرُ بْنُ مَيْمُونٍ صَاحِبُ الْأَنْمَاطِ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ سَلْمَانَ الْفَارِسِيِّ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنَّ اللَّهَ حَيِيٌّ كَرِيمٌ يَسْتَحْيِي إِ
+::ZOR//FICHE_TIRMIDHI_3556::

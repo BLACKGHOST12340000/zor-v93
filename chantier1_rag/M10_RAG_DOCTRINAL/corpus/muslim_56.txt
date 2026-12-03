@@ -1,0 +1,15 @@
+textid: muslim:56
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:56
+arabe: وحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ، قَالَ: سَمِعْتُ زُهَيْرًا، يَقُولُ: قَالَ جَابِرٌ - أَوْ سَمِعْتُ جَابِرًا - يَقُولُ: «إِنَّ عِنْدِي لَخَمْسِينَ أَلْفَ حَدِيثٍ، مَا حَدَّثْتُ مِنْهَا بِشَيْءٍ»، قَالَ: ثُمَّ حَدَّثَ يَوْمًا بِحَدِيثٍ، فَقَالَ: «هَذَا مِنَ الْخَمْسِينَ أَلْفًا»
+traduction: Hajjāj bin ash-Shā’ir narrated to me, Ahmad bin Yūnus narrated to us, he said, I heard Zuhayr saying, Jābir said, or, I heard Jābir saying: ‘Indeed I have fifty thousand Ḥadīth that I have not narrated from at all’. [Zuhayr] said: ‘Then that day he related a Ḥadīth and said, ‘This is from the fifty thousand’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا أَحْمَدُ بْنُ يُونُسَ، قَالَ: سَمِعْتُ زُهَيْرًا، يَقُولُ: قَالَ جَابِرٌ - أَوْ سَمِعْتُ جَابِرًا - يَقُولُ: «إِنَّ عِنْدِي لَخَمْسِينَ أَلْفَ حَدِيثٍ، مَا حَدَّثْتُ مِنْهَا بِشَيْءٍ»، قَالَ: ثُمَّ حَدَّثَ يَوْمًا بِحَدِيثٍ، فَقَالَ: «هَذَا مِنَ الْخَ
+::ZOR//FICHE_MUSLIM_56::

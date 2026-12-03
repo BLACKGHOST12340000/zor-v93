@@ -1,0 +1,15 @@
+textid: ahmad:1323
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1323
+arabe: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، عَنْ زَائِدَةَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ يَجْعَلُ أَحَدُكُمْ بَيْنَ يَدَيْهِ مِثْلَ مُؤْخِرَةِ الرَّحْلِ ثُمَّ يُصَلِّي‏.‏
+traduction: {'narrator': 'It was narrated from Moosa bin Talhah, from his father, that The Prophet (ﷺ) said:', 'text': '“Let one of you put something in front of him the height of the back of a saddle, then pray.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad of Abu Muhammad Talhah bin 'Ubaidullah
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، عَنْ زَائِدَةَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنْ أَبِيهِ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ يَجْعَلُ أَحَدُكُمْ بَيْنَ يَدَيْهِ مِثْلَ مُؤْخِرَةِ الرَّحْلِ ثُمَّ يُصَلِّي‏.‏
+::ZOR//FICHE_AHMAD_1323::

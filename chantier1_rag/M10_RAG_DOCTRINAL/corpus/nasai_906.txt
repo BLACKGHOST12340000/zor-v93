@@ -1,0 +1,15 @@
+textid: nasai:906
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:906
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الْحَكَمِ، عَنْ شُعَيْبٍ، حَدَّثَنَا اللَّيْثُ، حَدَّثَنَا خَالِدٌ، عَنْ سَعِيدِ بْنِ أَبِي هِلَالٍ، عَنْ نُعَيْمٍ الْمُجْمِرِ قال: صَلَّيْتُ وَرَاءَ أَبِي هُرَيْرَةَ فَقَرَأَ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ سورة الفاتحة آية 1، ثُمَّ قَرَأَ بِأُمِّ الْقُرْآنِ حَتَّى إِذَا بَلَغَ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلا الضَّالِّينَ سورة الفاتحة آية 7 فَقَالَ: آمِينَ فَقَالَ النَّاسُ: آمِينَ وَيَقُولُ كُلَّمَا سَجَدَ اللَّهُ أَكْبَرُ وَإِذَا 
+traduction: It was narrated that Nu'aim Al-Mujmir said: I prayed behind Abu Hurairah and he recited: In the Name of Allah, the Most Gracious, the Most Merciful, then he recited Umm Al-Qur'an (Al Fatihah), and when he reached: not (the way) of those who earned Your anger, nor of those who went astray, he said: 'Amin and the people said 'Amin. And every time he prostrated he said: 'Allahu Akbar and when he stood up from sitting after two Rak'ahs he said: 'Allahu Akbar'. And after he had said the Salam he said
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الْحَكَمِ، عَنْ شُعَيْبٍ، حَدَّثَنَا اللَّيْثُ، حَدَّثَنَا خَالِدٌ، عَنْ سَعِيدِ بْنِ أَبِي هِلَالٍ، عَنْ نُعَيْمٍ الْمُجْمِرِ قال: صَلَّيْتُ وَرَاءَ أَبِي هُرَيْرَةَ فَقَرَأَ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ سورة الفاتحة آية 1، ثُمَّ قَرَأَ
+::ZOR//FICHE_NASAI_906::

@@ -1,0 +1,15 @@
+textid: ahmad:474
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:474
+arabe: حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنِي شُعَيْبٌ أَبُو شَيْبَةَ، قَالَ سَمِعْتُ عَطَاءً الْخُرَاسَانِيَّ، يَقُولُ سَمِعْتُ سَعِيدَ بْنَ الْمُسَيَّبِ، يَقُولُ رَأَيْتُ عُثْمَانَ قَاعِدًا فِي الْمَقَاعِدِ فَدَعَا بِطَعَامٍ مِمَّا مَسَّتْهُ النَّارُ فَأَكَلَهُ ثُمَّ قَامَ إِلَى الصَّلَاةِ فَصَلَّى ثُمَّ قَالَ عُثْمَانُ قَعَدْتُ مَقْعَدَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَكَلْتُ طَعَامَ رَسُولِ اللَّهِ وَصَلَّيْتُ صَلَاةَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ‏.
+traduction: {'narrator': 'Sa`eed bin al-Musayyab said.:', 'text': 'I saw `Uthman (رضي الله عنه ) sitting in al-Maqa`id. He called for food that had been touched by fire and ate it, then he got up to pray; he prayed, then `Uthman (رضي الله عنه) said: I sat where the Messenger of Allah (ﷺ)  sat and  ate the food that the Messenger of Allah (ﷺ) ate and I offered the prayer that the Messenger of Allah (ﷺ) offered.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، حَدَّثَنِي شُعَيْبٌ أَبُو شَيْبَةَ، قَالَ سَمِعْتُ عَطَاءً الْخُرَاسَانِيَّ، يَقُولُ سَمِعْتُ سَعِيدَ بْنَ الْمُسَيَّبِ، يَقُولُ رَأَيْتُ عُثْمَانَ قَاعِدًا فِي الْمَقَاعِدِ فَدَعَا بِطَعَامٍ مِمَّا مَسَّتْهُ النَّارُ فَأَكَلَهُ ثُمَّ قَامَ إِلَى الصَّلَاةِ فَصَل
+::ZOR//FICHE_AHMAD_474::

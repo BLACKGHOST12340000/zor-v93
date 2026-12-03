@@ -1,0 +1,15 @@
+textid: ibnmajah:1804
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1804
+arabe: حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا عَبْدُ السَّلَامِ بْنُ حَرْبٍ، عَنْ خَصِيفٍ، عَنْ أَبِي عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: فِي ثَلَاثِينَ مِنَ الْبَقَرِ تَبِيعٌ، أَوْ تَبِيعَةٌ، وَفِي أَرْبَعِينَ مُسِنَّةٌ .
+traduction: Abdullah narrated that: the Prophet (PBUH) said: “For every thirty cattle, Tabi or Tabi'ah and for every forty a Musinnah.”
+grade: sahih
+chapitre: 10 - The Chapter Regarding Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا عَبْدُ السَّلَامِ بْنُ حَرْبٍ، عَنْ خَصِيفٍ، عَنْ أَبِي عُبَيْدَةَ، عَنْ عَبْدِ اللَّهِ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: فِي ثَلَاثِينَ مِنَ الْبَقَرِ تَبِيعٌ، أَوْ تَبِيعَةٌ، وَفِي أَرْبَعِينَ مُسِنَّةٌ .
+::ZOR//FICHE_IBNMAJAH_1804::

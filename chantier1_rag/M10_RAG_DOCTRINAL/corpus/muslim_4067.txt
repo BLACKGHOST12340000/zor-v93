@@ -1,0 +1,15 @@
+textid: muslim:4067
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4067
+arabe: وحَدَّثَنِيهِ أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا الْمُحَارِبِيُّ، عَنْ فُضَيْلِ بْنِ غَزْوَانَ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ يَدًا بِيَدٍ
+traduction: This hadith has been narrated on the authority of Fudail b. Ghazwan with the same chain of transmitters, but he made no mention of (payment being) made on the spot.
+grade: sahih
+chapitre: 23 - The Book Of Musaqah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا الْمُحَارِبِيُّ، عَنْ فُضَيْلِ بْنِ غَزْوَانَ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ يَدًا بِيَدٍ
+::ZOR//FICHE_MUSLIM_4067::

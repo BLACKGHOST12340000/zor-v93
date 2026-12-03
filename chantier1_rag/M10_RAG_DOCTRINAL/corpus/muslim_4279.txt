@@ -1,0 +1,15 @@
+textid: muslim:4279
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4279
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ تَمِيمِ بْنِ طَرَفَةَ، قَالَ: سَمِعْتُ عَدِيَّ بْنَ حَاتِمٍ، وَأَتَاهُ رَجُلٌ يَسْأَلُهُ مِائَةَ دِرْهَمٍ، فَقَالَ: تَسْأَلُنِي مِائَةَ دِرْهَمٍ، وَأَنَا ابْنُ حَاتِمٍ، وَاللهِ لَا أُعْطِيكَ، ثُمَّ قَالَ: لَوْلَا أَنِّي سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: «مَنْ حَلَفَ عَلَى يَمِينٍ، ثُمَّ رَأَى خَيْرًا مِنْهَا، فَلْي
+traduction: Tamim b. Tarafa reported that he heard 'Adi b. Hatim say that a person came to him and asked for one hundred dirhams. He ('Adi) said: You asked me for one hundred dirhams and I am the son of Hatim; by Allah, I will not give you. But then he said: (I would have done that) if I had not heard Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) say: He who takes an oath, but then finds something better than that, should do that which is better.
+grade: sahih
+chapitre: 28 - The Book Of Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ تَمِيمِ بْنِ طَرَفَةَ، قَالَ: سَمِعْتُ عَدِيَّ بْنَ حَاتِمٍ، وَأَتَاهُ رَجُلٌ يَسْأَلُهُ مِائَةَ دِرْهَمٍ، فَقَالَ: تَسْأَلُنِي مِائَةَ دِرْهَمٍ، و
+::ZOR//FICHE_MUSLIM_4279::

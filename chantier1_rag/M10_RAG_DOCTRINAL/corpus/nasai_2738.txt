@@ -1,0 +1,15 @@
+textid: nasai:2738
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2738
+arabe: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ هِشَامِ بْنِ حُجَيْرٍ، عَنْ طَاوُسٍ، قَالَ: قَالَ مُعَاوِيَةُ لِابْنِ عَبَّاسٍ: أَعَلِمْتَ أَنِّي قَصَّرْتُ مِنْ رَأْسِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عِنْدَ الْمَرْوَةِ ؟ قَالَ: لَا. يَقُولُ ابْنُ عَبَّاسٍ: هَذَا مُعَاوِيَةُ، يَنْهَى النَّاسَ عَنِ الْمُتْعَةِ وَقَدْ تَمَتَّعَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ .
+traduction: It was narrated that Tawus said: Mu'awiyah saide to Ibmn 'Abbas: do you know that I cut the hair of the Messenger of Allah at Al-Marwah? He said: No. Ibn 'Abbas said: This Mu'awiyah forbids the people to perform Tamattu' but the Prophet performed Tamattue.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ هِشَامِ بْنِ حُجَيْرٍ، عَنْ طَاوُسٍ، قَالَ: قَالَ مُعَاوِيَةُ لِابْنِ عَبَّاسٍ: أَعَلِمْتَ أَنِّي قَصَّرْتُ مِنْ رَأْسِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عِنْدَ الْمَرْوَةِ ؟ قَالَ: ل
+::ZOR//FICHE_NASAI_2738::

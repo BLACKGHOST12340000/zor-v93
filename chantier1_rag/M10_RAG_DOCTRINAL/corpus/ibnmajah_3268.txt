@@ -1,0 +1,15 @@
+textid: ibnmajah:3268
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3268
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا تَأْكُلُوا بِالشِّمَالِ، فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِالشِّمَالِ .
+traduction: It was narrated from Jabir that the Messenger of Allah (ﷺ) said: “Do not eat with your left hand, for Satan eats with his left hand.”
+grade: sahih
+chapitre: 31 - The Chapter on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا تَأْكُلُوا بِالشِّمَالِ، فَإِنَّ الشَّيْطَانَ يَأْكُلُ بِالشِّمَالِ .
+::ZOR//FICHE_IBNMAJAH_3268::

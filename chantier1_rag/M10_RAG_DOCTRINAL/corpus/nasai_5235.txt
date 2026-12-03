@@ -1,0 +1,15 @@
+textid: nasai:5235
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5235
+arabe: أَخْبَرَنَا حَاجِبُ بْنُ سُلَيْمَانَ، عَنْ وَكِيعٍ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ الْبَرَاءِ، قَالَ: مَا رَأَيْتُ مِنْ ذِي لِمَّةٍ أَحْسَنَ فِي حُلَّةٍ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَلَهُ شَعْرٌ يَضْرِبُ مَنْكِبَيْهِ .
+traduction: It was narrated that Al-Bara' said: I never saw any long haired man in a Hullah who was more handsome than the Messenger of Allah [SAW], and he had hair that came down to his shoulders.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا حَاجِبُ بْنُ سُلَيْمَانَ، عَنْ وَكِيعٍ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ الْبَرَاءِ، قَالَ: مَا رَأَيْتُ مِنْ ذِي لِمَّةٍ أَحْسَنَ فِي حُلَّةٍ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَلَهُ شَعْرٌ يَضْرِبُ مَنْكِبَيْهِ .
+::ZOR//FICHE_NASAI_5235::

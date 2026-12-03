@@ -1,0 +1,15 @@
+textid: muslim:6043
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6043
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا أَبُو النَّضْرِ، حَدَّثَنَا سُلَيْمَانُ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ: لَقَدْ «رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَالْحَلَّاقُ يَحْلِقُهُ، وَأَطَافَ بِهِ أَصْحَابُهُ، فَمَا يُرِيدُونَ أَنْ تَقَعَ شَعْرَةٌ إِلَّا فِي يَدِ رَجُلٍ»
+traduction: Anas reported: I saw when the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) got his hair cut by the barber, his Companions came round him and they eagerly wanted that no hair should fall but in the hand of a person.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا أَبُو النَّضْرِ، حَدَّثَنَا سُلَيْمَانُ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ: لَقَدْ «رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَالْحَلَّاقُ يَحْلِقُهُ، وَأَطَافَ بِهِ أَصْحَابُهُ، فَمَا يُرِيدُونَ أَنْ تَقَعَ شَعْرَةٌ إِلَّا فِي يَدِ رَجُلٍ»
+::ZOR//FICHE_MUSLIM_6043::

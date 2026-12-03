@@ -1,0 +1,17 @@
+textid: malik:1854
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1854
+arabe: وَحَدَّثَنِي مَالِكٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَأَطْفِئُوهَا بِالْمَاءِ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik related to me from Nafi from Ibn\nUmar that the Messenger of Allah, may Allah bless him and grant him\npeace, said, "Fever is from the vehemence of the heat of Jahannam, so\nput it out with water."'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Evil Eye
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي مَالِكٌ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ الْحُمَّى مِنْ فَيْحِ جَهَنَّمَ فَأَطْفِئُوهَا بِالْمَاءِ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_1854::

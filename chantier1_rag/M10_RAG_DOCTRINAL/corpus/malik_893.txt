@@ -1,0 +1,15 @@
+textid: malik:893
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:893
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ ثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، مِثْلَ ذَلِكَ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Thawr ibn Zayd ad-Dili from\nAbdullah ibn Abbas the same as that.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ ثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، مِثْلَ ذَلِكَ ‏.‏
+::ZOR//FICHE_MALIK_893::

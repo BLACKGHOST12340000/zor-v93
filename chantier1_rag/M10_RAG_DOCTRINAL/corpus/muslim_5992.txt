@@ -1,0 +1,15 @@
+textid: muslim:5992
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5992
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمَّادٍ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ مَعْدَانَ، عَنْ ثَوْبَانَ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَدِيثَ الْحَوْضِ فَقُلْتُ: لِيَحْيَى بْنِ حَمَّادٍ: هَذَا حَدِيثٌ سَمِعْتَهُ مِنْ أَبِي عَوَانَةَ، فَقَالَ: وَسَمِعْتُهُ أَيْضًا مِنْ شُعْبَةَ فَقُلْتُ: انْظُرْ لِي فِيهِ، فَنَظَرَ لِي فِيهِ فَحَدَّثَنِي بِهِ
+traduction: Thaubin reported this hadith pertaining to the Cistern. Muhammad b. Bashshar said: I said to Yahya b. Hammad: This is the hadith that I heard from Abu 'Awana and he said: I also heard it from Shu'ba. I said: Narrate that to me and he narrated that to me.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ حَمَّادٍ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ سَالِمِ بْنِ أَبِي الْجَعْدِ، عَنْ مَعْدَانَ، عَنْ ثَوْبَانَ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَدِيثَ الْحَوْضِ فَقُلْتُ: لِيَحْيَى بْنِ حَمَّادٍ: هَذَا حَدِيثٌ سَمِعْتَه
+::ZOR//FICHE_MUSLIM_5992::

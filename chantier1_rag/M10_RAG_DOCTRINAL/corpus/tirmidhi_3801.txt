@@ -1,0 +1,15 @@
+textid: tirmidhi:3801
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3801
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا ابْنُ نُمَيْرٍ، عَنِ الْأَعْمَشِ، عَنْ عُثْمَانَ بْنِ عُمَيْرٍ وَهُوَ أَبُو الْيَقْظَانِ، عَنْ أَبِي حَرْبِ بْنِ أَبِي الْأَسْوَدِ الدِّيلِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: مَا أَظَلَّتِ الْخَضْرَاءُ، وَلَا أَقَلَّتِ الْغَبْرَاءُ أَصْدَقَ مِنْ أَبِي ذَرٍّ . قَالَ: وَفِي الْبَابِ، عَنْ أَبِي الدَّرْدَاءِ، وَأَبِي ذَرٍّ، قَالَ: وَهَذَا حَسَنٌ.
+traduction: Narrated 'Abdullah bin 'Amr: that the Messenger of Allah (ﷺ) said: There is no one more truthful, that the sky has shaded and the earth has carried, than Abu Dharr.
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا ابْنُ نُمَيْرٍ، عَنِ الْأَعْمَشِ، عَنْ عُثْمَانَ بْنِ عُمَيْرٍ وَهُوَ أَبُو الْيَقْظَانِ، عَنْ أَبِي حَرْبِ بْنِ أَبِي الْأَسْوَدِ الدِّيلِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ:
+::ZOR//FICHE_TIRMIDHI_3801::

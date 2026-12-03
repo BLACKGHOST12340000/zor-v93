@@ -1,0 +1,15 @@
+textid: tirmidhi:2223
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2223
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا عُمَرُ بْنُ عُبَيْدٍ الطَّنَافِسِيُّ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَكُونُ مِنْ بَعْدِي اثْنَا عَشَرَ أَمِيرًا ، قَالَ: ثُمَّ تَكَلَّمَ بِشَيْءٍ لَمْ أَفْهَمْهُ، فَسَأَلْتُ الَّذِي يَلِينِي، فَقَالَ: كُلُّهُمْ مِنْ قُرَيْشٍ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Simak bin Harb narrated from Jabir bin Samurah who said The Messenger of Allah(s.a.w) said: 'There will be twelve Amir after me. ' He said: Then he said something that I did not understand. So I asked the one who was next to me, who said that he(s.a.w) had said: 'All of them are from Quraish. '
+grade: sahih
+chapitre: 34 - Chapter on Al-Fitan
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا عُمَرُ بْنُ عُبَيْدٍ الطَّنَافِسِيُّ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَكُونُ مِنْ بَعْدِي اثْنَا عَشَرَ أَمِيرًا ، قَالَ: ثُمَّ تَكَلَّمَ بِشَيْءٍ لَ
+::ZOR//FICHE_TIRMIDHI_2223::

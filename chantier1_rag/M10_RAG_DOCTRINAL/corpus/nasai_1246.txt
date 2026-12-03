@@ -1,0 +1,15 @@
+textid: nasai:1246
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1246
+arabe: أخبرنا سويد بن نصر قال أنبأنا عبد الله عن شعبة عن الحكم قال سمعت أبا وائل يقول قال عبد الله: من أوهم في صلاته فليتحر الصواب ثم يسجد سجدتين بعد ما يفرغ وهو جالس .
+traduction: It was narrated that 'Abdullah said: Whoever us not sure about his prayer, then let him estimate what is correct, then let him prostrate twice after he finished his prayer, while he is sitting.
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا سويد بن نصر قال أنبأنا عبد الله عن شعبة عن الحكم قال سمعت أبا وائل يقول قال عبد الله: من أوهم في صلاته فليتحر الصواب ثم يسجد سجدتين بعد ما يفرغ وهو جالس .
+::ZOR//FICHE_NASAI_1246::

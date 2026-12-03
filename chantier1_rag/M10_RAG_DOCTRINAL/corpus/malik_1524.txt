@@ -1,0 +1,17 @@
+textid: malik:1524
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1524
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ ثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، أَنَّهُ قَالَ بَلَغَنِي أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ أَيُّمَا دَارٍ أَوْ أَرْضٍ قُسِمَتْ فِي الْجَاهِلِيَّةِ فَهِيَ عَلَى قَسْمِ الْجَاهِلِيَّةِ وَأَيُّمَا دَارٍ أَوْ أَرْضٍ أَدْرَكَهَا الإِسْلاَمُ وَلَمْ تُقْسَمْ فَهِيَ عَلَى قَسْمِ الإِسْلاَمِ ‏"‏ ‏.‏ قَالَ يَحْيَى سَمِعْتُ مَالِكًا يَقُولُ فِيمَنْ هَلَكَ وَتَرَكَ أَمْوَالاً بِالْعَالِيَةِ وَالسَّافِلَةِ إِنَّ الْبَعْلَ لاَ يُقْسَمُ مَعَ النَّضْحِ إِل
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Thawr ibn Zayd ad-Dili said,\n"I heard that the Messenger of Allah, may Allah bless him and grant\nhim peace, said, \'A house or land that has been divided in the\nJahiliyya, it is according to the division of the Jahiliyya. A house\nor land which has not been divided before the coming of Islam is\ndivided according to Islam.\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: Judgements
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ ثَوْرِ بْنِ زَيْدٍ الدِّيلِيِّ، أَنَّهُ قَالَ بَلَغَنِي أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ أَيُّمَا دَارٍ أَوْ أَرْضٍ قُسِمَتْ فِي الْجَاهِلِيَّةِ فَهِيَ عَلَى قَسْمِ الْجَاهِلِيَّةِ وَأَيُّمَا دَارٍ أَوْ أَرْضٍ أَدْرَكَهَا الإِسْلاَمُ وَلَمْ ت
+::ZOR//FICHE_MALIK_1524::

@@ -1,0 +1,15 @@
+textid: ibnmajah:4246
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4246
+arabe: حَدَّثَنَا هَارُونُ بْنُ إِسْحَاق، وَعَبْدُ اللَّهِ بْنُ سَعِيدٍ، قَالَا: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ أَبِيهِ، وَعَمِّهِ، عَنْ جَدِّهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: سُئِلَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا أَكْثَرُ مَا يُدْخِلُ الْجَنَّةَ؟ قَالَ: التَّقْوَى وَحُسْنُ الْخُلُقِ وَسُئِلَ مَا أَكْثَرُ مَا يُدْخِلُ النَّارَ، قَالَ: الْأَجْوَفَانِ: الْفَمُ وَالْفَرْجُ .
+traduction: It was narrated that Abu Hurairah said: “The Prophet (PBUH) (ﷺ) was asked: ‘What most admits people to Paradise?’ He said: ‘Piety and good manners.’ And he was asked: ‘What most leads people to Hell?’ He said: ‘The two hollow ones: The mouth and the private part.’”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَارُونُ بْنُ إِسْحَاق، وَعَبْدُ اللَّهِ بْنُ سَعِيدٍ، قَالَا: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ أَبِيهِ، وَعَمِّهِ، عَنْ جَدِّهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: سُئِلَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا أَكْثَرُ مَا يُدْخِلُ الْجَنَّةَ؟ قَالَ: التَّقْوَى وَحُسْن
+::ZOR//FICHE_IBNMAJAH_4246::

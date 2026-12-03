@@ -1,0 +1,15 @@
+textid: muslim:751
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:751
+arabe: وَحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ فِي هَذَا الْإِسْنَادِ نَحْوَهُ، وَقَالَ: قَالَ: «سُبْحَانَ اللهِ، تَطَهَّرِي بِهَا وَاسْتَتَرَ».
+traduction: This hadith is narrated by 'Ubaidullah b. Mu'adh with the same chain of transmitters (but for the words) that he (the Holy Prophet (PBUH)) said: Cleanse yourself with it, and he covered (his face on account of shyness).
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ فِي هَذَا الْإِسْنَادِ نَحْوَهُ، وَقَالَ: قَالَ: «سُبْحَانَ اللهِ، تَطَهَّرِي بِهَا وَاسْتَتَرَ».
+::ZOR//FICHE_MUSLIM_751::

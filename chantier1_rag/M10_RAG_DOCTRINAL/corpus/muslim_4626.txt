@@ -1,0 +1,15 @@
+textid: muslim:4626
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4626
+arabe: وَحَدَّثَنَاهُ حَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، وَعَبْدُ بْنُ حُمَيْدٍ، كِلَاهُمَا عَنْ عَبْدِ الرَّزَّاقِ، أَخْبَرَنَا الثَّوْرِيُّ، عَنِ ابْنِ أَبِي نَجِيحٍ، بِهَذَا الْإِسْنَادِ إِلَى قَوْلِهِ: زَهُوقًا، وَلَمْ يَذْكُرِ الْآيَةَ الْأُخْرَى، وَقَالَ: بَدَلَ نُصُبًا صَنَمًا
+traduction: This tradition has been narrated by Ibn Abu Najah through a different chain of transmitters up to the word: Zahaqa, (This version) does not contain the second verse and substitutes Sanam for Nusub (both the words mean idol or image that is worshipped).
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ حَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، وَعَبْدُ بْنُ حُمَيْدٍ، كِلَاهُمَا عَنْ عَبْدِ الرَّزَّاقِ، أَخْبَرَنَا الثَّوْرِيُّ، عَنِ ابْنِ أَبِي نَجِيحٍ، بِهَذَا الْإِسْنَادِ إِلَى قَوْلِهِ: زَهُوقًا، وَلَمْ يَذْكُرِ الْآيَةَ الْأُخْرَى، وَقَالَ: بَدَلَ نُصُبًا صَنَمًا
+::ZOR//FICHE_MUSLIM_4626::

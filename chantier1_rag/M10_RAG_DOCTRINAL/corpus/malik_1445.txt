@@ -1,0 +1,15 @@
+textid: malik:1445
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1445
+arabe: قَالَ مَالِكٌ عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَهَى عَنِ النَّجْشِ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik said, from Nafi from Abdullah ibn Umar that the Messenger\nof Allah, may Allah bless him and grant him peace, forbade najsh.\n\n\nMalik said, "Najsh is to offer a man more than the worth of his\ngoods when you do not mean to buy them and someone else follows you in\nbidding."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Business Transactions
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: قَالَ مَالِكٌ عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم نَهَى عَنِ النَّجْشِ ‏.‏
+::ZOR//FICHE_MALIK_1445::

@@ -1,0 +1,15 @@
+textid: muslim:3123
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3123
+arabe: وحَدَّثَنِيهِ عَلِيُّ بْنُ خَشْرَمٍ، أَخْبَرَنَا عِيسَى بْنُ يُونُسَ، عَنِ ابْنِ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ، وَفِي رِوَايَتِهِ قَالَتْ: لَا، أَيْ بُنَيَّ، إِنَّ نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَذِنَ لِظُعُنِهِ
+traduction: This hadith has been narrated by Ibn Juraij with the same chain of transmitters, and In his narration (the words are): She (Asma') said: My son, Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) granted permission to women.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ عَلِيُّ بْنُ خَشْرَمٍ، أَخْبَرَنَا عِيسَى بْنُ يُونُسَ، عَنِ ابْنِ جُرَيْجٍ، بِهَذَا الْإِسْنَادِ، وَفِي رِوَايَتِهِ قَالَتْ: لَا، أَيْ بُنَيَّ، إِنَّ نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَذِنَ لِظُعُنِهِ
+::ZOR//FICHE_MUSLIM_3123::

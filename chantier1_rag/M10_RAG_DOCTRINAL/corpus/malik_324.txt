@@ -1,0 +1,15 @@
+textid: malik:324
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:324
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم كَانَتْ تُصَلِّي فِي الدِّرْعِ وَالْخِمَارِ ‏.‏
+traduction: {'narrator': '', 'text': "Yahya related to me from Malik that he had heard that A'isha, the\nwife of the Prophet, may Allah bless him and grant him peace, used to\npray in a shift and head-covering."}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer in Congregation
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم كَانَتْ تُصَلِّي فِي الدِّرْعِ وَالْخِمَارِ ‏.‏
+::ZOR//FICHE_MALIK_324::

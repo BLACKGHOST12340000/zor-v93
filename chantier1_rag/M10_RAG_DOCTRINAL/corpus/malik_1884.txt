@@ -1,0 +1,17 @@
+textid: malik:1884
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1884
+arabe: حَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ إِنَّ الْيَهُودَ إِذَا سَلَّمَ عَلَيْكُمْ أَحَدُهُمْ فَإِنَّمَا يَقُولُ السَّامُ عَلَيْكُمْ ‏.‏ فَقُلْ عَلَيْكَ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Abdullah ibn Dinar that\nAbdullah ibn Umar said that the Messenger of Allah, may Allah bless\nhim and grant him peace, said, "When a jew greets you, and says \'Death\nto you\' (as-samu alaykum) say, \'And to you.\' "\n\n\nYahya said,\n"Malik was asked whether a person who greeted a jew or christian,\nshould apologise for it. He said, \'No\'."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Greetings
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ إِنَّ الْيَهُودَ إِذَا سَلَّمَ عَلَيْكُمْ أَحَدُهُمْ فَإِنَّمَا يَقُولُ السَّامُ عَلَيْكُمْ ‏.‏ فَقُلْ عَلَيْكَ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_1884::

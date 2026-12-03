@@ -1,0 +1,15 @@
+textid: tirmidhi:1820
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1820
+arabe: حَدَّثَنَا الْأَنْصَارِيُّ، حَدَّثَنَا مَعْنٌ، حَدَّثَنَا مَالِكٌ، ح وحَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنْ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: طَعَامُ الِاثْنَيْنِ كَافِي الثَّلَاثَةَ، وَطَعَامُ الثَّلَاثَةِ كَافِي الْأَرْبَعَةَ ، قَالَ: وَفِي الْبَاب عَنْ جَابِرٍ، وَابْنِ عُمَرَ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ. (حديث مرفوع) وَرَوَى جَابِرٌ، وَابْنُ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ
+traduction: Narrated Abu Hurairah: That the Messenger of Allah (ﷺ) said: The food of two is sufficient for three, and the food of three is sufficient for four. He said: There are narrations on this topic from Jabir, and Ibn 'Umar. [Abu 'Eisa said:] This Hadith is Hasan Sahih. It has been reported from Jabir bin 'Abdullah and Ibn 'Umar that the Prophet (PBUH) (ﷺ) said: The food of one is sufficient for two, and the food of two is sufficient for four, and the food of four is sufficient for eight. Another chai
+grade: sahih
+chapitre: 26 - The Book on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا الْأَنْصَارِيُّ، حَدَّثَنَا مَعْنٌ، حَدَّثَنَا مَالِكٌ، ح وحَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنْ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: طَعَامُ الِاثْنَيْنِ كَافِي الثَّلَاثَةَ، وَطَعَامُ الثَّلَاثَةِ 
+::ZOR//FICHE_TIRMIDHI_1820::

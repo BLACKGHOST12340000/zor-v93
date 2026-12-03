@@ -1,0 +1,15 @@
+textid: ibnmajah:3076
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3076
+arabe: حَدَّثَنَا الْقَاسِمُ بْنُ مُحَمَّدِ بْنِ عَبَّادٍ الْمُهَلَّبِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، حَدَّثَنَا سُفْيَانُ، قَالَ: حَجَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ثَلَاثَ حَجَّاتٍ، حَجَّتَيْنِ قَبْلَ أَنْ يُهَاجِرَ، وَحَجَّةً بَعْدَ مَا هَاجَرَ مِنْ الْمَدِينَةِ، وَقَرَنَ مَعَ حَجَّتِهِ عُمْرَةً، وَاجْتَمَعَ مَا جَاءَ بِهِ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَمَا جَاءَ بِهِ عَلِيٌّ مِائَةَ بَدَنَةٍ، مِنْهَا جَمَلٌ لِأَبِي جَهْلٍ فِي أَنْفِهِ بُرَةٌ مِنْ فِ
+traduction: Sufyan said: “The Messenger of Allah (ﷺ) performed Hajj three times, twice before he emigrated, and once after he had emigrated, and once after he had emigrated to Al-Madinah. He performed ‘Umrah along with his Hajj. The total number of camels brought by the Prophet (PBUH) (ﷺ) and ‘Ali was one hundred. Among them was a (male) camel belonging to Abu Jahl, which had a silver ring in its nose. The Prophet (PBUH) (ﷺ) slaughtered sixty-three with his own hand, and ‘Ali slaughtered the rest.”
+grade: sahih
+chapitre: 27 - The Chapter on Hajj Rituals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا الْقَاسِمُ بْنُ مُحَمَّدِ بْنِ عَبَّادٍ الْمُهَلَّبِيُّ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ دَاوُدَ، حَدَّثَنَا سُفْيَانُ، قَالَ: حَجَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ثَلَاثَ حَجَّاتٍ، حَجَّتَيْنِ قَبْلَ أَنْ يُهَاجِرَ، وَحَجَّةً بَعْدَ مَا هَاجَرَ مِنْ الْمَدِينَةِ، وَقَرَ
+::ZOR//FICHE_IBNMAJAH_3076::

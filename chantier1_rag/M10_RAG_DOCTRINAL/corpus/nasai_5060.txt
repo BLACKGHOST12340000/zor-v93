@@ -1,0 +1,15 @@
+textid: nasai:5060
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5060
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا بِشْرٌ، عَنْ يُونُسَ، عَنْ الْحَسَنِ، وَمُحَمَّدٍ، قَالَا: التَّرَجُّلُ غِبٌّ .
+traduction: It was narrated that Al-Hasan and Muhammad said: Combing one's hair (should be done) every other day.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا بِشْرٌ، عَنْ يُونُسَ، عَنْ الْحَسَنِ، وَمُحَمَّدٍ، قَالَا: التَّرَجُّلُ غِبٌّ .
+::ZOR//FICHE_NASAI_5060::

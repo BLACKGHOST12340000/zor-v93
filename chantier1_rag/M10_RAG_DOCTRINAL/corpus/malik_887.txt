@@ -1,0 +1,15 @@
+textid: malik:887
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:887
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَأَلَ عَبْدَ اللَّهِ بْنَ دِينَارٍ مَا كَانَ عَبْدُ اللَّهِ بْنُ عُمَرَ يَصْنَعُ بِجِلاَلِ بُدْنِهِ حِينَ كُسِيَتِ الْكَعْبَةُ هَذِهِ الْكِسْوَةَ قَالَ كَانَ يَتَصَدَّقُ بِهَا ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he asked Abdullah ibn Dinar\nwhat Abdullah ibn Umar used to do with the drapings of his animals\nwhen the Kaba began to be draped with the kiswa, and he said, "He gave\nthem away as sadaqa."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ سَأَلَ عَبْدَ اللَّهِ بْنَ دِينَارٍ مَا كَانَ عَبْدُ اللَّهِ بْنُ عُمَرَ يَصْنَعُ بِجِلاَلِ بُدْنِهِ حِينَ كُسِيَتِ الْكَعْبَةُ هَذِهِ الْكِسْوَةَ قَالَ كَانَ يَتَصَدَّقُ بِهَا ‏.‏
+::ZOR//FICHE_MALIK_887::

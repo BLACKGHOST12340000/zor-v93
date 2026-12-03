@@ -1,0 +1,15 @@
+textid: tirmidhi:512
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:512
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنْ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ قَالَ يَوْمَ الْجُمُعَةِ وَالْإِمَامُ يَخْطُبُ: أَنْصِتْ فَقَدْ لَغَا . قَالَ: وَفِي الْبَاب عَنْ ابْنِ أَبِي أَوْفَى، وَجَابِرِ بْنِ عَبْدِ اللَّهِ. قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ حَدِيثٌ حَسَنٌ صَحِيحٌ. وَالْعَمَلُ عَلَيْهِ عِنْدَ أَهْلِ الْعِلْمِ: كَرِهُوا لِلرَّجُلِ أَنْ يَتَكَلَّمَ و
+traduction: Abu Hurairah narrated that : Allah's Messenger said: Whoever said: 'Be quiet' while the Imam is giving the Khutbah then he has committed Laghw (useless activity).
+grade: sahih
+chapitre: 5 - The Book on the Day of Friday
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ عُقَيْلٍ، عَنْ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ قَالَ يَوْمَ الْجُمُعَةِ وَالْإِمَامُ يَخْطُبُ: أَنْصِتْ فَقَدْ لَغَا . قَالَ: وَفِي الْبَاب عَنْ ابْنِ
+::ZOR//FICHE_TIRMIDHI_512::

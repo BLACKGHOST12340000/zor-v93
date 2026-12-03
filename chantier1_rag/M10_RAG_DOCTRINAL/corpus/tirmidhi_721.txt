@@ -1,0 +1,15 @@
+textid: tirmidhi:721
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:721
+arabe: حَدَّثَنَا أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ حَجَّاجِ بْنِ أَرْطَاةَ، عَنْ قَتَادَةَ، عَنْ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ أَكَلَ أَوْ شَرِبَ نَاسِيًا فَلَا يُفْطِرْ، فَإِنَّمَا هُوَ رِزْقٌ رَزَقَهُ اللَّهُ .
+traduction: Abu Hurairah narrated that the Messenger of Allah said: Whoever eats or drinks forgetfully, then he has not broken (the fast), for it was only a provision that Allah provided for him.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو سَعِيدٍ الْأَشَجُّ، حَدَّثَنَا أَبُو خَالِدٍ الْأَحْمَرُ، عَنْ حَجَّاجِ بْنِ أَرْطَاةَ، عَنْ قَتَادَةَ، عَنْ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ أَكَلَ أَوْ شَرِبَ نَاسِيًا فَلَا يُفْطِرْ، فَإِنَّمَا هُوَ رِزْقٌ
+::ZOR//FICHE_TIRMIDHI_721::

@@ -1,0 +1,15 @@
+textid: muslim:245
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:245
+arabe: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ بِهَذَا الْإِسْنَادِ، مِثْلَهُ غَيْرَ أَنَّهُ قَالَ: فَعَصَيْتُ فَلِيَ النَّارُ
+traduction: A'mash narrated this hadith with the same chain of transmitters, with this change of words that he (the Satan) said: I disobeyed and I am doomed to Hell.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا الْأَعْمَشُ بِهَذَا الْإِسْنَادِ، مِثْلَهُ غَيْرَ أَنَّهُ قَالَ: فَعَصَيْتُ فَلِيَ النَّارُ
+::ZOR//FICHE_MUSLIM_245::

@@ -1,0 +1,15 @@
+textid: muslim:1153
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1153
+arabe: حَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، عَنْ وَكِيعٍ، قَالَ: حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ: مُتَوَشِّحًا. وَلَمْ يَقُلْ مُشْتَمِلًا
+traduction: This hadith has been narrated by Hisham b. 'Urwa with the same chain of transmitters except (with this difference) that the word mutawashshihan was used and not the word mushtamilan.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، عَنْ وَكِيعٍ، قَالَ: حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ: مُتَوَشِّحًا. وَلَمْ يَقُلْ مُشْتَمِلًا
+::ZOR//FICHE_MUSLIM_1153::

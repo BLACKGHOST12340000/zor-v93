@@ -1,0 +1,15 @@
+textid: ahmad:516
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:516
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي جَعْفَرُ بْنُ مُحَمَّدِ بْنِ فُضَيْلٍ، حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا أَبُو خَلْدَةَ، عَنْ أَبِي الْعَالِيَةِ، قَالَ كُنَّا بِبَابِ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ فِي عَشْرِ الْأَضْحَى‏.‏
+traduction: {'narrator': 'lt was narrated that Abul ’Aliyah said:', 'text': 'We were guarding The door of ‘Uthman (رضي الله عنه) for the first ten days of .'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي جَعْفَرُ بْنُ مُحَمَّدِ بْنِ فُضَيْلٍ، حَدَّثَنَا أَبُو نُعَيْمٍ، حَدَّثَنَا أَبُو خَلْدَةَ، عَنْ أَبِي الْعَالِيَةِ، قَالَ كُنَّا بِبَابِ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ فِي عَشْرِ الْأَضْحَى‏.‏
+::ZOR//FICHE_AHMAD_516::

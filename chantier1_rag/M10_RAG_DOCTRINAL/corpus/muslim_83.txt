@@ -1,0 +1,15 @@
+textid: muslim:83
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:83
+arabe: وحَدَّثَنِي عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، قَالَ: سَمِعْتُ أَبَا نُعَيْمٍ، وَذَكَرَ الْمُعَلَّى بْنَ عُرْفَانَ، فَقَالَ: قَالَ: حَدَّثَنَا أَبُو وَائِلٍ، قَالَ: خَرَجَ عَلَيْنَا ابْنُ مَسْعُودٍ بِصِفِّينَ فَقَالَ أَبُو نُعَيْمٍ: «أَتُرَاهُ بُعِثَ بَعْدَ الْمَوْتِ؟»
+traduction: Abd Allah bin Abd ar-Rahman ad-Dārimī narrated to me, he said: ‘I heard Abū Nu’aym and he mentioned al-Mu’allā bin Urfān, so [Abū Nu’aym] said, [al-Mu’allā] said: ‘Abū Wā’il narrated to us, he said ‘Ibn Mas’ūd attacked us on the day of Siffīn’. So Abū Nu’aym said: ‘Do you think he was raised after death? [Ibn Mas’ūd passed away in 32 or 33H, several years before the day in question]
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، قَالَ: سَمِعْتُ أَبَا نُعَيْمٍ، وَذَكَرَ الْمُعَلَّى بْنَ عُرْفَانَ، فَقَالَ: قَالَ: حَدَّثَنَا أَبُو وَائِلٍ، قَالَ: خَرَجَ عَلَيْنَا ابْنُ مَسْعُودٍ بِصِفِّينَ فَقَالَ أَبُو نُعَيْمٍ: «أَتُرَاهُ بُعِثَ بَعْدَ الْمَوْتِ؟»
+::ZOR//FICHE_MUSLIM_83::

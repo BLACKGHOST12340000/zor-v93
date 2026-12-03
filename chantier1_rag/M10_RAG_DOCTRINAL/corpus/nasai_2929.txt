@@ -1,0 +1,15 @@
+textid: nasai:2929
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2929
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ آدَمَ، عَنْ عَبْدَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ أُمِّ سَلَمَةَ، قَالَتْ: يَا رَسُولَ اللَّهِ مَا طُفْتُ طَوَافَ الْخُرُوجِ فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا أُقِيمَتِ الصَّلَاةُ فَطُوفِي عَلَى بَعِيرِكِ مِنْ وَرَاءِ النَّاسِ ، عُرْوَةُ لَمْ يَسْمَعْهُ مِنْ أُمِّ سَلَمَةَ.
+traduction: It was narrated from HIsham bin Urwah, from his father, from Umm Salamah, that she said: O Messenger of Allah, by Allah! I have not performed the Farewell Tawaf. The Prophet said: When the Iqamah is said for prayer, perform Tawaf on your camel behind the people. Urwah did not hear from Umm Salamah.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ آدَمَ، عَنْ عَبْدَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ أُمِّ سَلَمَةَ، قَالَتْ: يَا رَسُولَ اللَّهِ مَا طُفْتُ طَوَافَ الْخُرُوجِ فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا أُقِيمَتِ الصَّلَاةُ فَطُوفِي عَلَى بَعِيرِكِ مِنْ وَرَاءِ النَّاسِ ،
+::ZOR//FICHE_NASAI_2929::

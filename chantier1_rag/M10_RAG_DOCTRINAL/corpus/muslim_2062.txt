@@ -1,0 +1,15 @@
+textid: muslim:2062
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2062
+arabe: و حَدَّثَنَاه يَحْيَى بْنُ يَحْيَى وَأَبُو كُرَيْبٍ جَمِيعًا عَنْ أَبِي مُعَاوِيَةَ عَنْ هِشَامٍ بِهَذَا الْإِسْنَادِ وَفِيهِ جَارِيَتَانِ تَلْعَبَانِ بِدُفٍّ
+traduction: This hadith has been narrated by Hisham with the same chain of transmitters, but there the words are: Two girls were playing upon a tambourine.
+grade: sahih
+chapitre: 9 - The Book of Prayer - Two Eids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه يَحْيَى بْنُ يَحْيَى وَأَبُو كُرَيْبٍ جَمِيعًا عَنْ أَبِي مُعَاوِيَةَ عَنْ هِشَامٍ بِهَذَا الْإِسْنَادِ وَفِيهِ جَارِيَتَانِ تَلْعَبَانِ بِدُفٍّ
+::ZOR//FICHE_MUSLIM_2062::

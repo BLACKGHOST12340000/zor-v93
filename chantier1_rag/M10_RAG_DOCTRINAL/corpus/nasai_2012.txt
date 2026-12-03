@@ -1,0 +1,15 @@
+textid: nasai:2012
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2012
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا إِسْحَاقُ بْنُ يُوسُفَ، قال: حَدَّثَنَا سُفْيَانُ، عَنْ أَيُّوبَ، عَنْ حُمَيْدِ بْنِ هِلَالٍ، عَنْ هِشَامِ بْنِ عَامِرٍ، قال: شَكَوْنَا إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمَ أُحُدٍ، فَقُلْنَا: يَا رَسُولَ اللَّهِ، الْحَفْرُ عَلَيْنَا لِكُلِّ إِنْسَانٍ شَدِيدٌ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: احْفِرُوا وَأَعْمِقُوا وَأَحْسِنُوا وَادْفِنُوا الِاثْنَيْنِ وَالثَّلَاثَةَ فِي قَبْرٍ وَاحِدٍ ، قَالُ
+traduction: It was narrated that Hisham bin 'Amir said: We complained to the Messenger of Allah on the day of Uhud, saying: 'O Messneger of Allah, it is too difficult for us to dig a grave for each person.' The Messenger of Allah said: 'Dig graves and make them good and deep, and bury two or three in one grave.' They said: 'Who should we put in first, O Messenger of Allah?' He said: 'Put in first the one who knew more Qur'an. ' He said: My father was the third of three in one grave.
+grade: sahih
+chapitre: 21 - The Book of Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا إِسْحَاقُ بْنُ يُوسُفَ، قال: حَدَّثَنَا سُفْيَانُ، عَنْ أَيُّوبَ، عَنْ حُمَيْدِ بْنِ هِلَالٍ، عَنْ هِشَامِ بْنِ عَامِرٍ، قال: شَكَوْنَا إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمَ أُحُدٍ، فَقُلْنَا: يَا رَسُولَ اللَّهِ، الْحَفْر
+::ZOR//FICHE_NASAI_2012::

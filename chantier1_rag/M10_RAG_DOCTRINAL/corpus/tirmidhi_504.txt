@@ -1,0 +1,15 @@
+textid: tirmidhi:504
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:504
+arabe: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا أَبُو دَاوُدَ الطَّيَالِسِيُّ، حَدَّثَنَا فُلَيْحُ بْنُ سُلَيْمَانَ، عَنْ عُثْمَانَ بْنِ عَبْدِ الرَّحْمَنِ التَّيْمِيِّ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَحْوَهُ. قَالَ: وَفِي الْبَاب عَنْ سَلَمَةَ بْنِ الْأَكْوَعِ، وَجَابِرٍ، وَالزُّبَيْرِ بْنِ الْعَوَّامِ. قَالَ أَبُو عِيسَى: حَدِيثُ أَنَسٍ حَدِيثٌ حَسَنٌ صَحِيحٌ. وَهُوَ الَّذِي أَجْمَعَ عَلَيْهِ أَكْثَرُ أَهْلِ الْعِلْمِ: أَنَّ وَقْتَ الْجُمُعَةِ إِذَا زَالَتِ الشَّمْس
+traduction: (Another chain) from Anas, : from the Prophet (PBUH), similarly.
+grade: sahih
+chapitre: 5 - The Book on the Day of Friday
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا أَبُو دَاوُدَ الطَّيَالِسِيُّ، حَدَّثَنَا فُلَيْحُ بْنُ سُلَيْمَانَ، عَنْ عُثْمَانَ بْنِ عَبْدِ الرَّحْمَنِ التَّيْمِيِّ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَحْوَهُ. قَالَ: وَفِي الْبَاب عَنْ سَلَمَةَ بْنِ الْأَكْوَعِ، وَجَابِرٍ
+::ZOR//FICHE_TIRMIDHI_504::

@@ -1,0 +1,15 @@
+textid: nasai:5574
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5574
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَمَّارٍ، قَالَ: حَدَّثَنَا الْمُعَافَى يَعْنِي ابْنَ عِمْرَانَ، عَنْ إِسْمَاعِيلَ بْنِ مُسْلِمٍ، عَنْ أَبِي الْمُتَوَكِّلِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى أَنْ يُنْبَذَ التَّمْرُ وَالزَّبِيبُ، وَالتَّمْرُ وَالْبُسْرُ، وَقَالَ: انْتَبِذُوا الزَّبِيبَ فَرْدًا، وَالتَّمْرَ فَرْدًا، وَالْبُسْرَ فَرْدًا ، قَالَ أَبُو عَبْد الرَّحْمَنِ: أَبُو كَثِيرٍ اسْمُهُ يَزِيدُ بْنُ عَبْدِ الرَّحْمَنِ.
+traduction: It was narrated from Abu Sa'eed Al-Khudri that: The Prophet [SAW] forbade soaking dried dates and raisins, and dried dates and Al-Busr, and he said: Soak raisins on their own, and dried dates on their own, and Al-Busr on their own.
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَمَّارٍ، قَالَ: حَدَّثَنَا الْمُعَافَى يَعْنِي ابْنَ عِمْرَانَ، عَنْ إِسْمَاعِيلَ بْنِ مُسْلِمٍ، عَنْ أَبِي الْمُتَوَكِّلِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى أَنْ يُنْبَذَ التَّمْرُ وَالزَّبِيبُ،
+::ZOR//FICHE_NASAI_5574::

@@ -1,0 +1,15 @@
+textid: nasai:2156
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2156
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، قَالَ: حَدَّثَنَا أَبُو يَعْفُورٍ، قَالَ: حَدَّثَنَا إِبْرَاهِيمُ، عَنْ صِلَةَ بْنِ زُفَرَ، قَالَ: تَسَحَّرْتُ مَعَ حُذَيْفَةَ، ثُمَّ خَرَجْنَا إِلَى الْمَسْجِدِ، فَصَلَّيْنَا رَكْعَتَيِ الْفَجْرِ، ثُمَّ أُقِيمَتِ الصَّلَاةُ فَصَلَّيْنَا .
+traduction: It was narrated that Silah bin Zufar said: I had Sahur with Hudhaifah, then we went out to the Masjid. We prayed the two Rakahs of Fajr, then the Iqamah for prayer was made, and we prayed.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، قَالَ: حَدَّثَنَا أَبُو يَعْفُورٍ، قَالَ: حَدَّثَنَا إِبْرَاهِيمُ، عَنْ صِلَةَ بْنِ زُفَرَ، قَالَ: تَسَحَّرْتُ مَعَ حُذَيْفَةَ، ثُمَّ خَرَجْنَا إِلَى الْمَسْجِدِ، فَصَلَّيْنَا رَكْعَتَيِ الْفَجْرِ، ثُمَّ أُقِيمَتِ الصَّلَاة
+::ZOR//FICHE_NASAI_2156::

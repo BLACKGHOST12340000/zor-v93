@@ -1,0 +1,15 @@
+textid: nasai:952
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:952
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ أَبَانَ الْبَلْخِيُّ قال: حَدَّثَنَا وَكِيعُ بْنُ الْجَرَّاحِ، عَنْ مِسْعَرٍ، وَالْمَسْعُودِيِّ، عَنِ الْوَلِيدِ بْنِ سُرَيْعٍ، عَنْعَمْرِو بْنِ حُرَيْثٍ قال: سَمِعْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقْرَأُ فِي الْفَجْرِ إِذَا الشَّمْسُ كُوِّرَتْ .
+traduction: It was narrated that Amr bin Huraith said: I heard the Prophet (ﷺ) reciting: 'When the sun is wound round.' in fajr.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ أَبَانَ الْبَلْخِيُّ قال: حَدَّثَنَا وَكِيعُ بْنُ الْجَرَّاحِ، عَنْ مِسْعَرٍ، وَالْمَسْعُودِيِّ، عَنِ الْوَلِيدِ بْنِ سُرَيْعٍ، عَنْعَمْرِو بْنِ حُرَيْثٍ قال: سَمِعْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقْرَأُ فِي الْفَجْرِ إِذَا الشَّمْسُ كُوِّرَتْ .
+::ZOR//FICHE_NASAI_952::

@@ -1,0 +1,15 @@
+textid: muslim:6205
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6205
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا لَيْثٌ، ح وَحَدَّثَنَا عَمْرٌو النَّاقِدُ، وَزُهَيْرُ بْنُ حَرْبٍ، قَالَا: حَدَّثَنَا ابْنُ عُيَيْنَةَ، كِلَاهُمَا، عَنِ ابْنِ عَجْلَانَ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ
+traduction: This hadith has been narrated on the authority of Sa'd b. Ibrahim with the same chain of transmitters.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا لَيْثٌ، ح وَحَدَّثَنَا عَمْرٌو النَّاقِدُ، وَزُهَيْرُ بْنُ حَرْبٍ، قَالَا: حَدَّثَنَا ابْنُ عُيَيْنَةَ، كِلَاهُمَا، عَنِ ابْنِ عَجْلَانَ، عَنْ سَعْدِ بْنِ إِبْرَاهِيمَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ
+::ZOR//FICHE_MUSLIM_6205::

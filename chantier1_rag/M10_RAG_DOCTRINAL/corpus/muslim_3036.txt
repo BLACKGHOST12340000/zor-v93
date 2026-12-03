@@ -1,0 +1,15 @@
+textid: muslim:3036
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3036
+arabe: وحَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللهِ، أَخْبَرَنَا مُحَمَّدُ بْنُ بَكْرٍ الْبُرْسَانِيُّ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، قَالَ: سَمِعْتُ عَطَاءً، يُخْبِرُ قَالَ: أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، قَالَ: كُنْتُ أَنَا وَابْنُ عُمَرَ مُسْتَنِدَيْنِ إِلَى حُجْرَةِ عَائِشَةَ، وَإِنَّا لَنَسْمَعُ ضَرْبَهَا بِالسِّوَاكِ تَسْتَنُّ، قَالَ: فَقُلْتُ: يَا أَبَا عَبْدِ الرَّحْمَنِ، اعْتَمَرَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي رَجَبٍ؟ قَالَ: نَعَمْ، فَقُلْتُ لِعَائِشَةَ: أَيْ أُمَّتَاهُ أَلَا 
+traduction: Ataa reported that 'Urwa b. Zubair (Allah be pleased with him) had informed him (this): I and Ibn 'Umar were reclining against the (wall) of the apartment of A'isha and we were listening to the sound produced by the brushing of her teeth. I said Abu Abd al-Rahman (the kunya of 'Abdullah b. Umar), did Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) perform 'Umra in the month of Rijab? He said: Yes. I said to 'A'isha: Mother, are you listening to what Abu Abd al-Rabman is saying? She said: What is he
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا هَارُونُ بْنُ عَبْدِ اللهِ، أَخْبَرَنَا مُحَمَّدُ بْنُ بَكْرٍ الْبُرْسَانِيُّ، أَخْبَرَنَا ابْنُ جُرَيْجٍ، قَالَ: سَمِعْتُ عَطَاءً، يُخْبِرُ قَالَ: أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، قَالَ: كُنْتُ أَنَا وَابْنُ عُمَرَ مُسْتَنِدَيْنِ إِلَى حُجْرَةِ عَائِشَةَ، وَإِنَّا لَنَسْمَعُ ضَرْب
+::ZOR//FICHE_MUSLIM_3036::

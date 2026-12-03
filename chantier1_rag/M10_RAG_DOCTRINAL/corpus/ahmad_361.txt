@@ -1,0 +1,15 @@
+textid: ahmad:361
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:361
+arabe: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَاصِمِ بْنِ عُمَرَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا جَاءَ اللَّيْلُ مِنْ هَهُنَا وَذَهَبَ النَّهَارُ مِنْ هَهُنَا فَقَدْ أَفْطَرَ الصَّائِمُ‏.‏
+traduction: {'narrator': 'It was narrated from `Asim bin `Umar that his father said:', 'text': 'The Messenger of Allah (ﷺ)  said: “When night Comes from here and day departs from here, the fasting person may break his fast.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَاصِمِ بْنِ عُمَرَ، عَنْ أَبِيهِ، قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا جَاءَ اللَّيْلُ مِنْ هَهُنَا وَذَهَبَ النَّهَارُ مِنْ هَهُنَا فَقَدْ أَفْطَرَ الصَّائِمُ‏.‏
+::ZOR//FICHE_AHMAD_361::

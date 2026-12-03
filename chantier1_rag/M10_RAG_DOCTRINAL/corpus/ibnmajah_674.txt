@@ -1,0 +1,15 @@
+textid: ibnmajah:674
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:674
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عَوْفِ بْنِ أَبِي جَمِيلَةَ، عَنْ سَيَّارِ بْنِ سَلَامَةَ، عَنْ أَبِي بَرْزَةَ الْأَسْلَمِيِّ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي صَلَاةَ الْهَجِيرِ الَّتِي تَدْعُونَهَا الظُّهْرَ، إِذَا دَحَضَتِ الشَّمْسُ .
+traduction: It was narrated that Abu Barzah Al-Aslami said: The Prophet (PBUH) used to pray the Hajir prayer, which you call 'Zuhr', when the sun had passed its zenith.
+grade: sahih
+chapitre: 4 - The Book of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عَوْفِ بْنِ أَبِي جَمِيلَةَ، عَنْ سَيَّارِ بْنِ سَلَامَةَ، عَنْ أَبِي بَرْزَةَ الْأَسْلَمِيِّ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي صَلَاةَ الْهَجِيرِ الَّتِي تَدْعُونَهَا الظُّهْرَ، إِذَا دَحَضَت
+::ZOR//FICHE_IBNMAJAH_674::

@@ -1,0 +1,15 @@
+textid: muslim:6403
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6403
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا لَيْثٌ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَخْبَرَنَا اللَّيْثُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ عَبْدًا لِحَاطِبٍ جَاءَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَشْكُو حَاطِبًا فَقَالَ: يَا رَسُولَ اللهِ لَيَدْخُلَنَّ حَاطِبٌ النَّارَ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «كَذَبْتَ لَا يَدْخُلُهَا، فَإِنَّهُ شَهِدَ بَدْرًا وَالْحُدَيْبِيَةَ»
+traduction: Jabir reported that a slave of Hatib came to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) complaining against Hatib and said: Hatib will definitely go to Hell. (But) Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: You tell a lie; he would not get into that for he had taken part in Badr and in (the expedition of) Hudaibiya.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا لَيْثٌ، ح وَحَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَخْبَرَنَا اللَّيْثُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّ عَبْدًا لِحَاطِبٍ جَاءَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَشْكُو حَاطِبًا فَقَالَ: يَا رَسُولَ اللهِ لَيَدْخُلَنَّ حَاطِبٌ النّ
+::ZOR//FICHE_MUSLIM_6403::

@@ -1,0 +1,15 @@
+textid: muslim:35
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:35
+arabe: وَحَدَّثَنَا عَمْرُو بْنُ عَلِيٍّ أَبُو حَفْصٍ، قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ، قَالَ: سَأَلْتُ سُفْيَانَ الثَّوْرِيَّ، وَشُعْبَةَ، وَمَالِكًا، وَابْنَ عُيَيْنَةَ، عَنِ الرَّجُلِ لَا يَكُونُ ثَبْتًا فِي الْحَدِيثِ، فَيَأْتِينِي الرَّجُلُ، فَيَسْأَلُنِي عَنْهُ، قَالُوا: «أَخْبِرْ عَنْهُ أَنَّهُ لَيْسَ بِثَبْتٍ»
+traduction: Amr bin Alī Abū Hafs narrated to us, he said I heard Yahyā bin Sa’īd, he said: ‘I asked Sufyān ath-Thawrī , Shu’bah, Mālik, and Ibn Uyaynah about a man who is not reliable (Thabt) in Ḥadīth, and someone comes and asks me about him, and they said: ‘Inform [others] against him that he is not reliable’.’
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا عَمْرُو بْنُ عَلِيٍّ أَبُو حَفْصٍ، قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ، قَالَ: سَأَلْتُ سُفْيَانَ الثَّوْرِيَّ، وَشُعْبَةَ، وَمَالِكًا، وَابْنَ عُيَيْنَةَ، عَنِ الرَّجُلِ لَا يَكُونُ ثَبْتًا فِي الْحَدِيثِ، فَيَأْتِينِي الرَّجُلُ، فَيَسْأَلُنِي عَنْهُ، قَالُوا: «أَخْبِرْ عَنْهُ أَنَّهُ
+::ZOR//FICHE_MUSLIM_35::

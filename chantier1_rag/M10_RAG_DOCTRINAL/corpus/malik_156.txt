@@ -1,0 +1,15 @@
+textid: malik:156
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:156
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، سَمِعَ الإِقَامَةَ، وَهُوَ بِالْبَقِيعِ فَأَسْرَعَ الْمَشْىَ إِلَى الْمَسْجِدِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Abdullah ibn Umar heard the\niqama while he was in Baqi, so he increased his pace of walking to the\nmosque.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، سَمِعَ الإِقَامَةَ، وَهُوَ بِالْبَقِيعِ فَأَسْرَعَ الْمَشْىَ إِلَى الْمَسْجِدِ ‏.‏
+::ZOR//FICHE_MALIK_156::

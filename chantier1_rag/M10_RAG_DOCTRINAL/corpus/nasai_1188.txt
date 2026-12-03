@@ -1,0 +1,15 @@
+textid: nasai:1188
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1188
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ الْمَكِّيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ زَيْدِ ابْنِ أَسْلَمَ، قَالَ: قَالَ ابْنُ عُمَرَ: دَخَلَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَسْجِدَ قُبَاءَ لِيُصَلِّيَ فِيهِ، فَدَخَلَ عَلَيْهِ رِجَالٌ يُسَلِّمُونَ عَلَيْهِ، فَسَأَلْتُ صُهَيْبًا وَكَانَ مَعَهُ: كَيْفَ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصْنَعُ إِذَا سُلِّمَ عَلَيْهِ ؟ قَالَ: كَانَ يُشِيرُ بِيَدِهِ .
+traduction: It was narrated that Zaid bin Aslam said: Ibn 'Umar said: The Prophet (ﷺ) entered the Masjid of Quba' to pray there, then some men came in and greeted him with Salam. I asked Suhaib, who was with him: 'What did the Messenger of Allah (ﷺ) do when he was greeted?' He said: 'He used to gesture with his hand.'
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ الْمَكِّيُّ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ زَيْدِ ابْنِ أَسْلَمَ، قَالَ: قَالَ ابْنُ عُمَرَ: دَخَلَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَسْجِدَ قُبَاءَ لِيُصَلِّيَ فِيهِ، فَدَخَلَ عَلَيْهِ رِجَالٌ يُسَلِّمُونَ عَلَيْهِ، فَسَأَلْتُ صُهَيْبًا وَكَانَ 
+::ZOR//FICHE_NASAI_1188::

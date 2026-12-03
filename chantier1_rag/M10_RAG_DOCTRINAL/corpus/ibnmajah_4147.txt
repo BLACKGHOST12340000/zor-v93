@@ -1,0 +1,15 @@
+textid: ibnmajah:4147
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4147
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، أَنْبَأَنَا شَيْبَانُ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ مِرَارًا: وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ، مَا أَصْبَحَ عِنْدَ آلِ مُحَمَّدٍ صَاعُ حَبٍّ وَلَا صَاعُ تَمْرٍ ، وَإِنَّ لَهُ يَوْمَئِذٍ تِسْعَ نِسْوَةٍ.
+traduction: It was narrated that Anas bin Malik said: “I heard the Messenger of Allah (ﷺ) say several times: ‘By the One in Whose Hand is the soul of Muhammad, the family of Muhammad does not have a Sa’ of food grains or a Sa’ of dates.’ And at that time he had nine wives.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا الْحَسَنُ بْنُ مُوسَى، أَنْبَأَنَا شَيْبَانُ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ مِرَارًا: وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ، مَا أَصْبَحَ عِنْدَ آلِ مُحَمَّدٍ صَاعُ حَبٍّ
+::ZOR//FICHE_IBNMAJAH_4147::

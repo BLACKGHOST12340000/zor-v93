@@ -1,0 +1,15 @@
+textid: ibnmajah:4114
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4114
+arabe: حَدَّثَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ لَيْثٍ، عَنْ مُجَاهِدٍ، عَنْ ابْنِ عُمَرَ، قَالَ: أَخَذَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِبَعْضِ جَسَدِي، فَقَالَ: يَا عَبْدَ اللَّهِ، كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ كَأَنَّكَ عَابِرُ سَبِيلٍ، وَعُدَّ نَفْسَكَ مِنْ أَهْلِ الْقُبُورِ .
+traduction: It was narrated that Ibn ‘Umar said: “The Messenger of Allah (ﷺ) took hold of some part of my body and said: ‘O ‘Abdullah, be in this world like a stranger, or one who is passing through, and consider yourself as one of the people of the graves.’”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ حَبِيبِ بْنِ عَرَبِيٍّ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ لَيْثٍ، عَنْ مُجَاهِدٍ، عَنْ ابْنِ عُمَرَ، قَالَ: أَخَذَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِبَعْضِ جَسَدِي، فَقَالَ: يَا عَبْدَ اللَّهِ، كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ، أَوْ كَأَنَّكَ عَابِر
+::ZOR//FICHE_IBNMAJAH_4114::

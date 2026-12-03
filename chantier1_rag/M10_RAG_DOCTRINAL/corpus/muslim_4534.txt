@@ -1,0 +1,15 @@
+textid: muslim:4534
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4534
+arabe: وَحَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا النَّضْرُ بْنُ شُمَيْلٍ، ح وحَدَّثَنِي عُبَيْدُ اللهِ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، جَمِيعًا عَنْ شُعْبَةَ، فِي هَذَا الْإِسْنَادِ، وَلَيْسَ فِي حَدِيثِ عَبْدِ الرَّحْمَنِ: يُقَالُ: هَذِهِ غَدْرَةُ فُلَانٍ
+traduction: This hadith has been narrated on the authority of Shu'ba with a slight variation of wording.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا النَّضْرُ بْنُ شُمَيْلٍ، ح وحَدَّثَنِي عُبَيْدُ اللهِ بْنُ سَعِيدٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، جَمِيعًا عَنْ شُعْبَةَ، فِي هَذَا الْإِسْنَادِ، وَلَيْسَ فِي حَدِيثِ عَبْدِ الرَّحْمَنِ: يُقَالُ: هَذِهِ غَدْرَةُ فُلَانٍ
+::ZOR//FICHE_MUSLIM_4534::

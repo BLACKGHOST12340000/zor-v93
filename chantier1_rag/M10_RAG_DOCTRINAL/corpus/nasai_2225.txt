@@ -1,0 +1,15 @@
+textid: nasai:2225
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2225
+arabe: أَخْبَرَنَا يَحْيَى بْنُ مُحَمَّدٍ هُوَ ابْنُ السَّكَنِ أَبُو عُبَيْدِ اللَّهِ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ مُحَمَّدِ بْنِ أَبِي يَعْقُوبَ الضَّبِّيِّ، عَنْ أَبِي نَصْرٍ الْهِلَالِيِّ، عَنْ رَجَاءِ بْنِ حَيْوَةَ، عَنْ أَبِي أُمَامَةَ، قَالَ: قُلْتُ: يَا رَسُولَ اللَّهِ ! مُرْنِي بِعَمَلٍ، قَالَ: عَلَيْكَ بِالصَّوْمِ فَإِنَّهُ لَا عَدْلَ لَهُ ، قُلْتُ: يَا رَسُولَ اللَّهِ ! مُرْنِي بِعَمَلٍ، قَالَ: عَلَيْكَ بِالصَّوْمِ فَإِنَّهُ لَا عِدْلَ لَهُ .
+traduction: It was narrated that Abu Umamah said: I said: 'O Messenger of Allah, tell me of an action (I should do).' He said: 'Take to fasting, for there is nothing equal to it. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَحْيَى بْنُ مُحَمَّدٍ هُوَ ابْنُ السَّكَنِ أَبُو عُبَيْدِ اللَّهِ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ مُحَمَّدِ بْنِ أَبِي يَعْقُوبَ الضَّبِّيِّ، عَنْ أَبِي نَصْرٍ الْهِلَالِيِّ، عَنْ رَجَاءِ بْنِ حَيْوَةَ، عَنْ أَبِي أُمَامَةَ، قَالَ: قُلْتُ: يَا ر
+::ZOR//FICHE_NASAI_2225::

@@ -1,0 +1,15 @@
+textid: muslim:4809
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4809
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا حَجَّاجٌ، عَنِ ابْنِ جُرَيْجٍ، أَخْبَرَنِي أَبُو الزُّبَيْرِ، سَمِعَ جَابِرًا، يَسْأَلُ، كَمْ كَانُوا يَوْمَ الْحُدَيْبِيَةِ؟ قَالَ: «كُنَّا أَرْبَعَ عَشْرَةَ مِائَةً، فَبَايَعْنَاهُ، وَعُمَرُ آخِذٌ بِيَدِهِ تَحْتَ الشَّجَرَةِ، وَهِيَ سَمُرَةٌ، فَبَايَعْنَاهُ غَيْرَ جَدِّ بْنِ قَيْسٍ الْأَنْصَارِيِّ، اخْتَبَأَ تَحْتَ بَطْنِ بَعِيرِهِ
+traduction: It has been narrated on the authority of Abu Zubair who heard Jabir being questioned as to how many people were there on the Day of Hudaibiya. He replied: We were fourteen hundred. We swore fealty to him, and Umar was holding his hand while he was sitting under the tree (to administer the oath). The tree was a samura (a wild tree found in deserts). All of as took the oath of fealty at his hands except Jadd b. Qais al-Ansari who hid himself under the belly of his camel.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا حَجَّاجٌ، عَنِ ابْنِ جُرَيْجٍ، أَخْبَرَنِي أَبُو الزُّبَيْرِ، سَمِعَ جَابِرًا، يَسْأَلُ، كَمْ كَانُوا يَوْمَ الْحُدَيْبِيَةِ؟ قَالَ: «كُنَّا أَرْبَعَ عَشْرَةَ مِائَةً، فَبَايَعْنَاهُ، وَعُمَرُ آخِذٌ بِيَدِهِ تَحْتَ الشَّجَرَةِ، وَهِيَ سَمُرَةٌ، فَبَايَع
+::ZOR//FICHE_MUSLIM_4809::

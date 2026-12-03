@@ -1,0 +1,15 @@
+textid: tirmidhi:3919
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3919
+arabe: حَدَّثَنَا أَبُو السَّائِبِ سَلْمُ بْنُ جُنَادَةَ، أَخْبَرَنَا أَبِي جُنَادَةُ بْنُ سَلْمٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: آخِرُ قَرْيَةٍ مِنْ قُرَى الْإِسْلَامِ خَرَابًا الْمَدِينَةُ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ جُنَادَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، قَالَ: تَعَجَّبَ مُحَمَّدُ بْنُ إِسْمَاعِيل مِنْ حَدِيثِ أَبِي هُرَيْرَةَ هَذَا.
+traduction: Narrated Abu Hurairah: that the Messenger of Allah (ﷺ) said: The last of the cities of Islam to be destroyed is Al-Madinah.
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو السَّائِبِ سَلْمُ بْنُ جُنَادَةَ، أَخْبَرَنَا أَبِي جُنَادَةُ بْنُ سَلْمٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: آخِرُ قَرْيَةٍ مِنْ قُرَى الْإِسْلَامِ خَرَابًا الْمَدِينَةُ . قَالَ أَبُو عِيس
+::ZOR//FICHE_TIRMIDHI_3919::

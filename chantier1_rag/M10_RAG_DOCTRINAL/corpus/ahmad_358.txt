@@ -1,0 +1,15 @@
+textid: ahmad:358
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:358
+arabe: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ هِشَامٍ، قَالَ أَخْبَرَنِي أَبِي أَنَّ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ لِلْحَجَرِ إِنَّمَا أَنْتَ حَجَرٌ وَلَوْلَا أَنِّي رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُقَبِّلُكَ مَا قَبَّلْتُكَ ثُمَّ قَبَّلَهُ‏.‏
+traduction: {'narrator': 'It was narrated that Hisham said:', 'text': 'My father told me that ‘Umar bin al-Khattab (رضي الله عنه) said to the  Stone; You are only a stone; were it not that I saw the Messenger of Allah (ﷺ) kiss you, I would not have kissed you. Then he kissed it.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ هِشَامٍ، قَالَ أَخْبَرَنِي أَبِي أَنَّ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ لِلْحَجَرِ إِنَّمَا أَنْتَ حَجَرٌ وَلَوْلَا أَنِّي رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُقَبِّلُكَ مَا قَبَّلْتُكَ ثُمَّ قَبَّلَهُ‏.‏
+::ZOR//FICHE_AHMAD_358::

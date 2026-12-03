@@ -1,0 +1,15 @@
+textid: muslim:5177
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5177
+arabe: و حَدَّثَنَاه إِسْحَقُ بْنُ إِبْرَاهِيمَ أَخْبَرَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ حَدَّثَنَا إِسْحَقُ بْنُ سُوَيْدٍ بِهَذَا الْإِسْنَادِ إِلَّا أَنَّهُ جَعَلَ مَكَانَ الْمُزَفَّتِ الْمُقَيَّرَ
+traduction: Ishaq b. Suwaid reported through the same chain of transmitters but for the difference that he substituted the word gourd for waterskin (meant for preserving wine).
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه إِسْحَقُ بْنُ إِبْرَاهِيمَ أَخْبَرَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ حَدَّثَنَا إِسْحَقُ بْنُ سُوَيْدٍ بِهَذَا الْإِسْنَادِ إِلَّا أَنَّهُ جَعَلَ مَكَانَ الْمُزَفَّتِ الْمُقَيَّرَ
+::ZOR//FICHE_MUSLIM_5177::

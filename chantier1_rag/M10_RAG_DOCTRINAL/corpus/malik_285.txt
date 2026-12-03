@@ -1,0 +1,15 @@
+textid: malik:285
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:285
+arabe: وَحَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم قَالَتْ إِنْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَيُخَفِّفُ رَكْعَتَىِ الْفَجْرِ حَتَّى إِنِّي لأَقُولُ أَقَرَأَ بِأُمِّ الْقُرْآنِ أَمْ لاَ
+traduction: {'narrator': '', 'text': 'Malik related to me from Yahya ibn Said that A\'isha, the wife of\nthe Prophet, may Allah bless him and grant him peace, said, "The\nMessenger of Allah, may Allah bless him and grant him peace, used to\npray the two rakas of the dawn (fajr) so quickly that I would say to\nmyself  \'Has he recited the umm al-Qur\'an or not?\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: Tahajjud
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم قَالَتْ إِنْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَيُخَفِّفُ رَكْعَتَىِ الْفَجْرِ حَتَّى إِنِّي لأَقُولُ أَقَرَأَ بِأُمِّ الْقُرْآنِ أَمْ لاَ
+::ZOR//FICHE_MALIK_285::

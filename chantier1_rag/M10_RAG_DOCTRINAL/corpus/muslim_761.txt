@@ -1,0 +1,15 @@
+textid: muslim:761
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:761
+arabe: حَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلَابَةَ، عَنْ مُعَاذَةَ ح، وَحَدَّثَنَا حَمَّادٌ، عَنْ يَزِيدَ الرِّشْكِ، عَنْ مُعَاذَةَ، أَنَّ امْرَأَةً سَأَلَتْ عَائِشَةَ فَقَالَتْ: أَتَقْضِي إِحْدَانَا الصَّلَاةَ أَيَّامَ مَحِيضِهَا؟ فَقَالَتْ عَائِشَةُ: أَحَرُورِيَّةٌ أَنْتِ؟ قَدْ «كَانَتْ إِحْدَانَا تَحِيضُ عَلَى عَهْدِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، ثُمَّ لَا تُؤْمَرُ بِقَضَاءٍ»
+traduction: Mu'adha reported: A woman asked 'A'isha: Should one amongst us complete prayers abandoned during the period of menses? 'A'isha said: Are you a Haruriya? When any one of us during the time of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was in her menses (and abandoned prayer) she was not required to complete them.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، عَنْ أَبِي قِلَابَةَ، عَنْ مُعَاذَةَ ح، وَحَدَّثَنَا حَمَّادٌ، عَنْ يَزِيدَ الرِّشْكِ، عَنْ مُعَاذَةَ، أَنَّ امْرَأَةً سَأَلَتْ عَائِشَةَ فَقَالَتْ: أَتَقْضِي إِحْدَانَا الصَّلَاةَ أَيَّامَ مَحِيضِهَا؟ فَقَالَتْ عَائِشَ
+::ZOR//FICHE_MUSLIM_761::

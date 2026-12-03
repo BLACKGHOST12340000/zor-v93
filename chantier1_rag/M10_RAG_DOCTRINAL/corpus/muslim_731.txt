@@ -1,0 +1,15 @@
+textid: muslim:731
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:731
+arabe: حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ، قَالَ: حَدَّثَنَا أَفْلَحُ بْنُ حُمَيْدٍ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، قَالَتْ: «كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ إِنَاءٍ وَاحِدٍ، تَخْتَلِفُ أَيْدِينَا فِيهِ مِنَ الْجَنَابَةِ»
+traduction: A'isha reported: I and the Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) took a bath from the same vessel and our hands alternated into it in the state that we had had sexual intercourse.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ، قَالَ: حَدَّثَنَا أَفْلَحُ بْنُ حُمَيْدٍ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، قَالَتْ: «كُنْتُ أَغْتَسِلُ أَنَا وَرَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ إِنَاءٍ وَاحِدٍ، تَخْتَلِفُ أَيْدِينَا فِيهِ مِنَ الْجَنَابَةِ»
+::ZOR//FICHE_MUSLIM_731::

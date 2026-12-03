@@ -1,0 +1,15 @@
+textid: ahmad:748
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:748
+arabe: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ، حَدَّثَنَا عُتَيْبَةُ، عَنْ بُرَيْدِ بْنِ أَصْرَمَ، قَالَ سَمِعْتُ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ يَقُولُ مَاتَ رَجُلٌ مِنْ أَهْلِ الصُّفَّةِ وَتَرَكَ دِينَارَيْنِ أَوْ دِرْهَمَيْنِ فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَيَّتَانِ صَلُّوا عَلَى صَاحِبِكُمْ‏.‏
+traduction: {'narrator': 'It was narrated that Buraid bin Asram said:', 'text': 'I heard `Ali (رضي الله عنه) say: A man of Ahlus-Suffah died and left behind two dinars or two dirhams. The Messenger of Allah (ﷺ) said: `Two brands of iron; offer the funeral prayer for your companion.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا جَعْفَرُ بْنُ سُلَيْمَانَ، حَدَّثَنَا عُتَيْبَةُ، عَنْ بُرَيْدِ بْنِ أَصْرَمَ، قَالَ سَمِعْتُ عَلِيًّا، رَضِيَ اللَّهُ عَنْهُ يَقُولُ مَاتَ رَجُلٌ مِنْ أَهْلِ الصُّفَّةِ وَتَرَكَ دِينَارَيْنِ أَوْ دِرْهَمَيْنِ فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ 
+::ZOR//FICHE_AHMAD_748::

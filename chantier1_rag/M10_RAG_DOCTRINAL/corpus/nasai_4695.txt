@@ -1,0 +1,15 @@
+textid: nasai:4695
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4695
+arabe: حدثنا محمد بن سلمة ، والحارث بن مسكين قراءة عليه وانا اسمع واللفظ له ، عن ابن القاسم قال: حدثني مالك عن ابي الزناد عن الاعرج عن ابي هريرة: ان رسول الله صلى الله عليه وسلم قال: مطل الغني ظلم وإذا اتبع احدكم على مليء فليتبع .
+traduction: It was narrated that Abu Hurairah said: The Messenger of Allah said: 'Wrongdoing is when a rich man takes a long time to repay a debt, and if one of you is referred to a rich man (to help repay debt), he should accept that referral. '
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا محمد بن سلمة ، والحارث بن مسكين قراءة عليه وانا اسمع واللفظ له ، عن ابن القاسم قال: حدثني مالك عن ابي الزناد عن الاعرج عن ابي هريرة: ان رسول الله صلى الله عليه وسلم قال: مطل الغني ظلم وإذا اتبع احدكم على مليء فليتبع .
+::ZOR//FICHE_NASAI_4695::

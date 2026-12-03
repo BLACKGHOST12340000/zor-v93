@@ -1,0 +1,15 @@
+textid: muslim:2939
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2939
+arabe: وحَدَّثَنِي أَبُو غَسَّانَ الْمِسْمَعِيُّ، حَدَّثَنَا مُعَاذٌ يَعْنِي ابْنَ هِشَامٍ، حَدَّثَنِي أَبِي، عَنْ مَطَرٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، أَنَّ عَائِشَةَ رَضِيَ اللهُ عَنْهَا، فِي حَجَّةِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَهَلَّتْ بِعُمْرَةٍ، وَسَاقَ الْحَدِيثَ بِمَعْنَى حَدِيثِ اللَّيْثِ، وَزَادَ فِي الْحَدِيثِ: قَالَ: وَكَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَجُلًا سَهْلًا، إِذَا هَوِيَتِ الشَّيْءَ تَابَعَهَا عَلَيْهِ، فَأَرْسَلَهَا مَع
+traduction: Jabir b. 'Abdullah reported that A'isha (Allah be pleased with her) entered into the state of Ihram (separately) for 'Umra while the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was performing Hajj. The rest of the hadith is the same, but with this addition: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was a person of gentle disposition, so when she (A'Isha) wished for a thing, he accepted it (provided it did not contravene the teachings of Islam). So he (in pursuance of her desire for a s
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو غَسَّانَ الْمِسْمَعِيُّ، حَدَّثَنَا مُعَاذٌ يَعْنِي ابْنَ هِشَامٍ، حَدَّثَنِي أَبِي، عَنْ مَطَرٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، أَنَّ عَائِشَةَ رَضِيَ اللهُ عَنْهَا، فِي حَجَّةِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَهَلَّتْ بِعُمْرَةٍ، وَسَاقَ الْحَ
+::ZOR//FICHE_MUSLIM_2939::

@@ -1,0 +1,15 @@
+textid: muslim:2332
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2332
+arabe: و حَدَّثَنِي أَبُو بَكْرِ بْنُ نَافِعٍ الْعَبْدِيُّ حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ حَدَّثَنَا عَلِيٌّ يَعْنِي ابْنَ الْمُبَارَكِ حَدَّثَنَا يَحْيَى عَنْ زَيْدِ بْنِ سَلَّامٍ عَنْ جَدِّهِ أَبِي سَلَّامٍ قَالَ حَدَّثَنِي عَبْدُ اللَّهِ بْنُ فَرُّوخَ أَنَّهُ سَمِعَ عَائِشَةَ تَقُولُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خُلِقَ كُلُّ إِنْسَانٍ بِنَحْوِ حَدِيثِ مُعَاوِيَةَ عَنْ زَيْدٍ وَقَالَ فَإِنَّهُ يَمْشِي يَوْمَئِذٍ
+traduction: This hadith has been narrated by 'A'isha through anothr chain of transmitters in which she reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: Every man is created ; the rest of the hadith is the same and he said: He walks on that day.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي أَبُو بَكْرِ بْنُ نَافِعٍ الْعَبْدِيُّ حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ حَدَّثَنَا عَلِيٌّ يَعْنِي ابْنَ الْمُبَارَكِ حَدَّثَنَا يَحْيَى عَنْ زَيْدِ بْنِ سَلَّامٍ عَنْ جَدِّهِ أَبِي سَلَّامٍ قَالَ حَدَّثَنِي عَبْدُ اللَّهِ بْنُ فَرُّوخَ أَنَّهُ سَمِعَ عَائِشَةَ تَقُولُ قَالَ رَسُولُ اللّ
+::ZOR//FICHE_MUSLIM_2332::

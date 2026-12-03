@@ -1,0 +1,15 @@
+textid: ahmad:201
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:201
+arabe: حَدَّثَنَا هَاشِمُ بْنُ الْقَاسِمِ، حَدَّثَنَا شُعْبَةُ، عَنْ يَزِيدَ بْنِ خُمَيْرٍ الْهَمْدَانِيِّ أَبِي عُمَرَ، قَالَ سَمِعْتُ حَبِيبَ بْنَ عُبَيْدٍ، يُحَدِّثُ عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، عَنِ ابْنِ السِّمْطِ، أَنَّهُ خَرَجَ مَعَ عُمَرَ إِلَى ذِي الْحُلَيْفَةِ فَصَلَّى رَكْعَتَيْنِ فَسَأَلْتُهُ عَنْ ذَلِكَ فَقَالَ إِنَّمَا أَصْنَعُ كَمَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ‏.‏
+traduction: {'narrator': "ft was narrated from Ibn as-Simt that he went out with ‘Umar to Dhul\xad-Hulaifah and he prayed two rak'ahs. I  asked hirm about that and he said:", 'text': 'I am only doing what I saw the Messenger of Allah (ﷺ) do.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا هَاشِمُ بْنُ الْقَاسِمِ، حَدَّثَنَا شُعْبَةُ، عَنْ يَزِيدَ بْنِ خُمَيْرٍ الْهَمْدَانِيِّ أَبِي عُمَرَ، قَالَ سَمِعْتُ حَبِيبَ بْنَ عُبَيْدٍ، يُحَدِّثُ عَنْ جُبَيْرِ بْنِ نُفَيْرٍ، عَنِ ابْنِ السِّمْطِ، أَنَّهُ خَرَجَ مَعَ عُمَرَ إِلَى ذِي الْحُلَيْفَةِ فَصَلَّى رَكْعَتَيْنِ فَسَأَلْتُهُ ع
+::ZOR//FICHE_AHMAD_201::

@@ -1,0 +1,15 @@
+textid: nasai:2622
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2622
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: سَمِعْتُ النُّعْمَانَ بْنَ سَالِمٍ، قَال: سَمِعْتُ عَمْرَو بْنَ أَوْسٍ يُحَدِّثُ، عَنْ أَبِي رَزِينٍ، أَنَّهُ قَالَ: يَا رَسُولَ اللَّهِ إِنَّ أَبِي شَيْخٌ كَبِيرٌ لَا يَسْتَطِيعُ الْحَجَّ وَلَا الْعُمْرَةَ وَلَا الظَّعْن ؟ قَالَ: فَحُجَّ عَنْ أَبِيكَ وَاعْتَمِرْ .
+traduction: It was narrated from Abu Razin that he said: O Messenger of Allah, my fater is an old man and he cannot perform Hajj or 'Umrah, nor can he travel. He said: Perform Hajj and 'Umrah on behalf of your father. (sahih)
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: سَمِعْتُ النُّعْمَانَ بْنَ سَالِمٍ، قَال: سَمِعْتُ عَمْرَو بْنَ أَوْسٍ يُحَدِّثُ، عَنْ أَبِي رَزِينٍ، أَنَّهُ قَالَ: يَا رَسُولَ اللَّهِ إِنَّ أَبِي شَيْخٌ كَبِيرٌ لَا يَسْتَطِيعُ الْحَجَّ وَل
+::ZOR//FICHE_NASAI_2622::

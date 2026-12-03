@@ -1,0 +1,15 @@
+textid: muslim:3503
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3503
+arabe: حَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، وَأَبُو كَامِلٍ فُضَيْلُ بْنُ حُسَيْنٍ، وَقُتَيْبَةُ بْنُ سَعِيدٍ، قَالُوا: حَدَّثَنَا حَمَّادٌ وَهُوَ ابْنُ زَيْدٍ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، وَفِي رِوَايَةِ أَبِي كَامِلٍ: سَمِعْتُ أَنَسًا، قَالَ: مَا رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَوْلَمَ عَلَى امْرَأَةٍ - وَقَالَ أَبُو كَامِلٍ: عَلَى شَيْءٍ مِنْ نِسَائِهِ - مَا أَوْلَمَ عَلَى زَيْنَبَ، فَإِنَّهُ ذَبَحَ شَاةً
+traduction: Anas (Allah be pleased with him) reported: I did not see Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) giving a wedding feast (on the marriage) of any one (of his wives) as he did in the case of (his marriage with) Zainab, for then he sacrificed a goat (on this occasion).
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، وَأَبُو كَامِلٍ فُضَيْلُ بْنُ حُسَيْنٍ، وَقُتَيْبَةُ بْنُ سَعِيدٍ، قَالُوا: حَدَّثَنَا حَمَّادٌ وَهُوَ ابْنُ زَيْدٍ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، وَفِي رِوَايَةِ أَبِي كَامِلٍ: سَمِعْتُ أَنَسًا، قَالَ: مَا رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلّ
+::ZOR//FICHE_MUSLIM_3503::

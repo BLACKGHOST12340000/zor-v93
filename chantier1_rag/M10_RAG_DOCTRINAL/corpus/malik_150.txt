@@ -1,0 +1,17 @@
+textid: malik:150
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:150
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ يَعْقُوبَ، عَنْ أَبِيهِ، وَإِسْحَاقَ بْنِ عَبْدِ اللَّهِ، أَنَّهُمَا أَخْبَرَاهُ أَنَّهُمَا، سَمِعَا أَبَا هُرَيْرَةَ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ إِذَا ثُوِّبَ بِالصَّلاَةِ فَلاَ تَأْتُوهَا وَأَنْتُمْ تَسْعَوْنَ وَأْتُوهَا وَعَلَيْكُمُ السَّكِينَةُ فَمَا أَدْرَكْتُمْ فَصَلُّوا وَمَا فَاتَكُمْ فَأَتِمُّوا فَإِنَّ أَحَدَكُمْ فِي صَلاَةٍ مَا كَانَ يَعْمِدُ إِلَى الصَّلاَةِ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from al-Ala ibn Abd ar-Rahman ibn\nYaqub from his father and Ishaq ibn Abdullah that they informed him\nthat they heard Abu Hurayra say, "The Messenger of Allah, may Allah\nbless him and grant him peace, said, \'When the iqama is called for\nprayer, do not come to it running, but come with calmness. Pray what\nyou catch and complete what you miss. You are in prayer as long as\nyour aim is the prayer.\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ الْعَلاَءِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ يَعْقُوبَ، عَنْ أَبِيهِ، وَإِسْحَاقَ بْنِ عَبْدِ اللَّهِ، أَنَّهُمَا أَخْبَرَاهُ أَنَّهُمَا، سَمِعَا أَبَا هُرَيْرَةَ، يَقُولُ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ إِذَا ثُوِّبَ بِالصَّلاَةِ فَلاَ تَأْتُوهَا وَأَنْتُمْ 
+::ZOR//FICHE_MALIK_150::

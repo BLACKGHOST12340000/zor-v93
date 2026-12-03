@@ -1,0 +1,15 @@
+textid: nasai:3156
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3156
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، قَالَ: سَمِعْتُ جَابِرًا، يَقُولُ: قَالَ: رَجُلٌ يَوْمَ أُحُدٍ: أَرَأَيْتَ إِنْ قُتِلْتُ فِي سَبِيلِ اللَّهِ فَأَيْنَ أَنَا ؟ قَالَ: فِي الْجَنَّةِ، فَأَلْقَى تَمَرَاتٍ فِي يَدِهِ، ثُمَّ قَاتَلَ حَتَّى قُتِلَ .
+traduction: It was narrated that 'Amr said: I heard Jabir say: 'A man said on the day of Uhud: If I am killed in the cause of Allah, where do you think I will be? He said: In Paradise. He threw down some dates that were in his hand and fought until he was killed.'
+grade: sahih
+chapitre: 25 - The Book of Jihad
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، قَالَ: سَمِعْتُ جَابِرًا، يَقُولُ: قَالَ: رَجُلٌ يَوْمَ أُحُدٍ: أَرَأَيْتَ إِنْ قُتِلْتُ فِي سَبِيلِ اللَّهِ فَأَيْنَ أَنَا ؟ قَالَ: فِي الْجَنَّةِ، فَأَلْقَى تَمَرَاتٍ فِي يَدِهِ، ثُمَّ قَاتَلَ حَتَّى قُتِلَ .
+::ZOR//FICHE_NASAI_3156::

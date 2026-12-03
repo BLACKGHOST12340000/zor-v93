@@ -1,0 +1,15 @@
+textid: nasai:4592
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4592
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا وَكِيعٌ، قَالَ: حَدَّثَنَا مُوسَى بْنُ نَافِعٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ بِمِثْلِهِ. قَالَ أَبُو عَبْد الرَّحْمَنِ: كَذَا وَجَدْتُهُ فِي هَذَا الْمَوْضِعِ.
+traduction: Something similar was narrated form Saeed bin Jubair. Abu 'Abdur-Rehman (An-Nasai) said: This is what I have found on this topic.
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا وَكِيعٌ، قَالَ: حَدَّثَنَا مُوسَى بْنُ نَافِعٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ بِمِثْلِهِ. قَالَ أَبُو عَبْد الرَّحْمَنِ: كَذَا وَجَدْتُهُ فِي هَذَا الْمَوْضِعِ.
+::ZOR//FICHE_NASAI_4592::

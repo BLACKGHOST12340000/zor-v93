@@ -1,0 +1,15 @@
+textid: ibnmajah:35
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:35
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ يَعْلَى التَّيْمِيُّ، عَنْ مُحَمَّدِ بْنِ إِسْحَاق، عَنْ مَعْبَدِ بْنِ كَعْبٍ، عَنْ أَبِي قَتَادَةَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ عَلَى هَذَا الْمِنْبَرِ: إِيَّاكُمْ وَكَثْرَةَ الْحَدِيثِ عَنِّي، فَمَنْ قَالَ عَلَيَّ، فَلْيَقُلْ حَقًّا، أَوْ صِدْقًا، وَمَنْ تَقَوَّلَ عَلَيَّ مَا لَمْ أَقُلْ، فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ .
+traduction: It was narrated that Abu Qatadah said: While he was on this pulpit, I heard the Messenger of Allah (ﷺ) saying: ' Beware of narrating too many Ahadith from me. Whoever attributes something to me, let him speak the truth faithfully. Whoever attributes to say something that I did not say, let him take his place in Hell.
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ يَعْلَى التَّيْمِيُّ، عَنْ مُحَمَّدِ بْنِ إِسْحَاق، عَنْ مَعْبَدِ بْنِ كَعْبٍ، عَنْ أَبِي قَتَادَةَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ عَلَى هَذَا الْمِنْبَرِ: إِيَّاكُمْ وَكَثْرَةَ الْحَدِيث
+::ZOR//FICHE_IBNMAJAH_35::

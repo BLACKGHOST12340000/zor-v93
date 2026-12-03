@@ -1,0 +1,15 @@
+textid: ibnmajah:124
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:124
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ،  وَهَدِيَّةُ بْنُ عَبْدِ الْوَهَّابِ، قَالَا: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، قَالَ: قَالَتْ عَائِشَةُ: يَا عُرْوَةُ كَانَ أَبَوَاكَ مِنْ الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِنْ بَعْدِ مَا أَصَابَهُمُ الْقَرْحُ سورة آل عمران آية 172: أَبُو بَكْرٍ وَالزُّبَيْرُ .
+traduction: It was narrated from Hisham bin 'Urwah that his father said: ''Aishah said to me: 'O 'Urwah, your two fathers were of those who answered (the Call of) Allah and the Messenger (Muhammed) after being wounded, (they were) Abu Bakr and Zubair.''
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ،  وَهَدِيَّةُ بْنُ عَبْدِ الْوَهَّابِ، قَالَا: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، قَالَ: قَالَتْ عَائِشَةُ: يَا عُرْوَةُ كَانَ أَبَوَاكَ مِنْ الَّذِينَ اسْتَجَابُوا لِلَّهِ وَالرَّسُولِ مِنْ بَعْدِ مَا أَصَابَهُمُ الْقَرْح
+::ZOR//FICHE_IBNMAJAH_124::

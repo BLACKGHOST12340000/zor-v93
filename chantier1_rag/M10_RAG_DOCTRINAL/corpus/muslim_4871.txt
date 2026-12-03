@@ -1,0 +1,15 @@
+textid: muslim:4871
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4871
+arabe: حَدَّثَنِي حَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، حَدَّثَنَا أَبُو تَوْبَةَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ سَلَّامٍ، عَنْ زَيْدِ بْنِ سَلَّامٍ، أَنَّهُ سَمِعَ أَبَا سَلَّامٍ، قَالَ: حَدَّثَنِي النُّعْمَانُ بْنُ بَشِيرٍ، قَالَ: كُنْتُ عِنْدَ مِنْبَرِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ رَجُلٌ: مَا أُبَالِي أَنْ لَا أَعْمَلَ عَمَلًا بَعْدَ الْإِسْلَامِ إِلَّا أَنْ أُسْقِيَ الْحَاجَّ، وَقَالَ آخَرُ: مَا أُبَالِي أَنْ لَا أَعْمَلَ عَمَلًا بَعْدَ الْإِسْلَامِ إِلَّا أَنْ أَعْمُرَ الْمَ
+traduction: It has been narrated on the authority of Nu'man b. Bashir who said: As I was (sitting) near the pulpit of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ), a man said: I do not care if, after embracing Islam, I do not do any good deed (except) distributing drinking water among the pilgrims. Another said: I do not care if, after embracing Islam, I do not do any good deed beyond maintenance service to the Sacred Mosque. Another said: Jihad in the way of Allah is better than what you have said. 
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي حَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ، حَدَّثَنَا أَبُو تَوْبَةَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ سَلَّامٍ، عَنْ زَيْدِ بْنِ سَلَّامٍ، أَنَّهُ سَمِعَ أَبَا سَلَّامٍ، قَالَ: حَدَّثَنِي النُّعْمَانُ بْنُ بَشِيرٍ، قَالَ: كُنْتُ عِنْدَ مِنْبَرِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ
+::ZOR//FICHE_MUSLIM_4871::

@@ -1,0 +1,15 @@
+textid: nasai:2309
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2309
+arabe: أَخْبَرَنِي عَمْرُو بْنُ هِشَامٍ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ، عَنِ ابْنِ عَجْلَانَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: إِنَّ حَمْزَةَ سَأَلَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ يَا رَسُولَ اللَّهِ ! أَصُومُ فِي السَّفَرِ ؟ فَقَالَ: إِنْ شِئْتَ فَصُمْ وَإِنْ شِئْتَ فَأَفْطِرْ .
+traduction: It was narrated that 'Aishah said: Hamzah asked the Messenger of Allah: 'O Messenger of Allah, should I fast while then fast and if you wish then do not fast. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي عَمْرُو بْنُ هِشَامٍ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ سَلَمَةَ، عَنِ ابْنِ عَجْلَانَ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: إِنَّ حَمْزَةَ سَأَلَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ يَا رَسُولَ اللَّهِ ! أَصُومُ فِي السَّفَرِ ؟ فَقَالَ
+::ZOR//FICHE_NASAI_2309::

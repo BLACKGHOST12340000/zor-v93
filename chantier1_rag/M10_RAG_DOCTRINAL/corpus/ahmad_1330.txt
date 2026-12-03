@@ -1,0 +1,15 @@
+textid: ahmad:1330
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1330
+arabe: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنِ الزُّهْرِيِّ، عَنْ مَالِكِ بْنِ أَوْسٍ، سَمِعْتُ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ يَقُولُ لِعَبْدِ الرَّحْمَنِ وَطَلْحَةَ وَالزُّبَيْرِ وَسَعْدٍ نَشَدْتُكُمْ بِاللَّهِ الَّذِي تَقُومُ بِهِ السَّمَاءُ وَالْأَرْضُ وَقَالَ سُفْيَانُ مَرَّةً الَّذِي بِإِذْنِهِ تَقُومُ أَعَلِمْتُمْ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ إِنَّا لَا نُورَثُ مَا تَرَكْنَا صَدَقَةٌ قَالَ قَالُوا اللَّهُمَّ نَعَمْ‏.‏
+traduction: {'narrator': 'It was narrated from Malik bin Aws:', 'text': 'I heard `Umar (رضي الله عنه) say to ‘Abdur-Rahman, Talhah, az-Zubair and Sa`d: “I adjure you by Allah, by Whose power heaven and earth exist (Sufyan said on one occasion: by Whose leave heaven and earth exist), do you know that the Messenger of Allah (ﷺ) said: `We (Prophets) are not to be inherited from; what we leave behind is charity`. They said: “By Allah, yes.”'}
+grade: Sahih (Musnad authentique)
+chapitre: The Musnad of az-Zubair bin al-'Awwam
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، عَنِ الزُّهْرِيِّ، عَنْ مَالِكِ بْنِ أَوْسٍ، سَمِعْتُ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ يَقُولُ لِعَبْدِ الرَّحْمَنِ وَطَلْحَةَ وَالزُّبَيْرِ وَسَعْدٍ نَشَدْتُكُمْ بِاللَّهِ الَّذِي تَقُومُ بِهِ السَّمَاءُ وَالْأَرْضُ وَقَالَ سُفْيَانُ مَرَّةً الَّذِي بِإِذْنِهِ تَقُو
+::ZOR//FICHE_AHMAD_1330::

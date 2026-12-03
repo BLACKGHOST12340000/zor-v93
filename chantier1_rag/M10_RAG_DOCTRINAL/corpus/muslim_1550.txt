@@ -1,0 +1,15 @@
+textid: muslim:1550
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1550
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَاصِمٍ، قَالَ: سَمِعْتُ أَنَسًا، يَقُولُ: «مَا رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَجَدَ عَلَى سَرِيَّةٍ مَا وَجَدَ عَلَى السَّبْعِينَ الَّذِينَ أُصِيبُوا يَوْمَ بِئْرِ مَعُونَةَ، كَانُوا يُدْعَوْنَ الْقُرَّاءَ، فَمَكَثَ شَهْرًا يَدْعُو عَلَى قَتَلَتِهِمْ»
+traduction: Asim reported - I heard Anas saying: Never did I ace the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) so much grieved (at the loss of a) small army as I saw him grieved at those seventy men who were called reciters (and were killed) at Bi'r Ma'una; and he invoked curse for full one month upon their murderers.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَاصِمٍ، قَالَ: سَمِعْتُ أَنَسًا، يَقُولُ: «مَا رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَجَدَ عَلَى سَرِيَّةٍ مَا وَجَدَ عَلَى السَّبْعِينَ الَّذِينَ أُصِيبُوا يَوْمَ بِئْرِ مَعُونَةَ، كَانُوا يُدْعَوْنَ الْقُرَّاءَ، فَمَكَثَ 
+::ZOR//FICHE_MUSLIM_1550::

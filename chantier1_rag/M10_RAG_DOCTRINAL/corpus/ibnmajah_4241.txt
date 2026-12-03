@@ -1,0 +1,15 @@
+textid: ibnmajah:4241
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4241
+arabe: حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا يَعْقُوبُ بْنُ عَبْدِ اللَّهِ الْأَشْعَرِيُّ، عَنْ عِيسَى بْنِ جَارِيَةَ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: مَرَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى رَجُلٍ يُصَلِّي عَلَى صَخْرَةٍ، فَأَتَى نَاحِيَةَ مَكَّةَ فَمَكَثَ مَلِيًّا ثُمَّ انْصَرَفَ، فَوَجَدَ الرَّجُلَ يُصَلِّي عَلَى حَالِهِ فَقَامَ فَجَمَعَ يَدَيْهِ، ثُمَّ قَالَ: يَا أَيُّهَا النَّاسُ عَلَيْكُمْ بِالْقَصْدِ ، ثَلَاثًا، فَإِنَّ اللَّهَ لَا يَمَلُّ حَتَّى تَمَلُّوا .
+traduction: It was narrated that Jabir bin ‘Abdullah said: “The Messenger of Allah (ﷺ) passed by a man who was praying on a rock, and he went towards Makkah and stayed a while, then he left and found the man still praying as he had been. He stood up and clasped his hands, then said: “O people, you should observe moderation,” three times, “for Allah does not get tired (of giving reward) but you get tired.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا يَعْقُوبُ بْنُ عَبْدِ اللَّهِ الْأَشْعَرِيُّ، عَنْ عِيسَى بْنِ جَارِيَةَ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: مَرَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى رَجُلٍ يُصَلِّي عَلَى صَخْرَةٍ، فَأَتَى نَاحِيَةَ مَكَّةَ فَمَكَثَ مَلِيًّا ثُم
+::ZOR//FICHE_IBNMAJAH_4241::

@@ -1,0 +1,15 @@
+textid: muslim:384
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:384
+arabe: حَدَّثَنَاهُ عَبْدُ بْنُ حُمَيْدٍ، قَالَ: حَدَّثَنِي يَعْقُوبُ يَعْنِي ابْنَ إِبْرَاهِيمَ بْنِ سَعْدٍ، حَدَّثَنَا أَبُو أُوَيْسٍ، عَنِ الزُّهْرِيِّ، كَرِوَايَةِ مَالِكٍ بِإِسْنَادِهِ، وَقَالَ: ثُمَّ قَرَأَ هَذِهِ الْآيَةَ حَتَّى أَنْجَزَهَا
+traduction: This hadith has also been narrated by Abd b. Humaid Ya'qub, i. e. son of Ibrahim b. Sa'd, Abu Uwais, Zuhri, like the one narrated by Malik with the same chain of transmission and said: He recited this verse till he completed it.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَاهُ عَبْدُ بْنُ حُمَيْدٍ، قَالَ: حَدَّثَنِي يَعْقُوبُ يَعْنِي ابْنَ إِبْرَاهِيمَ بْنِ سَعْدٍ، حَدَّثَنَا أَبُو أُوَيْسٍ، عَنِ الزُّهْرِيِّ، كَرِوَايَةِ مَالِكٍ بِإِسْنَادِهِ، وَقَالَ: ثُمَّ قَرَأَ هَذِهِ الْآيَةَ حَتَّى أَنْجَزَهَا
+::ZOR//FICHE_MUSLIM_384::

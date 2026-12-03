@@ -1,0 +1,15 @@
+textid: muslim:4466
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4466
+arabe: وحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَأَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، وَعَبْدُ الْأَعْلَى بْنُ حَمَّادٍ، كُلُّهُمْ عَنِ ابْنِ عُيَيْنَةَ، ح وحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا إِسْحَاقُ يَعْنِي ابْنَ عِيسَى، حَدَّثَنَا مَالِكٌ، كِلَاهُمَا عَنِ الزُّهْرِيِّ، بِإِسْنَادِ اللَّيْثِ مِثْلَ حَدِيثِهِ
+traduction: A hadith like this has been transmitted on the authority of Zuhri.
+grade: sahih
+chapitre: 30 - The Book Of Legal Punishments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَأَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، وَعَبْدُ الْأَعْلَى بْنُ حَمَّادٍ، كُلُّهُمْ عَنِ ابْنِ عُيَيْنَةَ، ح وحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا إِسْحَاقُ يَعْنِي ابْنَ عِيسَى، حَدَّثَنَا مَالِكٌ، كِلَاهُمَا عَنِ الزُّهْرِيِّ، بِإِسْن
+::ZOR//FICHE_MUSLIM_4466::

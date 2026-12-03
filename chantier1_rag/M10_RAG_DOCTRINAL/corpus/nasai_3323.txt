@@ -1,0 +1,15 @@
+textid: nasai:3323
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3323
+arabe: أَخْبَرَنَا أَحْمَدُ بْنُ يَحْيَى أَبُو الْوَزِيرِ، قَالَ: سَمِعْتُ ابْنَ وَهْبٍ، قَالَ: أَخْبَرَنِي سُلَيْمَانُ، عَنْ يَحْيَى، وَرَبِيعَةُ، عَنْ الْقَاسِمِ، عَنْ عَائِشَةَ، قَالَتْ: أَمَرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ امْرَأَةَ أَبِي حُذَيْفَةَ أَنْ تُرْضِعَ سَالِمًا مَوْلَى أَبِي حُذَيْفَةَ حَتَّى تَذْهَبَ غَيْرَةُ أَبِي حُذَيْفَةَ، فَأَرْضَعَتْهُ وَهُوَ رَجُلٌ، قَالَ رَبِيعَةُ: فَكَانَتْ رُخْصَةً لِسَالِمٍ .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah commanded the wife of Abu Hudhaifah to breast-feed Salim, the freed slave of Abu Hudhaifah, so that the protective jealousy of Abu Hudhaifah would be dispelled. She breast-fed him when he was a man. (One of the narrators) Rabi'ah said: That was a concession granted to Salim.
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَحْمَدُ بْنُ يَحْيَى أَبُو الْوَزِيرِ، قَالَ: سَمِعْتُ ابْنَ وَهْبٍ، قَالَ: أَخْبَرَنِي سُلَيْمَانُ، عَنْ يَحْيَى، وَرَبِيعَةُ، عَنْ الْقَاسِمِ، عَنْ عَائِشَةَ، قَالَتْ: أَمَرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ امْرَأَةَ أَبِي حُذَيْفَةَ أَنْ تُرْضِعَ سَالِمًا مَوْلَى أَبِي ح
+::ZOR//FICHE_NASAI_3323::

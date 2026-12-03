@@ -1,0 +1,15 @@
+textid: ahmad:363
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:363
+arabe: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ كَانَ أَهْلُ الْجَاهِلِيَّةِ لَا يُفِيضُونَ مِنْ جَمْعٍ حَتَّى يَقُولُوا أَشْرِقْ ثَبِيرُ كَيْمَا نُغِيرُ فَلَمَّا جَاءَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَالَفَهُمْ فَكَانَ يَدْفَعُ مِنْ جَمْعٍ مِقْدَارَ صَلَاةِ الْمُسْفِرِينَ بِصَلَاةِ الْغَدَاةِ قَبْلَ طُلُوعِ الشَّمْسِ‏.‏
+traduction: {'narrator': 'It was narrated that ‘Umar (رضي الله عنه) said:', 'text': 'The people of Jahiliyyah used not to move on from Jam’ until they said: Shine, Thabeer, so that we may move on quickly. When the Messenger of Allah (ﷺ) came, he differed from them and he used to move on from Jam’ before sunrise, like the time when people who delay Fajr usually pray.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ كَانَ أَهْلُ الْجَاهِلِيَّةِ لَا يُفِيضُونَ مِنْ جَمْعٍ حَتَّى يَقُولُوا أَشْرِقْ ثَبِيرُ كَيْمَا نُغِيرُ فَلَمَّا جَاءَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خ
+::ZOR//FICHE_AHMAD_363::

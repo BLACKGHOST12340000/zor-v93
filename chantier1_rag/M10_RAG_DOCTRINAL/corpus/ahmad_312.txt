@@ -1,0 +1,15 @@
+textid: ahmad:312
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:312
+arabe: حَدَّثَنَا أَبُو سَعِيدٍ، حَدَّثَنَا إِسْرَائِيلُ، حَدَّثَنَا سَعِيدُ بْنُ مَسْرُوقٍ، عَنْ سَعْدِ بْنِ عُبَيْدَةَ، عَنِ ابْنِ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ عَنْ عُمَرَ، أَنَّهُ قَالَ لَا وَأَبِي فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَهْ إِنَّهُ مَنْ حَلَفَ بِشَيْءٍ دُونَ اللَّهِ فَقَدْ أَشْرَكَ‏.‏
+traduction: {'narrator': 'It was narrated from Sa`d bin ʼUbaidah, from Ibn ‘Umar, that `Umar said:', 'text': 'No, by my father. The Messenger of Allah (ﷺ) said: “Stop it! whoever swears by anything other than Allah has committed an act of shirk.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا أَبُو سَعِيدٍ، حَدَّثَنَا إِسْرَائِيلُ، حَدَّثَنَا سَعِيدُ بْنُ مَسْرُوقٍ، عَنْ سَعْدِ بْنِ عُبَيْدَةَ، عَنِ ابْنِ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ عَنْ عُمَرَ، أَنَّهُ قَالَ لَا وَأَبِي فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَهْ إِنَّهُ مَنْ حَلَفَ بِشَيْءٍ دُونَ اللَّهِ
+::ZOR//FICHE_AHMAD_312::

@@ -1,0 +1,15 @@
+textid: tirmidhi:1830
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1830
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا شَرِيكٌ، عَنْ عَلِيِّ بْنِ الْأَقْمَرِ، عَنْ أَبِي جُحَيْفَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَمَّا أَنَا فَلَا آكُلُ مُتَّكِئًا ، قَالَ: وَفِي الْبَاب عَنْ عَلِيٍّ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو، وَعَبْدِ اللَّهِ بْنِ عَبَّاسٍ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ عَلِيِّ بْنِ الْأَقْمَرِ وَرَوَى زَكَرِيَّا بْنُ أَبِي زَائِدَةَ، وَسُفْيَانُ بْنُ سَعِيدٍ الثَّوْرِيُّ وَغَيْرُ وَاحِد
+traduction: Narrated Abu Juhaidah: That the Messenger of Allah (ﷺ) said: As for me, I do not eat while reclining. He said: There are narrations on this topic from 'Ali, 'Abdullah bin 'Amr, and 'Abdullah bin Al-'Abbas. [Abu 'Eisa said:] This Hadith is Hasan Sahih, we do not know of it except as a narration of 'Ali bin Al-Aqmar. Zakariyya bin Abi Za'idah, Sufyan bin Sa'eed, and other reported this Hadith from 'Ali bin Al-Aqmar. And Shu'bah reported this Hadith from Sufyan Ath-Thawri from 'Ali bin Al-Aqmar.
+grade: sahih
+chapitre: 26 - The Book on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا شَرِيكٌ، عَنْ عَلِيِّ بْنِ الْأَقْمَرِ، عَنْ أَبِي جُحَيْفَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَمَّا أَنَا فَلَا آكُلُ مُتَّكِئًا ، قَالَ: وَفِي الْبَاب عَنْ عَلِيٍّ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو، وَعَبْدِ اللَّهِ بْنِ عَبَّاسٍ، قَا
+::ZOR//FICHE_TIRMIDHI_1830::

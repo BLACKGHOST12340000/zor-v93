@@ -1,0 +1,15 @@
+textid: nasai:2294
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2294
+arabe: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنِ الْعَوَّامِ بْنِ حَوْشَبٍ، قَالَ: قُلْتُ لِمُجَاهِدٍ: الصَّوْمُ فِي السَّفَرِ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصُومُ وَيُفْطِرُ .
+traduction: It was narrated that Al-'Awwam bin Hawshab said: I said to Mujahid: 'What about fasting while traveling?' He said: 'The Messenger of Allah used to fast (sometimes) and not fast (sometimes). '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنِ الْعَوَّامِ بْنِ حَوْشَبٍ، قَالَ: قُلْتُ لِمُجَاهِدٍ: الصَّوْمُ فِي السَّفَرِ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصُومُ وَيُفْطِرُ .
+::ZOR//FICHE_NASAI_2294::

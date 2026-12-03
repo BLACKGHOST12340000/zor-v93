@@ -1,0 +1,15 @@
+textid: muslim:749
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:749
+arabe: وَحَدَّثَنِي أَحْمَدُ بْنُ سَعِيدٍ الدَّارِمِيُّ، حَدَّثَنَا حَبَّانُ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا مَنْصُورٌ، عَنْ أُمِّهِ، عَنْ عَائِشَةَ أَنَّ امْرَأَةً سَأَلَتِ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ. كَيْفَ أَغْتَسِلُ عِنْدَ الطُّهْرِ؟ فَقَالَ: خُذِي فِرْصَةً مُمَسَّكَةً فَتَوَضَّئِي بِهَا ثُمَّ ذَكَرَ نَحْوَ حَدِيثِ سُفْيَانَ
+traduction: A'isha reported: A woman asked the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) how he should wash herself after the menstrual period. He (the Holy Prophet (PBUH)) said: Take a cotton with musk and purity yourself, and the rest of the hadith was narrated like that of Sufyan.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي أَحْمَدُ بْنُ سَعِيدٍ الدَّارِمِيُّ، حَدَّثَنَا حَبَّانُ، حَدَّثَنَا وُهَيْبٌ، حَدَّثَنَا مَنْصُورٌ، عَنْ أُمِّهِ، عَنْ عَائِشَةَ أَنَّ امْرَأَةً سَأَلَتِ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ. كَيْفَ أَغْتَسِلُ عِنْدَ الطُّهْرِ؟ فَقَالَ: خُذِي فِرْصَةً مُمَسَّكَةً فَتَوَضَّئِي بِه
+::ZOR//FICHE_MUSLIM_749::

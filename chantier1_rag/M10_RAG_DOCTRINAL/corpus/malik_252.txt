@@ -1,0 +1,15 @@
+textid: malik:252
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:252
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَزِيدَ بْنِ رُومَانَ، أَنَّهُ قَالَ كَانَ النَّاسُ يَقُومُونَ فِي زَمَانِ عُمَرَ بْنِ الْخَطَّابِ فِي رَمَضَانَ بِثَلاَثٍ وَعِشْرِينَ رَكْعَةً ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Yazid ibn Ruman said, "The\npeople used to watch the night in prayer during Ramadan for twenty-\nthree rakas in the time of Umar ibn al-Khattab."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer in Ramadan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَزِيدَ بْنِ رُومَانَ، أَنَّهُ قَالَ كَانَ النَّاسُ يَقُومُونَ فِي زَمَانِ عُمَرَ بْنِ الْخَطَّابِ فِي رَمَضَانَ بِثَلاَثٍ وَعِشْرِينَ رَكْعَةً ‏.‏
+::ZOR//FICHE_MALIK_252::

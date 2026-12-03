@@ -1,0 +1,15 @@
+textid: malik:1714
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1714
+arabe: وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ أَبَا بَكْرِ بْنَ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، أَقَادَ مِنْ كَسْرِ الْفَخِذِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he saw whomever he was\nsatisfied with among the people of knowledge say about a man who\nwilled that his murderer be pardoned when he murdered him\nintentionally, "That is permitted for him. He is more entitled to the\nman\'s blood than any of his relatives after him."\n\n\nMalik said\nabout a man who pardoned murder, after he had claimed his right and it\nwas obliged for him, "There is no blood-money against the murderer\nunless the
+grade: Sahih (Muwatta authentique)
+chapitre: Blood-Money
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ أَبَا بَكْرِ بْنَ مُحَمَّدِ بْنِ عَمْرِو بْنِ حَزْمٍ، أَقَادَ مِنْ كَسْرِ الْفَخِذِ ‏.‏
+::ZOR//FICHE_MALIK_1714::

@@ -1,0 +1,15 @@
+textid: ahmad:1334
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1334
+arabe: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا سُلَيْمَانُ يَعْنِي التَّيْمِيَّ، عَنْ أَبِي عُثْمَانَ، عَنْ عَبْدِ اللَّهِ بْنِ عَامِرٍ، عَنِ الزُّبَيْرِ بْنِ الْعَوَّامِ، أَنَّ رَجُلًا، حَمَلَ عَلَى فَرَسٍ يُقَالُ لَهَا غَمْرَةُ أَوْ غَمْرَاءُ وَقَالَ فَوَجَدَ فَرَسًا أَوْ مُهْرًا يُبَاعُ فَنُسِبَتْ إِلَى تِلْكَ الْفَرَسِ فَنُهِيَ عَنْهَا‏.‏
+traduction: {'narrator': '', 'text': 'It was narrated from az-Zubair bin al-`Awwam that a man gave a mare called Ghamrah or Ghamra` , then he found a horse or a colt for sale which was said to be from that mare, but he was told not to buy it.'}
+grade: Sahih (Musnad authentique)
+chapitre: The Musnad of az-Zubair bin al-'Awwam
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَنْبَأَنَا سُلَيْمَانُ يَعْنِي التَّيْمِيَّ، عَنْ أَبِي عُثْمَانَ، عَنْ عَبْدِ اللَّهِ بْنِ عَامِرٍ، عَنِ الزُّبَيْرِ بْنِ الْعَوَّامِ، أَنَّ رَجُلًا، حَمَلَ عَلَى فَرَسٍ يُقَالُ لَهَا غَمْرَةُ أَوْ غَمْرَاءُ وَقَالَ فَوَجَدَ فَرَسًا أَوْ مُهْرًا يُبَاعُ فَنُسِبَتْ
+::ZOR//FICHE_AHMAD_1334::

@@ -1,0 +1,15 @@
+textid: tirmidhi:1222
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1222
+arabe: حَدَّثَنَا قُتَيْبَةُ، وَأَحْمَدُ بْنُ مَنِيعٍ، قَالَا: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: وَقَالَ قُتَيْبَةُ: يَبْلُغُ بِهِ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا يَبِيعُ حَاضِرٌ لِبَادٍ . قَالَ: وَفِي الْبَاب، عَنْ طَلْحَةَ، وَجَابِرٍ، وَأَنَسٍ، وَابْنِ عَبَّاسٍ، وَحَكِيمِ بْنِ أَبِي يَزِيدَ، عَنْ أَبِيهِ، وَعَمْرِو بْنِ عَوْفٍ الْمُزْنِ
+traduction: Narrated Abu Hurairah: That the Messenger of Allah (ﷺ) said: The dweller of the town is not to sell for the Bedouin. [He said:] There are narrations on this topic from Talhah, Jabir, Anas, Ibn 'Abbas, Hakim bin Abi Yazid from his father, 'Amr bin 'Awf Al-Muzani the grandfather of Kathir bin 'Abdullah, and a man from the Companions of the Prophet (PBUH) (ﷺ).
+grade: sahih
+chapitre: 15 - The Book on Business
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، وَأَحْمَدُ بْنُ مَنِيعٍ، قَالَا: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: وَقَالَ قُتَيْبَةُ: يَبْلُغُ بِهِ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ
+::ZOR//FICHE_TIRMIDHI_1222::

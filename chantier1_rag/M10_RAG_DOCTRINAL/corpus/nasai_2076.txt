@@ -1,0 +1,15 @@
+textid: nasai:2076
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2076
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا سُلَيْمَانُ وَهُوَ ابْنُ الْمُغِيرَةِ، قَالَ: حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، قَالَ: كُنَّا مَعَ عُمَرَ بَيْنَ مَكَّةَ وَالْمَدِينَةِ، أَخَذَ يُحَدِّثُنَا عَنْ أَهْلِ بَدْرٍ، فَقَالَ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَيُرِينَا مَصَارِعَهُمْ بِالْأَمْسِ قَالَ: هَذَا مَصْرَعُ فُلَانٍ إِنْ شَاءَ اللَّهُ غَدًا قَالَ عُمَرُ: وَالَّذِي بَعَثَهُ بِالْحَقِّ مَا أَخْطَئُوا تِيكَ فَجُعِلُوا فِي بِئْرٍ، 
+traduction: It was narrated that Anas said: We were with 'Umar between Makkah and Al-Madinah, when he strted to tell us about the people of Badr. He said: The Messenger of Allah showed us the day before where they (the disbelivers) would fall. He said: This is the place where so-and-so will fall tomorrow, if Allah wills.' 'Umar said: 'By the One Who sent him with the truth! They did not miss those places, They were placed in a well and the Prophet came to them and called out: O so-and-so, son of so-and-so! 
+grade: sahih
+chapitre: 21 - The Book of Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا سُلَيْمَانُ وَهُوَ ابْنُ الْمُغِيرَةِ، قَالَ: حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، قَالَ: كُنَّا مَعَ عُمَرَ بَيْنَ مَكَّةَ وَالْمَدِينَةِ، أَخَذَ يُحَدِّثُنَا عَنْ أَهْلِ بَدْرٍ، فَقَالَ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ
+::ZOR//FICHE_NASAI_2076::

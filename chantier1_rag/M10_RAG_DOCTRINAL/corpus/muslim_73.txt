@@ -1,0 +1,15 @@
+textid: muslim:73
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:73
+arabe: وحَدَّثَنَا الْحُلْوَانِيُّ، قَالَ: سَمِعْتُ عَفَّانَ، قَالَ: حَدَّثْتُ حَمَّادَ بْنَ سَلَمَةَ، عَنْ صَالِحٍ الْمُرِّيِّ بِحَدِيثٍ عَنْ ثَابِتٍ، فَقَالَ: «كَذَبَ» وَحَدَّثْتُ هَمَّامًا، عَنْ صَالِحٍ الْمُرِّيِّ، بِحَدِيثٍ، فَقَالَ: «كَذَبَ»
+traduction: Al-Hulwānī narrated to us, he said, I heard Affān [bin Muslim] say: ‘I narrated to Hammād bin Salamah [bin Dīnār al-Basrī], on authority of Sālih al-Murrī , a Ḥadīth on authority of Thābit [bin Aslam al-Banānī], then [Hammād] said: ‘[Sālih] lied’. I also narrated to Hammām on authority of Sālih al-Murrī a Ḥadīth then [Hammām] said: ‘[Sālih] lied’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا الْحُلْوَانِيُّ، قَالَ: سَمِعْتُ عَفَّانَ، قَالَ: حَدَّثْتُ حَمَّادَ بْنَ سَلَمَةَ، عَنْ صَالِحٍ الْمُرِّيِّ بِحَدِيثٍ عَنْ ثَابِتٍ، فَقَالَ: «كَذَبَ» وَحَدَّثْتُ هَمَّامًا، عَنْ صَالِحٍ الْمُرِّيِّ، بِحَدِيثٍ، فَقَالَ: «كَذَبَ»
+::ZOR//FICHE_MUSLIM_73::

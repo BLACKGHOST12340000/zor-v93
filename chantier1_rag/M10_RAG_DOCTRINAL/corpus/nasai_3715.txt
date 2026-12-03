@@ -1,0 +1,15 @@
+textid: nasai:3715
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3715
+arabe: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، عَنْ يَحْيَى، عَنْ فِطْرٍ، قَالَ: حَدَّثَنِي مُسْلِمُ بْنُ صُبَيْحٍ، قَالَ: سَمِعْتُ النُّعْمَانَ بْنَ بَشِيرٍ، يَقُولُ: ذَهَبَ بِي أَبِي إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُشْهِدُهُ عَلَى شَيْءٍ أَعْطَانِيهِ فَقَالَ: أَلَكَ وَلَدٌ غَيْرُهُ ؟ قَالَ: نَعَمْ، وَصَفَّ بِيَدِهِ بِكَفِّهِ أَجْمَعَ كَذَا أَلَا سَوَّيْتَ بَيْنَهُمْ .
+traduction: An-Nu'man bin Bashir said: My father took me to the Prophet to ask him to bear witness to something that he had given to me. He said: 'Do you have any other children?' He said: 'Yes.' He gestured with his hand held horizontally like this, (saying): 'Why don't you treat them all equally?'
+grade: sahih
+chapitre: 32 - The Book of Presents
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، عَنْ يَحْيَى، عَنْ فِطْرٍ، قَالَ: حَدَّثَنِي مُسْلِمُ بْنُ صُبَيْحٍ، قَالَ: سَمِعْتُ النُّعْمَانَ بْنَ بَشِيرٍ، يَقُولُ: ذَهَبَ بِي أَبِي إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُشْهِدُهُ عَلَى شَيْءٍ أَعْطَانِيهِ فَقَالَ: أَلَكَ وَلَدٌ غَيْرُهُ
+::ZOR//FICHE_NASAI_3715::

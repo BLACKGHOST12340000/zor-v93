@@ -1,0 +1,15 @@
+textid: ahmad:7
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:7
+arabe: حَدَّثَنَا أَبُو كَامِلٍ، قَالَ حَدَّثَنَا حَمَّادٌ يَعْنِي ابْنَ سَلَمَةَ، عَنِ ابْنِ أَبِي عَتِيقٍ، عَنْ أَبِيهِ، عَنْ أَبِي بَكْرٍ الصِّدِّيقِ، رَضِيَ اللَّهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ مَرْضَاةٌ لِلرَّبِّ‏.‏
+traduction: {'narrator': 'It was narrated from Abu Bakr that the prophet (ﷺ) said:', 'text': '`The siwak is cleansing to the mouth and pleasing to the Lord`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Abu Bakr as-Siddiq (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا أَبُو كَامِلٍ، قَالَ حَدَّثَنَا حَمَّادٌ يَعْنِي ابْنَ سَلَمَةَ، عَنِ ابْنِ أَبِي عَتِيقٍ، عَنْ أَبِيهِ، عَنْ أَبِي بَكْرٍ الصِّدِّيقِ، رَضِيَ اللَّهُ عَنْهُ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ مَرْضَاةٌ لِلرَّبِّ‏.‏
+::ZOR//FICHE_AHMAD_7::

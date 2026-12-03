@@ -1,0 +1,15 @@
+textid: muslim:466
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:466
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عُبَيْدُ اللهِ الْأَشْجَعِيُّ، عَنْ عَبْدِ الْمَلِكِ بْنِ أَبْجَرَ، قَالَ: سَمِعْتُ الشَّعْبِيَّ، يَقُولُ: سَمِعْتُ الْمُغِيرَةَ بْنَ شُعْبَةَ، يَقُولُ عَلَى الْمِنْبَرِ: إِنَّ مُوسَى عَلَيْهِ السَّلَامُ سَأَلَ اللهَ عَزَّ وَجَلَّ عَنْ أَخَسِّ أَهْلِ الْجَنَّةِ مِنْهَا حَظًّا، وَسَاقَ الْحَدِيثَ بِنَحْوِهِ
+traduction: Sha'bi reported he had heard al-Mughira b. Shu'ba say on the pulpit that Moses (peace be upon him) had asked Allah, Exalted and Great, about the reward of the lowest of the inhabitants of Paradise, and the remaining part of hadith is the same (as narrated) above.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا عُبَيْدُ اللهِ الْأَشْجَعِيُّ، عَنْ عَبْدِ الْمَلِكِ بْنِ أَبْجَرَ، قَالَ: سَمِعْتُ الشَّعْبِيَّ، يَقُولُ: سَمِعْتُ الْمُغِيرَةَ بْنَ شُعْبَةَ، يَقُولُ عَلَى الْمِنْبَرِ: إِنَّ مُوسَى عَلَيْهِ السَّلَامُ سَأَلَ اللهَ عَزَّ وَجَلَّ عَنْ أَخَسِّ أَهْلِ الْجَنَّةِ 
+::ZOR//FICHE_MUSLIM_466::

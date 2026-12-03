@@ -1,0 +1,15 @@
+textid: tirmidhi:3007
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3007
+arabe: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، عَنْ أَبِي طَلْحَةَ، قَالَ: رَفَعْتُ رَأْسِي يَوْمَ أُحُدٍ فَجَعَلْتُ أَنْظُرُ، وَمَا مِنْهُمْ يَوْمَئِذٍ أَحَدٌ إِلَّا يَمِيدُ تَحْتَ حَجَفَتِهِ مِنَ النُّعَاسِ، فَذَلِكَ قَوْلُهُ عَزَّ وَجَلَّ: ثُمَّ أَنْزَلَ عَلَيْكُمْ مِنْ بَعْدِ الْغَمِّ أَمَنَةً نُعَاسًا سورة آل عمران آية 154 ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ.
+traduction: Narrated Anas: that Abu Talhah said: I raised my head to look around on the Day of Uhud, and there was not one of them that day except that he was swaying under his shield due to drowsiness. Allah said about that: Then He sent down upon you - after the distress - a slumber of security (3:154).
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، عَنْ أَبِي طَلْحَةَ، قَالَ: رَفَعْتُ رَأْسِي يَوْمَ أُحُدٍ فَجَعَلْتُ أَنْظُرُ، وَمَا مِنْهُمْ يَوْمَئِذٍ أَحَدٌ إِلَّا يَمِيدُ تَحْتَ حَجَفَتِهِ مِنَ النُّعَاسِ، فَذَلِكَ قَوْل
+::ZOR//FICHE_TIRMIDHI_3007::

@@ -1,0 +1,15 @@
+textid: muslim:5046
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5046
+arabe: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَابْنُ أَبِي عُمَرَ، جَمِيعًا، عَنِ ابْنِ عُيَيْنَةَ، عَنْ أَبِي يَعْفُورٍ، بِهَذَا الْإِسْنَادِ، قَالَ أَبُو بَكْرٍ فِي رِوَايَتِهِ: سَبْعَ غَزَوَاتٍ، وقَالَ إِسْحَاقُ: سِتَّ، وقَالَ ابْنُ أَبِي عُمَرَ: سِتَّ، أَوْ سَبْعَ،
+traduction: This hadith has been narrated on the authority of Abu Ya'fur with the same chain of transmitters. Abu Bakr (one of the narrators) said seven expeditions, whereas Ishaq said six, and Ibn Umar said six or seven .
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَابْنُ أَبِي عُمَرَ، جَمِيعًا، عَنِ ابْنِ عُيَيْنَةَ، عَنْ أَبِي يَعْفُورٍ، بِهَذَا الْإِسْنَادِ، قَالَ أَبُو بَكْرٍ فِي رِوَايَتِهِ: سَبْعَ غَزَوَاتٍ، وقَالَ إِسْحَاقُ: سِتَّ، وقَالَ ابْنُ أَبِي عُمَرَ: سِتَّ، أَوْ سَب
+::ZOR//FICHE_MUSLIM_5046::

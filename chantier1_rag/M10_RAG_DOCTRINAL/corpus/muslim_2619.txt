@@ -1,0 +1,15 @@
+textid: muslim:2619
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2619
+arabe: حَدَّثَنَا سَعِيدُ بْنُ عَمْرٍو الْأَشْعَثِيُّ، وَسَهْلُ بْنُ عُثْمَانَ، وَسُوَيْدُ بْنُ سَعِيدٍ، وَحُسَيْنُ بْنُ حُرَيْثٍ، كُلُّهُمْ عَنْ مَرْوَانَ، قَالَ سَعِيدٌ: أَخْبَرَنَا مَرْوَانُ بْنُ مُعَاوِيَةَ، عَنْ عَاصِمٍ، قَالَ: سَمِعْتُ أَبَا نَضْرَةَ، يُحَدِّثُ عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، وَجَابِرِ بْنِ عَبْدِ اللهِ رَضِيَ اللهُ عَنْهُمْ، قَالَا: «سَافَرْنَا مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَيَصُومُ الصَّائِمُ، وَيُفْطِرُ الْمُفْطِرُ، فَلَا يَعِيبُ بَعْضُهُمْ عَلَى بَعْضٍ
+traduction: Abu Nadra reported Abu Sa'id al. Khudri and Jabir b. Abdullah as saying: We travelled with the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). The observer of the fast observed it, and the breaker of the fast broke it, but none of them found fault with each other.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا سَعِيدُ بْنُ عَمْرٍو الْأَشْعَثِيُّ، وَسَهْلُ بْنُ عُثْمَانَ، وَسُوَيْدُ بْنُ سَعِيدٍ، وَحُسَيْنُ بْنُ حُرَيْثٍ، كُلُّهُمْ عَنْ مَرْوَانَ، قَالَ سَعِيدٌ: أَخْبَرَنَا مَرْوَانُ بْنُ مُعَاوِيَةَ، عَنْ عَاصِمٍ، قَالَ: سَمِعْتُ أَبَا نَضْرَةَ، يُحَدِّثُ عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، وَجَاب
+::ZOR//FICHE_MUSLIM_2619::

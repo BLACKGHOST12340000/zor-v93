@@ -1,0 +1,15 @@
+textid: tirmidhi:609
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:609
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ شَرِيكٍ، عَنْ عَبْدِ اللَّهِ بْنِ عِيسَى، عَنْ ابْنِ جَبْرٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: يُجْزِئُ فِي الْوُضُوءِ رِطْلَانِ مِنْ مَاءٍ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ لَا نَعْرِفُهُ إِلَّا مِنْ حَدِيثِ شَرِيكٍ عَلَى هَذَا اللَّفْظِ، وَرَوَى شُعْبَةُ، عَنْ عَبْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ جَبْرٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ 
+traduction: Anas bin Malik narrated that : the Messenger of Allah said: The acceptable Wudu is with two Ratils of water.
+grade: sahih
+chapitre: 7 - The Book on Traveling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ شَرِيكٍ، عَنْ عَبْدِ اللَّهِ بْنِ عِيسَى، عَنْ ابْنِ جَبْرٍ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: يُجْزِئُ فِي الْوُضُوءِ رِطْلَانِ مِنْ مَاءٍ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ لَا نَعْرِفُهُ
+::ZOR//FICHE_TIRMIDHI_609::

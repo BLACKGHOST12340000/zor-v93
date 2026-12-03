@@ -1,0 +1,15 @@
+textid: muslim:3007
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3007
+arabe: وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا مُسْلِمٌ الْقُرِّيُّ، سَمِعَ ابْنَ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، يَقُولُ: «أَهَلَّ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِعُمْرَةٍ وَأَهَلَّ أَصْحَابُهُ بِحَجٍّ، فَلَمْ يَحِلَّ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَلَا مَنْ سَاقَ الْهَدْيَ مِنْ أَصْحَابِهِ، وَحَلَّ بَقِيَّتُهُمْ» فَكَانَ طَلْحَةُ بْنُ عُبَيْدِ اللهِ فِيمَنْ سَاقَ الْهَدْيَ فَلَمْ يَحِلَّ
+traduction: Muslim al-Qurri heardlbn 'Abbas (Allah be pleased with them) saying that Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) entered into the state of Ihram for Umra and his Companions for Hajj. Neither Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) nor those among his Companions who had brought sacrificial animals with them put off Ihram, whereas the rest (of the pilgrims) did so. Talha b. Ubaidullah was one of those who had brought the sacrificial animals along with them so he did not put off Ihram.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا مُسْلِمٌ الْقُرِّيُّ، سَمِعَ ابْنَ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، يَقُولُ: «أَهَلَّ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِعُمْرَةٍ وَأَهَلَّ أَصْحَابُهُ بِحَجٍّ، فَلَمْ يَحِلَّ النَّبِيُّ صَلَّى اللهُ
+::ZOR//FICHE_MUSLIM_3007::

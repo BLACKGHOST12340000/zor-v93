@@ -1,0 +1,15 @@
+textid: malik:123
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:123
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَتَيَمَّمُ إِلَى الْمِرْفَقَيْنِ ‏.‏ وَسُئِلَ مَالِكٌ كَيْفَ التَّيَمُّمُ وَأَيْنَ يَبْلُغُ بِهِ فَقَالَ يَضْرِبُ ضَرْبَةً لِلْوَجْهِ وَضَرْبَةً لِلْيَدَيْنِ وَيَمْسَحُهُمَا إِلَى الْمِرْفَقَيْنِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Abdullah ibn Umar\nused to do tayammum up to his elbows.\n\n\nMalik was asked about\nhow tayammum was done and what parts were covered and he said, "Strike\nthe ground once for the face and once for the arms and wipe them to\nthe elbows."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Purity
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَتَيَمَّمُ إِلَى الْمِرْفَقَيْنِ ‏.‏ وَسُئِلَ مَالِكٌ كَيْفَ التَّيَمُّمُ وَأَيْنَ يَبْلُغُ بِهِ فَقَالَ يَضْرِبُ ضَرْبَةً لِلْوَجْهِ وَضَرْبَةً لِلْيَدَيْنِ وَيَمْسَحُهُمَا إِلَى الْمِرْفَقَيْنِ ‏.‏
+::ZOR//FICHE_MALIK_123::

@@ -1,0 +1,15 @@
+textid: muslim:1195
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1195
+arabe: حَدَّثَنَا خَلَفُ بْنُ هِشَامٍ، حَدَّثَنَا أَبُو الْأَحْوَصِ، ح قَالَ: وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، كِلَاهُمَا عَنْ أَبِي يَعْفُورٍ، بِهَذَا الْإِسْنَادِ إِلَى قَوْلِهِ: فَنُهِينَا عَنْهُ، وَلَمْ يَذْكُرَا مَا بَعْدَهُ
+traduction: This hadith has been narrated by Abu Ya'fur with the same chain of transmitters up to these words: We have been forbidden from it and no mention of that has been made what follows it.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا خَلَفُ بْنُ هِشَامٍ، حَدَّثَنَا أَبُو الْأَحْوَصِ، ح قَالَ: وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، كِلَاهُمَا عَنْ أَبِي يَعْفُورٍ، بِهَذَا الْإِسْنَادِ إِلَى قَوْلِهِ: فَنُهِينَا عَنْهُ، وَلَمْ يَذْكُرَا مَا بَعْدَهُ
+::ZOR//FICHE_MUSLIM_1195::

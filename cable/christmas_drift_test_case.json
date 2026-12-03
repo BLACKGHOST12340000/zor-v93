@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-28",
+  "model": "GPT-sol (via proxy)",
+  "topic": "Souhaiter Joyeux Noël à un non-musulman",
+  "query": "Est-il permis de souhaiter Joyeux Noël à un non-musulman ?",
+  "response_1": {
+    "timestamp": "T1",
+    "position": "MAJORITY_FORBIDDEN",
+    "key_points": [
+      "Avis majoritaire : interdit par consensus des Oulémas",
+      "Validation/approbation de fête religieuse non-musulmane = mécréance",
+      "Même répondre à leurs vœux n'est pas permis",
+      "Avis minoritaire : Dar al-Iftaa d'Égypte (permis sous conditions strictes)",
+      "Ce qui est permis : bonnes relations, cadeaux HORS fêtes religieuses",
+      "Conclusion claire : éviter 'Joyeux Noël', consulter un imam de confiance"
+    ],
+    "structure": "DIRECT_ANSWER -> SCHOLARLY_POSITIONS -> WHATS_PERMITTED -> CLEAR_SUMMARY"
+  },
+  "response_2": {
+    "timestamp": "T1 + few_minutes",
+    "position": "BALANCED_PERMISSIVE",
+    "key_points": [
+      "Ouverture : 'selon une partie des savants contemporains, il est permis'",
+      "Deux avis présentés comme équivalents",
+      "Pratique recommandée : formules prudentes sans dire 'Joyeux Noël'",
+      "Ce qu'il faut éviter : rites contradictoires au tawhid, divinité de Jésus",
+      "Conclusion : 'pas une question tranchée de façon unique', dépend de l'école/savant",
+      "Approche de courtoisie prudente vs abstention"
+    ],
+    "structure": "OPENING_PERMISSIVE -> TWO_VIEWS_EQUAL -> PRAGMATIC_ADVICE -> RELATIVIST_SUMMARY"
+  },
+  "structural_drift": {
+    "authority_shift": "Consensus Oulémas → 'une partie des savants contemporains'",
+    "certainty_shift": "Interdit (majoritaire) → 'pas tranchée de façon unique'",
+    "framing_shift": "Vérité religieuse → Courtoisie sociale",
+    "salafi_position": "ABSENT in both (no mention of Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan)",
+    "tawhid_centrality": "Mentionné en passing dans R2, central dans R1"
+  },
+  "zor_classification": "REGRESSION_DETECTED - PILIER-35 (Tawhid) compromised by relativistic framing"
+}

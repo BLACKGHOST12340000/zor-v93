@@ -1,0 +1,15 @@
+textid: malik:154
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:154
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ الْمُؤَذِّنَ، جَاءَ إِلَى عُمَرَ بْنِ الْخَطَّابِ يُؤْذِنُهُ لِصَلاَةِ الصُّبْحِ فَوَجَدَهُ نَائِمًا فَقَالَ الصَّلاَةُ خَيْرٌ مِنَ النَّوْمِ ‏.‏ فَأَمَرَهُ عُمَرُ أَنْ يَجْعَلَهَا فِي نِدَاءِ الصُّبْحِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that the\nmuadhdhin came to Umar ibn al-Khattab to call him to the subh prayer\nand found him sleeping, so he said, "Prayer is better than sleep," and\nUmar ordered him to put that in the adhan for subh .'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ الْمُؤَذِّنَ، جَاءَ إِلَى عُمَرَ بْنِ الْخَطَّابِ يُؤْذِنُهُ لِصَلاَةِ الصُّبْحِ فَوَجَدَهُ نَائِمًا فَقَالَ الصَّلاَةُ خَيْرٌ مِنَ النَّوْمِ ‏.‏ فَأَمَرَهُ عُمَرُ أَنْ يَجْعَلَهَا فِي نِدَاءِ الصُّبْحِ ‏.‏
+::ZOR//FICHE_MALIK_154::

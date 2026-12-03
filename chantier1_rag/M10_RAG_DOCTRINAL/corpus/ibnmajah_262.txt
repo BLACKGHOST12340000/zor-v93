@@ -1,0 +1,15 @@
+textid: ibnmajah:262
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:262
+arabe: حدثنا أبو مروان العثماني محمد بن عثمان حدثنا إبراهيم بن سعد عن الزهري عن عبد الرحمن بن هرمز الأعرج أنه سمع أبا هريرة يقول والله لولا آيتان في كتاب الله تعالى ما حدثت عنه- يعني عن النبي صلى الله عليه وسلم- شيئا أبدا لولا قول الله: إن الذين يكتمون ما أنزل الله من الكتاب إلى آخر الآيتين.
+traduction: It was narrated that 'Abdur-Rahman bin Hurmuz Al-A'raj heard Abu Hurairah say: By Allah, were it not for two Verses in the Book of Allah, I would never have narrated anything from him, meaning from the Prophet (PBUH), were it not for the Words of Allah: Verily, those who conceal what Allah has sent down of the Book, and purchase a small gain therewith (of worldly things), they eat into their bellies nothing but fire. Allah will not speak to them on the Day of Resurrection, nor purify them, and t
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا أبو مروان العثماني محمد بن عثمان حدثنا إبراهيم بن سعد عن الزهري عن عبد الرحمن بن هرمز الأعرج أنه سمع أبا هريرة يقول والله لولا آيتان في كتاب الله تعالى ما حدثت عنه- يعني عن النبي صلى الله عليه وسلم- شيئا أبدا لولا قول الله: إن الذين يكتمون ما أنزل الله من الكتاب إلى آخر الآيتين.
+::ZOR//FICHE_IBNMAJAH_262::

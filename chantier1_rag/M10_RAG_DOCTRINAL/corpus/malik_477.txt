@@ -1,0 +1,15 @@
+textid: malik:477
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:477
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرِ بْنِ حَزْمٍ، ‏.‏ أَنَّ فِي الْكِتَابِ الَّذِي، كَتَبَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم لِعَمْرِو بْنِ حَزْمٍ ‏"‏ أَنْ لاَ يَمَسَّ الْقُرْآنَ إِلاَّ طَاهِرٌ.
+traduction: {'narrator': '', 'text': "Yahya related to me from Malik from Abdullah ibn Abi Bakr ibn Hazm that in a letter that the Messenger of Allah, may Allah bless him and grant him peace, sent to Amr ibn Hazm it said that no-one should touch the Qur'an unless he was pure."}
+grade: Sahih (Muwatta authentique)
+chapitre: The Qur'an
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرِ بْنِ حَزْمٍ، ‏.‏ أَنَّ فِي الْكِتَابِ الَّذِي، كَتَبَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم لِعَمْرِو بْنِ حَزْمٍ ‏"‏ أَنْ لاَ يَمَسَّ الْقُرْآنَ إِلاَّ طَاهِرٌ.
+::ZOR//FICHE_MALIK_477::

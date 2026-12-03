@@ -1,0 +1,15 @@
+textid: tirmidhi:790
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:790
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، وَعُرْوَةَ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ كَانَ يَعْتَكِفُ الْعَشْرَ الْأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى قَبَضَهُ اللَّهُ . قَالَ: وَفِي الْبَاب عَنْ أُبَيِّ بْنِ كَعْبٍ، وَأَبِي لَيْلَى، وَأَبِي سَعِيدٍ، وَأَنَسٍ، وَابْنِ عُمَرَ. قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ، وَعَائِشَةَ حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Abu Hurairah and Aishah narrated: The Prophet (PBUH) would perform I'tikaf during the last ten (days) of Ramadan until Allah took him.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، وَعُرْوَةَ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ كَانَ يَعْتَكِفُ الْعَشْرَ الْأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى قَبَضَهُ اللَّهُ . قَالَ: وَفِ
+::ZOR//FICHE_TIRMIDHI_790::

@@ -1,0 +1,15 @@
+textid: nasai:923
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:923
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ قال: حَدَّثَنَا مُحَمَّدُ بْنُ سَعْدٍ الْأَنْصَارِيُّ قال: حَدَّثَنِي مُحَمَّدُ بْنُ عَجْلَانَ، عَنْزَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ قال: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّمَا الْإِمَامُ لِيُؤْتَمَّ بِهِ فَإِذَا كَبَّرَ فَكَبِّرُوا وَإِذَا قَرَأَ فَأَنْصِتُوا قَالَ أَبُو عَبْد الرَّحْمَنِ: كَانَ الْمُخَرِّمِيُّ يَقُولُ هُوَ ثِقَةٌ يَعْنِي مُحَمَّدَ بْنَ سَعْدٍ الْأَنْصَارِيَّ.
+traduction: It was narrated that Abu Hurairah said: The Messenger of Allah (ﷺ) said: 'The Imam is appointed to be followed, so when he says the takbir, say the takbir, and when he recites, be silent.'
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ قال: حَدَّثَنَا مُحَمَّدُ بْنُ سَعْدٍ الْأَنْصَارِيُّ قال: حَدَّثَنِي مُحَمَّدُ بْنُ عَجْلَانَ، عَنْزَيْدِ بْنِ أَسْلَمَ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ قال: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّمَا الْإِ
+::ZOR//FICHE_NASAI_923::

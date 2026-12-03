@@ -1,0 +1,15 @@
+textid: muslim:397
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:397
+arabe: حَدَّثَنَا أَبُو بكْرِ بْنُ أَبِي شَيْبَةَ، وابْنُ نُميْرٍ، وأَبُو كُريْبٍ، قَالُوا: حَدَّثَنَا ابْنُ فُضَيْلٍ، ح، وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، كِلَاهُمَا عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، ح، وَحَدَّثَنَا أَبُو بكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حُسَيْنُ بْنُ عَلِيٍّ، عَنْ زاَئِدَةَ، عَنْ عَبْدِ اللهِ بْنِ ذَكْوَانَ، عَنْ عَبْدِ الرَّحْمَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ،
+traduction: This hadith has been narrated by another chain of transmitters, Abu Bakr b. Abi Shaiba, Ibn Numair, Abu Kuraib, Ibn Fudail. This hadith has also been narrated through several other chains on the authority of Abu Huraira.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بكْرِ بْنُ أَبِي شَيْبَةَ، وابْنُ نُميْرٍ، وأَبُو كُريْبٍ، قَالُوا: حَدَّثَنَا ابْنُ فُضَيْلٍ، ح، وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، كِلَاهُمَا عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ، عَنْ أَبِي زُرْعَةَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَس
+::ZOR//FICHE_MUSLIM_397::

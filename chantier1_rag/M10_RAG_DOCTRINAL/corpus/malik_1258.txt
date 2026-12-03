@@ -1,0 +1,15 @@
+textid: malik:1258
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1258
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ لِكُلِّ مُطَلَّقَةٍ مُتْعَةٌ إِلاَّ الَّتِي تُطَلَّقُ وَقَدْ فُرِضَ لَهَا صَدَاقٌ وَلَمْ تُمَسَّ فَحَسْبُهَا نِصْفُ مَا فُرِضَ لَهَا ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from\nNafi that Abdullah ibn Umar said, "Every divorced woman has\ncompensation except for the one who is divorced and is allocated a\nbride-price and has not been touched. She has half of what was\nallocated to her."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، أَنَّهُ كَانَ يَقُولُ لِكُلِّ مُطَلَّقَةٍ مُتْعَةٌ إِلاَّ الَّتِي تُطَلَّقُ وَقَدْ فُرِضَ لَهَا صَدَاقٌ وَلَمْ تُمَسَّ فَحَسْبُهَا نِصْفُ مَا فُرِضَ لَهَا ‏.‏
+::ZOR//FICHE_MALIK_1258::

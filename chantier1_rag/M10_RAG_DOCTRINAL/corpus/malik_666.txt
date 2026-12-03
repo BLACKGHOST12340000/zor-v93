@@ -1,0 +1,15 @@
+textid: malik:666
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:666
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ عَاتِكَةَ ابْنَةَ زَيْدِ بْنِ عَمْرِو بْنِ نُفَيْلٍ، - امْرَأَةَ عُمَرَ بْنِ الْخَطَّابِ - كَانَتْ تُقَبِّلُ رَأْسَ عُمَرَ بْنِ الْخَطَّابِ وَهُوَ صَائِمٌ فَلاَ يَنْهَاهَا ‏.‏
+traduction: {'narrator': '', 'text': "Yahya related to me from Malik from Yahya ibn Said that Atika\nbint Zayd ibn Amr ibn Nufayl, the wife of Umar ibn al-Khattab, used to\nkiss Umar ibn al-Khattab's head while he was fasting, and he did not\ntell her not to."}
+grade: Sahih (Muwatta authentique)
+chapitre: Fasting
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّ عَاتِكَةَ ابْنَةَ زَيْدِ بْنِ عَمْرِو بْنِ نُفَيْلٍ، - امْرَأَةَ عُمَرَ بْنِ الْخَطَّابِ - كَانَتْ تُقَبِّلُ رَأْسَ عُمَرَ بْنِ الْخَطَّابِ وَهُوَ صَائِمٌ فَلاَ يَنْهَاهَا ‏.‏
+::ZOR//FICHE_MALIK_666::

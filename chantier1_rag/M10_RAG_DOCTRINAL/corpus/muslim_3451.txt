@@ -1,0 +1,15 @@
+textid: muslim:3451
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3451
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ نُمَيْرٍ، وَإِسْحَاقُ الْحَنْظَلِيُّ، جَمِيعًا عَنِ ابْنِ عُيَيْنَةَ، قَالَ ابْنُ نُمَيْرٍ: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ أَبِي الشَّعْثَاءِ، أَنَّ ابْنَ عَبَّاسٍ، أَخْبَرَهُ «أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ تَزَوَّجَ مَيْمُونَةَ وَهُوَ مُحْرِمٌ»، زَادَ ابْنُ نُمَيْرٍ، فَحَدَّثْتُ بِهِ الزُّهْرِيَّ، فَقَالَ: أَخْبَرَنِي يَزِيدُ بْنُ الْأَصَمِّ، أَنَّهُ نَكَحَهَا وَهُوَ حَلَالٌ
+traduction: Ibn Abbas (Allah be pleased with them) reported that Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) married Maimuna in the state of Ihram. Ibn Numair made this addition: I narrated it to Zuhri and he said: Yazid b. al-Asamm (Allah be pleased with him) told me that he (the Holy Prophet (PBUH)) married her when he was not a muhrim.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَابْنُ نُمَيْرٍ، وَإِسْحَاقُ الْحَنْظَلِيُّ، جَمِيعًا عَنِ ابْنِ عُيَيْنَةَ، قَالَ ابْنُ نُمَيْرٍ: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ أَبِي الشَّعْثَاءِ، أَنَّ ابْنَ عَبَّاسٍ، أَخْبَرَهُ «أَنَّ النَّبِيَّ صَلَّى اللهُ
+::ZOR//FICHE_MUSLIM_3451::

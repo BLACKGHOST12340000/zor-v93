@@ -1,0 +1,15 @@
+textid: ahmad:626
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:626
+arabe: حَدَّثَنَا خَلَفٌ، حَدَّثَنَا خَالِدٌ، عَنْ مُطَرِّفٍ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْحَارِثِ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى أَنْ يَرْفَعَ الرَّجُلُ صَوْتَهُ بِالْقِرَاءَةِ قَبْلَ الْعِشَاءِ وَبَعْدَهَا يُغَلِّطُ أَصْحَابَهُ وَهُمْ يُصَلُّونَ‏.‏
+traduction: {'narrator': '', 'text': 'It was narrated from ‘Ali (رضي الله عنه) that The Messenger of Allah (ﷺ) forbade raising the voice when reciting Qur`an before or after Isha` and causing others to make mistakes  in recitation when praying.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا خَلَفٌ، حَدَّثَنَا خَالِدٌ، عَنْ مُطَرِّفٍ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْحَارِثِ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى أَنْ يَرْفَعَ الرَّجُلُ صَوْتَهُ بِالْقِرَاءَةِ قَبْلَ الْعِشَاءِ وَبَعْدَهَا يُغَلِّطُ أَصْحَابَهُ وَهُمْ يُصَلُّون
+::ZOR//FICHE_AHMAD_626::

@@ -1,0 +1,15 @@
+textid: muslim:90
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:90
+arabe: حَدَّثَنِي أَحْمَدُ بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنِي سُلَيْمَانُ بْنُ حَرْبٍ، عَنْ حَمَّادِ بْنِ زَيْدٍ، قَالَ: ذُكِرَ فَرْقَدٌ عِنْدَ أَيُّوبَ، فَقَالَ: «إِنَّ فَرْقَدًا لَيْسَ صَاحِبَ حَدِيثٍ
+traduction: Ahmad bin Ibrāhīm narrated to me, he said, Sulaymān bin Harb narrated to me, on authority of Hammād bin Zayd, he said, Farqad was mentioned near Ayyūb, so he said: ‘Indeed Farqad is not a companion of Ḥadīth’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَحْمَدُ بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنِي سُلَيْمَانُ بْنُ حَرْبٍ، عَنْ حَمَّادِ بْنِ زَيْدٍ، قَالَ: ذُكِرَ فَرْقَدٌ عِنْدَ أَيُّوبَ، فَقَالَ: «إِنَّ فَرْقَدًا لَيْسَ صَاحِبَ حَدِيثٍ
+::ZOR//FICHE_MUSLIM_90::

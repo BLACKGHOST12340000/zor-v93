@@ -1,0 +1,15 @@
+textid: tirmidhi:3501
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3501
+arabe: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، أَخْبَرَنَا حَيْوَةُ بْنُ شُرَيْحٍ وَهُوَ ابْنُ يَزِيدَ الْحِمْصِيُّ، عَنْ بَقِيَّةَ بْنِ الْوَلِيدِ، عَنْ مُسْلِمِ بْنِ زِيَادٍ، قَال: سَمِعْتُ أَنَسًا، يَقُولُ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ قَالَ حِينَ يُصْبِحُ اللَّهُمَّ: أَصْبَحْنَا نُشْهِدُكَ وَنُشْهِدُ حَمَلَةَ عَرْشِكَ وَمَلَائِكَتَكَ وَجَمِيعَ خَلْقِكَ بِأَنَّكَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ اللَّهُ وَحْدَكَ لَا شَرِيكَ لَكَ وَأَنَّ مُحَمَّدًا ع
+traduction: Anas narrated that the Messenger of Allah (ﷺ) said: “Whoever says in the morning: ‘O Allah we have reached morning, calling You to witness, and calling the carriers of Your Throne to witness, and Your angels, and all of Your creation, that You are Allah, none has the right to be worshipped but You, Alone, without partner, and that Muhammad (ﷺ) is Your slave and Your Messenger. (Allāhumma aṣbaḥnā nush-hiduka wa nush-hidu ḥamalata `arshika wa malā’ikataka wa jamī`a khalqika bi-annaka Allāh, lā ilā
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ، أَخْبَرَنَا حَيْوَةُ بْنُ شُرَيْحٍ وَهُوَ ابْنُ يَزِيدَ الْحِمْصِيُّ، عَنْ بَقِيَّةَ بْنِ الْوَلِيدِ، عَنْ مُسْلِمِ بْنِ زِيَادٍ، قَال: سَمِعْتُ أَنَسًا، يَقُولُ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: مَنْ قَالَ حِينَ يُصْب
+::ZOR//FICHE_TIRMIDHI_3501::

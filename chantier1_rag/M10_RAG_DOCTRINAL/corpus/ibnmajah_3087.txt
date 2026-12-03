@@ -1,0 +1,15 @@
+textid: ibnmajah:3087
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3087
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ،  وَمُحَمَّدُ بْنُ بَشَّارٍ،  وَمُحَمَّدُ بْنُ الْمُثَنَّى،  وَمُحَمَّدُ بْنُ الْوَلِيدِ، قَالُوا: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، سَمِعْتُ قَتَادَةَ، يُحَدِّثُ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: خَمْسٌ فَوَاسِقُ يُقْتَلْنَ فِي الْحِلِّ وَالْحَرَمِ: الْحَيَّةُ، وَالْغُرَابُ الْأَبْقَعُ، وَالْفَأْرَةُ، وَالْكَلْبُ الْعَقُورُ، وَالْحِدَأَةُ .
+traduction: It was narrated from ‘Aishah that the Prophet (PBUH) (ﷺ) said: “There are five vermin that might be killed whether one is in or outside the sacred precincts: the snake, the speckled crow, the mouse, the vicious dog, and the kite.”
+grade: sahih
+chapitre: 27 - The Chapter on Hajj Rituals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ،  وَمُحَمَّدُ بْنُ بَشَّارٍ،  وَمُحَمَّدُ بْنُ الْمُثَنَّى،  وَمُحَمَّدُ بْنُ الْوَلِيدِ، قَالُوا: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، سَمِعْتُ قَتَادَةَ، يُحَدِّثُ عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى
+::ZOR//FICHE_IBNMAJAH_3087::

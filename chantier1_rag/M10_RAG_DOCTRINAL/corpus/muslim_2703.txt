@@ -1,0 +1,15 @@
+textid: muslim:2703
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2703
+arabe: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي الزِّنَادِ، عَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، رَضِيَ اللهُ عَنْهُ رِوَايَةً، قَالَ: إِذَا أَصْبَحَ أَحَدُكُمْ يَوْمًا صَائِمًا، فَلَا يَرْفُثْ وَلَا يَجْهَلْ، فَإِنِ امْرُؤٌ شَاتَمَهُ أَوْ قَاتَلَهُ، فَلْيَقُلْ: إِنِّي صَائِمٌ، إِنِّي صَائِمٌ
+traduction: Abu Huraira (Allah be pleased with him) reported: When any one of you gets up in the morning in the state of fasting, he should neither use obscene language nor do any act of ignorance. And if anyone slanders him or quarrels with him, he should say: I am fasting, I am fasting.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي الزِّنَادِ، عَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، رَضِيَ اللهُ عَنْهُ رِوَايَةً، قَالَ: إِذَا أَصْبَحَ أَحَدُكُمْ يَوْمًا صَائِمًا، فَلَا يَرْفُثْ وَلَا يَجْهَلْ، فَإِنِ امْرُؤٌ شَاتَمَهُ أَوْ قَاتَلَهُ، فَلْيَقُلْ:
+::ZOR//FICHE_MUSLIM_2703::

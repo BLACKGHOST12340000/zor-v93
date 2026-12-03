@@ -1,0 +1,15 @@
+textid: nasai:4842
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4842
+arabe: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ فِي حَدِيثِهِ، عَنْ أَبِي الْأَحْوَصِ، عَنْ أَشْعَثَ، عَنْ أَبِيهِ، عَنْ رَجُلٍ مِنْ بَنِي يَرْبُوعٍ، قَالَ: أَتَيْنَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ يُكَلِّمُ النَّاسَ، فَقَامَ إِلَيْهِ نَاسٌ، فَقَالُوا: يَا رَسُولَ اللَّهِ، هَؤُلَاءِ بَنُو فُلَانٍ الَّذِينَ قَتَلُوا فُلَانًا، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تَجْنِي نَفْسٌ عَلَى أُخْرَى .
+traduction: It was narrated from Ash'ath, from his father that a man from among Banu Tha'labah bin Yarbu' said: We came to the Messenger of Allah when he was speaking to the people, and some people stood up and said: 'O Messenger of Allah, these are Banu Tha'labah who killed so and so.' The Messenger of Allah said: 'No soul is affected by the sin of another.'''
+grade: sahih
+chapitre: 46 - The Book of Oaths (qasamah), Retaliation and Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ فِي حَدِيثِهِ، عَنْ أَبِي الْأَحْوَصِ، عَنْ أَشْعَثَ، عَنْ أَبِيهِ، عَنْ رَجُلٍ مِنْ بَنِي يَرْبُوعٍ، قَالَ: أَتَيْنَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ يُكَلِّمُ النَّاسَ، فَقَامَ إِلَيْهِ نَاسٌ، فَقَالُوا: يَا رَسُولَ اللَّهِ، هَؤُلَاءِ ب
+::ZOR//FICHE_NASAI_4842::

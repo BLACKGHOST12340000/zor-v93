@@ -1,0 +1,15 @@
+textid: malik:177
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:177
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّهُ قَالَ قُمْتُ وَرَاءَ أَبِي بَكْرٍ وَعُمَرَ وَعُثْمَانَ فَكُلُّهُمْ كَانَ لاَ يَقْرَأُ ‏{‏بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ‏}‏ إِذَا افْتَتَحَ الصَّلاَةَ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Humayd at-Tawil that Anas ibn\nMalik said, "I stood behind Abu Bakr and Umar and Uthman and none of\nthem used to recite \'In the name of Allah, the Merciful, the\nCompassionate\' when they began the prayer."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّهُ قَالَ قُمْتُ وَرَاءَ أَبِي بَكْرٍ وَعُمَرَ وَعُثْمَانَ فَكُلُّهُمْ كَانَ لاَ يَقْرَأُ ‏{‏بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ ‏}‏ إِذَا افْتَتَحَ الصَّلاَةَ ‏.‏
+::ZOR//FICHE_MALIK_177::

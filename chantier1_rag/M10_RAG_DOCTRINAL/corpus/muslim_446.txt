@@ -1,0 +1,15 @@
+textid: muslim:446
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:446
+arabe: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، قَالَ: قَامَ فِينَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِأَرْبَعِ كَلِمَاتٍ، ثُمَّ ذَكَرَ بِمِثْلِ حَدِيثِ أَبِي مُعَاوِيَةَ، وَلَمْ يَذْكُرْ: «مِنْ خَلْقِهِ» وَقَالَ: حِجَابُهُ النُّورُ
+traduction: A'mash has narrated this hadith on the same authority and said: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was standing amongst us and he told us four things. He then narrated the hadith like the one reported by Abu Mua'wiya, but did not mention the words His creation and said: His veil is the light.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، قَالَ: قَامَ فِينَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِأَرْبَعِ كَلِمَاتٍ، ثُمَّ ذَكَرَ بِمِثْلِ حَدِيثِ أَبِي مُعَاوِيَةَ، وَلَمْ يَذْكُرْ: «مِنْ خَلْقِهِ» وَقَالَ: حِجَابُهُ النُّورُ
+::ZOR//FICHE_MUSLIM_446::

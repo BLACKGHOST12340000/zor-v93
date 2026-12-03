@@ -1,0 +1,15 @@
+textid: muslim:0
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:0
+arabe: الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالْعَاقِبَةُ لِلْمُتَّقِينَ، وَصَلَّى الله عَلَى مُحَمَّدٍ خَاتَمِ النَّبِيِّينَ، وَعَلَى جَمِيعِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ «أَمَّا بَعْدُ، فَإِنَّكَ يَرْحَمُكَ اللهُ بِتَوْفِيقِ خَالِقِكَ، ذَكَرْتَ أَنَّكَ هَمَمْتَ بِالْفَحْصِ عَنْ تَعَرُّفِ جُمْلَةِ الْأَخْبَارِ الْمَأْثُورَةِ عَنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي سُنَنِ الدِّينِ وَأَحْكَامِهِ، وَمَا كَانَ مِنْهَا فِي الثَّوَابِ وَالْعِقَابِ، وَالتَّرْغِيبِ وَالتَّرْهِيبِ، وَغَيْر
+traduction: In the Name of Allah, the Merciful, the Beneficent - All praise is due to Allah, Lord of the worlds, and the [praiseworthy] end is for those who fear Him; and may Allah send blessings upon Muhammad, seal of the Prophets, and upon all the Prophets and Messengers. As for what follows: Indeed you mentioned, may Allah have mercy on you, by the guidance of your Creator, that you were interested in an examination of what is known of all the transmitted reports on authority of the Messenger of Allah, p
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ، وَالْعَاقِبَةُ لِلْمُتَّقِينَ، وَصَلَّى الله عَلَى مُحَمَّدٍ خَاتَمِ النَّبِيِّينَ، وَعَلَى جَمِيعِ الْأَنْبِيَاءِ وَالْمُرْسَلِينَ «أَمَّا بَعْدُ، فَإِنَّكَ يَرْحَمُكَ اللهُ بِتَوْفِيقِ خَالِقِكَ، ذَكَرْتَ أَنَّكَ هَمَمْتَ بِالْفَحْصِ عَنْ تَعَرُّفِ جُمْلَةِ ا
+::ZOR//FICHE_MUSLIM_0::

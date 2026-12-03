@@ -1,0 +1,15 @@
+textid: ibnmajah:3544
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3544
+arabe: حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ يَعْلَى بْنِ عَطَاءٍ، عَنْ رَجُلٍ مِنْ آلِ الشَّرِيدِ يُقَالُ لَهُ عَمْرٌو، عَنْ أَبِيهِ، قَالَ: كَانَ فِي وَفْدِ ثَقِيفٍ رَجُلٌ مَجْذُومٌ، فَأَرْسَلَ إِلَيْهِ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: ارْجِعْ فَقَدْ بَايَعْنَاكَ .
+traduction: It was narrated from a man from the family of Sharid whose name was ‘Amr, that his father said: “There was a leper among the delegation of Thaqif. The Prophet (PBUH) (ﷺ) sent word to him: ‘Go back, for we have accepted your oath of allegiance.’”
+grade: sahih
+chapitre: 33 - The Chapter on Medicine
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَمْرُو بْنُ رَافِعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ يَعْلَى بْنِ عَطَاءٍ، عَنْ رَجُلٍ مِنْ آلِ الشَّرِيدِ يُقَالُ لَهُ عَمْرٌو، عَنْ أَبِيهِ، قَالَ: كَانَ فِي وَفْدِ ثَقِيفٍ رَجُلٌ مَجْذُومٌ، فَأَرْسَلَ إِلَيْهِ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: ارْجِعْ فَقَدْ بَايَعْنَاكَ .
+::ZOR//FICHE_IBNMAJAH_3544::

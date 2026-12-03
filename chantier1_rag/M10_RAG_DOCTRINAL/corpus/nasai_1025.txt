@@ -1,0 +1,15 @@
+textid: nasai:1025
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1025
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قال: أَنْبَأَنَا إِسْمَاعِيلُ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ نَصْرِ بْنِ عَاصِمٍ اللَّيْثِيِّ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ، قال: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَرْفَعُ يَدَيْهِ إِذَا كَبَّرَ وَإِذَا رَكَعَ وَإِذَا رَفَعَ رَأْسَهُ مِنَ الرُّكُوعِ حَتَّى بَلَغَتَا فُرُوعَ أُذُنَيْهِ .
+traduction: It was narrated that Malik bin Al-Huwairith said: I saw the Messenger of Allah (ﷺ) raise his hands until they reached the highest part of his ears, when he said the takbir, when he bowed and when he raised his head from bowing.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قال: أَنْبَأَنَا إِسْمَاعِيلُ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ نَصْرِ بْنِ عَاصِمٍ اللَّيْثِيِّ، عَنْ مَالِكِ بْنِ الْحُوَيْرِثِ، قال: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَرْفَعُ يَدَيْهِ إِذَا كَبَّرَ وَإِذَا رَكَعَ وَإِذَا رَفَعَ رَأْسَهُ
+::ZOR//FICHE_NASAI_1025::

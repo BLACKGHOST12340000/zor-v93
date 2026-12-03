@@ -1,0 +1,15 @@
+textid: tirmidhi:1032
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1032
+arabe: حَدَّثَنَا أَبُو عَمَّارٍ الْحُسَيْنُ بْنُ حُرَيْثٍ، حَدَّثَنَا مُحَمَّدُ بْنُ يَزِيدَ الْوَاسِطِيُّ، عَنْ إِسْمَاعِيل بْنِ مُسْلِمٍ الْمَكِّيِّ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الطِّفْلُ لَا يُصَلَّى عَلَيْهِ، وَلَا يَرِثُ وَلَا يُورَثُ حَتَّى يَسْتَهِلَّ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ قَدِ اضْطَرَبَ النَّاسُ فِيهِ، فَرَوَاهُ بَعْضُهُمْ عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَر
+traduction: Jabir narrated that: The Prophet (PBUH) said: The child is not prayed over, nor does he inherit, nor is he inherited from until one is sure he was alive at birth.
+grade: sahih
+chapitre: 11 - The Book on Jana`iz (Funerals)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو عَمَّارٍ الْحُسَيْنُ بْنُ حُرَيْثٍ، حَدَّثَنَا مُحَمَّدُ بْنُ يَزِيدَ الْوَاسِطِيُّ، عَنْ إِسْمَاعِيل بْنِ مُسْلِمٍ الْمَكِّيِّ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الطِّفْلُ لَا يُصَلَّى عَلَيْهِ، وَلَا يَرِثُ وَلَا يُورَث
+::ZOR//FICHE_TIRMIDHI_1032::

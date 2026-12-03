@@ -1,0 +1,15 @@
+textid: tirmidhi:1782
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1782
+arabe: حَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ حُمْرَانَ، عَنْ أَبِي سَعِيدٍ وَهُوَ عَبْدُ اللَّهِ بْنُ بُسْرٍ، قَال: سَمِعْتُ أَبَا كَبْشَةَ الْأَنْمَارِيَّ يَقُولُ: كَانَتْ كِمَامُ أَصْحَابِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بُطْحًا قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ مُنْكَرٌ، وَعَبْدُ اللَّهِ بْنُ بُسْرٍ بَصْرِيٌّ هُوَ ضَعِيفٌ عِنْدَ أَهْلِ الْحَدِيثِ ضَعَّفَهُ يَحْيَى بْنُ سَعِيدٍ وَغَيْرُهُ، وَبُطْحٌ يَعْنِي وَاسِعَةً.
+traduction: Narrated Abu Sa'eed - who is 'Abdullah bin Busr: I heard Abu Kabshah Al-Anmari saying: 'The Kimam (caps) of the Companions of the Messenger of Allah (ﷺ) were Buthan (stretched over the head).' [Abu 'Eisa said:] This Hadith is Munkar, 'Abdullah bin Busr is from Al-Basrah, and he is weak according to the people of Hadith. Yahya bin Sa'eed and others graded him weak. Buthun means expansive.
+grade: sahih
+chapitre: 25 - The Book on Clothing
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ حُمْرَانَ، عَنْ أَبِي سَعِيدٍ وَهُوَ عَبْدُ اللَّهِ بْنُ بُسْرٍ، قَال: سَمِعْتُ أَبَا كَبْشَةَ الْأَنْمَارِيَّ يَقُولُ: كَانَتْ كِمَامُ أَصْحَابِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بُطْحًا قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ
+::ZOR//FICHE_TIRMIDHI_1782::

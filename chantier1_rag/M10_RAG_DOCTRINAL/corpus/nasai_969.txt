@@ -1,0 +1,15 @@
+textid: nasai:969
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:969
+arabe: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ سُلَيْمٍ وَهُوَ ابْنُ أَخْضَرَ، عَنِ التَّيْمِيِّ، قال: حَدَّثَنِي بَكْرُ بْنُ عَبْدِ اللَّهِ الْمُزَنِيُّ، عَنْ أَبِي رَافِعٍ، قال: صَلَّيْتُ خَلْفَ أَبِي هُرَيْرَةَ صَلَاةَ الْعِشَاءِ يَعْنِي الْعَتَمَةَ فَقَرَأَ سُورَةَ إِذَا السَّمَاءُ انْشَقَّتْ فَسَجَدَ فِيهَا فَلَمَّا فَرَغَ قُلْتُ: يَا أَبَا هُرَيْرَةَ هَذِهِ يَعْنِي سَجْدَةً مَا كُنَّا نَسْجُدُهَا قَالَ: سَجَدَ بِهَا أَبُو الْقَاسِمِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَنَا خَلْفَهُ فَلَا أَزَ
+traduction: It was narrated that Abu Rafi' said: I prayed Isha' prayer- meaning Al-'Atamah behind Abu Hurairah and he recited: 'When the heaven is split asunder' and prostrated during it. When he had finished praying, I said: 'O Abu Hurairah, (this is) a prostration that we are not used to.' He said: 'Abu Al-Qasim (ﷺ) did this prostration and I was (praying) behind him, and I will continue to do this prostration until I meet Abu Al-Qasim.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ سُلَيْمٍ وَهُوَ ابْنُ أَخْضَرَ، عَنِ التَّيْمِيِّ، قال: حَدَّثَنِي بَكْرُ بْنُ عَبْدِ اللَّهِ الْمُزَنِيُّ، عَنْ أَبِي رَافِعٍ، قال: صَلَّيْتُ خَلْفَ أَبِي هُرَيْرَةَ صَلَاةَ الْعِشَاءِ يَعْنِي الْعَتَمَةَ فَقَرَأَ سُورَةَ إِذَا السَّمَاءُ انْشَقَّتْ فَسَجَ
+::ZOR//FICHE_NASAI_969::

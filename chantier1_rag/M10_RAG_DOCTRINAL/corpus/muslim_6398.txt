@@ -1,0 +1,15 @@
+textid: muslim:6398
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6398
+arabe: حَدَّثَنِي عَبْدُ اللهِ بْنُ جَعْفَرِ بْنِ يَحْيَى بْنِ خَالِدٍ، أَخْبَرَنَا مَعْنٌ، أَخْبَرَنَا مَالِكٌ، ح وَحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، كِلَاهُمَا عَنِ الزُّهْرِيِّ، عَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ بِهَذَا الْحَدِيثِ، غَيْرَ أَنَّ مَالِكًا، انْتَهَى حَدِيثُهُ عِنْدَ انْقِضَاءِ قَوْلِ أَبِي هُرَيْرَةَ، وَلَمْ يَذْكُرْ فِي حَدِيثِهِ الرِّوَايَةَ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ «مَنْ يَبْسُطْ ثَوْبَهُ» إِلَى آخِرِه
+traduction: This hadith has been transmitted on the authority of Abu Huraira but with the variation that the hadith transmitted on the authority of Malik conclude with the words of Abu Huraira and there is no mention of a transmission of these from Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ): who spreads his cloth, to the end.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عَبْدُ اللهِ بْنُ جَعْفَرِ بْنِ يَحْيَى بْنِ خَالِدٍ، أَخْبَرَنَا مَعْنٌ، أَخْبَرَنَا مَالِكٌ، ح وَحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، كِلَاهُمَا عَنِ الزُّهْرِيِّ، عَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ بِهَذَا الْحَدِيثِ، غَيْرَ أَنَّ 
+::ZOR//FICHE_MUSLIM_6398::

@@ -1,0 +1,15 @@
+textid: tirmidhi:2920
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2920
+arabe: حَدَّثَنَا حَدَّثَنَا صَالِحُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَبِي لُبَابَةَ، قَالَ: قَالَتْ عَائِشَةُ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يَنَامُ عَلَى فِرَاشِهِ حَتَّى يَقْرَأَ بَنِي إِسْرَائِيلَ، وَالزُّمَرَ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ، وَأَبُو لُبَابَةَ شَيْخٌ بَصْرِيٌّ، قَدْ رَوَى عَنْهُ حَمَّادُ بْنُ زَيْدٍ غَيْرَ حَدِيثٍ وَيُقَالُ اسْمُهُ مَرْوَانُ، أَخْبَرَنِي بِذَلِكَ مُحَمَّدُ بْنُ إِسْمَاعِيل فِي كِتَابِ التَّارِيخِ
+traduction: Narrated 'Aishah: The Prophet (PBUH) (ﷺ) would not sleep until he recited Surat Bani Isra'il and Az-Zumar.
+grade: sahih
+chapitre: 46 - Chapter on The Virtues of the Qur`an
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا حَدَّثَنَا صَالِحُ بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ أَبِي لُبَابَةَ، قَالَ: قَالَتْ عَائِشَةُ كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يَنَامُ عَلَى فِرَاشِهِ حَتَّى يَقْرَأَ بَنِي إِسْرَائِيلَ، وَالزُّمَرَ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ
+::ZOR//FICHE_TIRMIDHI_2920::

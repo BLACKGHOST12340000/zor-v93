@@ -1,0 +1,15 @@
+textid: ibnmajah:1899
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1899
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا عَوْفٌ، عَنْ ثُمَامَةَ بْنِ عَبْدِ اللَّهِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَرَّ بِبَعْضِ الْمَدِينَةِ، فَإِذَا هُوَ بِجَوَارٍ يَضْرِبْنَ بِدُفِّهِنَّ وَيَتَغَنَّيْنَ وَيَقُلْنَ: نَحْنُ جَوَارٍ مِنْ بَنِي النَّجَّارِ يَا حَبَّذَا مُحَمَّدٌ مِنْ جَارِ فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَعْلَمُ اللَّهُ إِنِّي لَأُحِبُّكُنَّ .
+traduction: It was narrated from Anas bin Malik: that the Prophet (PBUH) passed by some part of Al-Madinah and saw some girls beating their Daff And singing, saying: “We are girls from Banu Najjar what an excellent neighbor is Muhammad.” The Prophet (PBUH) said: “Allah knows that you are dear to me.”
+grade: sahih
+chapitre: 11 - The Chapter on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، حَدَّثَنَا عَوْفٌ، عَنْ ثُمَامَةَ بْنِ عَبْدِ اللَّهِ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَرَّ بِبَعْضِ الْمَدِينَةِ، فَإِذَا هُوَ بِجَوَارٍ يَضْرِبْنَ بِدُفِّهِنَّ وَيَتَغَنَّيْنَ وَيَقُلْنَ
+::ZOR//FICHE_IBNMAJAH_1899::

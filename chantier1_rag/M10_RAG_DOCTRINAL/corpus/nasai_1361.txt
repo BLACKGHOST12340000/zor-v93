@@ -1,0 +1,15 @@
+textid: nasai:1361
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1361
+arabe: أَخْبَرَنَا أَبُو حَفْصٍ عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا الْأَعْمَشُ، عَنْ عُمَارَةَ، عَنِ الْأَسْوَدِ، قَالَ: قَالَ عَبْدُ اللَّهِ: لَا يَجْعَلَنَّ أَحَدُكُمْ لِلشَّيْطَانِ مِنْ نَفْسِهِ جُزْءًا يَرَى أَنَّ حَتْمًا عَلَيْهِ أَنْ لَا يَنْصَرِفَ إِلَّا عَنْ يَمِينِهِ، لَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَكْثَرَ انْصِرَافِهِ عَنْ يَسَارِهِ .
+traduction: It was narrated that Al-Aswad said: Abdullah said: 'No one among you should allow the Shaitan to give him wrong ideas by making him believe that he can only leave after praying by moving to his right, because I saw the Messenger of Allah (ﷺ) usually departing to the left.'
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو حَفْصٍ عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا الْأَعْمَشُ، عَنْ عُمَارَةَ، عَنِ الْأَسْوَدِ، قَالَ: قَالَ عَبْدُ اللَّهِ: لَا يَجْعَلَنَّ أَحَدُكُمْ لِلشَّيْطَانِ مِنْ نَفْسِهِ جُزْءًا يَرَى أَنَّ حَتْمًا عَلَيْهِ أَنْ لَا يَنْصَرِفَ إِلَّا عَنْ يَمِينِه
+::ZOR//FICHE_NASAI_1361::

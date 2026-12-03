@@ -1,0 +1,15 @@
+textid: tirmidhi:2307
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2307
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ ، يَعْنِي الْمَوْتَ، قَالَ: وَفِي الْبَابِ عَنْ أَبِي سَعِيدٍ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ.
+traduction: Abu Hurairah narrated that the Messenger of Allah (s.a.w) said: Increase in remembrance of the severer of pleasures. Meaning death.
+grade: sahih
+chapitre: 37 - Chapter on Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَكْثِرُوا ذِكْرَ هَاذِمِ اللَّذَّاتِ ، يَعْنِي الْمَوْتَ، قَالَ: وَفِي الْبَابِ عَنْ أَبِي 
+::ZOR//FICHE_TIRMIDHI_2307::

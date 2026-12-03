@@ -1,0 +1,15 @@
+textid: nasai:1005
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1005
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا عِيسَى بْنُ يُونُسَ، عَنِ الْأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ، قال: إِنِّي لَأَعْرِفُ النَّظَائِرَ الَّتِي كَانَ يَقْرَأُ بِهِنَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عِشْرِينَ سُورَةً فِي عَشْرِ رَكَعَاتٍ، ثُمَّ أَخَذَ بِيَدِ عَلْقَمَةَ فَدَخَلَ، ثُمَّ خَرَجَ إِلَيْنَا عَلْقَمَةُ فَسَأَلْنَاهُ فَأَخْبَرَنَا بِهِنَّ .
+traduction: It was narrated that 'Abdullah said: I know the similar surahs that the Messenger of Allah (ﷺ) used to recite, twenty surahs in ten rak'ahs. Then he took 'Alqamah's hand and went in, then 'Alqamah came out and we asked him and he told us what they were.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا عِيسَى بْنُ يُونُسَ، عَنِ الْأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ، قال: إِنِّي لَأَعْرِفُ النَّظَائِرَ الَّتِي كَانَ يَقْرَأُ بِهِنَّ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عِشْرِينَ سُورَةً فِي عَشْرِ رَكَعَاتٍ، ثُمَّ أَخَذ
+::ZOR//FICHE_NASAI_1005::

@@ -1,0 +1,15 @@
+textid: muslim:2612
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2612
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، جَمِيعًا عَنْ مُحَمَّدِ بْنِ جَعْفَرٍ، قَالَ أَبُو بَكْرٍ: حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ سَعْدٍ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ الْحَسَنِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ رَضِيَ اللهُ عَنْهُمَا، قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي سَفَرٍ، فَرَأَى رَجُلًا قَدِ اجْتَمَعَ النَّاسُ عَلَيْهِ، وَقَدْ ظُلِّلَ عَلَيْهِ، فَقَالَ: «مَا ل
+traduction: Jabir b. 'Abdullah (Allah be pleased with both of them) reported that in the course of a journey Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) saw a man, people crowding around him and providing him a shade. Upon this he (the Holy Prophet (PBUH)) said: What is the matter with him? They said: He is a person observing fast. Whereupon the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: It is no righteousness that you fast on journey.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، جَمِيعًا عَنْ مُحَمَّدِ بْنِ جَعْفَرٍ، قَالَ أَبُو بَكْرٍ: حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ سَعْدٍ، عَنْ مُحَمَّدِ بْنِ عَمْرِو بْنِ الْحَسَنِ، عَنْ جَابِرِ بْن
+::ZOR//FICHE_MUSLIM_2612::

@@ -1,0 +1,15 @@
+textid: ibnmajah:3209
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3209
+arabe: حَدَّثَنَا عَمْرُو بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا وَكِيعٌ، عَنْ شَرِيكٍ، عَنْ حَجَّاجِ بْنِ أَرْطَاةَ، عَنْ الْقَاسِمِ بْنِ أَبِي بَزَّةَ، عَنْسُلَيْمَانَ الْيَشْكُرِيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: نُهِينَا عَنْ صَيْدِ كَلْبِهِمْ، وَطَائِرِهِمْ ، يَعْنِي الْمَجُوسَ.
+traduction: It was narrated that Jabir bin ‘Abdullah said: “We were forbidden (to eat) the game caught by their dogs and birds – meaning the Zoroastrians.”
+grade: sahih
+chapitre: 30 - The Chapter on Hunting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَمْرُو بْنُ عَبْدِ اللَّهِ، حَدَّثَنَا وَكِيعٌ، عَنْ شَرِيكٍ، عَنْ حَجَّاجِ بْنِ أَرْطَاةَ، عَنْ الْقَاسِمِ بْنِ أَبِي بَزَّةَ، عَنْسُلَيْمَانَ الْيَشْكُرِيِّ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: نُهِينَا عَنْ صَيْدِ كَلْبِهِمْ، وَطَائِرِهِمْ ، يَعْنِي الْمَجُوسَ.
+::ZOR//FICHE_IBNMAJAH_3209::

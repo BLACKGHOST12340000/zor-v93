@@ -1,0 +1,15 @@
+textid: tirmidhi:2382
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2382
+arabe: حَدَّثَنَا سُوَيْدُ بْنُ نَصْرٍ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، أَخْبَرَنَا حَيْوَةُ بْنُ شُرَيْحٍ، أَخْبَرَنِي الْوَلِيدُ بْنُ أَبِي الْوَلِيدِ أَبُو عُثْمَانَ الْمَدَائِنِيُّ، أَنَّ عُقْبَةَ بْنَ مُسْلِمٍ حَدَّثَهُ، أَنَّ شُفَيًّا الْأَصْبَحِيَّ حَدَّثَهُ، أَنَّهُ دَخَلَ الْمَدِينَةَ فَإِذَا هُوَ بِرَجُلٍ قَدِ اجْتَمَعَ عَلَيْهِ النَّاسُ، فَقَالَ: مَنْ هَذَا ؟ فَقَالُوا: أَبُو هُرَيْرَةَ، فَدَنَوْتُ مِنْهُ حَتَّى قَعَدْتُ بَيْنَ يَدَيْهِ وَهُوَ يُحَدِّثُ النَّاسَ، فَلَمَّا سَكَت
+traduction: Al-Walid bin Abi Al-Wald abu 'Utthman Al-Mada'ini narrated that 'Uqbah bin Muslim narrated to him, that shufaiy Al-Asbahi narrated that he entered Al-Madinah and saw a man around whom the people had gathered. He asked: Who is this? They said: Abu Hurairah. (He said):So I got close to him until I was sitting in front of him as he was narrating to the people. When he was silent and alone, I said to him: I ask youabsolute truth if you would narrate to me a Hadith which you heard from the Messenger 
+grade: sahih
+chapitre: 37 - Chapter on Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا سُوَيْدُ بْنُ نَصْرٍ، أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، أَخْبَرَنَا حَيْوَةُ بْنُ شُرَيْحٍ، أَخْبَرَنِي الْوَلِيدُ بْنُ أَبِي الْوَلِيدِ أَبُو عُثْمَانَ الْمَدَائِنِيُّ، أَنَّ عُقْبَةَ بْنَ مُسْلِمٍ حَدَّثَهُ، أَنَّ شُفَيًّا الْأَصْبَحِيَّ حَدَّثَهُ، أَنَّهُ دَخَلَ الْمَدِينَة
+::ZOR//FICHE_TIRMIDHI_2382::

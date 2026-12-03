@@ -1,0 +1,15 @@
+textid: muslim:5558
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5558
+arabe: حَدَّثَنَا هَارُونُ بْنُ مَعْرُوفٍ حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ عَنْ الْأَوْزَاعِيِّ عَنْ إِسْحَقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ رَأَيْتُ فِي يَدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْمِيسَمَ وَهُوَ يَسِمُ إِبِلَ الصَّدَقَةِ
+traduction: Anas b. Malik reported: I saw in the hand of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) an instrument for cauterisation and he was cauterising the caracia collected as Zakat.
+grade: sahih
+chapitre: 38 - The Book of Clothes and Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا هَارُونُ بْنُ مَعْرُوفٍ حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ عَنْ الْأَوْزَاعِيِّ عَنْ إِسْحَقَ بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ رَأَيْتُ فِي يَدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْمِيسَمَ وَهُوَ يَسِمُ إِبِلَ الصَّدَقَةِ
+::ZOR//FICHE_MUSLIM_5558::

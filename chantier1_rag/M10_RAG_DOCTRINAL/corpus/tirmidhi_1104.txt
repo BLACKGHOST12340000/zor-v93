@@ -1,0 +1,15 @@
+textid: tirmidhi:1104
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1104
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا غُنْدَرٌ مُحَمَّدُ بْنُ جَعْفَرٍ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ نَحْوَهُ، وَلَمْ يَرْفَعْهُ وَهَذَا أَصَحُّ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَيْرُ مَحْفُوظٍ لَا نَعْلَمُ أَحَدًا رَفَعَهُ، إِلَّا مَا رُوِيَ عَنْ عَبْدِ الْأَعْلَى، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ مَرْفُوعًا، وَرُوِي عَنْ عَبْدِ الْأَعْلَى، عَنْ سَعِيدٍ هَذَا الْحَدِيثُ مَوْقُوفًا، وَالصَّحِيحُ مَا رُوِيَ عَنْ ابْنِ عَبَّاسٍ، قَوْلُهُ: لَا نِكَاحَ إِلَّا بِبَيِّنَةٍ، هَكَذَا رَوَى أَصْحَابُ قَت
+traduction: (Another chain) from Sa'eed bin Abi Arubah, with similar (narration), : And he did not narrate it in Marfu form, and this is more correct.
+grade: sahih
+chapitre: 12 - The Book on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا غُنْدَرٌ مُحَمَّدُ بْنُ جَعْفَرٍ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ نَحْوَهُ، وَلَمْ يَرْفَعْهُ وَهَذَا أَصَحُّ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَيْرُ مَحْفُوظٍ لَا نَعْلَمُ أَحَدًا رَفَعَهُ، إِلَّا مَا رُوِيَ عَنْ عَبْدِ الْأَعْلَى، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ 
+::ZOR//FICHE_TIRMIDHI_1104::

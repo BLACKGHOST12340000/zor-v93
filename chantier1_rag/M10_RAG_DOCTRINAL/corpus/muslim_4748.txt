@@ -1,0 +1,15 @@
+textid: muslim:4748
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4748
+arabe: وحَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا ابْنُ عُيَيْنَةَ، عَنْ أَبِي الزِّنَادِ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ: «وَمَنْ يَعْصِ الْأَمِيرَ فَقَدْ عَصَانِي
+traduction: Same as Hadees 4747
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا ابْنُ عُيَيْنَةَ، عَنْ أَبِي الزِّنَادِ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ: «وَمَنْ يَعْصِ الْأَمِيرَ فَقَدْ عَصَانِي
+::ZOR//FICHE_MUSLIM_4748::

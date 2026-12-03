@@ -1,0 +1,15 @@
+textid: nasai:1248
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1248
+arabe: أخبرنا سويد بن نصر قال أنبأنا عبد الله عن بن عون عن إبراهيم قال: كانوا يقولون إذا أوهم يتحرى الصواب ثم يسجد سجدتين .
+traduction: It was narrated that Ibrahim said: They used to say: 'If one is not sure of what he estimates is correct, then prostrate twice.'
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا سويد بن نصر قال أنبأنا عبد الله عن بن عون عن إبراهيم قال: كانوا يقولون إذا أوهم يتحرى الصواب ثم يسجد سجدتين .
+::ZOR//FICHE_NASAI_1248::

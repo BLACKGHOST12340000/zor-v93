@@ -1,0 +1,15 @@
+textid: muslim:119
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:119
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، قَالَا: حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، قَالَ: حَدَّثَنِي غَيْرُ وَاحِدٍ لَقِيَ ذَاكَ الْوَفْدَ، وَذَكَرَ أَبَا نَضْرَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ وَفْدَ عَبْدِ الْقَيْسِ لَمَّا قَدِمُوا عَلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمِثْلِ حَدِيثِ ابْنِ عُلَيَّةَ، غَيْرَ أَنَّ فِيهِ «وَتَذِيفُونَ فِيهِ مِنَ الْقُطَيْعَاءِ، أَوِ التَّمْرِ وَالْمَاءِ»، وَلَمْ يَقُلْ: قَالَ سَعِيدٌ، أَوْ قَا
+traduction: The above hadith has been mentioned with a different chain and slightly different wording.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، قَالَا: حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، قَالَ: حَدَّثَنِي غَيْرُ وَاحِدٍ لَقِيَ ذَاكَ الْوَفْدَ، وَذَكَرَ أَبَا نَضْرَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ وَفْدَ عَبْدِ الْقَيْسِ لَمَّا قَدِمُوا عَلَى رَسُول
+::ZOR//FICHE_MUSLIM_119::

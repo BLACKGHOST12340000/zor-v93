@@ -1,0 +1,15 @@
+textid: ahmad:153
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:153
+arabe: حَدَّثَنَا عَمْرُو بْنُ الْهَيْثَمِ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، عَنْ عُمَرَ، قَالَ لَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَلْتَوِي مَا يَجِدُ مَا يَمْلَأُ بِهِ بَطْنَهُ مِنْ الدَّقَلِ‏.‏
+traduction: {'narrator': 'It was narrated that ʼUmar said:', 'text': 'I saw the Messenger of Allah ﷺ feeling the pain of hunger and not being able to find enough to fill his stomach of inferior quality dates.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَمْرُو بْنُ الْهَيْثَمِ، حَدَّثَنَا شُعْبَةُ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنِ النُّعْمَانِ بْنِ بَشِيرٍ، عَنْ عُمَرَ، قَالَ لَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَلْتَوِي مَا يَجِدُ مَا يَمْلَأُ بِهِ بَطْنَهُ مِنْ الدَّقَلِ‏.‏
+::ZOR//FICHE_AHMAD_153::

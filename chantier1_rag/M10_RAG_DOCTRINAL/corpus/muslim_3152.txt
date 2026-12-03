@@ -1,0 +1,15 @@
+textid: muslim:3152
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3152
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ هِشَامٍ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَنَسِ بْنِ مَالِكٍ: «أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَتَى مِنًى، فَأَتَى الْجَمْرَةَ فَرَمَاهَا، ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ، ثُمَّ قَالَ لِلْحَلَّاقِ خُذْ وَأَشَارَ إِلَى جَانِبِهِ الْأَيْمَنِ، ثُمَّ الْأَيْسَرِ، ثُمَّ جَعَلَ يُعْطِيهِ النَّاسَ»
+traduction: Anas b. Malik (Allah be pleased wish him) reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) came to Mina; he went to the Jamra and threw pebbles at it, after which he went to his lodging in Mina, and sacrificed the animal. He then called for a barber and, turning his right side to him, let him shave him; after which he tiimed his left side. He then gave (these hair) to the people.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا حَفْصُ بْنُ غِيَاثٍ، عَنْ هِشَامٍ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَنَسِ بْنِ مَالِكٍ: «أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَتَى مِنًى، فَأَتَى الْجَمْرَةَ فَرَمَاهَا، ثُمَّ أَتَى مَنْزِلَهُ بِمِنًى وَنَحَرَ، ثُمَّ قَالَ لِلْحَلَّاقِ 
+::ZOR//FICHE_MUSLIM_3152::

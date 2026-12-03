@@ -1,0 +1,15 @@
+textid: tirmidhi:199
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:199
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، وَيَعْلَى بْنُ عُبَيْدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ زِيَادِ بْنِ أَنْعُمٍ الْأَفْرِيقِيِّ، عَنْ زِيَادِ بْنِ نُعَيْمٍ الْحَضْرَمِيِّ، عَنْ زِيَادِ بْنِ الْحَارِثِ الصُّدَائِيِّ، قَالَ: أَمَرَنِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ أُؤَذِّنَ فِي صَلَاةِ الْفَجْرِ، فَأَذَّنْتُ فَأَرَادَ بِلَالٌ أَنْ يُقِيمَ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ أَخَا صُدَاءٍ قَدْ أَذَّنَ وَمَنْ أَذَّنَ فَهُوَ يُقِيمُ . قَالَ
+traduction: Allah's Messenger ordered me to call the Adhan for the Fajr prayer. I called the Adhan, then Bilal wanted to call the lqamah. Allah's Messenger said: 'Indeed the brother from Suda' has called the Adhan, and whoever calls the Adhan he calls the Iqamah.'
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، وَيَعْلَى بْنُ عُبَيْدٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ زِيَادِ بْنِ أَنْعُمٍ الْأَفْرِيقِيِّ، عَنْ زِيَادِ بْنِ نُعَيْمٍ الْحَضْرَمِيِّ، عَنْ زِيَادِ بْنِ الْحَارِثِ الصُّدَائِيِّ، قَالَ: أَمَرَنِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ أُؤَذّ
+::ZOR//FICHE_TIRMIDHI_199::

@@ -1,0 +1,15 @@
+textid: muslim:6424
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6424
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبَّادٍ، وَمُحَمَّدُ بْنُ مِهْرَانَ الرَّازِيُّ - وَاللَّفْظُ لِابْنِ عَبَّادٍ - حَدَّثَنَا حَاتِمٌ وَهُوَ ابْنُ إِسْمَاعِيلَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ حُمَيْدٍ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ طَلْحَةَ، قَالَ: سَمِعْتُ أَبَا أُسَيْدٍ، خَطِيبًا عِنْدَ ابْنِ عُتْبَةَ فَقَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «خَيْرُ دُورِ الْأَنْصَارِ دَارُ بَنِي النَّجَّارِ، وَدَارُ بَنِي عَبْدِ الْأَشْهَلِ، وَدَارُ بَنِي الْحَارِثِ بْنِ الْخَزْرَجِ، وَدَا
+traduction: Ibrahim b. Muhammad b. Talha reported: I heard Abu Sa'ld delivering an address in the presence of Abu 'Utba that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: The worthiest settlements of the Ansar are those of Banu Najjar, then of Banu 'Abu al-Ashhal and then of Banu Harith and then of Banu Khazraj and then of the clan of Banu Sa'idah, and if I were to give preference to anyone besides them I would have given preference to my relatives.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبَّادٍ، وَمُحَمَّدُ بْنُ مِهْرَانَ الرَّازِيُّ - وَاللَّفْظُ لِابْنِ عَبَّادٍ - حَدَّثَنَا حَاتِمٌ وَهُوَ ابْنُ إِسْمَاعِيلَ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ حُمَيْدٍ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ طَلْحَةَ، قَالَ: سَمِعْتُ أَبَا أُسَيْدٍ، خَطِيبًا عِنْدَ ابْنِ عُتْب
+::ZOR//FICHE_MUSLIM_6424::

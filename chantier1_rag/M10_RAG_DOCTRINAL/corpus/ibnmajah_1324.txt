@@ -1,0 +1,15 @@
+textid: ibnmajah:1324
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1324
+arabe: حدثنا هارون بن إسحاق الهمداني حدثنا محمد بن فضيل عن أبي سفيان السعدي عن أبي نضرة عن أبي سعيد عن النبي صلى الله عليه وسلم أنه قال: «في كل ركعتين تسليمة».
+traduction: It was narrated from Abu Sa’eed that the Prophet (PBUH) (ﷺ) said: “After each two Rak’ah there should be the Taslim.”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا هارون بن إسحاق الهمداني حدثنا محمد بن فضيل عن أبي سفيان السعدي عن أبي نضرة عن أبي سعيد عن النبي صلى الله عليه وسلم أنه قال: «في كل ركعتين تسليمة».
+::ZOR//FICHE_IBNMAJAH_1324::

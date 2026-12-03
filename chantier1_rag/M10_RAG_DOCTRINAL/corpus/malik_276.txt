@@ -1,0 +1,15 @@
+textid: malik:276
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:276
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ سَعْدَ بْنَ أَبِي وَقَّاصٍ، كَانَ يُوتِرُ بَعْدَ الْعَتَمَةِ بِوَاحِدَةٍ ‏.‏ قَالَ مَالِكٌ وَلَيْسَ عَلَى هَذَا الْعَمَلُ عِنْدَنَا وَلَكِنْ أَدْنَى الْوِتْرِ ثَلاَثٌ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ibn Shihab that Sad ibn Abi\nWaqqas used to pray witr after isha with one raka.\n\n\nMalik\nsaid, "This is not the situation with us. Rather three is the minimum\nfor witr."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Tahajjud
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّ سَعْدَ بْنَ أَبِي وَقَّاصٍ، كَانَ يُوتِرُ بَعْدَ الْعَتَمَةِ بِوَاحِدَةٍ ‏.‏ قَالَ مَالِكٌ وَلَيْسَ عَلَى هَذَا الْعَمَلُ عِنْدَنَا وَلَكِنْ أَدْنَى الْوِتْرِ ثَلاَثٌ ‏.‏
+::ZOR//FICHE_MALIK_276::

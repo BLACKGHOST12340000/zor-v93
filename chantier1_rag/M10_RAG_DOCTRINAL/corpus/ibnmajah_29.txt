@@ -1,0 +1,15 @@
+textid: ibnmajah:29
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:29
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ السَّائِبِ بْنِ يَزِيدَ، قَالَ: صَحِبْتُ سَعْدَ بْنَ مَالِكٍ مِنْ الْمَدِينَةِ إِلَى مَكَّةَ، فَمَا سَمِعْتُهُ يُحَدِّثُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِحَدِيثٍ وَاحِدٍ .
+traduction: It was narrated that Sa'ib bin Yazid said: I accompanied Sa'd bin Malik from Al-Madinah to Makkah and I did not hear him narrate a single Hadith from the Prophet (PBUH) (ﷺ).
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ السَّائِبِ بْنِ يَزِيدَ، قَالَ: صَحِبْتُ سَعْدَ بْنَ مَالِكٍ مِنْ الْمَدِينَةِ إِلَى مَكَّةَ، فَمَا سَمِعْتُهُ يُحَدِّثُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلّ
+::ZOR//FICHE_IBNMAJAH_29::

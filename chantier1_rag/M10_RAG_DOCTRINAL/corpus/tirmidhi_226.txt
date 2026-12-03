@@ -1,0 +1,15 @@
+textid: tirmidhi:226
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:226
+arabe: وحَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكٍ نَحْوَهُ.
+traduction: Narrator not mentioned: A Similar narration
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وحَدَّثَنَا قُتَيْبَةُ، عَنْ مَالِكٍ نَحْوَهُ.
+::ZOR//FICHE_TIRMIDHI_226::

@@ -1,0 +1,15 @@
+textid: malik:199
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:199
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ صَدَقَةَ بْنِ يَسَارٍ، عَنِ الْمُغِيرَةِ بْنِ حَكِيمٍ، أَنَّهُ رَأَى عَبْدَ اللَّهِ بْنَ عُمَرَ يَرْجِعُ فِي سَجْدَتَيْنِ فِي الصَّلاَةِ عَلَى صُدُورِ قَدَمَيْهِ فَلَمَّا انْصَرَفَ ذَكَرَ لَهُ ذَلِكَ فَقَالَ إِنَّهَا لَيْسَتْ سُنَّةَ الصَّلاَةِ وَإِنَّمَا أَفْعَلُ هَذَا مِنْ أَجْلِ أَنِّي أَشْتَكِي ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Sadaqa ibn Yasar that al-\nMughira ibn Hakim saw Abdullah ibn Umar sit back from the two sajdas\nof the prayer onto the top of his feet. When he had finished, al-\nMughira mentioned it to him, and Abdullah ibn Umar explained, "It is\nnot a sunna of the prayer. I do it because I am ill."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ صَدَقَةَ بْنِ يَسَارٍ، عَنِ الْمُغِيرَةِ بْنِ حَكِيمٍ، أَنَّهُ رَأَى عَبْدَ اللَّهِ بْنَ عُمَرَ يَرْجِعُ فِي سَجْدَتَيْنِ فِي الصَّلاَةِ عَلَى صُدُورِ قَدَمَيْهِ فَلَمَّا انْصَرَفَ ذَكَرَ لَهُ ذَلِكَ فَقَالَ إِنَّهَا لَيْسَتْ سُنَّةَ الصَّلاَةِ وَإِنَّمَا أَفْعَلُ هَذ
+::ZOR//FICHE_MALIK_199::

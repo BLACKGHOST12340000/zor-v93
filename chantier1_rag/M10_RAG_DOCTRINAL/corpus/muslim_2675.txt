@@ -1,0 +1,15 @@
+textid: muslim:2675
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2675
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنِ ابْنِ عَوْنٍ، عَنْ زِيَادِ بْنِ جُبَيْرٍ، قَالَ: جَاءَ رَجُلٌ إِلَى ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، فَقَالَ: إِنِّي نَذَرْتُ أَنْ أَصُومَ يَوْمًا، فَوَافَقَ يَوْمَ أَضْحَى أَوْ فِطْرٍ، فَقَالَ ابْنُ عُمَرَ رَضِيَ اللهُ عَنْهُمَا: «أَمَرَ اللهُ تَعَالَى بِوَفَاءِ النَّذْرِ، وَنَهَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنْ صَوْمِ هَذَا الْيَوْمِ»
+traduction: Ziyad b. Jubair reported that a person came to Ibn 'Umar (Allah be pleased with them) and said: I had taken a vow that I would fast on the day (but it accidentally) synchronises with the day of Adha or the day of Fitr. Thereupon Ibn 'Umar (Allah be pleased with him) said: Allah, the Exalted, has commanded fulfilling of the vow, but the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) has forbidden the observance of fast on this day.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنِ ابْنِ عَوْنٍ، عَنْ زِيَادِ بْنِ جُبَيْرٍ، قَالَ: جَاءَ رَجُلٌ إِلَى ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، فَقَالَ: إِنِّي نَذَرْتُ أَنْ أَصُومَ يَوْمًا، فَوَافَقَ يَوْمَ أَضْحَى أَوْ فِطْرٍ، فَقَالَ ابْنُ عُمَرَ رَضِيَ اللهُ عَنْه
+::ZOR//FICHE_MUSLIM_2675::

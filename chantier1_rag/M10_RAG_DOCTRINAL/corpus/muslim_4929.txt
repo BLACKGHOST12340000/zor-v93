@@ -1,0 +1,15 @@
+textid: muslim:4929
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4929
+arabe: حَدَّثَنَا شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ طَلَبَ الشَّهَادَةَ صَادِقًا، أُعْطِيَهَا، وَلَوْ لَمْ تُصِبْهُ»
+traduction: It has been narrated on the authority of Anas b. Malik that the Messenger of Allah (may peace he upon him) said: Who seeks martyrdom with sincerity shall get its reward, though he may not achieve it.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ طَلَبَ الشَّهَادَةَ صَادِقًا، أُعْطِيَهَا، وَلَوْ لَمْ تُصِبْهُ»
+::ZOR//FICHE_MUSLIM_4929::

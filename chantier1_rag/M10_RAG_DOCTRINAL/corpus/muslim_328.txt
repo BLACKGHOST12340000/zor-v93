@@ -1,0 +1,15 @@
+textid: muslim:328
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:328
+arabe: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَعَلِيُّ بْنُ خَشْرَمٍ، قَالَا: أَخْبَرَنَا عِيسَى وَهُوَ ابْنُ يُونُسَ، ح، وَحَدَّثَنَا مِنْجَابُ بْنُ الْحَارِثِ التَّمِيمِيُّ، أَخْبَرَنَا ابْنُ مُسْهِرٍ، ح، وَحَدَّثَنَا أَبُو كُرَيْبٍ، أَخْبَرَنَا ابْنُ إِدْرِيسَ، كُلُّهُمْ عَنِ الْأَعْمَشِ بِهَذَا الْإِسْنَادِ. قَالَ أَبُو كُرَيْبٍ: قَالَ ابْنُ إِدْرِيسَ، حَدَّثَنِيهِ أَوَّلًا أَبِي، عَنْ أَبَانَ بْنِ تَغْلِبَ، عَنِ الْأَعْمَشِ، ثُمَّ سَمِعْتُهُ مِنْهُ
+traduction: This hadith is narrated by another chain of transmitters, (namely) lshaq b. Ibrahim. Ibn Idris says: My father transmitted it from Aban b. Taghlib who heard it from A'mash; then I heard it also from him (A'mash).
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَعَلِيُّ بْنُ خَشْرَمٍ، قَالَا: أَخْبَرَنَا عِيسَى وَهُوَ ابْنُ يُونُسَ، ح، وَحَدَّثَنَا مِنْجَابُ بْنُ الْحَارِثِ التَّمِيمِيُّ، أَخْبَرَنَا ابْنُ مُسْهِرٍ، ح، وَحَدَّثَنَا أَبُو كُرَيْبٍ، أَخْبَرَنَا ابْنُ إِدْرِيسَ، كُلُّهُمْ عَنِ الْأَعْمَشِ بِهَذَا الْإِ
+::ZOR//FICHE_MUSLIM_328::

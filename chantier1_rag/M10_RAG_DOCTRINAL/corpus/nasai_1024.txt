@@ -1,0 +1,15 @@
+textid: nasai:1024
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1024
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ يُونُسَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّ أَبَا هُرَيْرَةَ حِينَ اسْتَخْلَفَهُ مَرْوَانُ عَلَى الْمَدِينَةِ: كَانَ إِذَا قَامَ إِلَى الصَّلَاةِ الْمَكْتُوبَةِ كَبَّرَ، ثُمَّ يُكَبِّرُ حِينَ يَرْكَعُ فَإِذَا رَفَعَ رَأْسَهُ مِنَ الرَّكْعَةِ قَالَ: سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا وَلَكَ الْحَمْدُ، ثُمَّ يُكَبِّرُ حِينَ يَهْوِي سَاجِدًا ثُمَّ يُكَبِّرُ حِينَ يَقُومُ
+traduction: It was narrated from Abu Salamah bin Abdur-Rahman that: Marwan appointed Abu Hurairah as governor of Al-Madinah. When he stood to offer an obligatory prayer, he would say the takbir, then he said the takbir when he bowed, and when he raised his head from bowing he said: Sami' Allahu liman hamidah, Rabbana wa lakal-hamd (Allah hears those who praise Him; our Lord, and to You be the praise). Then he would say the takbir when he went down in prostration, then he said the takbir when he stood up aft
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، عَنْ يُونُسَ، عَنِ الزُّهْرِيِّ، عَنْ أَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّ أَبَا هُرَيْرَةَ حِينَ اسْتَخْلَفَهُ مَرْوَانُ عَلَى الْمَدِينَةِ: كَانَ إِذَا قَامَ إِلَى الصَّلَاةِ الْمَكْتُوبَةِ كَبَّرَ، ثُمَّ
+::ZOR//FICHE_NASAI_1024::

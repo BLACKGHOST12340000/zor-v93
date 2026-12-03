@@ -1,0 +1,15 @@
+textid: muslim:6480
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6480
+arabe: حَدَّثَنِي عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا أَبُو الْيَمَانِ، أَخْبَرَنَا شُعَيْبٌ، وَرَوَاهُ اللَّيْثُ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ خَالِدِ بْنِ مُسَافِرٍ، كِلَاهُمَا عَنِ الزُّهْرِيِّ، بِإِسْنَادِ مَعْمَرٍ كَمِثْلِ حَدِيثِهِ
+traduction: This hadith has been transmitted by Zuhri on the authority of Ma'mar.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عَبْدُ اللهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ، أَخْبَرَنَا أَبُو الْيَمَانِ، أَخْبَرَنَا شُعَيْبٌ، وَرَوَاهُ اللَّيْثُ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ خَالِدِ بْنِ مُسَافِرٍ، كِلَاهُمَا عَنِ الزُّهْرِيِّ، بِإِسْنَادِ مَعْمَرٍ كَمِثْلِ حَدِيثِهِ
+::ZOR//FICHE_MUSLIM_6480::

@@ -1,0 +1,15 @@
+textid: nasai:2832
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2832
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: حَدَّثَنَا قَتَادَةُ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: خَمْسٌ يَقْتُلُهُنَّ الْمُحْرِمُ: الْحَيَّةُ، وَالْفَأْرَةُ، وَالْحِدَأَةُ، وَالْغُرَابُ الْأَبْقَعُ، وَالْكَلْبُ الْعَقُورُ .
+traduction: It was narrated from Aishah that the Prophet said: There are five which the Muhrim may kill: snakes, mice, kites, speckled crows and vicious dogs.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: حَدَّثَنَا قَتَادَةُ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: خَمْسٌ يَقْتُلُهُنَّ الْمُحْرِمُ: الْحَيَّةُ، وَالْفَأْرَةُ، وَالْحِدَأَةُ، 
+::ZOR//FICHE_NASAI_2832::

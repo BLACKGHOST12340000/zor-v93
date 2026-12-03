@@ -1,0 +1,15 @@
+textid: nasai:2349
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2349
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ النَّضْرِ بْنِ مُسَاوِرٍ الْمَرْوَزِيُّ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ مَرْوَانَ أَبِي لُبَابَةَ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصُومُ حَتَّى نَقُولَ مَا يُرِيدُ أَنْ يُفْطِرَ، وَيُفْطِرُ حَتَّى نَقُولَ مَا يُرِيدُ أَنْ يَصُومَ .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah used to fast until we said: 'He does not want to break his fast.' And he used not to fast until we said: 'He does not want to fast. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ النَّضْرِ بْنِ مُسَاوِرٍ الْمَرْوَزِيُّ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ مَرْوَانَ أَبِي لُبَابَةَ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصُومُ حَتَّى نَقُولَ مَا يُرِيدُ أَنْ يُفْطِرَ، وَيُفْطِرُ حَتَّى نَقُولَ مَا يُرِيدُ أَن
+::ZOR//FICHE_NASAI_2349::

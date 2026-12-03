@@ -1,0 +1,15 @@
+textid: ahmad:365
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:365
+arabe: حَدَّثَنَا وَكِيعٌ، عَنْ حَسَنِ بْنِ صَالِحٍ، عَنْ عَاصِمِ بْنِ عُبَيْدِ اللَّهِ، عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ قَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ أَنَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْسَحُ عَلَى خُفَّيْهِ فِي السَّفَرِ‏.‏
+traduction: {'narrator': 'It was narrated that Ibn `Umar said, `Umar (رضي الله عنه) said:', 'text': 'l saw the Messenger of Allah (ﷺ) wipe over his leather slippers (khuff, whilst travelling.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، عَنْ حَسَنِ بْنِ صَالِحٍ، عَنْ عَاصِمِ بْنِ عُبَيْدِ اللَّهِ، عَنْ سَالِمٍ، عَنِ ابْنِ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ قَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ أَنَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْسَحُ عَلَى خُفَّيْهِ فِي السَّفَرِ‏.‏
+::ZOR//FICHE_AHMAD_365::

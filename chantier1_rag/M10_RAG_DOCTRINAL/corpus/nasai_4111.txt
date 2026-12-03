@@ -1,0 +1,15 @@
+textid: nasai:4111
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4111
+arabe: أَخْبَرَنَا يَحْيَى بْنُ حَكِيمٍ، قَالَ: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ شُعْبَةَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ: سِبَابُ الْمُسْلِمِ فِسْقٌ، وَقِتَالُهُ كُفْرٌ . فَقَالَ لَهُ أَبَانُ: يَا أَبَا إِسْحَاق، أَمَا سَمِعْتَهُ إِلَّا مِنْ أَبِي الْأَحْوَصِ، قَالَ: بَلْ، سَمِعْتُهُ مِنَ الْأَسْوَدِ، وَهُبَيْرَةَ.
+traduction: It was narrated from Shu'bah, from Abu Ishaq who said: I heard Abu Al-Ahwas (narrate) that 'Abdullah said: 'Defaming a Muslim is evildoing and fighting him is Kufr.' So Aban said to him: O Abu Ishaq! You heard it only from Abu Al-Ahwas? He said: Rather, I heard it from Al-Aswad and Hubairah.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَحْيَى بْنُ حَكِيمٍ، قَالَ: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ شُعْبَةَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ: سِبَابُ الْمُسْلِمِ فِسْقٌ، وَقِتَالُهُ كُفْرٌ . فَقَالَ لَهُ أَبَانُ: يَا أَبَا إِسْحَاق، أَمَا سَمِعْتَهُ إِلَّا مِنْ أَبِي
+::ZOR//FICHE_NASAI_4111::

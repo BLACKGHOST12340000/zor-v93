@@ -1,0 +1,15 @@
+textid: nasai:575
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:575
+arabe: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، قال: أَخْبَرَنِي أَبِي، قال: قالت عَائِشَةُ: مَا تَرَكَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ السَّجْدَتَيْنِ بَعْدَ الْعَصْرِ عِنْدِي قَطُّ .
+traduction: It was narrated that Hisham said: My father told me: 'Aishah said: 'The Messenger of Allah (ﷺ) never neglected to pray two Rak'ahs after 'Asr in my house.'
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، قال: حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، قال: أَخْبَرَنِي أَبِي، قال: قالت عَائِشَةُ: مَا تَرَكَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ السَّجْدَتَيْنِ بَعْدَ الْعَصْرِ عِنْدِي قَطُّ .
+::ZOR//FICHE_NASAI_575::

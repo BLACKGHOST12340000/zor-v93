@@ -1,0 +1,15 @@
+textid: muslim:2967
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2967
+arabe: وَحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَرِيرٌ، عَنْ فُضَيْلٍ، عَنْ زُبَيْدٍ، عَنْ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ أَبِيهِ، قَالَ: قَالَ أَبُو ذَرٍّ رَضِيَ اللهُ عَنْهُ: «لَا تَصْلُحُ الْمُتْعَتَانِ، إِلَّا لَنَا خَاصَّةً» يَعْنِي مُتْعَةَ النِّسَاءِ وَمُتْعَةَ الْحَجِّ
+traduction: Abu Dharr (Allah be pleased with him) said: Two are the Mut'as which were not permissible but only for us, i. e. temporary marriage with women and Tamattu' in Hajj.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَرِيرٌ، عَنْ فُضَيْلٍ، عَنْ زُبَيْدٍ، عَنْ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ أَبِيهِ، قَالَ: قَالَ أَبُو ذَرٍّ رَضِيَ اللهُ عَنْهُ: «لَا تَصْلُحُ الْمُتْعَتَانِ، إِلَّا لَنَا خَاصَّةً» يَعْنِي مُتْعَةَ النِّسَاءِ وَمُتْعَةَ الْحَجِّ
+::ZOR//FICHE_MUSLIM_2967::

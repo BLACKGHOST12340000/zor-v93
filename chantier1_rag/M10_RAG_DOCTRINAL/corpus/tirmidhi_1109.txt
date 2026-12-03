@@ -1,0 +1,15 @@
+textid: tirmidhi:1109
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1109
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْيَتِيمَةُ تُسْتَأْمَرُ فِي نَفْسِهَا، فَإِنْ صَمَتَتْ فَهُوَ إِذْنُهَا، وَإِنْ أَبَتْ فَلَا جَوَازَ عَلَيْهَا . يَعْنِي: إِذَا أَدْرَكَتْ فَرَدَّتْ، قَالَ: وَفِي الْبَاب، عَنْ أَبِي مُوسَى، وَابْنِ عُمَرَ، وَعَائِشَةَ. قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ حَدِيثٌ حَسَنٌ، وَاخْتَلَفَ 
+traduction: Abu Hurairah narrated that: The Messenger of Allah said: An orphan is to be consulted about herself, then if she is silent that is her permission, and if she refuses, then do not authorize it (the marriage) for her (meaning: when she attains the age of puberty and refuses it.)
+grade: sahih
+chapitre: 12 - The Book on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْيَتِيمَةُ تُسْتَأْمَرُ فِي نَفْسِهَا، فَإِنْ صَمَتَتْ فَهُوَ إِذْنُهَا، وَإِنْ أَبَتْ فَلَا 
+::ZOR//FICHE_TIRMIDHI_1109::

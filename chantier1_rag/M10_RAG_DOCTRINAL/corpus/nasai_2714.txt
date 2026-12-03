@@ -1,0 +1,15 @@
+textid: nasai:2714
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2714
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: سَمِعْتُ أَبَا بِشْرٍ يُحَدِّثُ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ ابْنِ عَبَّاسٍ، أَنَّ رَجُلًا وَقَعَ عَنْ رَاحِلَتِهِ فَأَقْعَصَتْهُ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اغْسِلُوهُ بِمَاءٍ وَسِدْرٍ، وَيُكَفَّنُ فِي ثَوْبَيْنِ خَارِجًا رَأْسُهُ وَوَجْهُهُ، فَإِنَّهُ يُبْعَثُ يَوْمَ الْقِيَامَةِ مُلَبِّيًا .
+traduction: It was narrated from Ibn 'Abbas that: a man fell from his mount and it trampled him. The Messenger of Allah said: Wash him with water and lotus leaves, and he should be shrouded in two clothes, leaving his head and face bare, for he will be raised on the Day of Resurrection reciting the Talbiyah. (sahih)
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: سَمِعْتُ أَبَا بِشْرٍ يُحَدِّثُ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ ابْنِ عَبَّاسٍ، أَنَّ رَجُلًا وَقَعَ عَنْ رَاحِلَتِهِ فَأَقْعَصَتْهُ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اغْس
+::ZOR//FICHE_NASAI_2714::

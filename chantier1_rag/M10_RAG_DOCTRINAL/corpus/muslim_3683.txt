@@ -1,0 +1,15 @@
+textid: muslim:3683
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3683
+arabe: وَحَدَّثَنَاهُ الْحَسَنُ بْنُ عِيسَى، أَخْبَرَنَا ابْنُ الْمُبَارَكِ، أَخْبَرَنَا عَاصِمٌ بِهَذَا الْإِسْنَادِ، نَحْوَهُ
+traduction: The above hadith has likewise been narrated through another chain.
+grade: sahih
+chapitre: 19 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ الْحَسَنُ بْنُ عِيسَى، أَخْبَرَنَا ابْنُ الْمُبَارَكِ، أَخْبَرَنَا عَاصِمٌ بِهَذَا الْإِسْنَادِ، نَحْوَهُ
+::ZOR//FICHE_MUSLIM_3683::

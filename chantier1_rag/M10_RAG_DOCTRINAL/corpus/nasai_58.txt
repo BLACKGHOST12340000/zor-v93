@@ -1,0 +1,15 @@
+textid: nasai:58
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:58
+arabe: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا إِسْمَاعِيلُ، عَنْ يَحْيَى بْنِ عَتِيقٍ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قال: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ الدَّائِمِ، ثُمَّ يَغْتَسِلُ مِنْهُ . قَالَ أَبُو عَبْد الرَّحْمَنِ: كَانَ يَعْقُوبُ لَا يُحَدِّثُ بِهَذَا الْحَدِيثِ إِلَّا بِدِينَارٍ.
+traduction: It was narrated that Abu Hurairah said: The Messenger of Allah (ﷺ) said: 'None of you should urinate in still water and perform Ghusl with it.' Abu 'Abdur-Rahman (An-Nasa'i) said: ya'qub would not narrate this Hadith except for a Dinar. [1] [1] Ya'qub bin Ibrahim Ad-Dawrqi, and the meaning is that he held the view that it is permissible to accept a payment for narrating, contrary to many others.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا إِسْمَاعِيلُ، عَنْ يَحْيَى بْنِ عَتِيقٍ، عَنْ مُحَمَّدِ بْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قال: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا يَبُولَنَّ أَحَدُكُمْ فِي الْمَاءِ الدَّائِمِ، ثُمَّ يَغْتَسِلُ مِنْهُ . قَالَ أَبُ
+::ZOR//FICHE_NASAI_58::

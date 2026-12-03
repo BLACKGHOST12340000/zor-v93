@@ -1,0 +1,15 @@
+textid: muslim:92
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:92
+arabe: حَدَّثَنِي بِشْرُ بْنُ الْحَكَمِ، قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ الْقَطَّانَ، ضَعَّفَ حَكِيمَ بْنَ جُبَيْرٍ، وَعَبْدَ الْأَعْلَى، وَضَعَّفَ يَحْيَى بْنَ مُوسَى بْنَ دِينَارٍ قَالَ: «حَدِيثُهُ رِيحٌ». وَضَعَّفَ مُوسَى بْنَ دِهْقَانَ، وَعِيسَى بْنَ أَبِي عِيسَى الْمَدَنِيَّ قَالَ: وَسَمِعْتُ الْحَسَنَ بْنَ عِيسَى، يَقُولُ: قَالَ لِي ابْنُ الْمُبَارَكِ: «إِذَا قَدِمْتَ عَلَى جَرِيرٍ فَاكْتُبْ عِلْمَهُ كُلَّهُ إِلَّا حَدِيثَ ثَلَاثَةٍ، لَا تَكْتُبْ حَدِيثَ عُبَيْدَةَ بْنِ مُعَتِّبٍ، وَالسَّرِي
+traduction: Bishr bin al-Hakam narrated to me, he said, I heard Yahyā bin Sa’īd al-Qattān weaken Hakīm bin Jubayr and Abd al-A’lā; and he weakened Yahyā Mūsā bin Dīnār [there is no ‘bin’ between ‘Yahyā’ and ‘Mūsā’]; [Yahyā] said: ‘His Ḥadīth are Rīh or ‘wind’ [i.e., not established and weak]. [Yahyā] weakened Mūsā bin Dihqān and Īsā bin Abī Īsā al-Madanī. [Muslim] said, ‘I heard al-Hasan bin Īsā saying ‘Ibn al-Mubārak said to me: ‘When you go to Jarīr then write down all of his knowledge except the Ḥadīth o
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي بِشْرُ بْنُ الْحَكَمِ، قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ الْقَطَّانَ، ضَعَّفَ حَكِيمَ بْنَ جُبَيْرٍ، وَعَبْدَ الْأَعْلَى، وَضَعَّفَ يَحْيَى بْنَ مُوسَى بْنَ دِينَارٍ قَالَ: «حَدِيثُهُ رِيحٌ». وَضَعَّفَ مُوسَى بْنَ دِهْقَانَ، وَعِيسَى بْنَ أَبِي عِيسَى الْمَدَنِيَّ قَالَ: وَسَمِعْتُ الْ
+::ZOR//FICHE_MUSLIM_92::

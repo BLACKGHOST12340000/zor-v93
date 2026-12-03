@@ -1,0 +1,15 @@
+textid: ahmad:1360
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1360
+arabe: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ إِيَادِ بْنِ لَقِيطٍ السَّدُوسِيِّ، عَنْ أَبِي رِمْثَةَ، قَالَ خَرَجْتُ مَعَ أَبِي حَتَّى أَتَيْنَا النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَرَأَيْتُ بِرَأْسِهِ رَدْعَ حِنَّاءٍ‏.‏
+traduction: {'narrator': '', 'text': ''}
+grade: Sahih (Musnad authentique)
+chapitre: 
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ إِيَادِ بْنِ لَقِيطٍ السَّدُوسِيِّ، عَنْ أَبِي رِمْثَةَ، قَالَ خَرَجْتُ مَعَ أَبِي حَتَّى أَتَيْنَا النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَرَأَيْتُ بِرَأْسِهِ رَدْعَ حِنَّاءٍ‏.‏
+::ZOR//FICHE_AHMAD_1360::

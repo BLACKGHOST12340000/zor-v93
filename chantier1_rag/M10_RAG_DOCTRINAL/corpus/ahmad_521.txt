@@ -1,0 +1,15 @@
+textid: ahmad:521
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:521
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي الْعَبَّاسُ بْنُ الْوَلِيدِ النَّرْسِيُّ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا سَعِيدٌ، حَدَّثَنَا قَتَادَةُ، عَنْ مُسْلِمِ بْنِ يَسَارٍ، عَنْ حُمْرَانَ بْنِ أَبَانَ، أَنَّهُ شَهِدَ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ تَوَضَّأَ يَوْمًا فَمَضْمَضَ وَاسْتَنْشَقَ وَغَسَلَ وَجْهَهُ ثَلَاثًا وَحَدَّثَ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَحْوَ حَدِيثِ ابْنِ جَعْفَرٍ عَنْ سَعِيدٍ‏.‏
+traduction: {'narrator': '', 'text': 'It was narrated from Humran bin Aban that He saw `Uthman (رضي الله عنه) do wudoo` one day; he rinsed his mouth and his nose, and he washed his face three times... and he narrated a hadeeth from the Prophet (ﷺ) similar to the hadeeth of Ibn Ja`far from Sa’eed.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي الْعَبَّاسُ بْنُ الْوَلِيدِ النَّرْسِيُّ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا سَعِيدٌ، حَدَّثَنَا قَتَادَةُ، عَنْ مُسْلِمِ بْنِ يَسَارٍ، عَنْ حُمْرَانَ بْنِ أَبَانَ، أَنَّهُ شَهِدَ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ تَوَضَّأَ يَوْمًا فَمَضْمَضَ وَاسْتَنْشَق
+::ZOR//FICHE_AHMAD_521::

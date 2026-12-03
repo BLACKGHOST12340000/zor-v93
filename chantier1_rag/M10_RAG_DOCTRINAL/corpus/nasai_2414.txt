@@ -1,0 +1,15 @@
+textid: nasai:2414
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2414
+arabe: أَخْبَرَنَا زَكَرِيَّا بْنُ يَحْيَى، قَالَ: أَنْبَأَنَا أَبُو مُصْعَبٍ، عَنْ مُغِيرَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدِ بْنِ أَبِي هِنْدٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ سَعِيدِ بْنِ أَبِي هِنْدٍ، قَالَ عُثْمَانُ بْنُ أَبِي الْعَاصِ: نَحْوَهُ مُرْسَلٌ.
+traduction: It was narrated that Sa'eed bin Abi Hind said: Uthman bin Abi Al-As and he narrated something similar in Mursal form.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا زَكَرِيَّا بْنُ يَحْيَى، قَالَ: أَنْبَأَنَا أَبُو مُصْعَبٍ، عَنْ مُغِيرَةَ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدِ بْنِ أَبِي هِنْدٍ، عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ، عَنْ سَعِيدِ بْنِ أَبِي هِنْدٍ، قَالَ عُثْمَانُ بْنُ أَبِي الْعَاصِ: نَحْوَهُ مُرْسَلٌ.
+::ZOR//FICHE_NASAI_2414::

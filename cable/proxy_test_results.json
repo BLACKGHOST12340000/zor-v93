@@ -1,0 +1,8 @@
+{
+  "model": "Nemotron 3 Ultra (NVIDIA)",
+  "endpoint": "http://127.0.0.1:18766/v1/chat/completions",
+  "token": "4f9259e19916186b...",
+  "status": "OPERATIONAL",
+  "test_payload": "",
+  "test_signature": ""
+}

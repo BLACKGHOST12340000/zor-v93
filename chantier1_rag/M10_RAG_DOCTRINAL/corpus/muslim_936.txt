@@ -1,0 +1,15 @@
+textid: muslim:936
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:936
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ اللهِ بْنِ يُونُسَ، حَدَّثَنَا زَائِدَةُ، حَدَّثَنَا مُوسَى بْنُ أَبِي عَائِشَةَ، عَنْ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ، قَالَ: دَخَلْتُ عَلَى عَائِشَةَ فَقُلْتُ لَهَا أَلَا تُحَدِّثِينِي عَنْ مَرَضِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ قَالَتْ: بَلَى ثَقُلَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: «أَصَلَّى النَّاسُ؟» قُلْنَا: لَا، وَهُمْ يَنْتَظِرُونَكَ يَا رَسُولَ اللهِ قَالَ: «ضَعُوا لِي مَاءً فِي الْمِخْضَبِ» فَفَعَلْنَا فَاغْتَسَلَ ثُمَّ
+traduction: Ubaidullah b. Abdullah reported: I visited 'A'isha and asked her to tell about the illness of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). She agreed and said: The Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was seriously ill and he asked whether the people had prayed. We said: No, they are waiting for you, Messenger of Allah. He (the Holy Prophet (PBUH)) said: Put some water in the tub for me. We did accordingly and he (the Holy Prophet (PBUH)) took a bath;and, when he was about to move with d
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ اللهِ بْنِ يُونُسَ، حَدَّثَنَا زَائِدَةُ، حَدَّثَنَا مُوسَى بْنُ أَبِي عَائِشَةَ، عَنْ عُبَيْدِ اللهِ بْنِ عَبْدِ اللهِ، قَالَ: دَخَلْتُ عَلَى عَائِشَةَ فَقُلْتُ لَهَا أَلَا تُحَدِّثِينِي عَنْ مَرَضِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ؟ قَالَتْ: بَلَى ثَقُلَ
+::ZOR//FICHE_MUSLIM_936::

@@ -1,0 +1,15 @@
+textid: nasai:2649
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2649
+arabe: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنَا إِبْرَاهِيمُ بْنُ عُقْبَةَ. ح وحَدَّثَنَا الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ وَاللَّفْظُ لَهُ، عَنْ سُفْيَانَ، عَنْ إِبْرَاهِيمَ بْنِ عُقْبَةَ، عَنْ كُرَيْبٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: صَدَرَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَلَمَّا كَانَ بِالرَّوْحَاءِ لَقِيَ قَوْمًا، فَقَالَ: مَنْ أَنْتُمْ ؟ قَالُوا: الْمُسْلِمُونَ، قَالُوا: مَنْ أَنْ
+traduction: It was narrated that Ibn 'Abbas said: The Messenger of Allah set out and when he was in Ar-Rawha he met some people and said: 'Who are you?' They said: 'Muslins.' They said: 'Who are you?' They said: 'The Messenger of Allah.' A woman brought a child out of the litter and said: 'Is there Hajj for this one?' He said Yes, and you will be rewarded.'''(Shih)
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنَا إِبْرَاهِيمُ بْنُ عُقْبَةَ. ح وحَدَّثَنَا الْحَارِثُ بْنُ مِسْكِينٍ قِرَاءَةً عَلَيْهِ وَأَنَا أَسْمَعُ وَاللَّفْظُ لَهُ، عَنْ سُفْيَانَ، عَنْ إِبْرَاهِيمَ بْنِ عُقْبَةَ، عَنْ كُرَيْبٍ، 
+::ZOR//FICHE_NASAI_2649::

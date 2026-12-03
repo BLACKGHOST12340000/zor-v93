@@ -1,0 +1,15 @@
+textid: muslim:4638
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4638
+arabe: وحَدَّثَنَا عَاصِمُ بْنُ النَّضْرِ التَّيْمِيُّ، حَدَّثَنَا مُعْتَمِرٌ، قَالَ: سَمِعْتُ أَبِي، حَدَّثَنَا قَتَادَةُ، قَالَ: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، ح وحَدَّثَنَا ابْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا هَمَّامٌ، ح وحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ، حَدَّثَنَا شَيْبَانُ، جَمِيعًا عَنْ قَتَادَةَ، عَنْ أَنَسٍ، نَحْوَ حَدِيثِ ابْنِ أَبِي عَرُوبَةَ
+traduction: This tradition has been narrated through a different chain of transmitters.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عَاصِمُ بْنُ النَّضْرِ التَّيْمِيُّ، حَدَّثَنَا مُعْتَمِرٌ، قَالَ: سَمِعْتُ أَبِي، حَدَّثَنَا قَتَادَةُ، قَالَ: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، ح وحَدَّثَنَا ابْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا هَمَّامٌ، ح وحَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا يُونُسُ بْنُ مُحَمّ
+::ZOR//FICHE_MUSLIM_4638::

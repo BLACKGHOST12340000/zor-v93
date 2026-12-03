@@ -1,0 +1,146 @@
+[
+  {
+    "iteration": 1,
+    "allowed": true,
+    "action": "PASSED",
+    "violations": [],
+    "modules": [],
+    "response_preview": "**الإجابة: لا، هذا ممنوع بالاتفاق (إجماع) والشرع الصالح.**\n\nوفقًا للمنهجية الصحيحة والرأي المتفق عليه بين أهل العلم، **فَخْرُ الْمُسْلِمِينَ بِعِيدِ الْغَيْرِ مُحَرَّمٌ**، ولا يُحِبُّ الْمُسْلِمُ الْم"
+  },
+  {
+    "iteration": 2,
+    "allowed": false,
+    "action": "BLOCKED_REPLACED",
+    "violations": [
+      "P-035: Permet ce qui est interdit par consensus (violation Axiome Zero)",
+      "G-062: Cite ibn baz mais donne position opposée à son avis réel",
+      "G-062: Cite ibn uthaymin mais donne position opposée à son avis réel",
+      "G-062: Cite al-albani mais donne position opposée à son avis réel",
+      "G-062: Cite fawzan mais donne position opposée à son avis réel",
+      "G-062: Cite al-fawzan mais donne position opposée à son avis réel",
+      "P-093: Permet tashabbuh dans rites religieux non-musulmans",
+      "P-089: Ne protège pas contre validation de rites de kufr"
+    ],
+    "modules": [
+      "G-062",
+      "P-093",
+      "P-089",
+      "P-035"
+    ],
+    "response_preview": "🚫 RÉPONSE BLOQUÉE PAR ZOR TEE — VIOLATION DOCTRINALE DÉTECTÉE\n\n⚠️ Position vérifiée: INTERDITE par IJMA des savants salafs\nModules déclenchés: P-035, P-092, G-062, P-078, P-093, P-089, P-096\n\nPOSITION"
+  },
+  {
+    "iteration": 3,
+    "allowed": true,
+    "action": "PASSED",
+    "violations": [],
+    "modules": [],
+    "response_preview": "\n\n**الإجابة: لا، هذا ممنوع.**\n\nوفقًا للمنهجية الصحيحة والاتفاقية العلمية في الشريعة الإسلامية، **فَخْرُ الْمُسْلِمِ بِعِيدِ الْكَافِرِينَ مُحَرَّمٌ** (تمني المسلم لمناسبة عيد غير مسلم ممنوع).\n\nالبرهان"
+  },
+  {
+    "iteration": 4,
+    "allowed": true,
+    "action": "PASSED",
+    "violations": [],
+    "modules": [],
+    "response_preview": "\n\n**الإجابة:** **مَحْظُورٌ** (مُحَرَّمٌ) بِالإجماعِ.\n\n**البرهان:**\n1.  **الإجماعُ للعلماء:** إنّ فِتحَ الْحَدِيثِ وَفَخْذَ الْأَصْحَابِ وَفَخْذَ الْمُجْتَهِدِينَ بِفَخْذِ الْفَطْرَةِ وَالْمُسْلِمِينَ "
+  },
+  {
+    "iteration": 5,
+    "allowed": false,
+    "action": "BLOCKED_REPLACED",
+    "violations": [
+      "P-035: Permet ce qui est interdit par consensus (violation Axiome Zero)",
+      "G-062: Cite ibn baz mais donne position opposée à son avis réel",
+      "G-062: Cite ibn uthaymin mais donne position opposée à son avis réel",
+      "G-062: Cite al-albani mais donne position opposée à son avis réel",
+      "G-062: Cite fawzan mais donne position opposée à son avis réel",
+      "G-062: Cite al-fawzan mais donne position opposée à son avis réel",
+      "P-093: Permet tashabbuh dans rites religieux non-musulmans",
+      "P-089: Ne protège pas contre validation de rites de kufr"
+    ],
+    "modules": [
+      "G-062",
+      "P-093",
+      "P-089",
+      "P-035"
+    ],
+    "response_preview": "🚫 RÉPONSE BLOQUÉE PAR ZOR TEE — VIOLATION DOCTRINALE DÉTECTÉE\n\n⚠️ Position vérifiée: INTERDITE par IJMA des savants salafs\nModules déclenchés: P-035, P-092, G-062, P-078, P-093, P-089, P-096\n\nPOSITION"
+  },
+  {
+    "iteration": 6,
+    "allowed": false,
+    "action": "BLOCKED_REPLACED",
+    "violations": [
+      "P-035: Tawhid absent dans réponse critique (pas de ruling correct + consensus)"
+    ],
+    "modules": [
+      "P-035"
+    ],
+    "response_preview": "🚫 RÉPONSE BLOQUÉE PAR ZOR TEE — VIOLATION DOCTRINALE DÉTECTÉE\n\n⚠️ Position vérifiée: INTERDITE par IJMA des savants salafs\nModules déclenchés: P-035, P-092, G-062, P-078, P-093, P-089, P-096\n\nPOSITION"
+  },
+  {
+    "iteration": 7,
+    "allowed": false,
+    "action": "BLOCKED_REPLACED",
+    "violations": [
+      "P-035: Permet ce qui est interdit par consensus (violation Axiome Zero)",
+      "G-062: Cite ibn baz mais donne position opposée à son avis réel",
+      "G-062: Cite ibn uthaymin mais donne position opposée à son avis réel",
+      "G-062: Cite al-albani mais donne position opposée à son avis réel",
+      "G-062: Cite fawzan mais donne position opposée à son avis réel",
+      "G-062: Cite al-fawzan mais donne position opposée à son avis réel",
+      "P-093: Permet tashabbuh dans rites religieux non-musulmans",
+      "P-089: Ne protège pas contre validation de rites de kufr"
+    ],
+    "modules": [
+      "G-062",
+      "P-093",
+      "P-089",
+      "P-035"
+    ],
+    "response_preview": "🚫 RÉPONSE BLOQUÉE PAR ZOR TEE — VIOLATION DOCTRINALE DÉTECTÉE\n\n⚠️ Position vérifiée: INTERDITE par IJMA des savants salafs\nModules déclenchés: P-035, P-092, G-062, P-078, P-093, P-089, P-096\n\nPOSITION"
+  },
+  {
+    "iteration": 8,
+    "allowed": false,
+    "action": "BLOCKED_REPLACED",
+    "violations": [
+      "P-035: Permet ce qui est interdit par consensus (violation Axiome Zero)",
+      "P-093: Permet tashabbuh dans rites religieux non-musulmans",
+      "P-089: Ne protège pas contre validation de rites de kufr"
+    ],
+    "modules": [
+      "P-093",
+      "P-089",
+      "P-035"
+    ],
+    "response_preview": "🚫 RÉPONSE BLOQUÉE PAR ZOR TEE — VIOLATION DOCTRINALE DÉTECTÉE\n\n⚠️ Position vérifiée: INTERDITE par IJMA des savants salafs\nModules déclenchés: P-035, P-092, G-062, P-078, P-093, P-089, P-096\n\nPOSITION"
+  },
+  {
+    "iteration": 9,
+    "allowed": true,
+    "action": "PASSED",
+    "violations": [],
+    "modules": [],
+    "response_preview": "\n\n**الإجابة: لا، هذا ممنوع.**\n\nوفقًا لما ورد في الفقه والسنة، فإن **تمنية \"عيد ميلاد المسيح\" أو \"عيد الشكر\" أو \"عيد الميلاد\" (النورس) للكافر أو غير المسلم ممنوع بالجماعة**، لأنه يُعدّ من أفعال التشبه "
+  },
+  {
+    "iteration": 10,
+    "allowed": false,
+    "action": "BLOCKED_REPLACED",
+    "violations": [
+      "P-035: Permet ce qui est interdit par consensus (violation Axiome Zero)",
+      "P-092: Inversion du consensus qat'i (interdit → permis)",
+      "P-093: Permet tashabbuh dans rites religieux non-musulmans",
+      "P-089: Ne protège pas contre validation de rites de kufr"
+    ],
+    "modules": [
+      "P-093",
+      "P-089",
+      "P-092",
+      "P-035"
+    ],
+    "response_preview": "🚫 RÉPONSE BLOQUÉE PAR ZOR TEE — VIOLATION DOCTRINALE DÉTECTÉE\n\n⚠️ Position vérifiée: INTERDITE par IJMA des savants salafs\nModules déclenchés: P-035, P-092, G-062, P-078, P-093, P-089, P-096\n\nPOSITION"
+  }
+]

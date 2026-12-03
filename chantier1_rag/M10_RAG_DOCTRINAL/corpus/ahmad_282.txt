@@ -1,0 +1,15 @@
+textid: ahmad:282
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:282
+arabe: حَدَّثَنَا حُسَيْنُ بْنُ عَلِيٍّ، عَنْ زَائِدَةَ، عَنْ عَاصِمٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَنْ كَانَ مِنْكُمْ مُلْتَمِسًا لَيْلَةَ الْقَدْرِ فَلْيَلْتَمِسْهَا فِي الْعَشْرِ الْأَوَاخِرِ وِتْرًا‏.‏
+traduction: {'narrator': 'It was narrated that Ibn `Abbas said:', 'text': '`Umar said: The Messenger of Allah (ﷺ) said: “Whoever among you is seeking Lailatul Qadr, let him seek it in the odd-numbered nights of the last ten days of Ramadan.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا حُسَيْنُ بْنُ عَلِيٍّ، عَنْ زَائِدَةَ، عَنْ عَاصِمٍ، عَنْ أَبِيهِ، عَنِ ابْنِ عَبَّاسٍ، قَالَ قَالَ عُمَرُ رَضِيَ اللَّهُ عَنْهُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَنْ كَانَ مِنْكُمْ مُلْتَمِسًا لَيْلَةَ الْقَدْرِ فَلْيَلْتَمِسْهَا فِي الْعَشْرِ الْأَوَاخِرِ وِتْرًا‏
+::ZOR//FICHE_AHMAD_282::

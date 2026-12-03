@@ -1,0 +1,15 @@
+textid: muslim:3706
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3706
+arabe: وحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا هُشَيْمٌ، عَنْ حُصَيْنٍ، وَدَاوُدَ، وَمُغِيرَةَ، وَإِسْمَاعِيلَ، وَأَشْعَثَ، عَنِ الشَّعْبِيِّ، أَنَّهُ قَالَ: دَخَلْتُ عَلَى فَاطِمَةَ بِنْتِ قَيْسٍ، بِمِثْلِ حَدِيثِ زُهَيْرٍ، عَنْ هُشَيْمٍ
+traduction: A hadith like this has been trarismitted on the authority of Hushaim through another chain of narrators.
+grade: sahih
+chapitre: 19 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا هُشَيْمٌ، عَنْ حُصَيْنٍ، وَدَاوُدَ، وَمُغِيرَةَ، وَإِسْمَاعِيلَ، وَأَشْعَثَ، عَنِ الشَّعْبِيِّ، أَنَّهُ قَالَ: دَخَلْتُ عَلَى فَاطِمَةَ بِنْتِ قَيْسٍ، بِمِثْلِ حَدِيثِ زُهَيْرٍ، عَنْ هُشَيْمٍ
+::ZOR//FICHE_MUSLIM_3706::

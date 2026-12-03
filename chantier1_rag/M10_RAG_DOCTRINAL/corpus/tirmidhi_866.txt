@@ -1,0 +1,15 @@
+textid: tirmidhi:866
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:866
+arabe: حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا يَحْيَى بْنُ يَمَانٍ، عَنْ شَرِيكٍ، عَنْ أَبِي إِسْحَاق، عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ طَافَ بِالْبَيْتِ خَمْسِينَ مَرَّةً، خَرَجَ مِنْ ذُنُوبِهِ كَيَوْمِ وَلَدَتْهُ أُمُّهُ . قَالَ: وَفِي الْبَاب عَنْ أَنَسٍ، وَابْنِ عُمَرَ. قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عَبَّاسٍ حَدِيثٌ غَرِيبٌ، سَأَلْتُ مُحَمَّدًا عَنْ هَذَا الْحَدِيثِ، فَق
+traduction: Ibn Abbas narrated: Whoever performed Tawaf around the House fifty time, he will be as free of his sins as the day his mother bore him.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا يَحْيَى بْنُ يَمَانٍ، عَنْ شَرِيكٍ، عَنْ أَبِي إِسْحَاق، عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ طَافَ بِالْبَيْتِ خَمْسِينَ مَرَّةً، خَرَجَ م
+::ZOR//FICHE_TIRMIDHI_866::

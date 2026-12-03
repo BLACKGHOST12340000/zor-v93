@@ -1,0 +1,15 @@
+textid: ahmad:434
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:434
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، قَالَ سَمِعْتُ خَالِدًا، عَنْ أَبِي بِشْرٍ الْعَنْبَرِيِّ، عَنْ حُمْرَانَ بْنِ أَبَانَ، عَنْ عُثْمَانَ بْنِ عَفَّانَ، رَضِيَ اللَّهُ عَنْهُ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ دَخَلَ الْجَنَّةَ‏.‏
+traduction: {'narrator': 'It was narrated from `Uthman bn `Affan (رضي الله عنه) that the Prophet (ﷺ) said:', 'text': '“Whoever dies knowing that there is no god but Allah will enter Paradise.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، قَالَ سَمِعْتُ خَالِدًا، عَنْ أَبِي بِشْرٍ الْعَنْبَرِيِّ، عَنْ حُمْرَانَ بْنِ أَبَانَ، عَنْ عُثْمَانَ بْنِ عَفَّانَ، رَضِيَ اللَّهُ عَنْهُ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنْ لَا إِلَهَ إِلّ
+::ZOR//FICHE_AHMAD_434::

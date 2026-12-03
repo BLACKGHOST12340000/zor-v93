@@ -1,0 +1,15 @@
+textid: ibnmajah:3213
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3213
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ عَاصِمٍ، عَنْ الشَّعْبِيِّ، عَنْ عَدِيِّ بْنِ حَاتِمٍ، قَالَ: قُلْتُ: يَا رَسُولَ اللَّهِ، أَرْمِي الصَّيْدَ فَيَغِيبُ عَنِّي لَيْلَةً، قَالَ: إِذَا وَجَدْتَ فِيهِ سَهْمَكَ وَلَمْ تَجِدْ فِيهِ شَيْئًا، غَيْرَهُ فَكُلْهُ .
+traduction: It was narrated that ‘Adi bin Hatim said: “I said: ‘O Messenger of Allah, what if I shoot the game but it vanishes at night?’ He said: ‘If you find your arrow in it and you do not find anything else, then eat it.’”
+grade: sahih
+chapitre: 30 - The Chapter on Hunting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا مَعْمَرٌ، عَنْ عَاصِمٍ، عَنْ الشَّعْبِيِّ، عَنْ عَدِيِّ بْنِ حَاتِمٍ، قَالَ: قُلْتُ: يَا رَسُولَ اللَّهِ، أَرْمِي الصَّيْدَ فَيَغِيبُ عَنِّي لَيْلَةً، قَالَ: إِذَا وَجَدْتَ فِيهِ سَهْمَكَ وَلَمْ تَجِدْ فِيهِ شَيْئًا، غَيْر
+::ZOR//FICHE_IBNMAJAH_3213::

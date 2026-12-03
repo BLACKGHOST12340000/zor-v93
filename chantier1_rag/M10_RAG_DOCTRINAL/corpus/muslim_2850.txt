@@ -1,0 +1,15 @@
+textid: muslim:2850
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2850
+arabe: وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنِ ابْنِ جُرَيْجٍ، قَالَ: أَخْبَرَنِي الْحَسَنُ بْنُ مُسْلِمٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، قَالَ: قَدِمَ زَيْدُ بْنُ أَرْقَمَ، فَقَالَ لَهُ عَبْدُ اللهِ بْنُ عَبَّاسٍ يَسْتَذْكِرُهُ: كَيْفَ أَخْبَرْتَنِي عَنْ لَحْمِ صَيْدٍ أُهْدِيَ إِلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ حَرَامٌ؟ قَالَ: قَالَ: أُهْدِيَ لَهُ عُضْوٌ مِنْ لَحْمِ صَيْدٍ فَرَدَّهُ، فَقَالَ: «إِنَّا لَا نَأْكُلُهُ إِنّ
+traduction: Tawus reported on the authority of Ibn 'Abbas (Allah be pleased with them) that Zaid b. Arqam went to him (Ibn 'Abbas) and said: Narrate how you informed me about the meat of the game presented to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as he was in the state of Ihram. Thereupon he said: He was presented with a slice of the meat of game, but he returned it to him (who presented it) saying: We are not going to eat it, as we are in the state of Ihram.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنِ ابْنِ جُرَيْجٍ، قَالَ: أَخْبَرَنِي الْحَسَنُ بْنُ مُسْلِمٍ، عَنْ طَاوُسٍ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، قَالَ: قَدِمَ زَيْدُ بْنُ أَرْقَمَ، فَقَالَ لَهُ عَبْدُ اللهِ بْنُ عَبَّاسٍ يَسْتَذْكِرُهُ: كَيْفَ أَخْبَرْتَن
+::ZOR//FICHE_MUSLIM_2850::

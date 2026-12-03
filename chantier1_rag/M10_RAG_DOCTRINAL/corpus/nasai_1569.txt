@@ -1,0 +1,15 @@
+textid: nasai:1569
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1569
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ الْمُنْتَشِرِ، عَنْ أَبِيهِ، عَنْ حَبِيبِ بْنِ سَالِمٍ، عَنِالنُّعْمَانِ بْنِ بَشِيرٍ،  أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقْرَأُ فِي الْعِيدَيْنِ وَيَوْمِ الْجُمُعَةِ بِسَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى، هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ، وَرُبَّمَا اجْتَمَعَا فِي يَوْمٍ وَاحِدٍ فَيَقْرَأُ بِهِمَا .
+traduction: It was narrated from An-Nu'man bin Bashir that: The Messenger of Allah (ﷺ) used to recite on the two 'Eids and on Friday: GLorify the Name of Your Lord, the Most High and Has there come to you the narration of The Overwhelming? Sometimes the two ('Eid and Jumu'ah) occurred on the same day, and he would recite them (these two Surahs).
+grade: sahih
+chapitre: 19 - The Book of the Prayer for the Two `Eids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ إِبْرَاهِيمَ بْنِ مُحَمَّدِ بْنِ الْمُنْتَشِرِ، عَنْ أَبِيهِ، عَنْ حَبِيبِ بْنِ سَالِمٍ، عَنِالنُّعْمَانِ بْنِ بَشِيرٍ،  أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقْرَأُ فِي الْعِيدَيْنِ وَيَوْمِ الْجُمُعَةِ بِسَبِّح
+::ZOR//FICHE_NASAI_1569::

@@ -1,0 +1,15 @@
+textid: nasai:4228
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4228
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا أَبُو دَاوُدَ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: حَدَّثْتُ أَبَا إِسْحَاق، عَنْ مَعْمَرٍ، وَسُفْيَانَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ أَحَدُهُمَا: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الْفَرَعِ وَالْعَتِيرَةِ . وَقَالَ الْآخَرُ: لَا فَرَعَ وَلَا عَتِيرَةَ .
+traduction: It was narrated that Abu Hurairah that: the Messenger of Allah forbade Fara' and 'Atirah.
+grade: sahih
+chapitre: 42 - The Book of Al-Fara` and Al-`Atirah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا أَبُو دَاوُدَ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: حَدَّثْتُ أَبَا إِسْحَاق، عَنْ مَعْمَرٍ، وَسُفْيَانَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ أَحَدُهُمَا: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ
+::ZOR//FICHE_NASAI_4228::

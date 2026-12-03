@@ -1,0 +1,15 @@
+textid: nasai:947
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:947
+arabe: أَخْبرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ قال: أَنْبَأَنَا جَرِيرٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَمْرَةَ، عَنْعَائِشَةَ قالت: إِنْ كُنْتُ لَأَرَى رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي رَكْعَتَيِ الْفَجْرِ فَيُخَفِّفُهُمَا حَتَّى أَقُولَ أَقَرَأَ فِيهِمَا بِأُمِّ الْكِتَابِ .
+traduction: It was narrated that Aishah said: I would see the Messenger of Allah (ﷺ) praying two rak'ahs of Fajr and making them so brief that I said: 'Did he recite the Umm Al-Kitab in them?'
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ قال: أَنْبَأَنَا جَرِيرٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ مُحَمَّدِ بْنِ عَبْدِ الرَّحْمَنِ، عَنْ عَمْرَةَ، عَنْعَائِشَةَ قالت: إِنْ كُنْتُ لَأَرَى رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي رَكْعَتَيِ الْفَجْرِ فَيُخَفِّفُهُمَا حَتَّى أَقُولَ أ
+::ZOR//FICHE_NASAI_947::

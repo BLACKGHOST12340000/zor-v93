@@ -1,0 +1,15 @@
+textid: nasai:2633
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2633
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا شُعْبَة، عَنْ أَبِي بِشْرٍ، قَالَ: سَمِعْتُ سَعِيدَ بْنَ جُبَيْرٍ يُحَدِّثُ، عَنْ ابْنِ عَبَّاسٍ، أَنَّ امْرَأَةً نَذَرَتْ أَنْ تَحُجَّ فَمَاتَتْ، فَأَتَى أَخُوهَا النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَسَأَلَهُ عَنْ ذَلِكَ ؟ فَقَالَ: أَرَأَيْتَ لَوْ كَانَ عَلَى أُخْتِكَ دَيْنٌ أَكُنْتَ قَاضِيَهُ ؟ قَالَ: نَعَمْ، قَالَ: فَاقْضُوا اللَّهَ، فَهُوَ أَحَقُّ بِالْوَفَاءِ .
+traduction: It was narrated from Ibn 'Abbas that: a woman vowed to perform Hajj but she died. Her brother came to the Prophet and asked him about that, he said: 'Do yhou think that if your sister owed a debt you wouold pay it off?' He said: 'Yes.' He said: 'Then fulfill the right of Allah, for He is more deserving that His rights should be fulfilled.'''
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا شُعْبَة، عَنْ أَبِي بِشْرٍ، قَالَ: سَمِعْتُ سَعِيدَ بْنَ جُبَيْرٍ يُحَدِّثُ، عَنْ ابْنِ عَبَّاسٍ، أَنَّ امْرَأَةً نَذَرَتْ أَنْ تَحُجَّ فَمَاتَتْ، فَأَتَى أَخُوهَا النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَسَأَل
+::ZOR//FICHE_NASAI_2633::

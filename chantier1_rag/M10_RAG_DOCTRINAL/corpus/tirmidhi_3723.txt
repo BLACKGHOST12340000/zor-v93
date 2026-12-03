@@ -1,0 +1,15 @@
+textid: tirmidhi:3723
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3723
+arabe: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى، حَدَّثَنَا مُحَمَّدُ بْنُ عُمَرَ بْنِ الرُّومِيِّ، حَدَّثَنَا شَرِيكٌ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ سُوَيْدِ بْنِ غَفَلَةَ، عَنِ الصُّنَابِحِيِّ، عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَنَا دَارُ الْحِكْمَةِ وَعَلِيٌّ بَابُهَا . قَالَ أَبُو عِيسَى: هَذَا غَرِيبٌ مُنْكَرٌ، وَرَوَى بَعْضُهُمْ هَذَا الْحَدِيثَ عَنْ شَرِيكٍ، وَلَمْ يَذْكُرُوا فِيهِ عَنِ الصُّنَابِحِيِّ، وَلَا نَعْرِفُ هَذَا الْحَدِ
+traduction: Narrated 'Ali: that the Messenger of Allah (ﷺ) said: I am the house of wisdom, and 'Ali is its door.
+grade: sahih
+chapitre: 50 - Chapter on Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى، حَدَّثَنَا مُحَمَّدُ بْنُ عُمَرَ بْنِ الرُّومِيِّ، حَدَّثَنَا شَرِيكٌ، عَنْ سَلَمَةَ بْنِ كُهَيْلٍ، عَنْ سُوَيْدِ بْنِ غَفَلَةَ، عَنِ الصُّنَابِحِيِّ، عَنْ عَلِيٍّ رَضِيَ اللَّهُ عَنْهُ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَنَا دَارُ ا
+::ZOR//FICHE_TIRMIDHI_3723::

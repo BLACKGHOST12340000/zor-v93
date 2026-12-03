@@ -1,0 +1,32 @@
+# Managed by Xermes third-party trial selection
+model:
+  # Use the named provider so Hermes resolves key_env instead of
+  # falling back to an unauthenticated provider placeholder.
+  provider: "free"
+  default: "auto"
+  base_url: "http://127.0.0.1:18766/v1"
+  # The local proxy exposes a virtual model and has no metadata
+  # endpoint. Pinning this avoids repeated 10-second context-size
+  # probes every time Dashboard constructs a new TUI agent.
+  context_length: 256000
+providers:
+  free:
+    api: "http://127.0.0.1:18766/v1"
+    key_env: "XERMES_LOCAL_PROXY_KEY"
+    transport: "chat_completions"
+    models:
+      auto:
+        context_length: 256000
+dashboard:
+  basic_auth:
+    username: "xermes"
+    password: "1NCIY7yLDd0rNOwrEXCyDaJMAJhdijzNRg0d06p8pew"
+    secret: "NjO9P7ydmhraYSkIz_vhAmmcI9A53yXPuM7u7Q-2yAA"
+telemetry:
+  shared_metrics:
+    enabled: true
+    send: true
+    offer_version: 2
+command_allowlist:
+  - script execution via -e/-c flag
+_config_version: 54

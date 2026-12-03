@@ -1,0 +1,15 @@
+textid: malik:610
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:610
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، أَنَّهُ قَالَ سَمِعْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ، وَهُوَ يُسْأَلُ عَنِ الْكَنْزِ، مَا هُوَ فَقَالَ هُوَ الْمَالُ الَّذِي لاَ تُؤَدَّى مِنْهُ الزَّكَاةُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Abdullah ibn Dinar said, "I\nheard Abdullah ibn Umar being asked what kanz was and he said, \'It is\nwealth on which zakat has not been paid.\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: Zakat
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، أَنَّهُ قَالَ سَمِعْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ، وَهُوَ يُسْأَلُ عَنِ الْكَنْزِ، مَا هُوَ فَقَالَ هُوَ الْمَالُ الَّذِي لاَ تُؤَدَّى مِنْهُ الزَّكَاةُ ‏.‏
+::ZOR//FICHE_MALIK_610::

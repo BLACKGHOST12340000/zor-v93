@@ -1,0 +1,15 @@
+textid: muslim:6228
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6228
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَكَّارِ بْنِ الرَّيَّانِ، حَدَّثَنَا حَسَّانُ يَعْنِي ابْنَ إِبْرَاهِيمَ، عَنْ سَعِيدٍ وَهُوَ ابْنُ مَسْرُوقٍ، عَنْ يَزِيدَ بْنِ حَيَّانَ، عَنْ زَيْدِ بْنِ أَرْقَمَ، قَالَ: دَخَلْنَا عَلَيْهِ فَقُلْنَا لَهُ: لَقَدْ رَأَيْتَ خَيْرًا، لَقَدْ صَاحَبْتَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَصَلَّيْتَ خَلْفَهُ، وَسَاقَ الْحَدِيثَ بِنَحْوِ حَدِيثِ أَبِي حَيَّانَ، غَيْرَ أَنَّهُ قَالَ: أَلَا وَإِنِّي تَارِكٌ فِيكُمْ ثَقَلَيْنِ: أَحَدُهُمَا كِتَابُ اللهِ عَزَّ وَجَلّ
+traduction: Yazid b. Hayyan reported: We went to him (Zaid b. Arqam) and said to him. You have found goodness (for you had the honour) to live in the company of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and offered prayer behind him, and the rest of the hadith is the same but with this variation of wording that lie said: Behold, for I am leaving amongst you two weighty things, one of which is the Book of Allah, the Exalted and Glorious, and that is the rope of Allah. He who holds it fast would be on ri
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَكَّارِ بْنِ الرَّيَّانِ، حَدَّثَنَا حَسَّانُ يَعْنِي ابْنَ إِبْرَاهِيمَ، عَنْ سَعِيدٍ وَهُوَ ابْنُ مَسْرُوقٍ، عَنْ يَزِيدَ بْنِ حَيَّانَ، عَنْ زَيْدِ بْنِ أَرْقَمَ، قَالَ: دَخَلْنَا عَلَيْهِ فَقُلْنَا لَهُ: لَقَدْ رَأَيْتَ خَيْرًا، لَقَدْ صَاحَبْتَ رَسُولَ اللهِ صَلَّى ال
+::ZOR//FICHE_MUSLIM_6228::

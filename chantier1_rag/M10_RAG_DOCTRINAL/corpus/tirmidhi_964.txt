@@ -1,0 +1,15 @@
+textid: tirmidhi:964
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:964
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، وَمُحَمَّدُ بْنُ الْوَزِيرِ الْوَاسِطِيُّ المعنى واحد، قَالَا: حَدَّثَنَا إِسْحَاق بْنُ يُوسُفَ الْأَزْرَقُ، عَنْ سُفْيَانَ، عَنْ عَبْدِ الْعَزِيزِ بْنِ رُفَيْعٍ، قَالَ: قُلْتُ لِأَنَسِ بْنِ مَالِكٍ حَدِّثْنِي بِشَيْءٍ عَقَلْتَهُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَيْنَ صَلَّى الظُّهْرَ يَوْمَ التَّرْوِيَةِ ؟ قَالَ: بِمِنًى . قَالَ: قُلْتُ: فَأَيْنَ صَلَّى الْعَصْرَ يَوْمَ النَّفْرِ ؟ قَالَ: بِالْأَبْطَحِ ، ثُمَّ قَالَ: افْعَلْ كَمَا يَفْعَل
+traduction: Abdul-Aziz bin Rufai narrated: I said to Anas bin Malik: 'Narrated something to me that you understand about where the Messenger of Allah performed Zuhr on the Day of Tarwiyah.' He said: 'In Mina.' I said: 'So where did he pray Asr on the day of departure?' He said: 'In Al-Abtab.' Then he said: 'Do what your leaders do.'
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، وَمُحَمَّدُ بْنُ الْوَزِيرِ الْوَاسِطِيُّ المعنى واحد، قَالَا: حَدَّثَنَا إِسْحَاق بْنُ يُوسُفَ الْأَزْرَقُ، عَنْ سُفْيَانَ، عَنْ عَبْدِ الْعَزِيزِ بْنِ رُفَيْعٍ، قَالَ: قُلْتُ لِأَنَسِ بْنِ مَالِكٍ حَدِّثْنِي بِشَيْءٍ عَقَلْتَهُ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ 
+::ZOR//FICHE_TIRMIDHI_964::

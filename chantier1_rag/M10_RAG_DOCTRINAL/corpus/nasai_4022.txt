@@ -1,0 +1,15 @@
+textid: nasai:4022
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4022
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنَا أَبُو إِسْحَاق، عَنْ عَمْرِو بْنِ غَالِبٍ، قَالَ: قَالَتْ عَائِشَةُ: أَمَا عَلِمْتَ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا رَجُلٌ زَنَى بَعْدَ إِحْصَانِهِ، أَوْ كَفَرَ بَعْدَ إِسْلَامِهِ، أَوِ النَّفْسُ بِالنَّفْسِ . وَقَّفَهُ زُهَيْرٌ.
+traduction: It was narrated that 'Amr bin Ghalib said: Aishah said: 'Do you not know that the Messenger of Allah [SAW] said: It is not permissible to shed the blood of a Muslim, except a man who committed adultery after being married, or one who reverted to Kufr after becoming Muslim, or a life for a life.'
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنَا أَبُو إِسْحَاق، عَنْ عَمْرِو بْنِ غَالِبٍ، قَالَ: قَالَتْ عَائِشَةُ: أَمَا عَلِمْتَ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلَّا رَجُ
+::ZOR//FICHE_NASAI_4022::

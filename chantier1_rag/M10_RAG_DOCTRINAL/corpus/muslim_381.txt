@@ -1,0 +1,15 @@
+textid: muslim:381
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:381
+arabe: وَحَدَّثَنَا الْحَسَنُ الْحُلْوَانِيُّ، حَدَّثَنَا يَعْقُوبُ، حَدَّثَنَا أَبِي، عَنْ صَالِحٍ، عَنْ إِسْمَاعِيلَ بْنِ مُحَمَّدٍ، قَالَ: سَمِعْتُ مُحَمَّدَ بْنَ سَعْدٍ يُحَدِّثُ هَذَا، فَقَالَ فِي حَدِيثِهِ: فَضَرَبَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِيَدِهِ بَيْنَ عُنُقِي وَكَتِفِي، ثُمَّ قَالَ: «أَقِتَالًا؟ - أَيْ سَعْدُ - إِنِّي لَأُعْطِي الرَّجُلَ»
+traduction: The same hadith has been narrated on the authority of Muhammad b Sa'd and these words (are also there): The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) gave a stroke on my neck or between my two shoulders and said: Sa'd, do you fight with me simply because I gave (a share) to a man?
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا الْحَسَنُ الْحُلْوَانِيُّ، حَدَّثَنَا يَعْقُوبُ، حَدَّثَنَا أَبِي، عَنْ صَالِحٍ، عَنْ إِسْمَاعِيلَ بْنِ مُحَمَّدٍ، قَالَ: سَمِعْتُ مُحَمَّدَ بْنَ سَعْدٍ يُحَدِّثُ هَذَا، فَقَالَ فِي حَدِيثِهِ: فَضَرَبَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِيَدِهِ بَيْنَ عُنُقِي وَكَتِفِي، ثُمّ
+::ZOR//FICHE_MUSLIM_381::

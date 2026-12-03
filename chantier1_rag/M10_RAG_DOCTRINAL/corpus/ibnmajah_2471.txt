@@ -1,0 +1,15 @@
+textid: ibnmajah:2471
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2471
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا حَمَّادٌ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسِ بْنِ مَالِكٍ،  وَهِشَامُ بْنُ عُرْوَةَ، عَنْأَبِيهِ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سَمِعَ أَصْوَاتًا فَقَالَ: مَا هَذَا الصَّوْتُ قَالُوا: النَّخْلُ يُؤَبِّرُونَهَا، فَقَالَ: لَوْ لَمْ يَفْعَلُوا لَصَلَحَ فَلَمْ يُؤَبِّرُوا عَامَئِذٍ فَصَارَ شِيصًا، فَذَكَرُوا لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: إِنْ كَانَ شَيْئًا مِنْ أَمْرِ دُنْيَاك
+traduction: It was narrated from 'Aisha that the Prophet (PBUH) (ﷺ) heard some sounds and said: “What is this noise?” They said: “Palm trees that are being pollinated.” He said: “If they did not do that it would be better.” So they did not pollinate them that year, and the dates did not mature properly. they mentioned that to the Prophet (PBUH) (ﷺ) and he said: “If it is one of the matters of your religion, then refer to me.”
+grade: sahih
+chapitre: 18 - The Chapter on Pawning
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا حَمَّادٌ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسِ بْنِ مَالِكٍ،  وَهِشَامُ بْنُ عُرْوَةَ، عَنْأَبِيهِ، عَنْ عَائِشَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سَمِعَ أَصْوَاتًا فَقَالَ: مَا هَذَا الصَّوْتُ قَالُوا: النَّخْلُ يُؤَبّ
+::ZOR//FICHE_IBNMAJAH_2471::

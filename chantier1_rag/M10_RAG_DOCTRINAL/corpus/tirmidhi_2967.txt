@@ -1,0 +1,15 @@
+textid: tirmidhi:2967
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2967
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِينَ قَدِمَ مَكَّةَ طَافَ بِالْبَيْتِ سَبْعًا، فَقَرَأَ وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى سورة البقرة آية 125، فَصَلَّى خَلْفَ الْمَقَامِ، ثُمَّ أَتَى الْحَجَرَ فَاسْتَلَمَهُ، ثُمَّ قَالَ: نَبْدَأُ بِمَا بَدَأَ اللَّهُ وَقَرَأَ: إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ
+traduction: Narrated Jabir bin 'Abdullah: When the Messenger of Allah (ﷺ) arrived in Makkah, performing Tawaf around the House seven times, I heard him reciting: And take the Maqam of Ibrahim as a place of prayer (2:125). So he performed Salat behind the Maqam, then he came to the (Black) Stone, then he said: 'We begin with what Allah began with.' So he began at As-Safa and recited: Indeed As-Safa and Al-Marwah are among the Symbols of Allah (2:158).
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ جَعْفَرِ بْنِ مُحَمَّدٍ، عَنْ أَبِيهِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِينَ قَدِمَ مَكَّةَ طَافَ بِالْبَيْتِ سَبْعًا، فَقَرَأَ وَاتَّخِذُوا مِنْ مَقَامِ إِبْ
+::ZOR//FICHE_TIRMIDHI_2967::

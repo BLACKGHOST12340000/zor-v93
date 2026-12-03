@@ -1,0 +1,15 @@
+textid: muslim:5556
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5556
+arabe: و حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ عَنْ شُعْبَةَ حَدَّثَنِي هِشَامُ بْنُ زَيْدٍ قَالَ سَمِعْتُ أَنَسًا يَقُولُ دَخَلْنَا عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِرْبَدًا وَهُوَ يَسِمُ غَنَمًا قَالَ أَحْسِبُهُ قَالَ فِي آذَانِهَا
+traduction: Anas reported: We went to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as he was in the fold and he was cauterising the animals of the flock and I think (he was cauterising them) on their ears.
+grade: sahih
+chapitre: 38 - The Book of Clothes and Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ عَنْ شُعْبَةَ حَدَّثَنِي هِشَامُ بْنُ زَيْدٍ قَالَ سَمِعْتُ أَنَسًا يَقُولُ دَخَلْنَا عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِرْبَدًا وَهُوَ يَسِمُ غَنَمًا قَالَ أَحْسِبُهُ قَالَ فِي آذَانِهَا
+::ZOR//FICHE_MUSLIM_5556::

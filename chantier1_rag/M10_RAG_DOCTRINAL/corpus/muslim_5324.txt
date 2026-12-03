@@ -1,0 +1,15 @@
+textid: muslim:5324
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5324
+arabe: و حَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ حَدَّثَنَا حَرْبُ بْنُ مَيْمُونٍ عَنْ النَّضْرِ بْنِ أَنَسٍ عَنْ أَنَسِ بْنِ مَالِكٍ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي طَعَامِ أَبِي طَلْحَةَ نَحْوَ حَدِيثِهِمْ
+traduction: Anas b. Malik reported this hadith pertaining to the entertainment of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) by Abu Talha through another chain of transmitters.
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ حَدَّثَنَا حَرْبُ بْنُ مَيْمُونٍ عَنْ النَّضْرِ بْنِ أَنَسٍ عَنْ أَنَسِ بْنِ مَالِكٍ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي طَعَامِ أَبِي طَلْحَةَ نَحْوَ حَدِيثِهِمْ
+::ZOR//FICHE_MUSLIM_5324::

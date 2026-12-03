@@ -1,0 +1,15 @@
+textid: muslim:3051
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3051
+arabe: وحَدَّثَنَا عَبْدُ اللهِ بْنُ عُمَرَ بْنِ أَبَانَ الْجُعْفِيُّ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، أَخْبَرَنَا عُبَيْدُ اللهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، قَالَ: «رَمَلَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْحَجَرِ إِلَى الْحَجَرِ ثَلَاثًا، وَمَشَى أَرْبَعًا»
+traduction: Nafi' reported on the authority of Ibn Umar (Allah be pleased with them) that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) walked swiftly from stone to stone in three circuits and walked (normally) in four.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عَبْدُ اللهِ بْنُ عُمَرَ بْنِ أَبَانَ الْجُعْفِيُّ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، أَخْبَرَنَا عُبَيْدُ اللهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا، قَالَ: «رَمَلَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنَ الْحَجَرِ إِلَى الْحَجَرِ ثَلَاثًا، وَمَشَى أَرْبَعًا»
+::ZOR//FICHE_MUSLIM_3051::

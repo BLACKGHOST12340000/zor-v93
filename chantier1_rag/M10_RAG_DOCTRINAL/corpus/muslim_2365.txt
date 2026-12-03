@@ -1,0 +1,15 @@
+textid: muslim:2365
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2365
+arabe: و حَدَّثَنَاه ابْنُ أَبِي عُمَرَ حَدَّثَنَا فُضَيْلُ بْنُ عِيَاضٍ عَنْ مَنْصُورٍ بِهَذَا الْإِسْنَادِ وَقَالَ مِنْ طَعَامِ زَوْجِهَا
+traduction: This hadith has been narrated by Mansur with the same chain of transmitters (with this alteration of words): from the food of her husband .
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه ابْنُ أَبِي عُمَرَ حَدَّثَنَا فُضَيْلُ بْنُ عِيَاضٍ عَنْ مَنْصُورٍ بِهَذَا الْإِسْنَادِ وَقَالَ مِنْ طَعَامِ زَوْجِهَا
+::ZOR//FICHE_MUSLIM_2365::

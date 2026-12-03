@@ -1,0 +1,15 @@
+textid: muslim:6956
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6956
+arabe: و حَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا يَحْيَى بْنُ آدَمَ عَنْ قُطْبَةَ بْنِ عَبْدِ الْعَزِيزِ عَنْ الْأَعْمَشِ بِهَذَا الْإِسْنَادِ وَقَالَ مِنْ رَجُلٍ بِدَاوِيَّةٍ مِنْ الْأَرْضِ
+traduction: This hadith has been narrated on the authority of A'mash through another chain of transmitters.
+grade: sahih
+chapitre: 50 - The Book of Repentance
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا يَحْيَى بْنُ آدَمَ عَنْ قُطْبَةَ بْنِ عَبْدِ الْعَزِيزِ عَنْ الْأَعْمَشِ بِهَذَا الْإِسْنَادِ وَقَالَ مِنْ رَجُلٍ بِدَاوِيَّةٍ مِنْ الْأَرْضِ
+::ZOR//FICHE_MUSLIM_6956::

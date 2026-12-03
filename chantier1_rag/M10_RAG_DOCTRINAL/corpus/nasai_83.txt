@@ -1,0 +1,15 @@
+textid: nasai:83
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:83
+arabe: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ سُفْيَانَ وَهُوَ ابْنُ حَبِيبٍ، عَنْ شُعْبَةَ، عَنْ النُّعْمَانِ بْنِ سَالِمٍ، عَنْ ابْنِ أَوْسِ بْنِ أَبِي أَوْسٍ، عَنْ جَدِّهِ، قال: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اسْتَوْكَفَ ثَلَاثًا .
+traduction: It was narrated from (Aws bin) Abi Aws that his grandfather said: I saw the Messenger of Allah (ﷺ) trickle water into his hand until it started to drip from his hand, three times.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ سُفْيَانَ وَهُوَ ابْنُ حَبِيبٍ، عَنْ شُعْبَةَ، عَنْ النُّعْمَانِ بْنِ سَالِمٍ، عَنْ ابْنِ أَوْسِ بْنِ أَبِي أَوْسٍ، عَنْ جَدِّهِ، قال: رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اسْتَوْكَفَ ثَلَاثًا .
+::ZOR//FICHE_NASAI_83::

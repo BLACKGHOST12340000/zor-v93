@@ -1,0 +1,15 @@
+textid: malik:1737
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1737
+arabe: قَالَ مَالِكٌ وَحَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، أَنَّ عَائِشَةَ، قَالَتْ وَكَانَ عَامِرُ بْنُ فُهَيْرَةَ يَقُولُ قَدْ رَأَيْتُ الْمَوْتَ قَبْلَ ذَوْقِهِ إِنَّ الْجَبَانَ حَتْفُهُ مِنْ فَوْقِهِ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik said that Yahya ibn Said had related to him that A\'isha\nsaid that Amir ibn Fuhayra had said at the time of the epidemic, "I\nhave seen death before tasting it, the coward\'s destination is from\nabove him."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Madina
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: قَالَ مَالِكٌ وَحَدَّثَنِي يَحْيَى بْنُ سَعِيدٍ، أَنَّ عَائِشَةَ، قَالَتْ وَكَانَ عَامِرُ بْنُ فُهَيْرَةَ يَقُولُ قَدْ رَأَيْتُ الْمَوْتَ قَبْلَ ذَوْقِهِ إِنَّ الْجَبَانَ حَتْفُهُ مِنْ فَوْقِهِ ‏.‏
+::ZOR//FICHE_MALIK_1737::

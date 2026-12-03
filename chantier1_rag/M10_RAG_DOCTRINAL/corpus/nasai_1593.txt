@@ -1,0 +1,15 @@
+textid: nasai:1593
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1593
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ جَعْفَرٍ، قال: حَدَّثَنِي وَهْبُ بْنُ كَيْسَانَ، قال: اجْتَمَعَ عِيدَانِ عَلَى عَهْدِ ابْنِ الزُّبَيْرِ فَأَخَّرَ الْخُرُوجَ حَتَّى تَعَالَى النَّهَارُ ثُمَّ خَرَجَ فَخَطَبَ فَأَطَالَ الْخُطْبَةَ، ثُمَّ نَزَلَ فَصَلَّى وَلَمْ يُصَلِّ لِلنَّاسِ يَوْمَئِذٍ الْجُمُعَةَ، فَذُكِرَ ذَلِكَ لِابْنِ عَبَّاسٍ، فَقَالَ: أَصَابَ السُّنَّةَ .
+traduction: Wahb bin Kaisan said: Eid and Jumu'ah fell on the same day during the time of Ibn Az-Zubair, so he delayed going out until the sun had risen quite high. Then he went out and delivered a Khutbah, and he made the Khutbah lengthy. Then he came down and prayed, and he did not lead the people in praying jumu'ah that day. Mention of that was made to Ibn 'Abbas and he said: 'He has followed the sunnah.'
+grade: sahih
+chapitre: 19 - The Book of the Prayer for the Two `Eids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا عَبْدُ الْحَمِيدِ بْنُ جَعْفَرٍ، قال: حَدَّثَنِي وَهْبُ بْنُ كَيْسَانَ، قال: اجْتَمَعَ عِيدَانِ عَلَى عَهْدِ ابْنِ الزُّبَيْرِ فَأَخَّرَ الْخُرُوجَ حَتَّى تَعَالَى النَّهَارُ ثُمَّ خَرَجَ فَخَطَبَ فَأَطَالَ الْخُطْبَةَ، ثُ
+::ZOR//FICHE_NASAI_1593::

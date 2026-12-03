@@ -1,0 +1,15 @@
+textid: muslim:4500
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4500
+arabe: وحَدَّثَنِي أَبُو الطَّاهِرِ، أَخْبَرَنَا عَبْدُ اللهِ بْنُ وَهْبٍ، أَخْبَرَنِي سُفْيَانُ الثَّوْرِيُّ، وَمَالِكُ بْنُ أَنَسٍ، وَعَمْرُو بْنُ الْحَارِثِ، وَغَيْرُهُمْ، أَنَّ رَبِيعَةَ بْنَ أَبِي عَبْدِ الرَّحْمَنِ، حَدَّثَهُمْ بِهَذَا الْإِسْنَادِ مِثْلَ حَدِيثِ مَالِكٍ، غَيْرَ أَنَّهُ زَادَ قَالَ: أَتَى رَجُلٌ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَأَنَا مَعَهُ، فَسَأَلَهُ عَنِ اللُّقَطَةِ، قَالَ: وَقَالَ عَمْرٌو فِي الْحَدِيثِ: «فَإِذَا لَمْ يَأْتِ لَهَا طَالِبٌ فَاسْتَنْفِقْهَا
+traduction: This hadith has been narrated on the authority of Rabi'a b. Abu Abd al-Rahman with the same chain of transmitters but with this addition: There came a person to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) while I was with him, and he asked him about picking up of a stray article, and he said: When none comes to demand it, then spend that.
+grade: sahih
+chapitre: 32 - The Book Of Lost Property
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو الطَّاهِرِ، أَخْبَرَنَا عَبْدُ اللهِ بْنُ وَهْبٍ، أَخْبَرَنِي سُفْيَانُ الثَّوْرِيُّ، وَمَالِكُ بْنُ أَنَسٍ، وَعَمْرُو بْنُ الْحَارِثِ، وَغَيْرُهُمْ، أَنَّ رَبِيعَةَ بْنَ أَبِي عَبْدِ الرَّحْمَنِ، حَدَّثَهُمْ بِهَذَا الْإِسْنَادِ مِثْلَ حَدِيثِ مَالِكٍ، غَيْرَ أَنَّهُ زَادَ قَالَ: 
+::ZOR//FICHE_MUSLIM_4500::

@@ -1,0 +1,15 @@
+textid: muslim:910
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:910
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَكَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ زَكَرِيَّا، عَنِ الْأَعْمَشِ، وَعَنْ مِسْعَرٍ، وَعَنْ مَالِكِ بْنِ مِغْوَلٍ، كُلُّهُمْ عَنِ الْحَكَمِ، بِهَذَا الْإِسْنَادِ مِثْلَهُ غَيْرَ، أَنَّهُ قَالَ: «وَبَارِكْ عَلَى مُحَمَّدٍ» وَلَمْ يَقُلْ: اللهُمَّ
+traduction: A hadith like this has been narrated by al-Hakam except that he said: Bless Muhammad ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and he did not say: O Allah I
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَكَّارٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ زَكَرِيَّا، عَنِ الْأَعْمَشِ، وَعَنْ مِسْعَرٍ، وَعَنْ مَالِكِ بْنِ مِغْوَلٍ، كُلُّهُمْ عَنِ الْحَكَمِ، بِهَذَا الْإِسْنَادِ مِثْلَهُ غَيْرَ، أَنَّهُ قَالَ: «وَبَارِكْ عَلَى مُحَمَّدٍ» وَلَمْ يَقُلْ: اللهُمَّ
+::ZOR//FICHE_MUSLIM_910::

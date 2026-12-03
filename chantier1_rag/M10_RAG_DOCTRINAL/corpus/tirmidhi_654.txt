@@ -1,0 +1,15 @@
+textid: tirmidhi:654
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:654
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، عَنْ عَبْدِ الرَّحِيمِ بْنِ سُلَيْمَانَ نَحْوَهُ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ
+traduction: Narrator mentioned in hadith: There is another chain with a similar narration.
+grade: sahih
+chapitre: 8 - The Book on Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، عَنْ عَبْدِ الرَّحِيمِ بْنِ سُلَيْمَانَ نَحْوَهُ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ
+::ZOR//FICHE_TIRMIDHI_654::

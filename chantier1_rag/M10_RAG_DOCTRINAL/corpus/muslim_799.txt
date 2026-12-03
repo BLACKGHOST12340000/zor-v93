@@ -1,0 +1,15 @@
+textid: muslim:799
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:799
+arabe: وَحَدَّثَنِي أَحْمَدُ بْنُ عِيسَى، حَدَّثَنَا ابْنُ وَهْبٍ وَأَخْبَرَنِي عَمْرٌو ح، وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنِ الْأَوْزَاعِيِّ، ح، وَحَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، حَدَّثَنِي يُونُسُ كُلُّهُمْ عَنِ ابْنِ شِهَابٍ بِإِسْنَادِ عَقِيلٍ، عَنِ الزُّهْرِيِّ مِثْلَهُ
+traduction: This hadith has been narrated by another chain of transmitters.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي أَحْمَدُ بْنُ عِيسَى، حَدَّثَنَا ابْنُ وَهْبٍ وَأَخْبَرَنِي عَمْرٌو ح، وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنِ الْأَوْزَاعِيِّ، ح، وَحَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، حَدَّثَنِي يُونُسُ كُلُّهُمْ عَنِ ابْنِ شِهَابٍ بِإِسْنَادِ
+::ZOR//FICHE_MUSLIM_799::

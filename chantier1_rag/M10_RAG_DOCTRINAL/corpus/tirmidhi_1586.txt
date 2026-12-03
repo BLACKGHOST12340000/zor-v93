@@ -1,0 +1,15 @@
+textid: tirmidhi:1586
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1586
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الْحَجَّاجُ بْنُ أَرْطَاةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ بَجَالَةَ بْنِ عَبْدَةَ، قَالَ: كُنْتُ كَاتِبًا لِجَزْءِ بْنِ مُعَاوِيَةَ عَلَى مَنَاذِرَ، فَجَاءَنَا كِتَابُ عُمَرَ، انْظُرْ مَجُوسَ مَنْ قِبَلَكَ فَخُذْ مِنْهُمُ الْجِزْيَةَ، فَإِنَّ عَبْدَ الرَّحْمَنِ بْنَ عَوْفٍ أَخْبَرَنِي، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَخَذَ الْجِزْيَةَ مِنْ مَجُوسِ هَجَرَ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَس
+traduction: Narrated Bajalah bin 'Abdah : I was a scribe for Jaz' bin Mu'awiyah at Manadhir when 'Umar's letter came to us (saying): 'Inspect the Zoroastrians around you to take the Jizyah from them. For indeed 'Abdur-Rahman bin 'Awf informed me that the Messenger of Allah (ﷺ) took the Jizyah from the Zoroastrians of Hajar.' [Abu 'Eisa said:] This Hadith is Hasan.
+grade: sahih
+chapitre: 22 - The Book on Military Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، حَدَّثَنَا الْحَجَّاجُ بْنُ أَرْطَاةَ، عَنْ عَمْرِو بْنِ دِينَارٍ، عَنْ بَجَالَةَ بْنِ عَبْدَةَ، قَالَ: كُنْتُ كَاتِبًا لِجَزْءِ بْنِ مُعَاوِيَةَ عَلَى مَنَاذِرَ، فَجَاءَنَا كِتَابُ عُمَرَ، انْظُرْ مَجُوسَ مَنْ قِبَلَكَ فَخُذْ مِنْهُمُ 
+::ZOR//FICHE_TIRMIDHI_1586::

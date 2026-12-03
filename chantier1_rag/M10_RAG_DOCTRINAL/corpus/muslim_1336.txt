@@ -1,0 +1,15 @@
+textid: muslim:1336
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1336
+arabe: وَحَدَّثَنَاهُ ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبُو خَالِدٍ يَعْنِي الْأَحْمَرَ، عَنْ عَاصِمٍ، بِهَذَا الْإِسْنَادِ. وَقَالَ: «يَا ذَا الْجَلَالِ وَالْإِكْرَامِ»
+traduction: Ibn Numair narrated it with the same chain of transmitters and said: O Possessor of Glory and Honour.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبُو خَالِدٍ يَعْنِي الْأَحْمَرَ، عَنْ عَاصِمٍ، بِهَذَا الْإِسْنَادِ. وَقَالَ: «يَا ذَا الْجَلَالِ وَالْإِكْرَامِ»
+::ZOR//FICHE_MUSLIM_1336::

@@ -1,0 +1,15 @@
+textid: muslim:6339
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6339
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، وَزَادَ قَالَ: شُعْبَةُ بَدَأَ بِهَذَيْنِ لَا أَدْرِي بِأَيِّهِمَا بَدَأَ
+traduction: Ubaidullah b. Mu'adh reported it on the authority of his father Shu'ba with the same chain of transmitters and he made this addition. He made a mention of these two names but I do not know whose name he mentioned first.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، وَزَادَ قَالَ: شُعْبَةُ بَدَأَ بِهَذَيْنِ لَا أَدْرِي بِأَيِّهِمَا بَدَأَ
+::ZOR//FICHE_MUSLIM_6339::

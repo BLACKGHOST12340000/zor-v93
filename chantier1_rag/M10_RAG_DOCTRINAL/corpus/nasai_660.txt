@@ -1,0 +1,15 @@
+textid: nasai:660
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:660
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ أَبِي خَالِدٍ، قال: حَدَّثَنِي أَبُو إِسْحَاقَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ ابْنِ عُمَرَ، أَنَّهُ صَلَّى مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِجَمْعٍ بِإِقَامَةٍ وَاحِدَةٍ .
+traduction: It was narrated from Ibn 'Umar that he prayed in Jam'a with the Messenger of Allah (ﷺ)with one Iqamah.
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ أَبِي خَالِدٍ، قال: حَدَّثَنِي أَبُو إِسْحَاقَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنْ ابْنِ عُمَرَ، أَنَّهُ صَلَّى مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِجَمْعٍ بِإِقَامَةٍ 
+::ZOR//FICHE_NASAI_660::

@@ -1,0 +1,15 @@
+textid: ahmad:944
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:944
+arabe: حَدَّثَنَا يَحْيَى، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ يُوسُفَ بْنِ مَسْعُودٍ، عَنْ جَدَّتِهِ، أَنَّ رَجُلًا، مَرَّ بِهِمْ عَلَى بَعِيرٍ يُوضِعُهُ بِمِنًى فِي أَيَّامِ التَّشْرِيقِ إِنَّهَا أَيَّامُ أَكْلٍ وَشُرْبٍ فَسَأَلْتُ عَنْهُ فَقَالُوا عَلِيُّ بْنُ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ‏.‏
+traduction: {'narrator': 'It was narrated from Yoosuf bin Mas`ood, from his grandmother, that A man passed by them on a camel in Mina during the days of at-Tashreeq (saying):', 'text': 'These are days of eating and drinking. I asked who he was and they said: `Ali bin Abi Talib (رضي الله عنه).'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا يَحْيَى، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ يُوسُفَ بْنِ مَسْعُودٍ، عَنْ جَدَّتِهِ، أَنَّ رَجُلًا، مَرَّ بِهِمْ عَلَى بَعِيرٍ يُوضِعُهُ بِمِنًى فِي أَيَّامِ التَّشْرِيقِ إِنَّهَا أَيَّامُ أَكْلٍ وَشُرْبٍ فَسَأَلْتُ عَنْهُ فَقَالُوا عَلِيُّ بْنُ أَبِي طَالِبٍ رَضِيَ اللَّهُ عَنْهُ‏.‏
+::ZOR//FICHE_AHMAD_944::

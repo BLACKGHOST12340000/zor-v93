@@ -1,0 +1,15 @@
+textid: muslim:5279
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5279
+arabe: حَدَّثَنِي عَبْدُ الْجَبَّارِ بْنُ الْعَلَاءِ حَدَّثَنَا مَرْوَانُ يَعْنِي الْفَزَارِيَّ حَدَّثَنَا عُمَرُ بْنُ حَمْزَةَ أَخْبَرَنِي أَبُو غَطَفَانَ الْمُرِّيُّ أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ يَقُولُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يَشْرَبَنَّ أَحَدٌ مِنْكُمْ قَائِمًا فَمَنْ نَسِيَ فَلْيَسْتَقِئْ
+traduction: Abu Huraira reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: None of you should drink while standing; and if anyone forgets, he must vomit.
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عَبْدُ الْجَبَّارِ بْنُ الْعَلَاءِ حَدَّثَنَا مَرْوَانُ يَعْنِي الْفَزَارِيَّ حَدَّثَنَا عُمَرُ بْنُ حَمْزَةَ أَخْبَرَنِي أَبُو غَطَفَانَ الْمُرِّيُّ أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ يَقُولُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَا يَشْرَبَنَّ أَحَدٌ مِنْكُمْ قَائِمًا فَ
+::ZOR//FICHE_MUSLIM_5279::

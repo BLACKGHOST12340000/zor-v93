@@ -1,0 +1,15 @@
+textid: ibnmajah:235
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:235
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الدَّرَاوَرْدِيُّ، حَدَّثَنِي قُدَامَةُ بْنُ مُوسَى، عَنْ مُحَمَّدِ بْنِ الْحُصَيْنِ التَّمِيمِيِّ، عَنْ أَبِي عَلْقَمَةَ مَوْلَى ابْنِ عَبَّاسٍ، عَنْ يَسَارٍ مَوْلَى ابْنِ عُمَرَ، عَنْ ابْنِ عُمَرَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لِيُبَلِّغْ شَاهِدُكُمْ غَائِبَكُمْ .
+traduction: It was narrated from Ibn 'Umar that: The Messenger of Allah said: Let those of you who are present convey it to those of you who are absent.
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، أَنْبَأَنَا عَبْدُ الْعَزِيزِ بْنُ مُحَمَّدٍ الدَّرَاوَرْدِيُّ، حَدَّثَنِي قُدَامَةُ بْنُ مُوسَى، عَنْ مُحَمَّدِ بْنِ الْحُصَيْنِ التَّمِيمِيِّ، عَنْ أَبِي عَلْقَمَةَ مَوْلَى ابْنِ عَبَّاسٍ، عَنْ يَسَارٍ مَوْلَى ابْنِ عُمَرَ، عَنْ ابْنِ عُمَرَ، أَنّ رَسُولَ اللَّهِ
+::ZOR//FICHE_IBNMAJAH_235::

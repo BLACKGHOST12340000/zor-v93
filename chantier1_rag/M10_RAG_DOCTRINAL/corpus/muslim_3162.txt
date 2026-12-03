@@ -1,0 +1,15 @@
+textid: muslim:3162
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3162
+arabe: وحَدَّثَنَا ابْنُ أَبِي عُمَرَ، وَعَبْدُ بْنُ حُمَيْدٍ، عَنْ عَبْدِ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ، رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى نَاقَةٍ بِمِنًى، فَجَاءَهُ رَجُلٌ بِمَعْنَى حَدِيثِ ابْنِ عُيَيْنَةَ
+traduction: This hadith has been narrated on the authority of Zuhri with the same chain of transmitters (and the words are): I saw Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) on the back of the camel at Mina, and a person came to him, and the rest of the hadith Is like that transmitted by Ibn 'Uyaina.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا ابْنُ أَبِي عُمَرَ، وَعَبْدُ بْنُ حُمَيْدٍ، عَنْ عَبْدِ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ، رَأَيْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى نَاقَةٍ بِمِنًى، فَجَاءَهُ رَجُلٌ بِمَعْنَى حَدِيثِ ابْنِ عُيَيْنَةَ
+::ZOR//FICHE_MUSLIM_3162::

@@ -1,0 +1,15 @@
+textid: ibnmajah:1440
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1440
+arabe: حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا أَبُو يَحْيَى الْحِمَّانِيُّ، عَنِ الْأَعْمَشِ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: دَخَلَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى مَرِيضٍ يَعُودُهُ، فَقَالَ: أَتَشْتَهِي شَيْئًا؟ أَتَشْتَهِي كَعْكًا؟، قَالَ: نَعَمْ، فَطَلَبُوا لَهُ .
+traduction: It was narrated that Anas bin Malik said: “The Prophet (PBUH) (ﷺ) entered upon a sick person to visit him. He said: ‘Do you long for anything? Do you long for Ka’k (a type of bread)?’ He said: ‘Yes.’ So they sent someone to bring some Ka’k for him.”
+grade: sahih
+chapitre: 8 - Chapter Regarding Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا سُفْيَانُ بْنُ وَكِيعٍ، حَدَّثَنَا أَبُو يَحْيَى الْحِمَّانِيُّ، عَنِ الْأَعْمَشِ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: دَخَلَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى مَرِيضٍ يَعُودُهُ، فَقَالَ: أَتَشْتَهِي شَيْئًا؟ أَتَشْتَهِي كَعْكًا؟، قَالَ: نَعَمْ، ف
+::ZOR//FICHE_IBNMAJAH_1440::

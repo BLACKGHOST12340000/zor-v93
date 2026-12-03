@@ -1,0 +1,15 @@
+textid: muslim:5845
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5845
+arabe: وحَدَّثَنِي أَبُو الطَّاهِرِ، وَحَرْمَلَةُ، قَالَا: أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «لِلْوَزَغِ الْفُوَيْسِقُ» زَادَ حَرْمَلَةُ: قَالَتْ: وَلَمْ أَسْمَعْهُ أَمَرَ بِقَتْلِهِ
+traduction: A'isha reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said about the gecko as a noxious creature . Harmala made this addition that she said: I did not hear that he had commanded to kill them.
+grade: sahih
+chapitre: 40 - The Book of Greetings
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو الطَّاهِرِ، وَحَرْمَلَةُ، قَالَا: أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «لِلْوَزَغِ الْفُوَيْسِقُ» زَادَ حَرْمَلَةُ: قَالَتْ: وَلَمْ أَسْمَعْهُ أَمَرَ بِقَتْلِهِ
+::ZOR//FICHE_MUSLIM_5845::

@@ -1,0 +1,15 @@
+textid: nasai:4919
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4919
+arabe: أَنْبَأَنَا هَارُونُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنِي خَالِدُ بْنُ نِزَارٍ، قَالَ: حَدَّثَنَا الْقَاسِمُ بْنُ مَبْرُورٍ، عَنْ يُونُسَ، عَنْ ابْنِ شِهَابٍ، أَخْبَرَنِي عُرْوَةُ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا تُقْطَعُ الْيَدُ إِلَّا فِي ثَمَنِ الْمِجَنِّ، ثُلُثِ دِينَارٍ أَوْ نِصْفِ دِينَارٍ فَصَاعِدًا .
+traduction: It was narrated from 'Aishah that the Messenger of Allah said: (The thief's hand) is not to be cut off except for the price of a shield, one-third of a Dinar or half of Dinar, or more.
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَنْبَأَنَا هَارُونُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنِي خَالِدُ بْنُ نِزَارٍ، قَالَ: حَدَّثَنَا الْقَاسِمُ بْنُ مَبْرُورٍ، عَنْ يُونُسَ، عَنْ ابْنِ شِهَابٍ، أَخْبَرَنِي عُرْوَةُ، عَنْ عَائِشَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا تُقْطَعُ الْيَدُ إِلَّا فِي ثَمَنِ الْمِ
+::ZOR//FICHE_NASAI_4919::

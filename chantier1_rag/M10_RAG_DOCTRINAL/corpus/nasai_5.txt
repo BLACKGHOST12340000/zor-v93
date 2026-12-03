@@ -1,0 +1,15 @@
+textid: nasai:5
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5
+arabe: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ وَمُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، عَنْ يَزِيدَ وَهُوَ ابْنُ زُرَيْعٍ، قَالَ: حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبِي عَتِيقٍ، قَالَ: حَدَّثَنِي أَبِي، قَالَ: سَمِعْتُ عَائِشَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: السِّوَاكُ مَطْهَرَةٌ لِلْفَمِ مَرْضَاةٌ لِلرَّبِّ .
+traduction: Abdur-Rahman bin Abu 'Atiq said: My father told me: 'I heard 'Aishah say, (narrating) from the Prophet (ﷺ): Siwak is a means of purification for the mouth and is pleasing to the Lord.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا حُمَيْدُ بْنُ مَسْعَدَةَ وَمُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، عَنْ يَزِيدَ وَهُوَ ابْنُ زُرَيْعٍ، قَالَ: حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبِي عَتِيقٍ، قَالَ: حَدَّثَنِي أَبِي، قَالَ: سَمِعْتُ عَائِشَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: السِّوَاكُ مَطْهَرَةٌ لِ
+::ZOR//FICHE_NASAI_5::

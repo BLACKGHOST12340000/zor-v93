@@ -1,0 +1,15 @@
+textid: ibnmajah:120
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:120
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل الرَّازِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، أَنْبَأَنَا الْعَلَاءُ بْنُ صَالِحٍ، عَنْ الْمِنْهَالِ، عَنْ عَبَّادِ بْنِ عَبْدِ اللَّهِ، قَالَ، قَالَ عَلِيٌّ: أَنَا عَبْدُ اللَّهِ، وَأَخُو رَسُولِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَنَا الصِّدِّيقُ الأَكْبَرُ لا يَقُولُهَا بَعْدِي إِلا كَذَّابٌ، صَلَّيْتُ قَبْلَ النَّاسِ بِسَبْعِ سِنِينَ .
+traduction: It was narrated that 'Abbad bin 'Abdullah said: 'Ali said: 'I am the slave of Allah and the brother of His Messenger. I am the greatest teller of the truth (Siddiq Akbar), and no one will say this after me except a liar. I prayed seven years before the people.
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل الرَّازِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، أَنْبَأَنَا الْعَلَاءُ بْنُ صَالِحٍ، عَنْ الْمِنْهَالِ، عَنْ عَبَّادِ بْنِ عَبْدِ اللَّهِ، قَالَ، قَالَ عَلِيٌّ: أَنَا عَبْدُ اللَّهِ، وَأَخُو رَسُولِهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَنَا الصِّدِّيقُ 
+::ZOR//FICHE_IBNMAJAH_120::

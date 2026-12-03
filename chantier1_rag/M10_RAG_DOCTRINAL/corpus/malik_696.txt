@@ -1,0 +1,15 @@
+textid: malik:696
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:696
+arabe: وَحَدَّثَنِي عَنْ مَالِك أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ كَانَ يُسْأَلُ هَلْ يَصُومُ أَحَدٌ عَنْ أَحَدٍ أَوْ يُصَلِّي أَحَدٌ عَنْ أَحَدٍ فَيَقُولُ لَا يَصُومُ أَحَدٌ عَنْ أَحَدٍ وَلَا يُصَلِّي أَحَدٌ عَنْ أَحَدٍ
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that Abdullah\nibn Umar used to be asked, "an some one fast for some one else, or do\nthe prayer for some one else?" and he would reply, "No one can fast or\ndo the prayer for anyone else."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Fasting
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِك أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ كَانَ يُسْأَلُ هَلْ يَصُومُ أَحَدٌ عَنْ أَحَدٍ أَوْ يُصَلِّي أَحَدٌ عَنْ أَحَدٍ فَيَقُولُ لَا يَصُومُ أَحَدٌ عَنْ أَحَدٍ وَلَا يُصَلِّي أَحَدٌ عَنْ أَحَدٍ
+::ZOR//FICHE_MALIK_696::

@@ -1,0 +1,15 @@
+textid: muslim:5322
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5322
+arabe: و حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ حَدَّثَنَا وَهْبُ بْنُ جَرِيرٍ حَدَّثَنَا أَبِي قَالَ سَمِعْتُ جَرِيرَ بْنَ زَيْدٍ يُحَدِّثُ عَنْ عَمْرِو بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ رَأَى أَبُو طَلْحَةَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُضْطَجِعًا فِي الْمَسْجِدِ يَتَقَلَّبُ ظَهْرًا لِبَطْنٍ فَأَتَى أُمَّ سُلَيْمٍ فَقَالَ إِنِّي رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُضْطَجِعًا فِي الْمَسْجِدِ يَتَقَلَّبُ ظَهْرً
+traduction: Anas b. Malik reported: Abu Talha saw Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) lying down upon his belly in the mosque. He came to Umm Sulaim and said: I saw Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) lying down upon the belly in the mosque, and I think he is hungry. The rest of the hadith is the same (but with the addition of these words) that Allah's messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) ate (the food) and so did Abu Talha, Umm Sulaim and Anas b. Malik, but there was left some. thin
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا الْحَسَنُ بْنُ عَلِيٍّ الْحُلْوَانِيُّ حَدَّثَنَا وَهْبُ بْنُ جَرِيرٍ حَدَّثَنَا أَبِي قَالَ سَمِعْتُ جَرِيرَ بْنَ زَيْدٍ يُحَدِّثُ عَنْ عَمْرِو بْنِ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ عَنْ أَنَسِ بْنِ مَالِكٍ قَالَ رَأَى أَبُو طَلْحَةَ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ 
+::ZOR//FICHE_MUSLIM_5322::

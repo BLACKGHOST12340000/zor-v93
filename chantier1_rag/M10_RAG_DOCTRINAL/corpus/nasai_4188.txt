@@ -1,0 +1,15 @@
+textid: nasai:4188
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4188
+arabe: أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدِ بْنِ سَلَّامٍ، قَالَ: حَدَّثَنَا عُمَرُ بْنُ يُونُسَ، عَنْ عِكْرِمَةَ بْنِ عَمَّارٍ، عَنْ الْهِرْمَاسِ بْنِ زِيَادٍ، قَالَ: مَدَدْتُ يَدِي إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَنَا غُلَامٌ لِيُبَايِعَنِي، فَلَمْ يُبَايِعْنِي .
+traduction: It was narrated that Al-Hirmas bin Ziyad said: I stretched forth my hand to the Prophet for him to accept my pledge, when I was a child, but he did not accept my pledge.
+grade: sahih
+chapitre: 40 - The Book of al-Bay`ah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ مُحَمَّدِ بْنِ سَلَّامٍ، قَالَ: حَدَّثَنَا عُمَرُ بْنُ يُونُسَ، عَنْ عِكْرِمَةَ بْنِ عَمَّارٍ، عَنْ الْهِرْمَاسِ بْنِ زِيَادٍ، قَالَ: مَدَدْتُ يَدِي إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَنَا غُلَامٌ لِيُبَايِعَنِي، فَلَمْ يُبَايِعْنِي .
+::ZOR//FICHE_NASAI_4188::

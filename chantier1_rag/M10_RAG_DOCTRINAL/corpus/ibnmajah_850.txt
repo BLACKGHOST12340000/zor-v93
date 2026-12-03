@@ -1,0 +1,15 @@
+textid: ibnmajah:850
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:850
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، عَنْ الْحَسَنِ بْنِ صَالِحٍ، عَنْ جَابِرٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ كَانَ لَهُ إِمَامٌ، فإِنَّ َقِرَاءَةَ الْإِمَامِ لَهُ قِرَاءَةٌ .
+traduction: It was narrated that Jabir said: “The Messenger of Allah (ﷺ) said: ‘Whoever has an Imam, the recitation of the Imam is his recitation.’
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ مُوسَى، عَنْ الْحَسَنِ بْنِ صَالِحٍ، عَنْ جَابِرٍ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ كَانَ لَهُ إِمَامٌ، فإِنَّ َقِرَاءَةَ الْإِمَامِ لَهُ قِرَاءَةٌ .
+::ZOR//FICHE_IBNMAJAH_850::

@@ -1,0 +1,15 @@
+textid: nasai:939
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:939
+arabe: أَخْبَرَنَا يُونُسُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا ابْنُ وَهْبٍ، قال: أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ قال: أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، أَنَّ الْمِسْوَرَ بْنَ مَخْرَمَةَ، وَعَبْدَ الرَّحْمَنِ بْنَ عَبْدٍ الْقَارِيَّ أَخْبَرَاهُ، أَنَّهُمَا سَمِعَا عُمَرَ بْنَ الْخَطَّابِ، يَقُولُ: سَمِعْتُ هِشَامَ بْنَ حَكِيمٍ يَقْرَأُ سُورَةَ الْفُرْقَانِ فِي حَيَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَاسْتَمَعْتُ لِقِرَاءَتِهِ فَإِذَا هُوَ يَقْرَؤُهَا عَلَى حُرُوفٍ كَ
+traduction: Urwah bin Az-Zubair narrated that Al-Miswar bin Makhramah and AbdurRahman bin Abdul-Qari told him that: They heard Umar bin Al-Khattab say: I heard Hisham bin Hakim bin Hizam reciting Surat Al-Furqan during the lifetime of the Messenger of Allah (ﷺ), so I listened to his recitation and he was reciting it in a way that the Messenger of Allah (ﷺ) had not taught me. I was about to jump on him while he was praying, but I waited patiently until he said the Salam (at the end of the prayer). When he hh
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يُونُسُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا ابْنُ وَهْبٍ، قال: أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ قال: أَخْبَرَنِي عُرْوَةُ بْنُ الزُّبَيْرِ، أَنَّ الْمِسْوَرَ بْنَ مَخْرَمَةَ، وَعَبْدَ الرَّحْمَنِ بْنَ عَبْدٍ الْقَارِيَّ أَخْبَرَاهُ، أَنَّهُمَا سَمِعَا عُمَرَ بْنَ الْخَطَّابِ، 
+::ZOR//FICHE_NASAI_939::

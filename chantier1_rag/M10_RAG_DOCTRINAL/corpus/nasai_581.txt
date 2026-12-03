@@ -1,0 +1,15 @@
+textid: nasai:581
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:581
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا وَكِيعٌ، قال: حَدَّثَنَا طَلْحَةُ بْنُ يَحْيَى، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ، عَنْ أُمِّ سَلَمَةَ، قالت: شُغِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الرَّكْعَتَيْنِ قَبْلَ الْعَصْرِ، فَصَلَّاهُمَا بَعْدَ الْعَصْرِ .
+traduction: It was narrated that Umm Salamah said: The Messenger of Allah (ﷺ) got distracted and did not pray the two Rak'ahs before 'Asr so he prayed them after 'Asr.
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا وَكِيعٌ، قال: حَدَّثَنَا طَلْحَةُ بْنُ يَحْيَى، عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ، عَنْ أُمِّ سَلَمَةَ، قالت: شُغِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الرَّكْعَتَيْنِ قَبْلَ الْعَصْرِ، فَصَلَّاهُمَا 
+::ZOR//FICHE_NASAI_581::

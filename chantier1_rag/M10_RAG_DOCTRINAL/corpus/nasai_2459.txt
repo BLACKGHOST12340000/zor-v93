@@ -1,0 +1,15 @@
+textid: nasai:2459
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2459
+arabe: أخبرنا هناد بن السري عن هشيم عن هلال بن خباب عن ميسرة أبي صالح عن سويد بن غفلة قال: أتانا مصدق النبي صلى الله عليه وسلم فأتيته فجلست إليه فسمعته يقول إن في عهدي أن لا نأخذ راضع لبن ولا نجمع بين متفرق ولا نفرق بين مجتمع فأتاه رجل بناقة كوماء فقال خذها فأبى.
+traduction: It was narrated that Suwaid bin Ghafalah said: The Zakah collector of the prophet came to us, and I went to him, sat with him, and heard him say: In my contract it says that we should not take any sucking young, nor combine what is separate, nor separate what is combined.' A man brought a she-camel with a big hump to him and said: 'Take it, but he refused. (Daif)
+grade: sahih
+chapitre: 23 - The Book of Zakah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا هناد بن السري عن هشيم عن هلال بن خباب عن ميسرة أبي صالح عن سويد بن غفلة قال: أتانا مصدق النبي صلى الله عليه وسلم فأتيته فجلست إليه فسمعته يقول إن في عهدي أن لا نأخذ راضع لبن ولا نجمع بين متفرق ولا نفرق بين مجتمع فأتاه رجل بناقة كوماء فقال خذها فأبى.
+::ZOR//FICHE_NASAI_2459::

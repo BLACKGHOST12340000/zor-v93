@@ -1,0 +1,15 @@
+textid: muslim:4332
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4332
+arabe: حَدَّثَنَاهُ عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ بِهَذَا الْإِسْنَادِ، قَالَ: «مَنْ أَعْتَقَ شَقِيصًا مِنْ مَمْلُوكٍ، فَهُوَ حُرٌّ مِنْ مَالِهِ
+traduction: This hadith has been narrated on the authority of Shu'ba with the same chain of transmitters (and the words are): He who emancipates a portion in a slave, he should (secure full) freedom for him from his property.
+grade: sahih
+chapitre: 28 - The Book Of Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَاهُ عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ بِهَذَا الْإِسْنَادِ، قَالَ: «مَنْ أَعْتَقَ شَقِيصًا مِنْ مَمْلُوكٍ، فَهُوَ حُرٌّ مِنْ مَالِهِ
+::ZOR//FICHE_MUSLIM_4332::

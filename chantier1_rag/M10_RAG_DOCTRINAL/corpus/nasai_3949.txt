@@ -1,0 +1,15 @@
+textid: nasai:3949
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3949
+arabe: أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ خَالِدٍ، قَالَ: حَدَّثَنَا حَجَّاجٌ، قَالَ: قَالَ ابْنُ جُرَيْجٍ: سَمِعْتُ عَمْرَو بْنَ دِينَارٍ، يَقُولُ: أَشْهَدُ لَسَمِعْتُ ابْنَ عُمَرَ، وَهُوَ يَسْأَلُ عَنِ الْخِبْرِ، فَيَقُولُ: مَا كُنَّا نَرَى بِذَلِكَ بَأْسًا، حَتَّى أَخْبَرَنَا عَامَ الْأَوَّلِ، ابْنُ خَدِيجٍ أَنَّهُ سَمِعَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنِ الْخِبْرِ . وَافَقَهُمَا حَمَّادُ بْنُ زَيْدٍ.
+traduction: Amr bin Dinar said: I bear witness that I heard Ibn 'Umar asking about Al-Khibr (the agreement to Al-Mukhabarah) and he said: 'We did not see anything wrong with that, until Ibn Khadij told us earlier that he heard the Messenger of Allah forbidding Al-Khibr.' Hammad bin Zaid was in accord with the two of them.
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ خَالِدٍ، قَالَ: حَدَّثَنَا حَجَّاجٌ، قَالَ: قَالَ ابْنُ جُرَيْجٍ: سَمِعْتُ عَمْرَو بْنَ دِينَارٍ، يَقُولُ: أَشْهَدُ لَسَمِعْتُ ابْنَ عُمَرَ، وَهُوَ يَسْأَلُ عَنِ الْخِبْرِ، فَيَقُولُ: مَا كُنَّا نَرَى بِذَلِكَ بَأْسًا، حَتَّى أَخْبَرَنَا عَامَ الْأَوَّلِ، ابْنُ خَ
+::ZOR//FICHE_NASAI_3949::

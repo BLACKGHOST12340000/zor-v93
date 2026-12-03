@@ -1,0 +1,15 @@
+textid: nasai:37
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:37
+arabe: أَخْبَرَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، وَقَبِيصَةُ، قَالَا: أَنْبَأَنَا سُفْيَانُ، عَنْ الضَّحَّاكِ بْنِ عُثْمَانَ، عَنْنَافِعٍ، عَنْ ابْنِ عُمَرَ، قال: مَرَّ رَجُلٌ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ يَبُولُ فَسَلَّمَ عَلَيْهِ، فَلَمْ يَرُدَّ عَلَيْهِ السَّلَامَ .
+traduction: It was narrated that Ibn 'Umar said: A man passed by the Prophet (ﷺ) when he was urinating and greeted him with Salam, but he did not return his greeting.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، وَقَبِيصَةُ، قَالَا: أَنْبَأَنَا سُفْيَانُ، عَنْ الضَّحَّاكِ بْنِ عُثْمَانَ، عَنْنَافِعٍ، عَنْ ابْنِ عُمَرَ، قال: مَرَّ رَجُلٌ عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ يَبُولُ فَسَلَّمَ عَلَيْهِ، فَلَمْ يَرُدَّ
+::ZOR//FICHE_NASAI_37::

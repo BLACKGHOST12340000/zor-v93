@@ -1,0 +1,15 @@
+textid: muslim:5086
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5086
+arabe: و حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ حَدَّثَنَا يَحْيَى يَعْنِي ابْنَ حَسَّانَ أَخْبَرَنَا مُعَاوِيَةُ وَهُوَ ابْنُ سَلَّامٍ حَدَّثَنِي يَحْيَى بْنُ أَبِي كَثِيرٍ أَخْبَرَنِي بَعْجَةُ بْنُ عَبْدِ اللَّهِ أَنَّ عُقْبَةَ بْنَ عَامِرٍ الْجُهَنِيَّ أَخْبَرَهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَسَمَ ضَحَايَا بَيْنَ أَصْحَابِهِ بِمِثْلِ مَعْنَاهُ
+traduction: This hadith has been transmitted on the authority of 'Uqba b. 'Amir al-Juhan with a slight change of wording.
+grade: sahih
+chapitre: 36 - The Book of Sacrifices
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ الدَّارِمِيُّ حَدَّثَنَا يَحْيَى يَعْنِي ابْنَ حَسَّانَ أَخْبَرَنَا مُعَاوِيَةُ وَهُوَ ابْنُ سَلَّامٍ حَدَّثَنِي يَحْيَى بْنُ أَبِي كَثِيرٍ أَخْبَرَنِي بَعْجَةُ بْنُ عَبْدِ اللَّهِ أَنَّ عُقْبَةَ بْنَ عَامِرٍ الْجُهَنِيَّ أَخْبَرَهُ أَنَّ رَسُولَ ا
+::ZOR//FICHE_MUSLIM_5086::

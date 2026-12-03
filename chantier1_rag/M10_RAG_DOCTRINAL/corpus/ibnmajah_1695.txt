@@ -1,0 +1,15 @@
+textid: ibnmajah:1695
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1695
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ حُذَيْفَةَ، قَالَ: تَسَحَّرْتُ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ هُوَ النَّهَارُ، إِلَّا أَنَّ الشَّمْسَ لَمْ تَطْلُعْ .
+traduction: It was narrated that Hudhaifah said: “I ate Suhur with the Messenger of Allah (ﷺ) when it was daybreak but the sun had not yet risen.” [(One of the narrators) Abu Ishaq said: “The Hadith of Hudhaifah is abrogated and does not mean anything.”]
+grade: sahih
+chapitre: 9 - Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ عَاصِمٍ، عَنْ زِرٍّ، عَنْ حُذَيْفَةَ، قَالَ: تَسَحَّرْتُ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ هُوَ النَّهَارُ، إِلَّا أَنَّ الشَّمْسَ لَمْ تَطْلُعْ .
+::ZOR//FICHE_IBNMAJAH_1695::

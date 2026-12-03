@@ -1,0 +1,15 @@
+textid: malik:515
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:515
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، قَالَ رَآنِي عَبْدُ اللَّهِ بْنُ عُمَرَ وَأَنَا أَدْعُو، وَأُشِيرُ، بِأَصْبُعَيْنِ أَصْبُعٍ مِنْ كُلِّ يَدٍ فَنَهَانِي ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Abdullah ibn Dinar said,\n"Abdullah ibn Umar saw me when I was making dua and I was pointing\nwith two fingers, one from each hand, and he forbade me."'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Qur'an
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، قَالَ رَآنِي عَبْدُ اللَّهِ بْنُ عُمَرَ وَأَنَا أَدْعُو، وَأُشِيرُ، بِأَصْبُعَيْنِ أَصْبُعٍ مِنْ كُلِّ يَدٍ فَنَهَانِي ‏.‏
+::ZOR//FICHE_MALIK_515::

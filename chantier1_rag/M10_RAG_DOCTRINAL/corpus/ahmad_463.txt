@@ -1,0 +1,15 @@
+textid: ahmad:463
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:463
+arabe: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَيُّوبَ بْنِ مُوسَى، عَنْ نُبَيْهِ بْنِ وَهْبٍ، قَالَ اشْتَكَى عُمَرُ بْنُ عُبَيْدِ اللَّهِ بْنِ مَعْمَرٍ عَيْنَيْهِ فَأَرْسَلَ إِلَى أَبَانَ بْنِ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ قَالَ سُفْيَانُ وَهُوَ أَمِيرٌ مَا يَصْنَعُ بِهِمَا قَالَ قَالَ ضَمَّدَهُمَا بِالصَّبِرِ فَإِنِّي سَمِعْتُ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ يُحَدِّثُ ذَلِكَ عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ‏.‏
+traduction: {'narrator': 'It was narrated that Nubaih bin Wahb said:', 'text': '`Umar bin `Ubaidullah bin Ma`mar had a problem in his eyes. He sent word to Aban bin `Uthman (رضي الله عنه) - Sufyan said: He was the Ameer (of Hajj) - to ask what he should do. He said: Apply aloes to them, for I heard ‘Uthman (رضي الله عنه) narrate that from the Messenger of Allah (ﷺ).'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَيُّوبَ بْنِ مُوسَى، عَنْ نُبَيْهِ بْنِ وَهْبٍ، قَالَ اشْتَكَى عُمَرُ بْنُ عُبَيْدِ اللَّهِ بْنِ مَعْمَرٍ عَيْنَيْهِ فَأَرْسَلَ إِلَى أَبَانَ بْنِ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ قَالَ سُفْيَانُ وَهُوَ أَمِيرٌ مَا يَصْنَعُ بِهِمَا قَالَ قَالَ ضَمَّدَهُمَا 
+::ZOR//FICHE_AHMAD_463::

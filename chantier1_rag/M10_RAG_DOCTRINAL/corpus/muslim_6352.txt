@@ -1,0 +1,15 @@
+textid: muslim:6352
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6352
+arabe: حَدَّثَنَاهُ مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا سَالِمُ بْنُ نُوحٍ، حَدَّثَنَا عُمَرُ بْنُ عَامِرٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنَّ أُكَيْدِرَ دُومَةِ الْجَنْدَلِ أَهْدَى لِرَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، حُلَّةً فَذَكَرَ نَحْوَهُ، وَلَمْ يَذْكُرْ فِيهِ وَكَانَ يَنْهَى عَنِ الْحَرِيرِ
+traduction: Anas reported the king of Dumat al-Jandal presented to Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) the garment and lie made no mention (of the fact) that he prohibited the use of silk.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَاهُ مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا سَالِمُ بْنُ نُوحٍ، حَدَّثَنَا عُمَرُ بْنُ عَامِرٍ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنَّ أُكَيْدِرَ دُومَةِ الْجَنْدَلِ أَهْدَى لِرَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، حُلَّةً فَذَكَرَ نَحْوَهُ، وَلَمْ يَذْكُرْ فِيهِ وَكَانَ يَنْهَى عَنِ الْحَر
+::ZOR//FICHE_MUSLIM_6352::

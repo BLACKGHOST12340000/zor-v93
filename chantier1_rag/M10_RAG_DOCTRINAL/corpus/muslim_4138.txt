@@ -1,0 +1,15 @@
+textid: muslim:4138
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4138
+arabe: وحَدَّثَنِي إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا حَبَّانُ بْنُ هِلَالٍ، أَخْبَرَنَا أَبَانُ، حَدَّثَنَا يَحْيَى، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ، حَدَّثَهُ أَنَّ أَبَا سَلَمَةَ، حَدَّثَهُ، أَنَّهُ دَخَلَ عَلَى عَائِشَةَ، فَذَكَرَ مِثْلَهُ
+traduction: This hadith has been narrated on the authority of Abu Salama with another chain of transmitters.
+grade: sahih
+chapitre: 23 - The Book Of Musaqah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا حَبَّانُ بْنُ هِلَالٍ، أَخْبَرَنَا أَبَانُ، حَدَّثَنَا يَحْيَى، أَنَّ مُحَمَّدَ بْنَ إِبْرَاهِيمَ، حَدَّثَهُ أَنَّ أَبَا سَلَمَةَ، حَدَّثَهُ، أَنَّهُ دَخَلَ عَلَى عَائِشَةَ، فَذَكَرَ مِثْلَهُ
+::ZOR//FICHE_MUSLIM_4138::

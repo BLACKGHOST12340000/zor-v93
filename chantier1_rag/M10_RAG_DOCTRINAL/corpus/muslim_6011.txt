@@ -1,0 +1,15 @@
+textid: muslim:6011
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6011
+arabe: حَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، وَأَبُو الرَّبِيعِ، قَالَا: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: خَدَمْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَشْرَ سِنِينَ، وَاللهِ مَا قَالَ لِي: أُفًّا قَطُّ، وَلَا قَالَ لِي لِشَيْءٍ: لِمَ فَعَلْتَ كَذَا؟ وَهَلَّا فَعَلْتَ كَذَا؟ زَادَ أَبُو الرَّبِيعِ: لَيْسَ مِمَّا يَصْنَعُهُ الْخَادِمُ، وَلَمْ يَذْكُرْ قَوْلَهُ: وَاللهِ
+traduction: Anas b. Malik reported: I served the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) for ten years, and, by Allah, he never said to me any harsh word, and he never said to me about a thing as to why I had done that and as to why I had not done that. Abu Rabi' has made this addition (in this narration): The work which a servant should do. There is no mention of his words By Allah .
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، وَأَبُو الرَّبِيعِ، قَالَا: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: خَدَمْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَشْرَ سِنِينَ، وَاللهِ مَا قَالَ لِي: أُفًّا قَطُّ، وَلَا قَالَ لِي لِشَيْءٍ: لِمَ فَعَ
+::ZOR//FICHE_MUSLIM_6011::

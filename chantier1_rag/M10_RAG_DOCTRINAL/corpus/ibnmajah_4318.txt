@@ -1,0 +1,15 @@
+textid: ibnmajah:4318
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4318
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، وَيَعْلَى، قَالَا، حَدَّثَنَا إِسْمَاعِيل بْنُ أَبِي خَالِدٍ، عَنْ نُفَيْعٍ أَبِي دَاوُدَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ نَارَكُمْ هَذِهِ جُزْءٌ مِنْ سَبْعِينَ جُزْءًا مِنْ نَارِ جَهَنَّمَ، وَلَوْلَا أَنَّهَا أُطْفِئَتْ بِالْمَاءِ مَرَّتَيْنِ مَا انْتَفَعْتُمْ بِهَا، وَإِنَّهَا لَتَدْعُو اللَّهَ عَزَّ وَجَلَّ أَنْ لَا يُعِيدَهَا فِيهَا .
+traduction: It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said: “This fire of yours is one-seventieth part of the fire of Hell. Were it not that its heat has been reduced by water twice, you would not have been able to benefit from it. And it is praying to Allah, asking Allah not to return it (to its original level of heat).”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، وَيَعْلَى، قَالَا، حَدَّثَنَا إِسْمَاعِيل بْنُ أَبِي خَالِدٍ، عَنْ نُفَيْعٍ أَبِي دَاوُدَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ نَارَكُمْ هَذِهِ جُزْءٌ مِنْ سَبْعِينَ 
+::ZOR//FICHE_IBNMAJAH_4318::

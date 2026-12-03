@@ -1,0 +1,15 @@
+textid: nasai:2320
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2320
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: أَنْبَأَنَا عَلِيٌّ يَعْنِي ابْنَ مُسْهِرٍ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ مُعَاذَةَ الْعَدَوِيَّةِ،  أَنَّ امْرَأَةً سَأَلَتْ عَائِشَةَ أَتَقْضِي الْحَائِضُ الصَّلَاةَ إِذَا طَهُرَتْ ؟ قَالَتْ: أَحَرُورِيَّةٌ أَنْتِ كُنَّا نَحِيضُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، ثُمَّ نَطْهُرُ فَيَأْمُرُنَا بِقَضَاءِ الصَّوْمِ، وَلَا يَأْمُرُنَا بِقَضَاءِ الصَّلَاةِ .
+traduction: It was narrated from Muadhah Al-Adawiyyah that a woman asked 'Aishah: Should a menstruating woman make up the prayers when she becomes pure? she said: Are youa Haruri? We used to menstruate at the time of the Messenger of Allah then we would become pure. He told us to make up the fast, but he did not tell us to make up the prayers.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: أَنْبَأَنَا عَلِيٌّ يَعْنِي ابْنَ مُسْهِرٍ، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ مُعَاذَةَ الْعَدَوِيَّةِ،  أَنَّ امْرَأَةً سَأَلَتْ عَائِشَةَ أَتَقْضِي الْحَائِضُ الصَّلَاةَ إِذَا طَهُرَتْ ؟ قَالَتْ: أَحَرُورِيَّةٌ أَنْتِ كُنَّا نَحِيضُ عَلَى عَهْدِ رَسُولِ الل
+::ZOR//FICHE_NASAI_2320::

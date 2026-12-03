@@ -1,0 +1,15 @@
+textid: ibnmajah:4224
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4224
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، وَزَيْدُ بْنُ أَخْزَمَ، قَالَا: حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا أَبُو هِلَالٍ، حَدَّثَنَا عُقْبَةُ بْنُ أَبِي ثُبَيْتٍ، عَنْ أَبِي الْجَوْزَاءِ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَهْلُ الْجَنَّةِ مَنْ مَلَأَ اللَّهَ أُذُنَيْهِ مِنْ ثَنَاءِ النَّاسِ خَيْرًا، وَهُوَ يَسْمَعُ، وَأَهْلُ النَّارِ مَنْ مَلَأَ أُذُنَيْهِ مِنْ ثَنَاءِ النَّاسِ شَرًّا، وَهُوَ يَسْمَعُ .
+traduction: It was narrated from Ibn ‘Abbas that the Messenger of Allah (ﷺ) said: “The people of Paradise are those whose ears Allah fills with the praise of people when they are listening, and the people of Hell- fire are those whom He fills their ears with condemnation when they are listening.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى، وَزَيْدُ بْنُ أَخْزَمَ، قَالَا: حَدَّثَنَا مُسْلِمُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا أَبُو هِلَالٍ، حَدَّثَنَا عُقْبَةُ بْنُ أَبِي ثُبَيْتٍ، عَنْ أَبِي الْجَوْزَاءِ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَهْلُ الْجَنَّةِ
+::ZOR//FICHE_IBNMAJAH_4224::

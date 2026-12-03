@@ -1,0 +1,15 @@
+textid: tirmidhi:114
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:114
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَمْرٍو السَّوَّاقُ الْبَلْخِيُّ، حَدَّثَنَا هُشَيْمٌ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ. ح قَالَ: وحَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا حُسَيْنٌ الْجُعْفِيُّ، عَنْ زَائِدَةَ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ عَلِيٍّ، قَالَ: سَأَلْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، عَنِ الْمَذْيِ، فَقَالَ: مِنَ الْمَذْيِ الْوُضُوءُ، وَمِنَ الْمَنِيِّ الْغُسْلُ . قَالَ: وَفِي الْبَاب عَنْ الْمِقْدَادِ بْنِ الْأَسْوَد
+traduction: I asked the Prophet (PBUH) about Al-Madhi. He said: For Al-Madhi is Wudu, and for AI-Mani is Ghusl.
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَمْرٍو السَّوَّاقُ الْبَلْخِيُّ، حَدَّثَنَا هُشَيْمٌ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ. ح قَالَ: وحَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا حُسَيْنٌ الْجُعْفِيُّ، عَنْ زَائِدَةَ، عَنْ يَزِيدَ بْنِ أَبِي زِيَادٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ أَبِي لَيْلَى، عَنْ عَلِيٍّ
+::ZOR//FICHE_TIRMIDHI_114::

@@ -1,0 +1,15 @@
+textid: muslim:4496
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4496
+arabe: وحَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنِي حَفْصٌ يَعْنِي ابْنَ مَيْسَرَةَ الصَّنْعَانِيَّ، عَنْ مُوسَى بْنِ عُقْبَةَ، ح وحَدَّثَنَا أُمَيَّةُ بْنُ بِسْطَامَ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا رَوْحٌ وَهُوَ ابْنُ الْقَاسِمِ، عَنْ مُحَمَّدِ بْنِ عَجْلَانَ، جَمِيعًا عَنْ أَبِي الزِّنَادِ، بِهَذَا الْإِسْنَادِ مِثْلَ مَعْنَى حَدِيثِ وَرْقَاءَ
+traduction: This hadith has been narrated on the authority of Abu az-Zinad with the same chain of transmitters.
+grade: sahih
+chapitre: 31 - The Book Of Judicial Decisions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنِي حَفْصٌ يَعْنِي ابْنَ مَيْسَرَةَ الصَّنْعَانِيَّ، عَنْ مُوسَى بْنِ عُقْبَةَ، ح وحَدَّثَنَا أُمَيَّةُ بْنُ بِسْطَامَ، حَدَّثَنَا يَزِيدُ بْنُ زُرَيْعٍ، حَدَّثَنَا رَوْحٌ وَهُوَ ابْنُ الْقَاسِمِ، عَنْ مُحَمَّدِ بْنِ عَجْلَانَ، جَمِيعًا عَنْ أَبِي الزِّنَادِ
+::ZOR//FICHE_MUSLIM_4496::

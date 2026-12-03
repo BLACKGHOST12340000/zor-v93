@@ -1,0 +1,15 @@
+textid: muslim:7474
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7474
+arabe: و حَدَّثَنَاه أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ أَخْبَرَنَا أَبُو دَاوُدَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي سَلَمَةَ حَدَّثَنَا وَهْبُ بْنُ كَيْسَانَ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ وَأَجْعَلُ ثُلُثَهُ فِي الْمَسَاكِينِ وَالسَّائِلِينَ وَابْنِ السَّبِيلِ
+traduction: This hadith has been narrated on the authority of Wahb b. Kaisan with the same chain of transmitters but with this change that he said: I earmark one-third for the poor, the needy and the wayfarers.
+grade: sahih
+chapitre: 54 - The Book of Zuhd and Softening of Hearts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ أَخْبَرَنَا أَبُو دَاوُدَ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ أَبِي سَلَمَةَ حَدَّثَنَا وَهْبُ بْنُ كَيْسَانَ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ وَأَجْعَلُ ثُلُثَهُ فِي الْمَسَاكِينِ وَالسَّائِلِينَ وَابْنِ السَّبِيلِ
+::ZOR//FICHE_MUSLIM_7474::

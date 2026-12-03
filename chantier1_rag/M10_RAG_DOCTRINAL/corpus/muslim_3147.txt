@@ -1,0 +1,15 @@
+textid: muslim:3147
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3147
+arabe: وحَدَّثَنَاه ابْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا عُبَيْدُ اللهِ، بِهَذَا الْإِسْنَادِ وَقَالَ فِي الْحَدِيثِ: فَلَمَّا كَانَتِ الرَّابِعَةُ، قَالَ: «وَالْمُقَصِّرِينَ»
+traduction: Ubaidullah reported this hadith with the same chain of transmitters and (it is said) that it was on the fourth turn that he (the Holy Prophet (PBUH)) said: (May Allah have mercy upon) those who got their hair clipped.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه ابْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا عُبَيْدُ اللهِ، بِهَذَا الْإِسْنَادِ وَقَالَ فِي الْحَدِيثِ: فَلَمَّا كَانَتِ الرَّابِعَةُ، قَالَ: «وَالْمُقَصِّرِينَ»
+::ZOR//FICHE_MUSLIM_3147::

@@ -1,0 +1,15 @@
+textid: muslim:5321
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5321
+arabe: و حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ الْبَجَلِيُّ حَدَّثَنِي مُحَمَّدُ بْنُ مُوسَى حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ عَنْ أَنَسِ بْنِ مَالِكٍ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِهَذَا الْحَدِيثِ وَقَالَ فِيهِ ثُمَّ أَكَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَكَلَ أَهْلُ الْبَيْتِ وَأَفْضَلُوا مَا أَبْلَغُوا جِيرَانَهُمْ
+traduction: Anas b. Malik reported this hadith (with a slight variation of wording) Then AlIah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) ate and the people of his house also ate. but (still) there was left a surplus, which they sent to their neighbours.
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ حَدَّثَنَا خَالِدُ بْنُ مَخْلَدٍ الْبَجَلِيُّ حَدَّثَنِي مُحَمَّدُ بْنُ مُوسَى حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ عَنْ أَنَسِ بْنِ مَالِكٍ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِهَذَا الْحَدِيثِ وَقَالَ فِيهِ ثُمَّ أَكَلَ 
+::ZOR//FICHE_MUSLIM_5321::

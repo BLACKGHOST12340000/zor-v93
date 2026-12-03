@@ -1,0 +1,15 @@
+textid: muslim:3373
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3373
+arabe: وحَدَّثَنِيهِ عُبَيْدُ اللهِ بْنُ عُمَرَ الْقَوَارِيرِيُّ، حَدَّثَنِي حَرَمِيُّ بْنُ عُمَارَةَ، حَدَّثَنَا قُرَّةُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ: نَظَرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى أُحُدٍ، فَقَالَ: «إِنَّ أُحُدًا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ»
+traduction: This hadith is narrated by Anas b. Malik (Allah be pleased with him) with another chain of transmitters (and the words are): Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) cast a glance at Uhud and said: Uhud is a mountain which loves us and we love it.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ عُبَيْدُ اللهِ بْنُ عُمَرَ الْقَوَارِيرِيُّ، حَدَّثَنِي حَرَمِيُّ بْنُ عُمَارَةَ، حَدَّثَنَا قُرَّةُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، قَالَ: نَظَرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إِلَى أُحُدٍ، فَقَالَ: «إِنَّ أُحُدًا جَبَلٌ يُحِبُّنَا وَنُحِبُّهُ»
+::ZOR//FICHE_MUSLIM_3373::

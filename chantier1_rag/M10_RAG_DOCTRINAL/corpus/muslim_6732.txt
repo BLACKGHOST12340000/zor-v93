@@ -1,0 +1,15 @@
+textid: muslim:6732
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6732
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَهَنَّادُ بْنُ السَّرِيِّ قَالَا حَدَّثَنَا أَبُو الْأَحْوَصِ عَنْ مَنْصُورٍ بِهَذَا الْإِسْنَادِ فِي مَعْنَاهُ وَقَالَ فَأَخَذَ عُودًا وَلَمْ يَقُلْ مِخْصَرَةً وَقَالَ ابْنُ أَبِي شَيْبَةَ فِي حَدِيثِهِ عَنْ أَبِي الْأَحْوَصِ ثُمَّ قَرَأَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ
+traduction: This hadith has been narrated on the authority of Mansur with the same chain of transmitters but with a slight variation of wording.
+grade: sahih
+chapitre: 47 - The Book of Destiny
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَهَنَّادُ بْنُ السَّرِيِّ قَالَا حَدَّثَنَا أَبُو الْأَحْوَصِ عَنْ مَنْصُورٍ بِهَذَا الْإِسْنَادِ فِي مَعْنَاهُ وَقَالَ فَأَخَذَ عُودًا وَلَمْ يَقُلْ مِخْصَرَةً وَقَالَ ابْنُ أَبِي شَيْبَةَ فِي حَدِيثِهِ عَنْ أَبِي الْأَحْوَصِ ثُمَّ قَرَأَ رَسُولُ اللَّهِ
+::ZOR//FICHE_MUSLIM_6732::

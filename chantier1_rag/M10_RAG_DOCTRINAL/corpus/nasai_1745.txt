@@ -1,0 +1,15 @@
+textid: nasai:1745
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1745
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ، قَالَ: صَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الظُّهْرَ فَقَرَأَ رَجُلٌ بِ سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى فَلَمَّا صَلَّى، قَالَ: مَنْ قَرَأَ بِ سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى ؟ قَالَ رَجُلٌ: أَنَا، قَالَ: قَدْ عَلِمْتُ أَنَّ بَعْضَهُمْ خَالَجَنِيهَا .
+traduction: Muhammad bin Al-Muthanna informed us, he said: Yahya bin Sa'eed narrated to us from Shu'bah, from Qatadah, from Zurarah, from Imran bin Husain, who said The Messenger of Allah (ﷺ) prayed Zuhr, and a man recited 'Glorify the Name of your Lord, the Most High.' When he finished praying, he said: 'Who recited: 'Glorify the Name of Your Lord, the Most High?' A man said: 'I did.' He said: 'I knew that someone was competing with me in it.'
+grade: sahih
+chapitre: 20 - The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ، قَالَ: صَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الظُّهْرَ فَقَرَأَ رَجُلٌ بِ سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى فَلَمَّا صَلَّى، 
+::ZOR//FICHE_NASAI_1745::

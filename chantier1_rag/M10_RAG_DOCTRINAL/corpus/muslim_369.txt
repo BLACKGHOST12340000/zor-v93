@@ -1,0 +1,15 @@
+textid: muslim:369
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:369
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبُو خَالِدٍ، يَعْنِي سُلَيْمَانَ بْنَ حَيَّانَ، عَنْ سَعْدِ بْنِ طَارِقٍ، عَنْ رِبْعِيٍّ، عَنْ حُذَيْفَةَ، قَالَ: كُنَّا عِنْدَ عُمَرَ، فَقَالَ: أَيُّكُمْ سَمِعَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَذْكُرُ الْفِتَنَ؟ فَقَالَ قوْمٌ: نَحْنُ سَمِعْنَاهُ، فَقَالَ: لَعَلَّكُمْ تَعْنُونَ فِتْنَةَ الرَّجُلِ فِي أَهْلِهِ وَجَارِهِ؟ قَالُوا: أَجَلْ، قَالَ: تِلْكَ تُكَفِّرُهَا الصَّلَاةُ وَالصِّيَامُ وَالصَّدَقَةُ، وَلَكِنْ أَيّ
+traduction: It is narrated on the authority of Hudhaifa: We were sitting in the company of Umar and he said: Who amongst you has heard the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) talking about the turmoil? Some people said: It is we who heard it. Upon this be remarked: Perhaps by turmoil you presume the unrest of man in regard to his household or neighbour, they replied: Yes. He ('Umar) observed: Such (an unrest) would be done away with by prayer, fasting and charity. But who amongst you has heard f
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبُو خَالِدٍ، يَعْنِي سُلَيْمَانَ بْنَ حَيَّانَ، عَنْ سَعْدِ بْنِ طَارِقٍ، عَنْ رِبْعِيٍّ، عَنْ حُذَيْفَةَ، قَالَ: كُنَّا عِنْدَ عُمَرَ، فَقَالَ: أَيُّكُمْ سَمِعَ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَذْكُرُ الْفِتَنَ؟ فَقَا
+::ZOR//FICHE_MUSLIM_369::

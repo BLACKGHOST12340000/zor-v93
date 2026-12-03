@@ -1,0 +1,15 @@
+textid: malik:604
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:604
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ اشْتَرَى لِبَنِي أَخِيهِ - يَتَامَى فِي حَجْرِهِ - مَالاً فَبِيعَ ذَلِكَ الْمَالُ بَعْدُ بِمَالٍ كَثِيرٍ ‏.‏ قَالَ مَالِكٌ لاَ بَأْسَ بِالتِّجَارَةِ فِي أَمْوَالِ الْيَتَامَى لَهُمْ إِذَا كَانَ الْوَلِيُّ مَأْذُونًا فَلاَ أَرَى عَلَيْهِ ضَمَانًا ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Yahya ibn Said bought some\nproperty on behalf of his brother\'s sons who were orphans in his\nhouse, and that that property was sold afterwards for a great deal of\nprofit.\n\n\nMalik said, "There is no harm in using the property\nof orphans to trade with on their behalf if the one in charge of them\nhas permission. Furthermore, I do not think that he is under any\nliability."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Zakat
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ اشْتَرَى لِبَنِي أَخِيهِ - يَتَامَى فِي حَجْرِهِ - مَالاً فَبِيعَ ذَلِكَ الْمَالُ بَعْدُ بِمَالٍ كَثِيرٍ ‏.‏ قَالَ مَالِكٌ لاَ بَأْسَ بِالتِّجَارَةِ فِي أَمْوَالِ الْيَتَامَى لَهُمْ إِذَا كَانَ الْوَلِيُّ مَأْذُونًا فَلاَ أَرَى عَلَيْهِ ض
+::ZOR//FICHE_MALIK_604::

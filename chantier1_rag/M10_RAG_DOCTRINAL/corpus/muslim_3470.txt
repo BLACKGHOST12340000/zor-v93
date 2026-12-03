@@ -1,0 +1,15 @@
+textid: muslim:3470
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3470
+arabe: وَحَدَّثَنَاهُ أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللهِ وَهُوَ ابْنُ عُمَرَ، بِهَذَا الْإِسْنَادِ. وَلَمْ يَذْكُرْ زِيَادَةَ ابْنِ نُمَيْرٍ
+traduction: This hadith has been narrated on the authority of Ibn Vmar with the same chain of transmitters, but there is no mention of Ibn Numair.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو كُرَيْبٍ، حَدَّثَنَا عَبْدَةُ، عَنْ عُبَيْدِ اللهِ وَهُوَ ابْنُ عُمَرَ، بِهَذَا الْإِسْنَادِ. وَلَمْ يَذْكُرْ زِيَادَةَ ابْنِ نُمَيْرٍ
+::ZOR//FICHE_MUSLIM_3470::

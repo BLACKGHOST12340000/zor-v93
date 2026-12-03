@@ -1,0 +1,15 @@
+textid: nasai:1293
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1293
+arabe: أَخْبَرَنَا سَعِيدُ بْنُ يَحْيَى بْنِ سَعِيدٍ الْأُمَوِيُّ فِي حَدِيثِهِ، عَنْ أَبِيهِ، عَنْ عُثْمَانَ بْنِ حَكِيمٍ، عَنْ خَالِدِ بْنِ سَلَمَةَ، عَنْمُوسَى بْنِ طَلْحَةَ، قَالَ: سَأَلْتُ زَيْدَ بْنَ خَارِجَةَ، قَالَ: أَنَا سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: صَلُّوا عَلَيَّ وَاجْتَهِدُوا فِي الدُّعَاءِ وَقُولُوا: اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ .
+traduction: It was narrated that Musa bin Talha said: I asked Zaid bin Kharijah who said: 'I asked the Messenger of Allah (ﷺ) and he said: Send salah upon me and strive hard in supplication, and say: Alahumma salli 'ala Muhammad wa 'ala ali Muhammad (O Allah, send salah upon Muhammad and upon the family of Muhammad).'
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سَعِيدُ بْنُ يَحْيَى بْنِ سَعِيدٍ الْأُمَوِيُّ فِي حَدِيثِهِ، عَنْ أَبِيهِ، عَنْ عُثْمَانَ بْنِ حَكِيمٍ، عَنْ خَالِدِ بْنِ سَلَمَةَ، عَنْمُوسَى بْنِ طَلْحَةَ، قَالَ: سَأَلْتُ زَيْدَ بْنَ خَارِجَةَ، قَالَ: أَنَا سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: صَلُّوا 
+::ZOR//FICHE_NASAI_1293::

@@ -1,0 +1,15 @@
+textid: muslim:305
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:305
+arabe: وَحَدَّثَنَا مُحمَّدُ بْنُ رافعٍ، وعبْدُ بْنُ حُميْدٍ، جميعًا عَنْ عَبْدِ الرَّزَّاقِ، قَالَ ابْنُ رافعٍ: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنِ ابْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: شَهِدْنَا مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حُنَيْنًا، فَقَالَ لِرَجُلٍ مِمَّنْ يُدْعَى بِالْإِسْلَامِ: «هَذَا مِنْ أَهْلِ النَّارِ»، فَلَمَّا حَضَرْنَا الْقِتَالَ قَاتَلَ الرَّجُلُ قِتَالًا شَدِيدًا، فَأَصَابَتْهُ جِرَاحَةٌ، فَقِيلَ: يَا رَسُولَ الل
+traduction: In the hadith narrated by Shu'ba the words are: Verily the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: He who took an oath on a religion other than Islam as a liar would become so as he said, and he who slaughtered himself with a thing would be slaughtered with that on the Day of Resurrection.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحمَّدُ بْنُ رافعٍ، وعبْدُ بْنُ حُميْدٍ، جميعًا عَنْ عَبْدِ الرَّزَّاقِ، قَالَ ابْنُ رافعٍ: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، عَنِ ابْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: شَهِدْنَا مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حُنَيْ
+::ZOR//FICHE_MUSLIM_305::

@@ -1,0 +1,15 @@
+textid: muslim:2269
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2269
+arabe: و حَدَّثَنِي عَبْدُ بْنُ حُمَيْدٍ حَدَّثَنَا يَحْيَى بْنُ آدَمَ حَدَّثَنَا سُفْيَانُ الثَّوْرِيُّ عَنْ إِسْمَعِيلَ بْنِ أُمَيَّةَ بِهَذَا الْإِسْنَادِ مِثْلَ حَدِيثِ ابْنِ مَهْدِيٍّ
+traduction: A hadith like this has been narrated by Isma'il b. Umayya with the same chain of transmitters.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي عَبْدُ بْنُ حُمَيْدٍ حَدَّثَنَا يَحْيَى بْنُ آدَمَ حَدَّثَنَا سُفْيَانُ الثَّوْرِيُّ عَنْ إِسْمَعِيلَ بْنِ أُمَيَّةَ بِهَذَا الْإِسْنَادِ مِثْلَ حَدِيثِ ابْنِ مَهْدِيٍّ
+::ZOR//FICHE_MUSLIM_2269::

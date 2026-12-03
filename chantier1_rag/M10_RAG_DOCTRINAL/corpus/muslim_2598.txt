@@ -1,0 +1,15 @@
+textid: muslim:2598
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2598
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا إِسْحَاقُ بْنُ عِيسَى، أَخْبَرَنَا مَالِكٌ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ أَنَّ رَجُلًا أَفْطَرَ فِي رَمَضَانَ، فَأَمَرَهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يُكَفِّرَ بِعِتْقِ رَقَبَةٍ، ثُمَّ ذَكَرَ بِمِثْلِ حَدِيثِ ابْنِ عُيَيْنَةَ
+traduction: This hadith has been narrated on the authority of Zuhri with the same chain of transmitters that a person broke fast in Ramadan whereupon the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) commanded him to free a slave (as an atonement), and the rest of the hadith is the same as narrated by Ibn Uyaina.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا إِسْحَاقُ بْنُ عِيسَى، أَخْبَرَنَا مَالِكٌ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ أَنَّ رَجُلًا أَفْطَرَ فِي رَمَضَانَ، فَأَمَرَهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَنْ يُكَفِّرَ بِعِتْقِ رَقَبَةٍ، ثُمَّ ذَكَرَ بِمِثْلِ حَدِيثِ ابْنِ عُيَ
+::ZOR//FICHE_MUSLIM_2598::

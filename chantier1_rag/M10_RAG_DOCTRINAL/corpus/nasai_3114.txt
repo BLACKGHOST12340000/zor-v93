@@ -1,0 +1,15 @@
+textid: nasai:3114
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3114
+arabe: أَخْبَرَنِي مُحَمَّدُ بْنُ عَامِرٍ، قَالَ: حَدَّثَنَا مَنْصُورُ بْنُ سَلَمَةَ، قَالَ: أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ ابْنِ الْهَادِ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ صَفْوَانَ بْنِ أَبِي يَزِيدَ، عَنْ الْقَعْقَاعِ بْنِ اللَّجْلَاجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا يَجْتَمِعُ غُبَارٌ فِي سَبِيلِ اللَّهِ وَدُخَانُ جَهَنَّمَ فِي جَوْفِ عَبْدٍ، وَلَا يَجْتَمِعُ الشُّحُّ وَالْإِيمَانُ فِي جَوْفِ عَبْدٍ .
+traduction: It was narrated that Abu Hurairah said: The Messenger of Allah (ﷺ) said: 'The dust in the cause of Allah and the smoke of Hell will never be combined in a slave's lungs, and stinginess and faith can never be combined in a slave's heart.'
+grade: sahih
+chapitre: 25 - The Book of Jihad
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي مُحَمَّدُ بْنُ عَامِرٍ، قَالَ: حَدَّثَنَا مَنْصُورُ بْنُ سَلَمَةَ، قَالَ: أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ ابْنِ الْهَادِ، عَنْ سُهَيْلِ بْنِ أَبِي صَالِحٍ، عَنْ صَفْوَانَ بْنِ أَبِي يَزِيدَ، عَنْ الْقَعْقَاعِ بْنِ اللَّجْلَاجِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ 
+::ZOR//FICHE_NASAI_3114::

@@ -1,0 +1,15 @@
+textid: tirmidhi:3128
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3128
+arabe: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ عَاصِمٍ، عَنْ يَحْيَى الْبَكَّاءِ، حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عُمَرَ، قَال: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُول: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَرْبَعٌ قَبْلَ الظُّهْرِ بَعْدَ الزَّوَالِ تُحْسَبُ بِمِثْلِهِنَّ فِي صَلَاةِ السَّحَرِ ، قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: وَلَيْسَ مِنْ شَيْءٍ إِلَّا وَيُسَبِّحُ اللَّهَ تِلْكَ السَّاعَةَ ثُمَّ قَرَأَ يَتَفَيَّأُ ظِلالُهُ عَنِ الْيَمِينِ 
+traduction: Narrated 'Abdullah bin 'Umar: I heard 'Umar bin Al-Khattab saying: 'The Messenger of Allah (ﷺ) said: Four before Zuhr, after the zenith, are reckoned with their like from Salat As-Sahr (meaning the reward is like that of the two Sunan and obligatory Rak'ah of Fajr). The Messenger of Allah (ﷺ) said: There is nothing but that it glorifies Allah at that hour. Then he recited the Ayah: Their shadows shift from right to left, prostrating to Allah while they are humble (16:48).
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ عَاصِمٍ، عَنْ يَحْيَى الْبَكَّاءِ، حَدَّثَنِي عَبْدُ اللَّهِ بْنُ عُمَرَ، قَال: سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، يَقُول: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَرْبَعٌ قَبْلَ الظُّهْرِ بَعْدَ الزَّوَالِ تُحْسَبُ بِمِثْلِهِن
+::ZOR//FICHE_TIRMIDHI_3128::

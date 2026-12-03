@@ -1,0 +1,15 @@
+textid: nasai:3560
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3560
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ سَعْدِ بْنِ إِسْحَاق، عَنْ زَيْنَبَ، عَنْ فُرَيْعَةَ، أَنَّ زَوْجَهَا خَرَجَ فِي طَلَبِ أَعْلَاجٍ لَهُ، فَقُتِلَ بِطَرَفِ الْقَدُّومِ، قَالَتْ: فَأَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرْتُ لَهُ النُّقْلَةَ إِلَى أَهْلِي، وَذَكَرَتْ لَهُ حَالًا مِنْ حَالِهَا، قَالَتْ: فَرَخَّصَ لِي، فَلَمَّا أَقْبَلْتُ نَادَانِي، فَقَالَ: امْكُثِي فِي أَهْلِكِ حَتَّى يَبْلُغَ الْكِتَابُ أَجَلَهُ .
+traduction: It was narrated from Furai'ah that her husband went out to pursue some slaves of his and he was killed on the edge of Al-Qadum. She said: I came to the Prophet and mentioned moving to (join) my family. She told him about her situation. She said: He allowed me, then, when I turned to leave, he called me back and said: 'Stay with your family until the term prescribed is fulfilled.'
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ سَعْدِ بْنِ إِسْحَاق، عَنْ زَيْنَبَ، عَنْ فُرَيْعَةَ، أَنَّ زَوْجَهَا خَرَجَ فِي طَلَبِ أَعْلَاجٍ لَهُ، فَقُتِلَ بِطَرَفِ الْقَدُّومِ، قَالَتْ: فَأَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرْتُ لَهُ النُّقْلَةَ إِلَى أَهْلِي،
+::ZOR//FICHE_NASAI_3560::

@@ -1,0 +1,15 @@
+textid: muslim:527
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:527
+arabe: حَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا حُصَيْنُ بْنُ عَبْدِ الرَّحْمَنِ، قَالَ: كُنْتُ عِنْدَ سَعِيدِ بْنِ جُبَيْرٍ، فَقَالَ: أَيُّكُمْ رَأَى الْكَوْكَبَ الَّذِي انْقَضَّ الْبَارِحَةَ؟ قُلْتُ: أَنَا، ثُمَّ قُلْتُ: أَمَا إِنِّي لَمْ أَكُنْ فِي صَلَاةٍ، وَلَكِنِّي لُدِغْتُ، قَالَ: فَمَاذَا صَنَعْتَ؟ قُلْتُ: اسْتَرْقَيْتُ، قَالَ: فَمَا حَمَلَكَ عَلَى ذَلِكَ؟ قُلْتُ: حَدِيثٌ حَدَّثَنَاهُ الشَّعْبِيُّ فَقَالَ: وَمَا حَدَّثَكُمُ الشَّعْبِيُّ؟ قُلْتُ: حَدَّثَنَا عَنْ بُرَيْ
+traduction: Husain b. 'Abd al-Rahman reported: I was with Sa'id b. Jubair when he said: Who amongst you saw a star shooting last night? I said: It was I; then I said: I was in fact not (busy) in prayer, but was stung by a scorpion (and that is the reason why I was awake and had a glimpse of the shooting star). He said: Then what did you do? I said: I practised charm. He said: What urged you to do this? I said: (I did this according to the implied suggestion) of the hadith which al-Shu'ba narrated. He said: 
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا حُصَيْنُ بْنُ عَبْدِ الرَّحْمَنِ، قَالَ: كُنْتُ عِنْدَ سَعِيدِ بْنِ جُبَيْرٍ، فَقَالَ: أَيُّكُمْ رَأَى الْكَوْكَبَ الَّذِي انْقَضَّ الْبَارِحَةَ؟ قُلْتُ: أَنَا، ثُمَّ قُلْتُ: أَمَا إِنِّي لَمْ أَكُنْ فِي صَلَاةٍ، وَلَكِنِّي لُدِغْتُ
+::ZOR//FICHE_MUSLIM_527::

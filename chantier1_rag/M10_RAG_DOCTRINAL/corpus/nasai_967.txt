@@ -1,0 +1,15 @@
+textid: nasai:967
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:967
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا الْمُعْتَمِرُ، عَنْ قُرَّةَ، عَنِ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قال: سَجَدَ أَبُو بَكْرٍ، وَعُمَرُ رَضِيَ اللَّهُ عَنْهُمَا وَمَنْ هُوَ خَيْرٌ مِنْهُمَا صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي إِذَا السَّمَاءُ انْشَقَّتْ وَاقْرَأْ بِاسْمِ رَبِّكَ.
+traduction: It was narrated that Abu Hurairah said: Abu Bakr and Umar, may Allah be pleased with them both, and the one who was better than them prostrated during 'When the heaven is split asunder' and 'Read! In the name of your Lord.'
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، قال: أَنْبَأَنَا الْمُعْتَمِرُ، عَنْ قُرَّةَ، عَنِ ابْنِ سِيرِينَ، عَنْ أَبِي هُرَيْرَةَ، قال: سَجَدَ أَبُو بَكْرٍ، وَعُمَرُ رَضِيَ اللَّهُ عَنْهُمَا وَمَنْ هُوَ خَيْرٌ مِنْهُمَا صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي إِذَا السَّمَاءُ انْشَقَّتْ وَاقْرَأْ بِاس
+::ZOR//FICHE_NASAI_967::

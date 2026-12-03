@@ -1,0 +1,15 @@
+textid: ibnmajah:2841
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2841
+arabe: حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا عُثْمَانُ بْنُ عُمَرَ، أَنْبَأَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَأَى امْرَأَةً مَقْتُولَةً فِي بَعْضِ الطَّرِيقِ، فَنَهَى عَنْ قَتْلِ النِّسَاءِ وَالصِّبْيَانِ .
+traduction: It was narrated from Ibn ‘Umar that the Prophet (PBUH) (ﷺ) saw a woman who had been killed on the road, and he forbade killing women and children.
+grade: sahih
+chapitre: 26 - The Chapter on Jihad
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا عُثْمَانُ بْنُ عُمَرَ، أَنْبَأَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَأَى امْرَأَةً مَقْتُولَةً فِي بَعْضِ الطَّرِيقِ، فَنَهَى عَنْ قَتْلِ النِّسَاءِ وَالصِّبْيَانِ .
+::ZOR//FICHE_IBNMAJAH_2841::

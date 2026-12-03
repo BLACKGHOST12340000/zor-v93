@@ -1,0 +1,15 @@
+textid: nasai:100
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:100
+arabe: أَخْبَرَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، قال: حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، عَنْ جُعَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، قال: أَخْبَرَنِي عَبْدُ الْمَلِكِ بْنُ مَرْوَانَ بْنِ الْحَارِثِ بْنِ أَبِي ذُنَابٍ، قال: أَخْبَرَنِي أَبُو عَبْدِ اللَّهِ سَالِمٌ سَبَلَانُ، قال: وَكَانَتْ عَائِشَةُ تَسْتَعْجِبُ بِأَمَانَتِهِ وَتَسْتَأْجِرُهُ، فَأَرَتْنِي كَيْفَ كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَوَضَّأُ فَتَمَضْمَضَتْ وَاسْتَنْثَرَتْ ثَلَاثًا، وَغَسَلَتْ وَجْهَهَا ثَلَاثًا، ثُمَّ غَسَلَ
+traduction: Abu 'Abdullah Salim Sabalan said: 'Aishah liked my honesty and hired me, and she showed me how the Messenger of Allah (ﷺ) used to perform Wudu'. She rinsed her mouth, sniffed water into her nose and blew it out three times, and washed her face three times. Then she washed her right hand three times and her left hand three times. Then she put her hand on the front of her head and wiped her head once, front to back. Then she rubbed her ears with her hands, then she passed her hands over her cheeks
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، قال: حَدَّثَنَا الْفَضْلُ بْنُ مُوسَى، عَنْ جُعَيْدِ بْنِ عَبْدِ الرَّحْمَنِ، قال: أَخْبَرَنِي عَبْدُ الْمَلِكِ بْنُ مَرْوَانَ بْنِ الْحَارِثِ بْنِ أَبِي ذُنَابٍ، قال: أَخْبَرَنِي أَبُو عَبْدِ اللَّهِ سَالِمٌ سَبَلَانُ، قال: وَكَانَتْ عَائِشَةُ تَسْتَعْجِبُ بِأ
+::ZOR//FICHE_NASAI_100::

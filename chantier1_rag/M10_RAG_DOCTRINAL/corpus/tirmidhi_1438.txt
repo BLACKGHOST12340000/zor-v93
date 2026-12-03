@@ -1,0 +1,15 @@
+textid: tirmidhi:1438
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1438
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، وَيَحْيَى بْنُ أَكْثَمَ، قَالَا: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ضَرَبَ، وَغَرَّبَ ، وَأَنَّ أَبَا بَكْرٍ: ضَرَبَ وَغَرَّبَ، وَأَنَّ عُمَرَ: ضَرَبَ وَغَرَّبَ. قَالَ: وَفِي الْبَاب، عَنْ أَبِي هُرَيْرَةَ، وَزَيْدِ بْنِ خَالِدٍ، وَعُبَادَةَ بْنِ الصَّامِتِ، قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَرَ حَدِيثٌ غَرِيبٌ. رَوَاهُ غَيْرُ وَاحِدٍ، عَنْ عَبْدِ اللَّهِ
+traduction: Narrated Ibn 'Umar: That the Messenger of Allah (ﷺ) lashed and banished, Abu Bakr lashed and banished, and 'Umar lashed and banished.
+grade: sahih
+chapitre: 18 - The Book on Legal Punishments (Al-Hudud)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، وَيَحْيَى بْنُ أَكْثَمَ، قَالَا: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ضَرَبَ، وَغَرَّبَ ، وَأَنَّ أَبَا بَكْرٍ: ضَرَبَ وَغَرَّبَ، وَأَنَّ عُمَرَ: ضَرَبَ وَغَرَّبَ
+::ZOR//FICHE_TIRMIDHI_1438::

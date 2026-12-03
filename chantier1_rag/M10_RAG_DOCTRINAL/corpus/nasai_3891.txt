@@ -1,0 +1,15 @@
+textid: nasai:3891
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3891
+arabe: أَخْبَرَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا حِبَّانُ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ مَعْمَرٍ، عَنْ حَمَّادٍ، وَقَتَادَةَ: في رجل قَالَ لِرَجُلٍ: أَسْتَكْرِي مِنْكَ إِلَى مَكَّةَ بِكَذَا وَكَذَا، فَإِنْ سِرْتُ شَهْرًا أَوْ كَذَا وَكَذَا شَيْئًا سَمَّاهُ فَلَكَ زِيَادَةُ كَذَا وَكَذَا. فَلَمْ يَرَيَا بِهِ بَأْسًا، وَكَرِهَا أَنْ يَقُولَ: أَسْتَكْرِي مِنْكَ بِكَذَا وَكَذَا، فَإِنْ سِرْتُ أَكْثَرَ مِنْ شَهْرٍ نَقَصْتُ مِنْ كِرَائِكَ كَذَا وَكَذَا .
+traduction: It was narrated from Hammad and Qatadah, concerning a man who said to another man: I will lease (something) from you until I reach Makkah for such and such a payment, and if I travel for a month or such and such -something that he named- I will give you such and such in addition. They did not see anything wrong with that, but they did not like it if he said: If I travel for more than a month I will deduct such and such from your lease.
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا حِبَّانُ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ مَعْمَرٍ، عَنْ حَمَّادٍ، وَقَتَادَةَ: في رجل قَالَ لِرَجُلٍ: أَسْتَكْرِي مِنْكَ إِلَى مَكَّةَ بِكَذَا وَكَذَا، فَإِنْ سِرْتُ شَهْرًا أَوْ كَذَا وَكَذَا شَيْئًا سَمَّاهُ فَلَكَ زِيَادَةُ كَذَا وَكَذَا. فَلَمْ ي
+::ZOR//FICHE_NASAI_3891::

@@ -1,0 +1,15 @@
+textid: tirmidhi:2874
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2874
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا الْمُغَيرَةُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي الزِّنَادِ، عَنْ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنَّمَا مَثَلِي وَمَثَلُ أُمَّتِي كَمَثَلِ رَجُلٍ اسْتَوْقَدَ نَارًا فَجَعَلًتِ الذُّبَابُ وَالْفَرَاشُ يَقَعْنَ فِيهَا، وَأَنَا آخُذُ بِحُجَزِكُمْ وَأَنْتُمْ تَقَحَّمُونَ فِيهَا ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَقَدْ رُوِيَ مِنْ غَيْرِ وَجْهٍ.
+traduction: Narrated Abu Hurairah: that the Messenger of Allah (ﷺ) said: The Parable of myself and that of my Ummah is that of a man who kindled a fire, and the flies and moths began flying into it - and I am trying to prevent you from diving into it.
+grade: sahih
+chapitre: 45 - Chapter on Parables
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا الْمُغَيرَةُ بْنُ عَبْدِ الرَّحْمَنِ، عَنْ أَبِي الزِّنَادِ، عَنْ الأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنَّمَا مَثَلِي وَمَثَلُ أُمَّتِي كَمَثَلِ رَجُلٍ اسْتَوْقَدَ نَارًا فَجَعَلًتِ الذُّبَابُ وَالْفَرَاشُ ي
+::ZOR//FICHE_TIRMIDHI_2874::

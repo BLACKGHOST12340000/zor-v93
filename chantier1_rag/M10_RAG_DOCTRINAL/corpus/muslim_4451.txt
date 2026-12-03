@@ -1,0 +1,15 @@
+textid: muslim:4451
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4451
+arabe: وَحَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا إِسْرَائِيلُ، عَنِ السُّدِّيِّ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ مَنْ أَحْصَنَ مِنْهُمْ، وَمَنْ لَمْ يُحْصِنْ، وَزَادَ فِي الْحَدِيثِ اتْرُكْهَا حَتَّى تَمَاثَلَ
+traduction: This hadith has been narrated on the authority of as-Suddi with the same chain of trznsmitters, but he did not mention: Those who are married and those who are not married. There is also an addition in it: I spare her until she is all right.
+grade: sahih
+chapitre: 30 - The Book Of Legal Punishments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا إِسْرَائِيلُ، عَنِ السُّدِّيِّ، بِهَذَا الْإِسْنَادِ، وَلَمْ يَذْكُرْ مَنْ أَحْصَنَ مِنْهُمْ، وَمَنْ لَمْ يُحْصِنْ، وَزَادَ فِي الْحَدِيثِ اتْرُكْهَا حَتَّى تَمَاثَلَ
+::ZOR//FICHE_MUSLIM_4451::

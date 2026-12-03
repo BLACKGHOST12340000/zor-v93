@@ -1,0 +1,15 @@
+textid: ibnmajah:2900
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2900
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا شُعَيْبُ بْنُ إِسْحَاق، حَدَّثَنَا ابْنُ جُرَيْجٍ، حَدَّثَنِي عَمْرُو بْنُ دِينَارٍ، أَنَّهُ سَمِعَ أَبَا مَعْبَدٍمَوْلَى ابْنِ عَبَّاسٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنِّي اكْتُتِبْتُ فِي غَزْوَةِ كَذَا وَكَذَا، وَامْرَأَتِي حَاجَّةٌ، قَالَ: فَارْجِعْ مَعَهَا .
+traduction: It was narrated that Ibn ‘Abbas said: “A Bedouin came to the Prophet (PBUH) (ﷺ) and said: ‘I have enlisted for such and such a military campaign and my wife is going for Hajj.’ He said: ‘Go back with her.’”
+grade: sahih
+chapitre: 27 - The Chapter on Hajj Rituals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا شُعَيْبُ بْنُ إِسْحَاق، حَدَّثَنَا ابْنُ جُرَيْجٍ، حَدَّثَنِي عَمْرُو بْنُ دِينَارٍ، أَنَّهُ سَمِعَ أَبَا مَعْبَدٍمَوْلَى ابْنِ عَبَّاسٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنِّي اكْت
+::ZOR//FICHE_IBNMAJAH_2900::

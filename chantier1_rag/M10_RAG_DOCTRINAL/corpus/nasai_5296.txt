@@ -1,0 +1,15 @@
+textid: nasai:5296
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5296
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ يَزِيدَ، قَالَ: حَدَّثَنَا إِسْمَاعِيل بْنُ أَبِي خَالِدٍ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ أَبِيهِ، قَالَ: دَخَلْتُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَرَآنِي سَيِّئَ الْهَيْئَةِ، فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: هَلْ لَكَ مِنْ شَيْءٍ ؟ ، قَالَ: نَعَمْ، مِنْ كُلِّ الْمَالِ قَدْ آتَانِي اللَّهُ، فَقَالَ: إِذَا كَانَ لَكَ مَالٌ فَلْيُرَ عَلَيْكَ .
+traduction: It was narrated from Abu Al-Ahwas that his father said: I entered upon the Messenger of Allah [SAW] and he saw me looking scruffy. The Prophet [SAW] said: 'Do you have anything?' He said: 'Yes, Allah has given me all kinds of wealth.' He said: 'If you have wealth, let it be seen on you.'
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ يَزِيدَ، قَالَ: حَدَّثَنَا إِسْمَاعِيل بْنُ أَبِي خَالِدٍ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ أَبِيهِ، قَالَ: دَخَلْتُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَرَآنِي سَيِّئَ الْهَيْئَةِ، فَقَالَ
+::ZOR//FICHE_NASAI_5296::

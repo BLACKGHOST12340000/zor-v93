@@ -1,0 +1,15 @@
+textid: muslim:13
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:13
+arabe: وَحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا عُمَرُ بْنُ عَلِيِّ بْنِ مُقَدَّمٍ، عَنْ سُفْيَانَ بْنِ حُسَيْنٍ، قَالَ: سَأَلَنِي إِيَاسُ بْنُ مُعَاوِيَةَ، فَقَالَ: إِنِّي أَرَاكَ قَدْ كَلِفْتَ بِعِلْمِ الْقُرْآنِ، فَاقْرَأْ عَلَيَّ سُورَةً، وَفَسِّرْ حَتَّى أَنْظُرَ فِيمَا عَلِمْتَ، قَالَ: فَفَعَلْتُ، فَقَالَ لِيَ: احْفَظْ عَلَيَّ مَا أَقُولُ لَكَ: «إِيَّاكَ وَالشَّنَاعَةَ فِي الْحَدِيثِ، فَإِنَّهُ قَلَّمَا حَمَلَهَا أَحَدٌ إِلَّا ذَلَّ فِي نَفْسِهِ، وَكُذِّبَ فِي حَدِيثِهِ»
+traduction: He said: ‘Iyās bin Mu’āwiyah asked me saying: ‘Indeed I see that you love knowledge of the Qur’ān, so recite for me a Sūrah and explain it until I can reflect on what you know’. [Sufyān] said, so I did that, and [Iyās] said to me: ‘Memorize from me what I am about to say to you- Beware of abominations in Ḥadīth for indeed rarely does anyone convey them except he lowers himself and his Ḥadīth are denied’.’
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا عُمَرُ بْنُ عَلِيِّ بْنِ مُقَدَّمٍ، عَنْ سُفْيَانَ بْنِ حُسَيْنٍ، قَالَ: سَأَلَنِي إِيَاسُ بْنُ مُعَاوِيَةَ، فَقَالَ: إِنِّي أَرَاكَ قَدْ كَلِفْتَ بِعِلْمِ الْقُرْآنِ، فَاقْرَأْ عَلَيَّ سُورَةً، وَفَسِّرْ حَتَّى أَنْظُرَ فِيمَا عَلِمْتَ، قَالَ: فَفَعَلْ
+::ZOR//FICHE_MUSLIM_13::

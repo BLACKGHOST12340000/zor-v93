@@ -1,0 +1,15 @@
+textid: ibnmajah:508
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:508
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، سَمِعْتُ سُفْيَانَ، يَقُولُ لِزَائِدَةَ بْنِ قُدَامَةَ: يَا أَبَا الصَّلْتِ هَلْ سَمِعْتَ فِي هَذَا شَيْئًا؟ فَقَالَ حَدَّثَنَا سَلَمَةُ بْنُ كُهَيْلٍ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَامَ مِنَ اللَّيْلِ فَدَخَلَ الْخَلَاءَ فَقَضَى حَاجَتَهُ، ثُمَّ غَسَلَ وَجْهَهُ وَكَفَّيْهِ، ثُمَّ نَامَ .
+traduction: It was narrated from Ibn 'Abbas that: The Prophet (PBUH) got up during the night and went to the toilet and relieved himself, then he washed his face and hands, and went back to sleep. (Sahih) Another chain with similar wording
+grade: sahih
+chapitre: 2 - The Book of Purification and its Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، سَمِعْتُ سُفْيَانَ، يَقُولُ لِزَائِدَةَ بْنِ قُدَامَةَ: يَا أَبَا الصَّلْتِ هَلْ سَمِعْتَ فِي هَذَا شَيْئًا؟ فَقَالَ حَدَّثَنَا سَلَمَةُ بْنُ كُهَيْلٍ، عَنْ كُرَيْبٍ، عَنِ ابْنِ عَبَّاسٍ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَامَ 
+::ZOR//FICHE_IBNMAJAH_508::

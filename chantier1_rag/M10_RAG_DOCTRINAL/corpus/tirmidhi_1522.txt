@@ -1,0 +1,15 @@
+textid: tirmidhi:1522
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1522
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، أَخْبَرَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ إِسْمَاعِيل بْنِ مُسْلِمٍ، عَنْ الْحَسَنِ، عَنْ سَمُرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْغُلَامُ مُرْتَهَنٌ بِعَقِيقَتِهِ، يُذْبَحُ عَنْهُ يَوْمَ السَّابِعِ، وَيُسَمَّى وَيُحْلَقُ رَأْسُهُ .
+traduction: Narrated Samurah: That the Messenger of Allah (ﷺ) said: The boy is mortgaged by his 'Aqiqah; slaughtering should be done for him on the seventh day, he should be given a name, and his head should be shaved.
+grade: sahih
+chapitre: 20 - The Book on Sacrifices
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، أَخْبَرَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ إِسْمَاعِيل بْنِ مُسْلِمٍ، عَنْ الْحَسَنِ، عَنْ سَمُرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْغُلَامُ مُرْتَهَنٌ بِعَقِيقَتِهِ، يُذْبَحُ عَنْهُ يَوْمَ السَّابِعِ، وَيُسَمَّى وَيُحْلَقُ رَأْسُهُ .
+::ZOR//FICHE_TIRMIDHI_1522::

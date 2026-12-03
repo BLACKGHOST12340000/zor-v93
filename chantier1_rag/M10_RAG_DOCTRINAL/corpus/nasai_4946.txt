@@ -1,0 +1,15 @@
+textid: nasai:4946
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4946
+arabe: وَأَخْبَرَنَا مَحْمُودُ بْنُ غَيْلَانَ، قَالَ: حَدَّثَنَا مُعَاوِيَةُ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ مُجَاهِدٍ، عَنْ عَطَاءٍ، عَنْ أَيْمَنَ، قَالَ: لَمْ يَقْطَعِ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ السَّارِقَ إِلَّا فِي ثَمَنِ الْمِجَنِّ، وَثَمَنُ الْمِجَنِّ يَوْمَئِذٍ دِينَارٌ .
+traduction: It was narrated that Ayman said: The Prophet did not cut off the (hand of) the thief except for the value of a shield, and the value of a shield in those days was a Dinar. (Daif)
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وَأَخْبَرَنَا مَحْمُودُ بْنُ غَيْلَانَ، قَالَ: حَدَّثَنَا مُعَاوِيَةُ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ مُجَاهِدٍ، عَنْ عَطَاءٍ، عَنْ أَيْمَنَ، قَالَ: لَمْ يَقْطَعِ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ السَّارِقَ إِلَّا فِي ثَمَنِ الْمِجَنِّ، وَثَمَنُ الْمِجَنِّ يَوْمَئِذٍ د
+::ZOR//FICHE_NASAI_4946::

@@ -1,0 +1,15 @@
+textid: muslim:1007
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1007
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْأَعْلَى عَنْ دَاوُدَ، عَنْ عَامِرٍ، قَالَ: سَأَلْتُ عَلْقَمَةَ هَلْ كَانَ ابْنُ مَسْعُودٍ شَهِدَ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَيْلَةَ الْجِنِّ؟ قَالَ: فَقَالَ عَلْقَمَةُ، أَنَا سَأَلْتُ ابْنَ مَسْعُودٍ فَقُلْتُ: هَلْ شَهِدَ أَحَدٌ مِنْكُمْ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَيْلَةَ الْجِنِّ؟ قَالَ: لَا وَلَكِنَّا كُنَّا مَعَ رَسُولِ اللهِ ذَاتَ لَيْلَةٍ فَفَقَدْنَاهُ فَالْتَمَسْنَاهُ فِي الْأَوْدِ
+traduction: Dawud reported from 'Amir who said: I asked 'Alqama if Ibn Mas'ud was present with the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) on the night of the Jinn (the night when the Prophet (PBUH) met them). He (Ibn Mas'uad) said: No, but we were in the company of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) one night and we missed him. We searched for him in the valleys and the hills and said. He has either been taken away (by jinn) or has been secretly killed. He (the narrator) said. We s
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْأَعْلَى عَنْ دَاوُدَ، عَنْ عَامِرٍ، قَالَ: سَأَلْتُ عَلْقَمَةَ هَلْ كَانَ ابْنُ مَسْعُودٍ شَهِدَ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لَيْلَةَ الْجِنِّ؟ قَالَ: فَقَالَ عَلْقَمَةُ، أَنَا سَأَلْتُ ابْنَ مَسْعُودٍ فَقُلْتُ: هَلْ 
+::ZOR//FICHE_MUSLIM_1007::

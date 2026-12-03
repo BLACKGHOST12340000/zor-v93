@@ -1,0 +1,15 @@
+textid: nasai:567
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:567
+arabe: أَخْبَرَنَا مُجَاهِدُ بْنُ مُوسَى، قال: حَدَّثَنَا ابْنُ عُيَيْنَةَ، عَنْ ضَمْرَةَ بْنِ سَعِيدٍ، سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الصَّلَاةِ بَعْدَ الصُّبْحِ حَتَّى الطُّلُوعِ، وَعَنِ الصَّلَاةِ بَعْدَ الْعَصْرِ حَتَّى الْغُرُوبِ .
+traduction: It was narrated from Damrah bin Sa'eed that he heard Abu Sa'eed Al-Khudri say: The Messenger of Allah (ﷺ) forbade praying after Subh until the sun had risen, and praying after 'Asr until the sun had set.
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُجَاهِدُ بْنُ مُوسَى، قال: حَدَّثَنَا ابْنُ عُيَيْنَةَ، عَنْ ضَمْرَةَ بْنِ سَعِيدٍ، سَمِعَ أَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الصَّلَاةِ بَعْدَ الصُّبْحِ حَتَّى الطُّلُوعِ، وَعَنِ الصَّلَاةِ بَعْدَ الْعَصْرِ حَتَّى الْغُرُوب
+::ZOR//FICHE_NASAI_567::

@@ -1,0 +1,15 @@
+textid: nasai:2321
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2321
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قَالَ: سَمِعْتُ أَبَا سَلَمَةَ يُحَدِّثُ، عَنْ عَائِشَةَ، قَالَتْ: إِنْ كَانَ لَيَكُونُ عَلَيَّ الصِّيَامُ مِنْ رَمَضَانَ، فَمَا أَقْضِيهِ حَتَّى يَجِيءَ شَعْبَانُ .
+traduction: It was narrated that 'Aishah said: I would own fasts from Ramadan and I would not make them up until Shaban came.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قَالَ: سَمِعْتُ أَبَا سَلَمَةَ يُحَدِّثُ، عَنْ عَائِشَةَ، قَالَتْ: إِنْ كَانَ لَيَكُونُ عَلَيَّ الصِّيَامُ مِنْ رَمَضَانَ، فَمَا أَقْضِيهِ حَتَّى يَجِيءَ شَعْبَانُ .
+::ZOR//FICHE_NASAI_2321::

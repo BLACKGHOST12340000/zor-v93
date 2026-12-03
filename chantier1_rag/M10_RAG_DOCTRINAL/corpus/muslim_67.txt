@@ -1,0 +1,15 @@
+textid: muslim:67
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:67
+arabe: حَدَّثَنِي عَمْرُو بْنُ عَلِيٍّ أَبُو حَفْصٍ، قَالَ: سَمِعْتُ مُعَاذَ بْنَ مُعَاذٍ، يَقُولُ: قُلْتُ لِعَوْفِ بْنِ أَبِي جَمِيلَةَ: إِنَّ عَمْرَو بْنَ عُبَيْدٍ حَدَّثَنَا عَنِ الْحَسَنِ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: «مَنْ حَمَلَ عَلَيْنَا السِّلَاحَ فَلَيْسَ مِنَّا»، قَالَ: «كَذَبَ وَاللهِ عَمْرٌو، وَلَكِنَّهُ أَرَادَ أَنْ يَحُوزَهَا إِلَى قَوْلِهِ الْخَبِيثِ»
+traduction: Amr bin Alī Abū Hafs narrated to me, he said I heard Mu’ādh bin Mu’ādh saying, I said to Awf bin Abī Jamīlah ‘Indeed Amr bin Ubayd narrated to us on authority of al-Hasan that the Messenger of Allah, peace and blessings of Allah upon him, said: ‘Whoever carries arms against us then he is not from us’. [Awf bin Abī Jamīlah] said ‘Amr lied, by Allah. Rather he intended it as a way to permit his filthy opinion.’
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عَمْرُو بْنُ عَلِيٍّ أَبُو حَفْصٍ، قَالَ: سَمِعْتُ مُعَاذَ بْنَ مُعَاذٍ، يَقُولُ: قُلْتُ لِعَوْفِ بْنِ أَبِي جَمِيلَةَ: إِنَّ عَمْرَو بْنَ عُبَيْدٍ حَدَّثَنَا عَنِ الْحَسَنِ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: «مَنْ حَمَلَ عَلَيْنَا السِّلَاحَ فَلَيْسَ مِنَّا»، قَ
+::ZOR//FICHE_MUSLIM_67::

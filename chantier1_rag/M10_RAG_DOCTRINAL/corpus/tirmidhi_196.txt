@@ -1,0 +1,15 @@
+textid: tirmidhi:196
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:196
+arabe: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ، عَنْ عَبْدِ الْمُنْعِمِ نَحْوَهُ. قَالَ أَبُو عِيسَى: حَدِيثُ جَابِرٍ هَذَا حَدِيثٌ لَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ مِنْ حَدِيثِ عَبْدِ الْمُنْعِمِ، وَهُوَ إِسْنَادٌ مَجْهُولٌ، وَعَبْدُ الْمُنْعِمِ شَيْخٌ بَصْرِيٌّ.
+traduction: Jabir [bin Abdullah] narrated: (Another chain for) a similar narration (as no. 195).
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا يُونُسُ بْنُ مُحَمَّدٍ، عَنْ عَبْدِ الْمُنْعِمِ نَحْوَهُ. قَالَ أَبُو عِيسَى: حَدِيثُ جَابِرٍ هَذَا حَدِيثٌ لَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ مِنْ حَدِيثِ عَبْدِ الْمُنْعِمِ، وَهُوَ إِسْنَادٌ مَجْهُولٌ، وَعَبْدُ الْمُنْعِمِ شَيْخٌ بَصْرِيٌّ.
+::ZOR//FICHE_TIRMIDHI_196::

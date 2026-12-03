@@ -1,0 +1,15 @@
+textid: ahmad:508
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:508
+arabe: حَدَّثَنَا هُشَيْمُ بْنُ بُشَيْرٍ، إِمْلَاءً قَالَ أَنْبَأَنَا مُحَمَّدُ بْنُ قَيْسٍ الْأَسَدِيُّ، عَنْ مُوسَى بْنِ طَلْحَةَ، قَالَ سَمِعْتُ عُثْمَانَ بْنَ عَفَّانَ، رَضِيَ اللَّهُ عَنْهُ وَهُوَ عَلَى الْمِنْبَرِ وَالْمُؤَذِّنُ يُقِيمُ الصَّلَاةَ وَهُوَ يَسْتَخْبِرُ النَّاسَ يَسْأَلُهُمْ عَنْ أَخْبَارِهِمْ وَأَسْعَارِهِمْ‏.‏
+traduction: {'narrator': 'It was narrated that Moosa bin Talha said:', 'text': 'I Heard ‘Uthman bin ‘Affan (رضي الله عنه) when he was on the minbar and the mu’adhdhin was giving the iqamah (call immediately preceding the prayer), asking the people about their news and business.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا هُشَيْمُ بْنُ بُشَيْرٍ، إِمْلَاءً قَالَ أَنْبَأَنَا مُحَمَّدُ بْنُ قَيْسٍ الْأَسَدِيُّ، عَنْ مُوسَى بْنِ طَلْحَةَ، قَالَ سَمِعْتُ عُثْمَانَ بْنَ عَفَّانَ، رَضِيَ اللَّهُ عَنْهُ وَهُوَ عَلَى الْمِنْبَرِ وَالْمُؤَذِّنُ يُقِيمُ الصَّلَاةَ وَهُوَ يَسْتَخْبِرُ النَّاسَ يَسْأَلُهُمْ عَنْ أَخْبَ
+::ZOR//FICHE_AHMAD_508::

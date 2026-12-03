@@ -1,0 +1,15 @@
+textid: ahmad:775
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:775
+arabe: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا خَالِدٌ يَعْنِي الطَّحَّانَ، حَدَّثَنَا مُطَرِّفٌ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْحَارِثِ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ قَالَ نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يَرْفَعَ الرَّجُلُ صَوْتَهُ بِالْقُرْآنِ قَبْلَ الْعَتَمَةِ وَبَعْدَهَا يُغَلِّطُ أَصْحَابَهُ فِي الصَّلَاةِ‏.‏
+traduction: {'narrator': 'It was narrated that ‘Ali (رضي الله عنه) said:', 'text': 'The Messenger of Allah (ﷺ) forbade a man to raise his voice in reciting the Qur`an before and after `lsha`, lest he cause his companions to make a mistake in their prayer.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا خَالِدٌ يَعْنِي الطَّحَّانَ، حَدَّثَنَا مُطَرِّفٌ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْحَارِثِ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ قَالَ نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يَرْفَعَ الرَّجُلُ صَوْتَهُ بِالْقُرْآنِ قَبْلَ الْعَتَمَةِ وَبَعْدَهَا يُغ
+::ZOR//FICHE_AHMAD_775::

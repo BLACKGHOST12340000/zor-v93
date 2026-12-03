@@ -1,0 +1,15 @@
+textid: muslim:6206
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6206
+arabe: حَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ الْعَمِّيُّ، حَدَّثَنَا سَعِيدُ بْنُ عَامِرٍ، قَالَ: جُوَيْرِيَةُ بْنُ أَسْمَاءَ، أَخْبَرَنَا عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ: قَالَ عُمَرُ: «وَافَقْتُ رَبِّي فِي ثَلَاثٍ، فِي مَقَامِ إِبْرَاهِيمَ، وَفِي الْحِجَابِ، وَفِي أُسَارَى بَدْرٍ»
+traduction: Ibn Umar reported Umar as saying: My lord concorded with (my judgments) on three occasions. In case of the Station of Ibrahim, in case of the observance of veil and in case of the prisoners of Badr.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُقْبَةُ بْنُ مُكْرَمٍ الْعَمِّيُّ، حَدَّثَنَا سَعِيدُ بْنُ عَامِرٍ، قَالَ: جُوَيْرِيَةُ بْنُ أَسْمَاءَ، أَخْبَرَنَا عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ: قَالَ عُمَرُ: «وَافَقْتُ رَبِّي فِي ثَلَاثٍ، فِي مَقَامِ إِبْرَاهِيمَ، وَفِي الْحِجَابِ، وَفِي أُسَارَى بَدْرٍ»
+::ZOR//FICHE_MUSLIM_6206::

@@ -1,0 +1,15 @@
+textid: tirmidhi:1331
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1331
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا حُسَيْنٌ الْجُعْفِيُّ، عَنْ زَائِدَةَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ حَنَشٍ، عَنْ عَلِيٍّ، قَالَ: قَالَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا تَقَاضَى إِلَيْكَ رَجُلَانِ، فَلَا تَقْضِ لِلْأَوَّلِ، حَتَّى تَسْمَعَ كَلَامَ الْآخَرِ، فَسَوْفَ تَدْرِي، كَيْفَ تَقْضِي ، قَالَ عَلِيٌّ: فَمَا زِلْتُ قَاضِيًا بَعْدُ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ.
+traduction: Ali narrated: The Messenger of Allah (ﷺ) said to me: 'When two men come to you seeking judgement, do not judge for the first until you have heard the statement of the other. Soon you will know how to judge.' 'Ali said: I did not err since then.
+grade: sahih
+chapitre: 16 - The Chapters On Judgements From The Messenger of Allah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا حُسَيْنٌ الْجُعْفِيُّ، عَنْ زَائِدَةَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ حَنَشٍ، عَنْ عَلِيٍّ، قَالَ: قَالَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا تَقَاضَى إِلَيْكَ رَجُلَانِ، فَلَا تَقْضِ لِلْأَوَّلِ، حَتَّى تَسْمَعَ كَلَامَ الْآخَرِ، فَسَوْفَ تَدْ
+::ZOR//FICHE_TIRMIDHI_1331::

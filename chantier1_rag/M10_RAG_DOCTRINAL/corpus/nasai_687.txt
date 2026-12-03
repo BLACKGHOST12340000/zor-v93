@@ -1,0 +1,15 @@
+textid: nasai:687
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:687
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الْحَكَمِ، عَنْ شُعَيْبٍ، عَنْ اللَّيْثِ، قال: حَدَّثَنَا خَالِدٌ، عَنْ ابْنِ أَبِي هِلَالٍ، عَنْمَخْرَمَةَ بْنِ سُلَيْمَانَ، أَنَّ كُرَيْبًا مُولِي ابْنِ عَبَّاسٍ أَخْبَرَهُ، قال: سَأَلْتُ ابْنَ عَبَّاسٍ، قُلْتُ: كَيْفَ كَانَتْ صَلَاةُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِاللَّيْلِ ؟ فَوَصَفَ أَنَّهُ صَلَّى إِحْدَى عَشْرَةَ رَكْعَةً بِالْوِتْرِ ثُمَّ نَامَ حَتَّى اسْتَثْقَلَ فَرَأَيْتُهُ يَنْفُخُ، وَأَتَاهُ بِلَالٌ، فَقَالَ: ا
+traduction: It was narrated from Makhramah bin Sulaiman that Kuraib - the freed slave of Ibn 'Abbas - told him: I asked Ibn 'Abbas: 'How did the Messenger of Allah (ﷺ) pray at night?' He said: 'He prayed eleven Rak'ahs including Witr, then he slept deeply until I could hear him snoring, then Bilal came to him and said: The prayer, O Messenger of Allah! Then he got up and prayed two brief Rak'ahs then led the people in prayer, and hedid not perform Wudu'.'
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ عَبْدِ الْحَكَمِ، عَنْ شُعَيْبٍ، عَنْ اللَّيْثِ، قال: حَدَّثَنَا خَالِدٌ، عَنْ ابْنِ أَبِي هِلَالٍ، عَنْمَخْرَمَةَ بْنِ سُلَيْمَانَ، أَنَّ كُرَيْبًا مُولِي ابْنِ عَبَّاسٍ أَخْبَرَهُ، قال: سَأَلْتُ ابْنَ عَبَّاسٍ، قُلْتُ: كَيْفَ كَانَتْ صَلَاةُ رَسُولِ ا
+::ZOR//FICHE_NASAI_687::

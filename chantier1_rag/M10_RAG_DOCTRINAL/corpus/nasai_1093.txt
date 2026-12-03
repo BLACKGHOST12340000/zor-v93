@@ -1,0 +1,15 @@
+textid: nasai:1093
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1093
+arabe: أَخْبَرَنَا زِيَادُ بْنُ أَيُّوبَ دَلُّوَيْهِ، قال: حَدَّثَنَا ابْنُ عُلَيَّةَ، قال: حَدَّثَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَفَعَهُ، قال: إِنَّ الْيَدَيْنِ تَسْجُدَانِ كَمَا يَسْجُدُ الْوَجْهُ فَإِذَا وَضَعَ أَحَدُكُمْ وَجْهَهُ فَلْيَضَعْ يَدَيْهِ وَإِذَا رَفَعَهُ فَلْيَرْفَعْهُمَا .
+traduction: It was narrated from Ibn 'Umar in a Marfu' report that: The hands prostrate as the face prostrates, so when one of you puts his face down he should put his hands down, and when he raises (the face) he should raise (the hands) too.
+grade: sahih
+chapitre: 12 - The Book of The At-Tatbiq (Clasping One's Hands Together)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا زِيَادُ بْنُ أَيُّوبَ دَلُّوَيْهِ، قال: حَدَّثَنَا ابْنُ عُلَيَّةَ، قال: حَدَّثَنَا أَيُّوبُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ رَفَعَهُ، قال: إِنَّ الْيَدَيْنِ تَسْجُدَانِ كَمَا يَسْجُدُ الْوَجْهُ فَإِذَا وَضَعَ أَحَدُكُمْ وَجْهَهُ فَلْيَضَعْ يَدَيْهِ وَإِذَا رَفَعَهُ فَلْيَرْفَعْهُمَا .
+::ZOR//FICHE_NASAI_1093::

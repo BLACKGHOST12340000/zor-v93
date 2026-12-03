@@ -1,0 +1,15 @@
+textid: muslim:2501
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2501
+arabe: وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَيْدِ اللهِ بِهَذَا الْإِسْنَادِ، وَقَالَ: ذَكَرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَمَضَانَ فَقَالَ: «الشَّهْرُ تِسْعٌ وَعِشْرُونَ، الشَّهْرُ هَكَذَا وَهَكَذَا وَهَكَذَا» وَقَالَ: «فَاقْدِرُوا لَهُ» وَلَمْ يَقُلْ «ثَلَاثِينَ»
+traduction: Ubaidullah narrated on the authority of the same chain of transmitters that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) made a mention of Ramadan and said: The month may consist of twenty-nine days, and it may be thus, thus and thus, and (he further) said: Calculate it, but he did not say thirty.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عُبَيْدُ اللهِ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَيْدِ اللهِ بِهَذَا الْإِسْنَادِ، وَقَالَ: ذَكَرَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَمَضَانَ فَقَالَ: «الشَّهْرُ تِسْعٌ وَعِشْرُونَ، الشَّهْرُ هَكَذَا وَهَكَذَا وَهَكَذَا» وَقَالَ: «فَاقْدِرُوا لَهُ» وَلَم
+::ZOR//FICHE_MUSLIM_2501::

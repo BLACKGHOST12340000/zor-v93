@@ -1,0 +1,15 @@
+textid: muslim:2557
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2557
+arabe: وحَدَّثَنَا أَبُو كُرَيْبٍ، أَخْبَرَنَا ابْنُ أَبِي زَائِدَةَ، عَنِ الْأَعْمَشِ، عَنْ عُمَارَةَ، عَنْ أَبِي عَطِيَّةَ، قَالَ: دَخَلْتُ أَنَا وَمَسْرُوقٌ، عَلَى عَائِشَةَ رَضِيَ اللهُ عَنْهَا، فَقَالَ لَهَا مَسْرُوقٌ: رَجُلَانِ مِنْ أَصْحَابِ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، كِلَاهُمَا لَا يَأْلُو عَنِ الْخَيْرِ، أَحَدُهُمَا «يُعَجِّلُ الْمَغْرِبَ وَالْإِفْطَارَ»، وَالْآخَرُ يُؤَخِّرُ الْمَغْرِبَ وَالْإِفْطَارَ، فَقَالَتْ: مَنْ يُعَجِّلُ الْمَغْرِبَ وَالْإِفْطَارَ؟ قَالَ: عَبْدُ اللهِ، 
+traduction: Abu 'Atiyya reported: I and Misruq went to 'A'isha (Allah be pleased with her) and Masruq said to her: There are two persons among the Companions of Muhammad ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) none of whom abandons the good, but one of them hastens to observe sunset prayer and break the fast, and the other delays in observing the sunset prayer and in breaking the fast, whereupon she said: Who hastens to observe sunset prayer and break the fast? He said: It is 'Abdullah. Upon this she said: This is how
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو كُرَيْبٍ، أَخْبَرَنَا ابْنُ أَبِي زَائِدَةَ، عَنِ الْأَعْمَشِ، عَنْ عُمَارَةَ، عَنْ أَبِي عَطِيَّةَ، قَالَ: دَخَلْتُ أَنَا وَمَسْرُوقٌ، عَلَى عَائِشَةَ رَضِيَ اللهُ عَنْهَا، فَقَالَ لَهَا مَسْرُوقٌ: رَجُلَانِ مِنْ أَصْحَابِ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، كِلَاهُمَا لَا 
+::ZOR//FICHE_MUSLIM_2557::

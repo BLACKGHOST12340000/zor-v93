@@ -1,0 +1,15 @@
+textid: nasai:597
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:597
+arabe: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا الْعَطَّافُ، عَنْ نَافِعٍ، قال: أَقْبَلْنَا مَعَ ابْنِ عُمَرَ مِنْ مَكَّةَ، فَلَمَّا كَانَ تِلْكَ اللَّيْلَةُ سَارَ بِنَا حَتَّى أَمْسَيْنَا فَظَنَنَّا أَنَّهُ نَسِيَ الصَّلَاةَ، فَقُلْنَا لَهُ: الصَّلَاةَ، فَسَكَتَ وَسَارَ حَتَّى كَادَ الشَّفَقُ أَنْ يَغِيبَ، ثُمَّ نَزَلَ فَصَلَّى، وَغَابَ الشَّفَقُ فَصَلَّى الْعِشَاءَ، ثُمَّ أَقْبَلَ عَلَيْنَا، فَقَالَ: هَكَذَا كُنَّا نَصْنَعُ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا جَدَّ بِه
+traduction: It was narrated that Nafi' said: We came back with Ibn 'Umar from Makkah. One night he kept on travelling until evening came, and we thought that he had forgotten the prayer!' But he kept quiet and kept going until the twilight had almost disappeared, then he stopped and prayed, and when the twilight disappeared he prayed 'Isha'. Then he turned to us and said: This is what we used to do with the Messenger of Allah (ﷺ) if he was in a hurry to travel.'
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا الْعَطَّافُ، عَنْ نَافِعٍ، قال: أَقْبَلْنَا مَعَ ابْنِ عُمَرَ مِنْ مَكَّةَ، فَلَمَّا كَانَ تِلْكَ اللَّيْلَةُ سَارَ بِنَا حَتَّى أَمْسَيْنَا فَظَنَنَّا أَنَّهُ نَسِيَ الصَّلَاةَ، فَقُلْنَا لَهُ: الصَّلَاةَ، فَسَكَتَ وَسَارَ حَتَّى كَادَ الشَّفَقُ أَنْ 
+::ZOR//FICHE_NASAI_597::

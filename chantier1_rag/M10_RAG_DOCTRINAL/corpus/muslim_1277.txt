@@ -1,0 +1,15 @@
+textid: muslim:1277
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1277
+arabe: حَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا عُبَيْدُ بْنُ سَعِيدٍ الْأُمَوِيُّ، حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «فَلْيَتَحَرَّ الصَّوَابَ
+traduction: This hadith has been narrated by Mansur with the same chain of transmitters with the words: He should aim at what is correct and complete.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا عُبَيْدُ بْنُ سَعِيدٍ الْأُمَوِيُّ، حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، بِهَذَا الْإِسْنَادِ، وَقَالَ: «فَلْيَتَحَرَّ الصَّوَابَ
+::ZOR//FICHE_MUSLIM_1277::

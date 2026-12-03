@@ -1,0 +1,15 @@
+textid: muslim:3412
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3412
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيلَ، بِهَذَا الْإِسْنَادِ، قَالَ: كُنَّا وَنَحْنُ شَبَابٌ، فَقُلْنَا: يَا رَسُولَ اللهِ، أَلَا نَسْتَخْصِي؟ وَلَمْ يَقُلْ: نَغْزُو
+traduction: This hadith has been narrated on the authority of Isma'il with the same chain of transmitters (and the words are): We were young, so we said: Allah's Messenger, should we not have ourselves castrated? But he (the narrator) did not say; We were on an expedition.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيلَ، بِهَذَا الْإِسْنَادِ، قَالَ: كُنَّا وَنَحْنُ شَبَابٌ، فَقُلْنَا: يَا رَسُولَ اللهِ، أَلَا نَسْتَخْصِي؟ وَلَمْ يَقُلْ: نَغْزُو
+::ZOR//FICHE_MUSLIM_3412::

@@ -1,0 +1,15 @@
+textid: nasai:5225
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5225
+arabe: أَخْبَرَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، قَالَ: حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، قَالَ: حَدَّثَنَا أَبُو إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ أَبِيهِ، قَالَ: كُنْتُ جَالِسًا عِنْدَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَرَآنِي رَثَّ الثِّيَابِ، فَقَالَ: أَلَكَ مَالٌ ؟ ، قُلْتُ: نَعَمْ، يَا رَسُولَ اللَّهِ مِنْ كُلِّ الْمَالِ، قَالَ: فَإِذَا آتَاكَ اللَّهُ مَالًا فَلْيُرَ أَثَرُهُ عَلَيْكَ .
+traduction: It was narrated from Abu Al-Ahwas that his father said: I was sitting with the Messenger of Allah [SAW] and he saw that I was dressed in scruffy clothes. He said: 'Do you have any wealth?' I said: 'Yes, O Messenger of Allah, all kinds of wealth.' He said: 'If Allah gives you wealth then let its effect be seen on you.'
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، قَالَ: حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، قَالَ: حَدَّثَنَا أَبُو إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ أَبِيهِ، قَالَ: كُنْتُ جَالِسًا عِنْدَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَرَآنِي رَثَّ الثِّيَابِ، فَقَالَ: أَلَكَ مَال
+::ZOR//FICHE_NASAI_5225::

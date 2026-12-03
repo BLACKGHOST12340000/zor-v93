@@ -1,0 +1,15 @@
+textid: nasai:173
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:173
+arabe: أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، قال: حَدَّثَنَا إِسْحَاقُ بْنُ بَكْرٍ وَهُوَ ابْنُ مُضَرَ، قال: حَدَّثَنِي أَبِي، عَنْ جَعْفَرِ بْنِ رَبِيعَةَ، عَنْ بَكْرِ بْنِ سَوَادَةَ، عَنْ مُحَمَّدِ بْنِ مُسْلِمٍ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ، عَنْ عَبْدِ اللَّهِ بْنِ إِبْرَاهِيمَ بْنِ قَارِظٍ، قال: رَأَيْتُ أَبَا هُرَيْرَةَ يَتَوَضَّأُ عَلَى ظَهْرِ الْمَسْجِدِ، فَقَالَ: أَكَلْتُ أَثْوَارَ أَقِطٍ فَتَوَضَّأْتُ مِنْهَا، إِنِّي سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَأْمُرُ
+traduction: It was narrated that 'Abdullah bin Ibrahim bin Qariz said: I saw Abu Hurairah performing Wudu' on the roof of the Masjid ans he said: 'I ate some tough cheese, so I performed Wudu' because of that. I heard the Messenger of Allah (ﷺ) commanding us to do Wudu' from that which has been touched by fire.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ، قال: حَدَّثَنَا إِسْحَاقُ بْنُ بَكْرٍ وَهُوَ ابْنُ مُضَرَ، قال: حَدَّثَنِي أَبِي، عَنْ جَعْفَرِ بْنِ رَبِيعَةَ، عَنْ بَكْرِ بْنِ سَوَادَةَ، عَنْ مُحَمَّدِ بْنِ مُسْلِمٍ، عَنْ عُمَرَ بْنِ عَبْدِ الْعَزِيزِ، عَنْ عَبْدِ اللَّهِ بْنِ إِبْرَاهِيمَ بْنِ قَارِظٍ، ق
+::ZOR//FICHE_NASAI_173::

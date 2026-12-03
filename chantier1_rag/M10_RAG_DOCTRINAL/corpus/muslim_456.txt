@@ -1,0 +1,15 @@
+textid: muslim:456
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:456
+arabe: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، حَدَّثَنَا هِشَامُ بْنُ سَعْدٍ، حَدَّثَنَا زَيْدُ بْنُ أَسْلَمَ بِإِسْنَادِهِمَا نَحْوَ حَدِيثِ حَفْصِ بْنِ مَيْسَرَةَ إِلَى آخِرِهِ، وَقَدْ زَادَ وَنَقَصَ شَيْئًا
+traduction: Abu Bakr b. Abi Shaiba, Ja'far b. 'Aun, Hisham b. Sa'd, Zaid b. Aslam narrated the hadith as transmitted by Hafs b. Maisara, with certain additions and omissions.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ، حَدَّثَنَا هِشَامُ بْنُ سَعْدٍ، حَدَّثَنَا زَيْدُ بْنُ أَسْلَمَ بِإِسْنَادِهِمَا نَحْوَ حَدِيثِ حَفْصِ بْنِ مَيْسَرَةَ إِلَى آخِرِهِ، وَقَدْ زَادَ وَنَقَصَ شَيْئًا
+::ZOR//FICHE_MUSLIM_456::

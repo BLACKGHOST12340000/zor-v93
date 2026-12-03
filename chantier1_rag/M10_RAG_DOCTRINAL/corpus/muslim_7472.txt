@@ -1,0 +1,15 @@
+textid: muslim:7472
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7472
+arabe: و حَدَّثَنَاه إِسْحَقُ بْنُ إِبْرَاهِيمَ الْحَنْظَلِيُّ حَدَّثَنَا أَبُو بَكْرٍ الْحَنَفِيُّ وَعَبْدُ الْمَلِكِ بْنُ الصَّبَّاحِ كِلَاهُمَا عَنْ عَبْدِ الْحَمِيدِ بْنِ جَعْفَرٍ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّ فِي حَدِيثِهِمَا بَنَى اللَّهُ لَهُ بَيْتًا فِي الْجَنَّةِ
+traduction: This hadith has been narrated on the authority of Ja'far with the same chain of transmitters with this variation (that the words are): Allah would build for him a house in Paradise.
+grade: sahih
+chapitre: 54 - The Book of Zuhd and Softening of Hearts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه إِسْحَقُ بْنُ إِبْرَاهِيمَ الْحَنْظَلِيُّ حَدَّثَنَا أَبُو بَكْرٍ الْحَنَفِيُّ وَعَبْدُ الْمَلِكِ بْنُ الصَّبَّاحِ كِلَاهُمَا عَنْ عَبْدِ الْحَمِيدِ بْنِ جَعْفَرٍ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّ فِي حَدِيثِهِمَا بَنَى اللَّهُ لَهُ بَيْتًا فِي الْجَنَّةِ
+::ZOR//FICHE_MUSLIM_7472::

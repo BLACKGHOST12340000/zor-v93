@@ -1,0 +1,15 @@
+textid: ibnmajah:825
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:825
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ، حَدَّثَنَا رَبِيعَةُ بْنُ يَزِيدَ، عَنْقَزَعَةَ، قَال: سَأَلْتُ أَبَا سَعِيدٍ الْخُدْرِيَّ عَنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: لَيْسَ لَكَ فِي ذَلِكَ خَيْرٌ، قُلْتُ: بَيِّنْ رَحِمَكَ اللَّهُ، قَالَ: كَانَتِ الصَّلَاةُ تُقَامُ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الظُّهْرَ فَيَخْرُجُ أَحَدُنَا إِلَى الْبَقِيعِ، فَيَقْضِي حَاجَتَهُ،
+traduction: It was narrated that Qaza’ah said: “I asked Abu Sa’eed Al-Khudri about the prayer of the Messenger of Allah (ﷺ). He said: ‘There is nothing good in that for you.’* I said: ‘Explain it, may Allah have mercy on you.’ He said: ‘The Iqamah would be given for the Zuhr prayer for the Messenger of Allah (ﷺ), then one of us would go out to Al- Baqi’, relieve himself, then come back and perform ablution, and he would find the Messenger of Allah (ﷺ) still in the first Rak’ah of Zuhr.’”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ، حَدَّثَنَا رَبِيعَةُ بْنُ يَزِيدَ، عَنْقَزَعَةَ، قَال: سَأَلْتُ أَبَا سَعِيدٍ الْخُدْرِيَّ عَنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: لَيْسَ لَكَ فِي ذَلِ
+::ZOR//FICHE_IBNMAJAH_825::

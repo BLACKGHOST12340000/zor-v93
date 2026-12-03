@@ -1,0 +1,15 @@
+textid: tirmidhi:1725
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1725
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ اللَّهِ بْنِ حُنَيْنٍ، عَنْ أَبِيهِ، عَنْ عَلِيٍّ، قَالَ: نَهَانِي النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ لُبْسِ الْقَسِّيِّ وَالْمُعَصْفَرِ ، قَالَ أَبُو عِيسَى: وَفِي الْبَاب، عَنْ أَنَسٍ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو، وَحَدِيثُ عَلِيٍّ حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Narrated 'Ali: The Messenger of Allah (ﷺ) prohibited wearing Al-Qassi and what was dyed with 'Usfur. [Abu 'Eisa said:] There are narrations on this topic from Anas and 'Abdullah bin 'Amr.
+grade: sahih
+chapitre: 25 - The Book on Clothing
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنْ إِبْرَاهِيمَ بْنِ عَبْدِ اللَّهِ بْنِ حُنَيْنٍ، عَنْ أَبِيهِ، عَنْ عَلِيٍّ، قَالَ: نَهَانِي النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ لُبْسِ الْقَسِّيِّ وَالْمُعَصْفَرِ ، قَالَ أَبُو عِيسَى: وَفِي الْبَاب، عَنْ أَنَسٍ،
+::ZOR//FICHE_TIRMIDHI_1725::

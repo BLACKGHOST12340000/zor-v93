@@ -1,0 +1,15 @@
+textid: muslim:37
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:37
+arabe: وحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا شَبَابَةُ، قَالَ: قَالَ شُعْبَةُ: «وَقَدْ لَقِيتُ شَهْرًا فَلَمْ أَعْتَدَّ بِهِ
+traduction: Hajjāj bin ush-Shā’ir narrated to me, Shabābah narrated to us, he said, Shu’bah said: ‘I had met Shahr then abandoned transmitting from him’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا شَبَابَةُ، قَالَ: قَالَ شُعْبَةُ: «وَقَدْ لَقِيتُ شَهْرًا فَلَمْ أَعْتَدَّ بِهِ
+::ZOR//FICHE_MUSLIM_37::

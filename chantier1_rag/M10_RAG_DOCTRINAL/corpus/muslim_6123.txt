@@ -1,0 +1,15 @@
+textid: muslim:6123
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6123
+arabe: حَدَّثَنَا يُوسُفُ بْنُ حَمَّادٍ الْمَعْنِيُّ، حَدَّثَنَا عَبْدُ الْأَعْلَى، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّاسَ سَأَلُوا نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَتَّى أَحْفَوْهُ بِالْمَسْأَلَةِ، فَخَرَجَ ذَاتَ يَوْمٍ فَصَعِدَ الْمِنْبَرَ، فَقَالَ: «سَلُونِي، لَا تَسْأَلُونِي عَنْ شَيْءٍ إِلَّا بَيَّنْتُهُ لَكُمْ» فَلَمَّا سَمِعَ ذَلِكَ الْقَوْمُ أَرَمُّوا وَرَهِبُوا أَنْ يَكُونَ بَيْنَ يَدَيْ أَمْرٍ قَدْ حَضَرَ. قَالَ أَنَسٌ: فَجَعَلْتُ أَلْتَفِتُ يَمِي
+traduction: Anas b. Malik reported that the people asked Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) until he was hard pressed. He went out one day and he occupied the pulpit and said: Ask me and I shall leave no question of yours unanswered for you, and when the people heard about it they were overawed, as if (something tragic) was going to happen. Anas said: I began to look towards the right and the left and (found) that every person was weeping wrapping his head with the cloth. Then a person in the mosq
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يُوسُفُ بْنُ حَمَّادٍ الْمَعْنِيُّ، حَدَّثَنَا عَبْدُ الْأَعْلَى، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ أَنَسِ بْنِ مَالِكٍ، أَنَّ النَّاسَ سَأَلُوا نَبِيَّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَتَّى أَحْفَوْهُ بِالْمَسْأَلَةِ، فَخَرَجَ ذَاتَ يَوْمٍ فَصَعِدَ الْمِنْبَرَ، فَقَالَ: «سَلُونِي
+::ZOR//FICHE_MUSLIM_6123::

@@ -1,0 +1,15 @@
+textid: muslim:4866
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4866
+arabe: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «تَضَمَّنَ اللهُ لِمَنْ خَرَجَ فِي سَبِيلِهِ» إِلَى قَوْلِهِ «مَا تَخَلَّفْتُ خِلَافَ سَرِيَّةٍ تَغْزُو فِي سَبِيلِ اللهِ تَعَالَى»
+traduction: Another version of the tradition narrated through a different chain of transmitters on the authority of Abu Huraira has the same wording as the previous tradition: Allah takes care of one who goes out in the way of Allah but ends in the words: I would not lag behind any expedition which is undertaken to fight in the way of Allah, the Exalted.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «تَضَمَّنَ اللهُ لِمَنْ خَرَجَ فِي سَبِيلِهِ» إِلَى قَوْلِهِ «مَا تَخَلَّفْتُ خِلَافَ سَرِيَّةٍ تَغْزُو فِي سَبِيلِ اللهِ تَعَالَى»
+::ZOR//FICHE_MUSLIM_4866::

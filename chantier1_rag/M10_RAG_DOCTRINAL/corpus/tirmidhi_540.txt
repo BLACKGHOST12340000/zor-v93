@@ -1,0 +1,15 @@
+textid: tirmidhi:540
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:540
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ هِشَامِ بْنِ حَسَّانَ، عَنْ حَفْصَةَ بِنْتِ سِيرِينَ، عَنْ أُمِّ عَطِيَّةَ بِنَحْوِهِ. قَالَ: وَفِي الْبَاب عَنْ ابْنِ عَبَّاسٍ، وَجَابِرٍ. قَالَ أَبُو عِيسَى: وَحَدِيثُ أُمِّ عَطِيَّةَ حَدِيثٌ حَسَنٌ صَحِيحٌ. وَقَدْ ذَهَبَ بَعْضُ أَهْلِ الْعِلْمِ إِلَى هَذَا الْحَدِيثِ، وَرَخَّصَ لِلنِّسَاءِ فِي الْخُرُوجِ إِلَى الْعِيدَيْنِ وَكَرِهَهُ بَعْضُهُمْ. وَرُوِي عَنْ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، أَنَّهُ قَالَ: أَكْرَهُ الْيَوْمَ الْخُرُو
+traduction: There is a similar narration from Umm Atiyyah : with another chain.
+grade: sahih
+chapitre: 6 - The Book on the Two Eids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا هُشَيْمٌ، عَنْ هِشَامِ بْنِ حَسَّانَ، عَنْ حَفْصَةَ بِنْتِ سِيرِينَ، عَنْ أُمِّ عَطِيَّةَ بِنَحْوِهِ. قَالَ: وَفِي الْبَاب عَنْ ابْنِ عَبَّاسٍ، وَجَابِرٍ. قَالَ أَبُو عِيسَى: وَحَدِيثُ أُمِّ عَطِيَّةَ حَدِيثٌ حَسَنٌ صَحِيحٌ. وَقَدْ ذَهَبَ بَعْضُ أَهْلِ ال
+::ZOR//FICHE_TIRMIDHI_540::

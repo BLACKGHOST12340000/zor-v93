@@ -1,0 +1,15 @@
+textid: nasai:4520
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4520
+arabe: أَخْبَرَنَا هَارُونُ بْنُ زَيْدِ بْنِ أَبِي الزَّرْقَاءِ، قَالَ: حَدَّثَنَا أَبِي، قَالَ: حَدَّثَنَا جَعْفَرُ بْنُ بُرْقَانَ، قَالَ: بَلَغَنِي عَنْ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ لُبْسَتَيْنِ، وَنَهَانَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعَتَيْنِ، عَنِ الْمُنَابَذَةِ، وَالْمُلَامَسَةِ، وَهِيَ بُيُوعٌ كَانُوا يَتَبَايَعُونَ بِهَا فِي الْجَاهِلِيَّةِ .
+traduction: It was narrated from Salim that his father said: The Messenger of Allah forbade two kinds of garments, and he forbade two kinds of transactions for us: Munabadhah and Mulamasah, which are kinds of transactions which were common during the Jahiliyyah.
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَارُونُ بْنُ زَيْدِ بْنِ أَبِي الزَّرْقَاءِ، قَالَ: حَدَّثَنَا أَبِي، قَالَ: حَدَّثَنَا جَعْفَرُ بْنُ بُرْقَانَ، قَالَ: بَلَغَنِي عَنْ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ لُبْسَتَيْنِ، وَنَهَانَا رَسُولُ اللَّهِ ص
+::ZOR//FICHE_NASAI_4520::

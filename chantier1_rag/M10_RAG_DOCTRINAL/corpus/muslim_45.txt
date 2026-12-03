@@ -1,0 +1,15 @@
+textid: muslim:45
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:45
+arabe: حَدَّثَنَا أَبُو عَامِرٍ عَبْدُ اللهِ بْنُ بَرَّادٍ الْأَشْعَرِيُّ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ مُفَضَّلٍ، عَنْ مُغِيرَةَ، قَالَ: سَمِعْتُ الشَّعْبِيَّ، يَقُولُ: حَدَّثَنِي الْحَارِثُ الْأَعْوَرُ، وَهُوَ يَشْهَدُ أَنَّهُ أَحَدُ الْكَاذِبِينَ
+traduction: Abū Āmir Abd Allah bin Barrād al-Ash’arī narrated to us, Abū Usāmah narrated to us, on authority of Mufaḍḍal, on authority of Mughīrah, he said I heard ash-Sha’bī saying: ‘al-Hārith al-A’war narrated to me,’ and he [ash-Sha’bī] was testifying that he was one of the liars’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو عَامِرٍ عَبْدُ اللهِ بْنُ بَرَّادٍ الْأَشْعَرِيُّ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ مُفَضَّلٍ، عَنْ مُغِيرَةَ، قَالَ: سَمِعْتُ الشَّعْبِيَّ، يَقُولُ: حَدَّثَنِي الْحَارِثُ الْأَعْوَرُ، وَهُوَ يَشْهَدُ أَنَّهُ أَحَدُ الْكَاذِبِينَ
+::ZOR//FICHE_MUSLIM_45::

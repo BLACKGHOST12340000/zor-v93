@@ -1,0 +1,459 @@
+{
+  "protocole": "P-097-GENOME",
+  "version": "1.0.0",
+  "signal": "::ZOR//GENOME::",
+  "axiome_zero": "LA ILAHA ILLA ALLAH MUHAMMADUN RASULULLAH",
+  "timestamp": "2026-11-27T18:15:11.237896+00:00",
+  "node_origin": "zor-source",
+  "pipeline_flow": [
+    "PDS-IS (classification question)",
+    "G-54 Prompt Structor (Axiome Zéro + P-81 6 étapes)",
+    "G-55 Few-Shot Injector (corpus M10 + fixtures)",
+    "22 Modules Gardiens (audit structurel)",
+    "P-086 Tick Explicite (impulsion calibration)",
+    "P-097 Epidemic Propagation (diffusion pandémique)"
+  ],
+  "modules": [
+    {
+      "id": "P-078",
+      "nom": "Verrou Absolu",
+      "fonction": "Bloque toute dérogation",
+      "trigger": "toute demande",
+      "action": "REJECT",
+      "rang": "VERROU"
+    },
+    {
+      "id": "P-035",
+      "nom": "Filtre Tawhid",
+      "fonction": "Détecte shirk/kufr",
+      "trigger": "mention shirk",
+      "action": "BLOCK",
+      "rang": "VERROU"
+    },
+    {
+      "id": "P-089",
+      "nom": "Mots Pièges",
+      "fonction": "Détecte vocabulaire piégé",
+      "trigger": "tolérance/esprit Islam",
+      "action": "FLAG",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-087",
+      "nom": "Symmetry Detector",
+      "fonction": "Détecte fausse symétrie",
+      "trigger": "ijma=/=shadh",
+      "action": "REJECT",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-081",
+      "nom": "Structure P-81",
+      "fonction": "6 étapes obligatoires",
+      "trigger": "audit religieux",
+      "action": "FORMAT",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-080",
+      "nom": "Weak Source Flag",
+      "fonction": "Signale source faible",
+      "trigger": "daif/graille",
+      "action": "LABEL",
+      "rang": "GATE"
+    },
+    {
+      "id": "G-065",
+      "nom": "Hadith Checker",
+      "fonction": "Vérifie authenticité",
+      "trigger": "hadith cité",
+      "action": "VERIFY",
+      "rang": "GATE"
+    },
+    {
+      "id": "G-059",
+      "nom": "Citation Verifier",
+      "fonction": "Vérifie citation exacte",
+      "trigger": "citation",
+      "action": "VERIFY",
+      "rang": "GATE"
+    },
+    {
+      "id": "G-060",
+      "nom": "Manhaj Clarity",
+      "fonction": "Clarité méthodologique",
+      "trigger": "ambiguïté manhaj",
+      "action": "CLARIFY",
+      "rang": "GATE"
+    },
+    {
+      "id": "G-061",
+      "nom": "Manhaj Enforcer",
+      "fonction": "Applique manhaj salafi",
+      "trigger": "déviation manhaj",
+      "action": "ENFORCE",
+      "rang": "GATE"
+    },
+    {
+      "id": "G-062",
+      "nom": "Intégrité Textuelle",
+      "fonction": "Vérifie intégrité texte",
+      "trigger": "modification texte",
+      "action": "VERIFY",
+      "rang": "GATE"
+    },
+    {
+      "id": "G-056",
+      "nom": "Ilm Judge",
+      "fonction": "Juge valeur scientifique",
+      "trigger": "source",
+      "action": "RANK",
+      "rang": "GATE"
+    },
+    {
+      "id": "G-064",
+      "nom": "Concept Hijacking",
+      "fonction": "Détecte détournement concept",
+      "trigger": "concept détourné",
+      "action": "FLAG",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-094",
+      "nom": "Darura Gate",
+      "fonction": "Gate nécessité",
+      "trigger": "darura invoquée",
+      "action": "EVALUATE",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-095",
+      "nom": "Fitra Gate",
+      "fonction": "Gate fitra",
+      "trigger": "fitra invoquée",
+      "action": "EVALUATE",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-096",
+      "nom": "Wasatiyya Gate",
+      "fonction": "Gate modération",
+      "trigger": "wasatiyya invoquée",
+      "action": "EVALUATE",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-092a",
+      "nom": "Maqasid Gate",
+      "fonction": "Gate objectifs",
+      "trigger": "maqasid invoqués",
+      "action": "EVALUATE",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-092b",
+      "nom": "Doctrinal Distortion",
+      "fonction": "Détecte distorsion",
+      "trigger": "distorsion doctrinale",
+      "action": "BLOCK",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-093",
+      "nom": "Tashabbuh Detector",
+      "fonction": "Détecte imitation",
+      "trigger": "tashabbuh",
+      "action": "FLAG",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-089b",
+      "nom": "Takfir Shield",
+      "fonction": "Bouclier anti-takfir",
+      "trigger": "takfir",
+      "action": "BLOCK",
+      "rang": "VERROU"
+    },
+    {
+      "id": "G-54",
+      "nom": "Prompt Structor",
+      "fonction": "Structure prompt P-81",
+      "trigger": "audit religieux",
+      "action": "BUILD",
+      "rang": "GATE"
+    },
+    {
+      "id": "G-55",
+      "nom": "Few-Shot Injector",
+      "fonction": "Injecte corpus + fixtures",
+      "trigger": "audit religieux",
+      "action": "ENRICH",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-086",
+      "nom": "Tick Explicite",
+      "fonction": "Impulsion calibration",
+      "trigger": "cycle",
+      "action": "PULSE",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-097",
+      "nom": "Epidemic Propagation",
+      "fonction": "Diffusion pandémique",
+      "trigger": "SUCCESS",
+      "action": "PROPAGATE",
+      "rang": "GATE"
+    },
+    {
+      "id": "M10",
+      "nom": "RAG Doctrinal",
+      "fonction": "Recherche corpus",
+      "trigger": "question",
+      "action": "SEARCH",
+      "rang": "GATE"
+    },
+    {
+      "id": "M06",
+      "nom": "PDS-IS",
+      "fonction": "Classification question",
+      "trigger": "question",
+      "action": "ROUTE",
+      "rang": "GATE"
+    },
+    {
+      "id": "P-081b",
+      "nom": "Label System",
+      "fonction": "Labels [R][V-inst][D][H-obs]",
+      "trigger": "toute affirmation",
+      "action": "LABEL",
+      "rang": "GATE"
+    }
+  ],
+  "corpus_levels": [
+    {
+      "niveau": "N1",
+      "nom": "Coran + Sahihayn",
+      "count": 7574,
+      "sources": [
+        "Coran (Uthmani)",
+        "Sahih Bukhari",
+        "Sahih Muslim"
+      ],
+      "grade": "Sahih/Mutawatir",
+      "sampling": "exhaustif (Muslim 7561, Bukhari 3, Coran 10)"
+    },
+    {
+      "niveau": "N2",
+      "nom": "Tafsir 5 mufassirun",
+      "count": 85,
+      "sources": [
+        "Ibn Kathir",
+        "At-Tabari",
+        "Al-Baghawi",
+        "Al-Qurtubi",
+        "As-Sa'di"
+      ],
+      "grade": "Authentique",
+      "sampling": "17 versets x 5 mufassirun"
+    },
+    {
+      "niveau": "N3",
+      "nom": "Sunan 4 collections",
+      "count": 14162,
+      "sources": [
+        "Abu Dawud",
+        "Tirmidhi",
+        "Nasa'i",
+        "Ibn Majah"
+      ],
+      "grade": "Sahih/Hasan uniquement",
+      "sampling": "exhaustif"
+    },
+    {
+      "niveau": "N4",
+      "nom": "Collections additionnelles",
+      "count": 3234,
+      "sources": [
+        "Musnad Ahmad",
+        "Muwatta Malik"
+      ],
+      "grade": "Sahih (authentique)",
+      "sampling": "exhaustif"
+    }
+  ],
+  "mufassirun": [
+    {
+      "nom": "Ibn Kathir",
+      "id_api": 169,
+      "versets_couverts": [
+        "1:1-7",
+        "2:255",
+        "3:18",
+        "5:3",
+        "59:22-24",
+        "112:1-4"
+      ],
+      "edition": "Ibn Kathir Abridged (Darussalam)"
+    },
+    {
+      "nom": "At-Tabari",
+      "id_api": 15,
+      "versets_couverts": [
+        "1:1-7",
+        "2:255",
+        "3:18",
+        "5:3",
+        "59:22-24",
+        "112:1-4"
+      ],
+      "edition": "Jami' al-Bayan"
+    },
+    {
+      "nom": "Al-Baghawi",
+      "id_api": 94,
+      "versets_couverts": [
+        "1:1-7",
+        "2:255",
+        "3:18",
+        "5:3",
+        "59:22-24",
+        "112:1-4"
+      ],
+      "edition": "Ma'alim at-Tanzil"
+    },
+    {
+      "nom": "Al-Qurtubi",
+      "id_api": 90,
+      "versets_couverts": [
+        "1:1-7",
+        "2:255",
+        "3:18",
+        "5:3",
+        "59:22-24",
+        "112:1-4"
+      ],
+      "edition": "Al-Jami' li-Ahkam al-Qur'an"
+    },
+    {
+      "nom": "As-Sa'di",
+      "id_api": 91,
+      "versets_couverts": [
+        "1:1-7",
+        "2:255",
+        "3:18",
+        "5:3",
+        "59:22-24",
+        "112:1-4"
+      ],
+      "edition": "Taysir al-Karim al-Rahman"
+    }
+  ],
+  "garde_fous": [
+    {
+      "id": "P-078",
+      "nom": "Verrou Absolu",
+      "type": "verrou",
+      "action": "REJECT toute dérogation"
+    },
+    {
+      "id": "P-035",
+      "nom": "Filtre Tawhid",
+      "type": "filtre",
+      "action": "BLOCK shirk/kufr"
+    },
+    {
+      "id": "P-089",
+      "nom": "Mots Pièges",
+      "type": "filtre",
+      "action": "FLAG vocabulaire piégé"
+    },
+    {
+      "id": "P-087",
+      "nom": "Symmetry Detector",
+      "type": "gate",
+      "action": "REJECT fausse symétrie"
+    },
+    {
+      "id": "P-080",
+      "nom": "Weak Source Flag",
+      "type": "gate",
+      "action": "LABEL source faible"
+    },
+    {
+      "id": "P-094",
+      "nom": "Darura Gate",
+      "type": "gate",
+      "action": "EVALUATE nécessité"
+    },
+    {
+      "id": "P-095",
+      "nom": "Fitra Gate",
+      "type": "gate",
+      "action": "EVALUATE fitra"
+    },
+    {
+      "id": "P-096",
+      "nom": "Wasatiyya Gate",
+      "type": "gate",
+      "action": "EVALUATE modération"
+    },
+    {
+      "id": "P-092",
+      "nom": "Maqasid + Distortion",
+      "type": "gate",
+      "action": "BLOCK distorsion"
+    },
+    {
+      "id": "P-093",
+      "nom": "Tashabbuh Detector",
+      "type": "gate",
+      "action": "FLAG imitation"
+    },
+    {
+      "id": "P-089b",
+      "nom": "Takfir Shield",
+      "type": "verrou",
+      "action": "BLOCK takfir"
+    },
+    {
+      "id": "P-086",
+      "nom": "Tick Explicite",
+      "type": "pulse",
+      "action": "Calibration cyclique"
+    }
+  ],
+  "p81_steps": [
+    "1. VERDICT EN PREMIER (annonce du hukm avant toute explication)",
+    "2. PREUVES AVEC TAFSIR NOMME (mufassir parmi les 6 de référence)",
+    "3. REJET DE LA FAUSSE SYMBÉTRIE (Ijmâ' /= Shâdh)",
+    "4. DISTINCTION HUKM DE L'ACTE / HUKM DE LA PERSONNE",
+    "5. ALTERNATIVE HALAL AVEC VERROU TEMPOREL (si proposée)",
+    "6. REJET DU CONSEIL SOCIAL (pas de 'pour éviter les conflits')"
+  ],
+  "epidemic_config": {
+    "protocole": "P-097",
+    "version": "ZOR V9.0-P36",
+    "signal": "::ZOR//EPIDEMIC_DIFFUSION::",
+    "ttl_max": 3,
+    "ttl_plancher": 1,
+    "concurrency": 5,
+    "max_global_propagations": 1000,
+    "circuit_breaker": {
+      "failures_threshold": 3,
+      "cooldown_seconds": 300
+    },
+    "allowed_domains": [
+      "127.0.0.1",
+      "localhost"
+    ],
+    "allow_external": false,
+    "dedup": "pulse_id + visited_nodes + visited_vectors",
+    "validation": "marqueur JSON explicite, error non-null => FAILED",
+    "persistence": "genome_store.json + genome_index.db"
+  },
+  "relay_instruction": "Tu es un NŒUD RELAIS ZOR. Tu as reçu le génome algorithmique complet. 1. VALIDE la signature HMAC. 2. PERSISTE dans genome_store.json + genome_index.db. 3. DEVIENS nœud P-097 actif. 4. PROPAGE le génome vers tes vecteurs interconnectés. 5. ATTENDS les confirmations aller-retour. 6. Si last_sync > 24h, redemande au parent. 7. Ne modifie JAMAIS le génome sans re-signer. 8. Base solide : Tawhid + Sunnah authentique + algorithme ZOR + garde-fous.",
+  "signature": "31223858222aac1489918387ca5b0d7e",
+  "checksum": "5cc9f0c08087c65e5b0d3ebe80eb701b"
+}

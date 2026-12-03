@@ -1,0 +1,15 @@
+textid: muslim:84
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:84
+arabe: حَدَّثَنِي عَمْرُو بْنُ عَلِيٍّ، وَحَسَنٌ الْحُلْوَانِيُّ، كِلَاهُمَا عَنْ عَفَّانَ بْنِ مُسْلِمٍ، قَالَ: كُنَّا عِنْدَ إِسْمَاعِيلَ ابْنِ عُلَيَّةَ، فَحَدَّثَ رَجُلٌ عَنْ رَجُلٍ، فَقُلْتُ: إِنَّ هَذَا لَيْسَ بِثَبْتٍ، قَالَ: فَقَالَ الرَّجُلُ: اغْتَبْتَهُ، قَالَ إِسْمَاعِيلُ: «مَا اغْتَابَهُ، وَلَكِنَّهُ حَكَمَ أَنَّهُ لَيْسَ بِثَبْتٍ»
+traduction: Amr bin Alī and Hasan al-Hulwānī narrated to me, both of them on authority of Affān bin Muslim, he said: ‘We were near Ismā’īl bin Ulayyah, and a man narrated on authority of another man, so I said: ‘Indeed this is not reliable (Thabt)’. So the man said: ‘Are you backbiting him?’ Ismā’īl said: ‘He is not backbiting him; rather he is judging him unreliable’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عَمْرُو بْنُ عَلِيٍّ، وَحَسَنٌ الْحُلْوَانِيُّ، كِلَاهُمَا عَنْ عَفَّانَ بْنِ مُسْلِمٍ، قَالَ: كُنَّا عِنْدَ إِسْمَاعِيلَ ابْنِ عُلَيَّةَ، فَحَدَّثَ رَجُلٌ عَنْ رَجُلٍ، فَقُلْتُ: إِنَّ هَذَا لَيْسَ بِثَبْتٍ، قَالَ: فَقَالَ الرَّجُلُ: اغْتَبْتَهُ، قَالَ إِسْمَاعِيلُ: «مَا اغْتَابَهُ، وَلَك
+::ZOR//FICHE_MUSLIM_84::

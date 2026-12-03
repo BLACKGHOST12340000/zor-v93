@@ -1,0 +1,15 @@
+textid: muslim:6333
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6333
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا قُطْبَةُ، عَنِ الْأَعْمَشِ، عَنْ مُسْلِمٍ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللهِ، قَالَ: «وَالَّذِي لَا إِلَهَ غَيْرُهُ مَا مِنْ كِتَابِ اللهِ سُورَةٌ إِلَّا أَنَا أَعْلَمُ حَيْثُ نَزَلَتْ، وَمَا مِنْ آيَةٍ إِلَّا أَنَا أَعْلَمُ فِيمَا أُنْزِلَتْ، وَلَوْ أَعْلَمُ أَحَدًا هُوَ أَعْلَمُ بِكِتَابِ اللهِ مِنِّي، تَبْلُغُهُ الْإِبِلُ، لَرَكِبْتُ إِلَيْهِ»
+traduction: Abdullah reported: By Him besides Whom there is no god, there is no chapter in the Book of Allah about which I do not know as to where it was revealed and there is no verse about which I do not know in what context it was revealed, and if I were to know of one having a better understanding of the Book of Allah than I (and I could reach him) on the back of the mule, I would have definitely gone to him on camel's back.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يَحْيَى بْنُ آدَمَ، حَدَّثَنَا قُطْبَةُ، عَنِ الْأَعْمَشِ، عَنْ مُسْلِمٍ، عَنْ مَسْرُوقٍ، عَنْ عَبْدِ اللهِ، قَالَ: «وَالَّذِي لَا إِلَهَ غَيْرُهُ مَا مِنْ كِتَابِ اللهِ سُورَةٌ إِلَّا أَنَا أَعْلَمُ حَيْثُ نَزَلَتْ، وَمَا مِنْ آيَةٍ إِلَّا أَنَا أَعْلَمُ فِيمَا
+::ZOR//FICHE_MUSLIM_6333::

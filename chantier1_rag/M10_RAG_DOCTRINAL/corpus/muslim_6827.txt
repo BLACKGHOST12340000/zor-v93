@@ -1,0 +1,15 @@
+textid: muslim:6827
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6827
+arabe: و حَدَّثَنَاه إِسْحَقُ بْنُ إِبْرَاهِيمَ الْحَنْظَلِيُّ أَخْبَرَنِي جَرِيرٌ عَنْ مُطَرِّفٍ بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ عَبْثَرٍ
+traduction: This hadith has been reported on the authority of Mutarrif with the same chain of transmitters.
+grade: sahih
+chapitre: 49 - The Book Pertaining to the Remembrance of Allah, Supplication, Repentance and Seeking Forgiveness
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه إِسْحَقُ بْنُ إِبْرَاهِيمَ الْحَنْظَلِيُّ أَخْبَرَنِي جَرِيرٌ عَنْ مُطَرِّفٍ بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ عَبْثَرٍ
+::ZOR//FICHE_MUSLIM_6827::

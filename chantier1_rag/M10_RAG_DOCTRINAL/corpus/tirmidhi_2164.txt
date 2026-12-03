@@ -1,0 +1,15 @@
+textid: tirmidhi:2164
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2164
+arabe: حَدَّثَنَا بُنْدَارٌ، حَدَّثَنَا مَعْدِيُّ بْنُ سُلَيْمَانَ، حَدَّثَنَا ابْنُ عَجْلَانَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ صَلَّى الصُّبْحَ فَهُوَ فِي ذِمَّةِ اللَّهِ، فَلَا يُتْبِعَنَّكُمُ اللَّهُ بِشَيْءٍ مِنْ ذِمَّتِهِ ، قَالَ أَبُو عِيسَى: وَفِي الْبَابِ عَنْ جُنْدَبٍ وَابْنِ عُمَرَ، وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ.
+traduction: Abu Hurairah narrated that the Prophet (PBUH) (s.a.w) said: Whoever prays Subh, then he is under the protection of Allah's covenant, so do not infringe at all upon Allah's covenant.
+grade: sahih
+chapitre: 34 - Chapter on Al-Fitan
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بُنْدَارٌ، حَدَّثَنَا مَعْدِيُّ بْنُ سُلَيْمَانَ، حَدَّثَنَا ابْنُ عَجْلَانَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ صَلَّى الصُّبْحَ فَهُوَ فِي ذِمَّةِ اللَّهِ، فَلَا يُتْبِعَنَّكُمُ اللَّهُ بِشَيْءٍ مِنْ ذِمَّتِهِ ، قَالَ أَبُو
+::ZOR//FICHE_TIRMIDHI_2164::

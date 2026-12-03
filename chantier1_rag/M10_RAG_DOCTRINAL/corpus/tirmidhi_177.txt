@@ -1,0 +1,15 @@
+textid: tirmidhi:177
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:177
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ رَبَاحٍ الْأَنْصَارِيِّ، عَنْ أَبِي قَتَادَةَ، قَالَ: ذَكَرُوا لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَوْمَهُمْ عَنِ الصَّلَاةِ، فَقَالَ: إِنَّهُ لَيْسَ فِي النَّوْمِ تَفْرِيطٌ، إِنَّمَا التَّفْرِيطُ فِي الْيَقَظَةِ، فَإِذَا نَسِيَ أَحَدُكُمْ صَلَاةً أَوْ نَامَ عَنْهَا، فَلْيُصَلِّهَا إِذَا ذَكَرَهَا . وَفِي الْبَاب عَنْ ابْنِ مَسْعُودٍ، وَأَبِي مَرْيَمَ، وَعِمْرَانَ بْنِ حُصَيْنٍ
+traduction: They asked the Prophet (PBUH) about when they sIept past the Salat. He said: 'There is no negligence in sleep, negligence is only while one is awake. So when one of you forgets a Salat, or sleeps through it, then let him pray it when he remembers it.'
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، عَنْ ثَابِتٍ الْبُنَانِيِّ، عَنْ عَبْدِ اللَّهِ بْنِ رَبَاحٍ الْأَنْصَارِيِّ، عَنْ أَبِي قَتَادَةَ، قَالَ: ذَكَرُوا لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَوْمَهُمْ عَنِ الصَّلَاةِ، فَقَالَ: إِنَّهُ لَيْسَ فِي النَّوْمِ تَفْرِيطٌ، إِنَّ
+::ZOR//FICHE_TIRMIDHI_177::

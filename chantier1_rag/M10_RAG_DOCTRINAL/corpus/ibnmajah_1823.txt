@@ -1,0 +1,15 @@
+textid: ibnmajah:1823
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1823
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ،  وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالَا: حَدَّثَنَا وَكِيعٌ،  وَسَعِيدُ بْنُ عَبْدِ الْعَزِيزِ، عَنْ سُلَيْمَانَ بْنِ مُوسَى، عَنْ أَبِي سَيَّارَةَ الْمُتَعِيُّ، قَالَ: قُلْتُ: يَا رَسُولَ اللَّهِ، إِنَّ لِي نَحْلًا، قَالَ: أَدِّ الْعُشْرَ ، قُلْتُ: يَا رَسُولَ اللَّهِ احْمِهَا لِي،  فَحَمَاهَا لِي .
+traduction: It was narrated that: Abu Sayyarah Al-Muta said: “I said: 'O Messenger of Allah! I have bees.' He said: 'Give one-tenth.' I said: 'O Messenger of Allah!' Protect it for me.' And he protected it for me.”
+grade: sahih
+chapitre: 10 - The Chapter Regarding Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ،  وَعَلِيُّ بْنُ مُحَمَّدٍ، قَالَا: حَدَّثَنَا وَكِيعٌ،  وَسَعِيدُ بْنُ عَبْدِ الْعَزِيزِ، عَنْ سُلَيْمَانَ بْنِ مُوسَى، عَنْ أَبِي سَيَّارَةَ الْمُتَعِيُّ، قَالَ: قُلْتُ: يَا رَسُولَ اللَّهِ، إِنَّ لِي نَحْلًا، قَالَ: أَدِّ الْعُشْرَ ، قُلْتُ: يَا رَسُولَ
+::ZOR//FICHE_IBNMAJAH_1823::

@@ -1,0 +1,15 @@
+textid: muslim:6365
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6365
+arabe: حَدَّثَنِي عَبْدُ الحَمِيدِ بْنُ بَيَانٍ، أَخْبَرَنَا خَالِدٌ، عَنْ بَيَانٍ، عَنْ قَيْسٍ، عَنْ جَرِيرٍ، قَالَ: كَانَ فِي الْجَاهِلِيَّةِ بَيْتٌ يُقَالُ لَهُ ذُو الْخَلَصَةِ، وَكَانَ يُقَالُ لَهُ الْكَعْبَةُ الْيَمَانِيَةُ، وَالْكَعْبَةُ الشَّامِيَّةُ فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «هَلْ أَنْتَ مُرِيحِي مِنْ ذِي الْخَلَصَةِ، وَالْكَعْبَةِ الْيَمَانِيَةِ وَالشَّامِيَّةِ؟» فَنَفَرْتُ إِلَيْهِ فِي مِائَةٍ وَخَمْسِينَ مِنْ أَحْمَسَ، فَكَسَرْنَاهُ وَقَتَلْنَا مَنْ وَجَدْنَا عِن
+traduction: Jabir reported that there was in pre-Islamic days a temple called Dhu'l- Khalasah and it was called the Yamanite Ka'ba or the northern Ka'ba. Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said unto me: Will you rid me of Dhu'l-Khalasah and so I went forth at the head of 350 horsemen of the tribe of Ahmas and we destroyed it and killed whomsoever we found there. Then we came back to him (to the Holy Prophet (PBUH)) and informed him and he blessed us and the tribe of Ahmas.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عَبْدُ الحَمِيدِ بْنُ بَيَانٍ، أَخْبَرَنَا خَالِدٌ، عَنْ بَيَانٍ، عَنْ قَيْسٍ، عَنْ جَرِيرٍ، قَالَ: كَانَ فِي الْجَاهِلِيَّةِ بَيْتٌ يُقَالُ لَهُ ذُو الْخَلَصَةِ، وَكَانَ يُقَالُ لَهُ الْكَعْبَةُ الْيَمَانِيَةُ، وَالْكَعْبَةُ الشَّامِيَّةُ فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَل
+::ZOR//FICHE_MUSLIM_6365::

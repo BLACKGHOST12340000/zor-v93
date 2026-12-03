@@ -1,0 +1,15 @@
+textid: tirmidhi:3025
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3025
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ هِشَامٍ، حَدَّثَنَا سُفْيَانُ الثَّوْرِيُّ، عَنِ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَبِيدَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اقْرَأْ عَلَيَّ، فَقُلْتُ: يَا رَسُولَ اللَّهِ أَقْرَأُ عَلَيْكَ وَعَلَيْكَ أُنْزِلَ ؟ قَالَ: إِنِّي أُحِبُّ أَنْ أَسْمَعَهُ مِنْ غَيْرِي، فَقَرَأْتُ سُورَةَ النِّسَاءِ حَتَّى إِذَا بَلَغْتُ وَجِئْنَا بِكَ عَلَى هَؤُلاءِ شَهِيدًا سورة النساء آية 41 
+traduction: Narrated Ibrahim: from 'Abidah that 'Abdullah said: The Messenger of Allah (ﷺ) said to me: 'Recite for me.' I said: 'O Messenger of Allah! Shall I recite for you while it is to you whom it was revealed?' He said: 'I love to hear it from other than me.' So I recited Surat An-Nisa until I reached: ...And We bring you (Muhammad) as a witness against these people? (4:41) He said: So I saw the eyes of the Prophet (PBUH) (ﷺ) overflowing with tears.
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ هِشَامٍ، حَدَّثَنَا سُفْيَانُ الثَّوْرِيُّ، عَنِ الْأَعْمَشِ، عَنْ إِبْرَاهِيمَ، عَنْ عَبِيدَةَ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ لِي رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اقْرَأْ عَلَيَّ، فَقُلْتُ: يَا رَسُولَ اللَّهِ أَ
+::ZOR//FICHE_TIRMIDHI_3025::

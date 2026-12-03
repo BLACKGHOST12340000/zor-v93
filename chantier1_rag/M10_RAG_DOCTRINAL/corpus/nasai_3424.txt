@@ -1,0 +1,15 @@
+textid: nasai:3424
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3424
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ: طَلَاقُ السُّنَّةِ، أَنْ يُطَلِّقَهَا طَاهِرًا فِي غَيْرِ جِمَاعٍ .
+traduction: It was narrated that 'Abdullah said: The Sunnah divorce is to divorce her when she is pure (not menstruating) without having had intercourse with her.
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، قَالَ: طَلَاقُ السُّنَّةِ، أَنْ يُطَلِّقَهَا طَاهِرًا فِي غَيْرِ جِمَاعٍ .
+::ZOR//FICHE_NASAI_3424::

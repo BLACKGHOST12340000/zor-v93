@@ -1,0 +1,15 @@
+textid: muslim:4341
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4341
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا الْمُغِيرَةُ يَعْنِي الْحِزَامِيَّ، عَنْ عَبْدِ الْمَجِيدِ بْنِ سُهَيْلٍ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، ح وحَدَّثَنِي عَبْدُ اللهِ بْنُ هَاشِمٍ، حَدَّثَنَا يَحْيَى يَعْنِي ابْنَ سَعِيدٍ، عَنِ الْحُسَيْنِ بْنِ ذَكْوَانَ الْمُعَلِّمِ، حَدَّثَنِي عَطَاءٌ، عَنْ جَابِرٍ، ح وحَدَّثَنِي أَبُو غَسَّانَ الْمِسْمَعِيُّ، حَدَّثَنَا مُعَاذٌ، حَدَّثَنِي أَبِي، عَنْ مَطَرٍ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، وَأَبِي الزُّبَيْرِ، و
+traduction: This hadith has been narrated from Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) through other chains of transmitters.
+grade: sahih
+chapitre: 28 - The Book Of Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا الْمُغِيرَةُ يَعْنِي الْحِزَامِيَّ، عَنْ عَبْدِ الْمَجِيدِ بْنِ سُهَيْلٍ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، ح وحَدَّثَنِي عَبْدُ اللهِ بْنُ هَاشِمٍ، حَدَّثَنَا يَحْيَى يَعْنِي ابْنَ سَعِيدٍ، عَنِ الْحُسَيْنِ بْنِ ذَكْوَانَ
+::ZOR//FICHE_MUSLIM_4341::

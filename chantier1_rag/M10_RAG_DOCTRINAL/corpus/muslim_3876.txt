@@ -1,0 +1,15 @@
+textid: muslim:3876
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3876
+arabe: قَالَ ابْنُ عُمَرَ: وَحَدَّثَنَا زَيْدُ بْنُ ثَابِتٍ، «أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَخَّصَ فِي بَيْعِ الْعَرَايَا»، زَادَ ابْنُ نُمَيْرٍ فِي رِوَايَتِهِ: أَنْ تُبَاعَ
+traduction: Zaid b. Thabit (Allah be pleased with him) said that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) gave a concession in case of the sale known as al-araya, there is an addition of the word an tuba'a in the hadith transmitted by Ibn Numair.
+grade: sahih
+chapitre: 22 - The Book of Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: قَالَ ابْنُ عُمَرَ: وَحَدَّثَنَا زَيْدُ بْنُ ثَابِتٍ، «أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَخَّصَ فِي بَيْعِ الْعَرَايَا»، زَادَ ابْنُ نُمَيْرٍ فِي رِوَايَتِهِ: أَنْ تُبَاعَ
+::ZOR//FICHE_MUSLIM_3876::

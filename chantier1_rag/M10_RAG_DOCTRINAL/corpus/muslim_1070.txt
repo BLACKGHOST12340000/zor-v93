@@ -1,0 +1,15 @@
+textid: muslim:1070
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1070
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي ح قَالَ وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، كِلَاهُمَا عَنْ شُعْبَةَ بِهَذَا الْإِسْنَادِ فِي رِوَايَةِ مُعَاذٍ «كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّرَنِ» وَفِي رِوَايَةِ يَزِيدَ «مِنَ الدَّنَسِ»
+traduction: This hadith with the same chain of transmitters has been narrated by Shu'ba, and in the narration of Mu'adh the words are: just as the white garment is cleansed from filth, and in the narration of Yazid: from dirt .
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي ح قَالَ وَحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، كِلَاهُمَا عَنْ شُعْبَةَ بِهَذَا الْإِسْنَادِ فِي رِوَايَةِ مُعَاذٍ «كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّرَنِ» وَفِي رِوَايَةِ يَزِيدَ «مِنَ الدَّنَسِ»
+::ZOR//FICHE_MUSLIM_1070::

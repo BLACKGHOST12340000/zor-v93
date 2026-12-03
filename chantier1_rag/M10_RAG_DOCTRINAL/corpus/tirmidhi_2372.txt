@@ -1,0 +1,15 @@
+textid: tirmidhi:2372
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2372
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ سِمَاكِ بْنِ حَرْبٍ، قَال: سَمِعْتُ النُّعْمَانَ بْنَ بَشِيرٍ، يَقُولُ: أَلَسْتُمْ فِي طَعَامٍ وَشَرَابٍ مَا شِئْتُمْ ؟ لَقَدْ رَأَيْتُ نَبِيَّكُمْ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَمَا يَجِدُ مِنَ الدَّقَلِ مَا يَمْلَأُ بِهِ بَطْنَهُ، قَالَ: وَهَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ.
+traduction: Simak bin Harb said: I heard An-Nu'man bin Bashir saying: 'Do you (people) not have what you wish of food and drink?' I have seen your Prophet (PBUH) and he did not have even enough daqal (dry dates) to fill his stomach.'
+grade: sahih
+chapitre: 37 - Chapter on Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ سِمَاكِ بْنِ حَرْبٍ، قَال: سَمِعْتُ النُّعْمَانَ بْنَ بَشِيرٍ، يَقُولُ: أَلَسْتُمْ فِي طَعَامٍ وَشَرَابٍ مَا شِئْتُمْ ؟ لَقَدْ رَأَيْتُ نَبِيَّكُمْ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَمَا يَجِدُ مِنَ الدَّقَلِ مَا يَمْلَأُ بِهِ بَطْنَهُ، قَال
+::ZOR//FICHE_TIRMIDHI_2372::

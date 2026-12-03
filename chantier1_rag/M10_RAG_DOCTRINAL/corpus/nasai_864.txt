@@ -1,0 +1,15 @@
+textid: nasai:864
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:864
+arabe: أَخْبَرَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا مُعَاوِيَةُ بْنُ عَمْرٍو، قال: حَدَّثَنَا أَبُو إِسْحَاقَ، عَنِ ابْنِ جُرَيْجٍ، قال: أَخْبَرَنِيمَنْبُوذٌ رَجُلٌ مِنْ آلِ أَبِي رَافِعٍ، عَنِ الْفَضْلِ بْنِ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ، عَنْ أَبِي رَافِعٍ نَحْوَهُ .
+traduction: (Another chain) with similar from Abu Rafi.
+grade: sahih
+chapitre: 10 - The Book of Leading the Prayer (Al-Imamah)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَارُونُ بْنُ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا مُعَاوِيَةُ بْنُ عَمْرٍو، قال: حَدَّثَنَا أَبُو إِسْحَاقَ، عَنِ ابْنِ جُرَيْجٍ، قال: أَخْبَرَنِيمَنْبُوذٌ رَجُلٌ مِنْ آلِ أَبِي رَافِعٍ، عَنِ الْفَضْلِ بْنِ عُبَيْدِ اللَّهِ بْنِ أَبِي رَافِعٍ، عَنْ أَبِي رَافِعٍ نَحْوَهُ .
+::ZOR//FICHE_NASAI_864::

@@ -1,0 +1,15 @@
+textid: nasai:3517
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3517
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: اخْتَصَمَ سَعْدُ بْنُ أَبِي وَقَّاصٍ، وَعَبْدُ بْنُ زَمْعَةَ فِي ابْنِ زَمْعَةَ، قَالَ سَعْدٌ: أَوْصَانِي أَخِي عُتْبَةُ إِذَا قَدِمْتَ مَكَّةَ، فَانْظُرِ ابْنَ وَلِيدَةِ زَمْعَةَ، فَهُوَ ابْنِي، فَقَالَ عَبْدُ بْنُ زَمْعَةَ: هُوَ ابْنُ أَمَةِ، أَبِي وُلِدَ عَلَى فِرَاشِ أَبِي، فَرَأَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ شَبَهًا بَيِّنًا بِعُتْبَةَ، فَقَال
+traduction: It was narrated that 'Aishah said: Sa'd bin Abi Waqqas and 'Abd bin Zam'ah disputed concerning a son of Zam'ah. Sa'd said: 'My brother 'Utbah urged me, if I came to Makkah: Look for the son of the slave woman of Zam'ah, for he is my son.' 'Abd bin Zam'ah said: 'He is the son of my father's slave woman who was born on my father's bed.' The Messenger of Allah saw that he resembled 'Utbah, but he said: 'The child is the bed's. Veil yourself from him, O Sawdah.'
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، قَالَتْ: اخْتَصَمَ سَعْدُ بْنُ أَبِي وَقَّاصٍ، وَعَبْدُ بْنُ زَمْعَةَ فِي ابْنِ زَمْعَةَ، قَالَ سَعْدٌ: أَوْصَانِي أَخِي عُتْبَةُ إِذَا قَدِمْتَ مَكَّةَ، فَانْظُرِ ابْنَ وَلِيدَةِ ز
+::ZOR//FICHE_NASAI_3517::

@@ -1,0 +1,15 @@
+textid: muslim:4910
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4910
+arabe: وَحَدَّثَنَاهُ سَعِيدُ بْنُ مَنْصُورٍ، حَدَّثَنَا سُفْيَانُ، عَنْ قَعْنَبٍ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، بِهَذَا الْإِسْنَادِ، فَقَالَ: «فَخُذْ مِنْ حَسَنَاتِهِ مَا شِئْتَ»، فَالْتَفَتَ إِلَيْنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: «فَمَا ظَنُّكُمْ؟»
+traduction: A version of the tradition narrated on the authority of 'Alqama b. Murthad has a differently worded end: It will be said to the Mujahid: Take from his noble deeds whatever you like. Then the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) turned to us and asked: What do you think (will he leave anything)? - (i. e. he will take away everything).
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ سَعِيدُ بْنُ مَنْصُورٍ، حَدَّثَنَا سُفْيَانُ، عَنْ قَعْنَبٍ، عَنْ عَلْقَمَةَ بْنِ مَرْثَدٍ، بِهَذَا الْإِسْنَادِ، فَقَالَ: «فَخُذْ مِنْ حَسَنَاتِهِ مَا شِئْتَ»، فَالْتَفَتَ إِلَيْنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: «فَمَا ظَنُّكُمْ؟»
+::ZOR//FICHE_MUSLIM_4910::

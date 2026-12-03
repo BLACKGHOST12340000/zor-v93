@@ -1,0 +1,15 @@
+textid: nasai:5252
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5252
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، قَالَ: حَدَّثَتْنِي فَاطِمَةُ، عَنْ أَسْمَاءَ أَنَّ امْرَأَةً جَاءَتْ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَتْ: يَا رَسُولَ اللَّهِ، إِنَّ بِنْتًا لِي عَرُوسٌ وَإِنَّهَا اشْتَكَتْ، فَتَمَزَّقَ شَعْرُهَا فَهَلْ عَلَيَّ جُنَاحٌ إِنْ وَصَلْتُ لَهَا فِيهِ، فَقَالَ: لَعَنَ اللَّهُ الْوَاصِلَةَ، وَالْمُسْتَوْصِلَةَ .
+traduction: It was narrated from Asma' that: A woman came to the Messenger of Allah [SAW] and said: O Messenger of Allah [SAW], a daughter of mine is going to get married. She got sick and her hair fell out. Is there any sin on me if I give her hair extensions? He said: Allah has cursed the woman who affixes hair extensions and the one who has that done.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ هِشَامٍ، قَالَ: حَدَّثَتْنِي فَاطِمَةُ، عَنْ أَسْمَاءَ أَنَّ امْرَأَةً جَاءَتْ إِلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَتْ: يَا رَسُولَ اللَّهِ، إِنَّ بِنْتًا لِي عَرُوسٌ وَإِنَّهَا اشْتَكَتْ، فَتَمَزَّقَ 
+::ZOR//FICHE_NASAI_5252::

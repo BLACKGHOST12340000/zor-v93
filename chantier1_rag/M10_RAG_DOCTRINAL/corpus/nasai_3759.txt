@@ -1,0 +1,15 @@
+textid: nasai:3759
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3759
+arabe: أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ، قَالَ: أَنْبَأَنَا عُبَيْدُ اللَّهِ، عَنْ إِسْرَائِيلَ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ عَطَاءٍ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الْعُمْرَى وَالرُّقْبَى ، قُلْتُ: وَمَا الرُّقْبَى، قَالَ: يَقُولُ الرَّجُلُ لِلرَّجُلِ هِيَ لَكَ حَيَاتَكَ فَإِنْ فَعَلْتُمْ فَهُوَ جَائِزَةٌ.
+traduction: Abdul-Karim narrated from 'Ata', who said: The Messenger of Allah forbade 'Umra and Ruqba. I said: What is Ruqba? He said: When one man says to another: 'This belongs to you for the rest of your life.' But if you do that, it is permissible.
+grade: sahih
+chapitre: 35 - The Book of `Umra
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ، قَالَ: أَنْبَأَنَا عُبَيْدُ اللَّهِ، عَنْ إِسْرَائِيلَ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ عَطَاءٍ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الْعُمْرَى وَالرُّقْبَى ، قُلْتُ: وَمَا الرُّقْبَى، قَالَ: يَقُولُ الرَّجُلُ لِلرَّجُلِ هِيَ لَكَ ح
+::ZOR//FICHE_NASAI_3759::

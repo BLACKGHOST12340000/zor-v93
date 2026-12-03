@@ -1,0 +1,15 @@
+textid: nasai:157
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:157
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعَلَى، قال: حَدَّثَنَا خَالِدٌ، عَنْ شُعْبَةَ، قال: أَخْبَرَنِي سُلَيْمَانُ، قال: سَمِعْتُ مُنْذِرًا، عَنْ مُحَمَّدِ بْنِ عَلِيٍّ، عَنْ عَلِيٍّ، قال: اسْتَحْيَيْتُ أَنْ أَسْأَلَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ الْمَذْيِ مِنْ أَجْلِ فَاطِمَةَ، فَأَمَرْتُ الْمِقْدَادَ بْنَ الْأَسْوَدِ، فَسَأَلَهُ، فَقَالَ فِيهِ: الْوُضُوءُ .
+traduction: It was narrated that 'Ali said: I felt too shy to ask the Messenger of Allah (ﷺ) about prostatic fluid because of Fatimah, so I told Al-Miqdad bin Al-Aswad to ask about it, and he (the Prophet (ﷺ)) said: 'Perform Wudu' for that.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعَلَى، قال: حَدَّثَنَا خَالِدٌ، عَنْ شُعْبَةَ، قال: أَخْبَرَنِي سُلَيْمَانُ، قال: سَمِعْتُ مُنْذِرًا، عَنْ مُحَمَّدِ بْنِ عَلِيٍّ، عَنْ عَلِيٍّ، قال: اسْتَحْيَيْتُ أَنْ أَسْأَلَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ الْمَذْيِ مِنْ أَجْلِ فَاطِمَةَ، 
+::ZOR//FICHE_NASAI_157::

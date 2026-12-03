@@ -1,0 +1,15 @@
+textid: muslim:463
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:463
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ بْنُ مُسْلِمٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، عَنِ ابْنِ مَسْعُودٍ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: آخِرُ مَنْ يَدْخُلُ الْجَنَّةَ رَجُلٌ، فَهْوَ يَمْشِي مَرَّةً، وَيَكْبُو مَرَّةً، وَتَسْفَعُهُ النَّارُ مَرَّةً، فَإِذَا مَا جَاوَزَهَا الْتَفَتَ إِلَيْهَا، فَقَالَ: تَبَارَكَ الَّذِي نَجَّانِي مِنْكِ، لَقَدْ أَعْطَانِي اللهُ شَيْئًا مَا أَعْطَاهُ أَحَدًا مِنَ الْأَوَّلِ
+traduction: Ibn Mas'ud reported: Verily the Messenger of Allah said: The last to enter Paradise would be a man who would walk once and stumble once and be burnt by the Fire once. Then when he gets beyond it, he will turn to it and say: Blessed is He Who has saved me from thee. Allah has given me something He has not given to any one of those in earlier or later times. Then a tree would be raised up for him and he will say: O my Lord I bring me near this tree so that I may take shelter in its shade and drink
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ بْنُ مُسْلِمٍ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، حَدَّثَنَا ثَابِتٌ، عَنْ أَنَسٍ، عَنِ ابْنِ مَسْعُودٍ، أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: آخِرُ مَنْ يَدْخُلُ الْجَنَّةَ رَجُلٌ، فَهْوَ يَمْشِي مَرَّةً، وَيَكْبُ
+::ZOR//FICHE_MUSLIM_463::

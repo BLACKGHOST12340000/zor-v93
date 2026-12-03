@@ -1,0 +1,15 @@
+textid: tirmidhi:789
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:789
+arabe: حَدَّثَنَا بِشْرُ بْنُ مُعَاذٍ الْعَقَدِيُّ الْبَصْرِيُّ، حَدَّثَنَا أَيُّوبُ بْنُ وَاقِدٍ الْكُوفِيُّ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ نَزَلَ عَلَى قَوْمٍ فَلَا يَصُومَنَّ تَطَوُّعًا إِلَّا بِإِذْنِهِمْ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ مُنْكَرٌ لَا نَعْرِفُ أَحَدًا مِنَ الثِّقَاتِ، رَوَى هَذَا الْحَدِيثَ عَنْ هِشَامِ بْنِ عُرْوَةَ. وَقَدْ رَوَى مُوسَى بْنُ دَاوُدَ، عَنْ أَبِي بَكْرٍ الْمَدَنِيِّ،
+traduction: Aishah narrated that: The Messenger of Allah said: Whoever stays with a people, then he is not to fast without their permission.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بِشْرُ بْنُ مُعَاذٍ الْعَقَدِيُّ الْبَصْرِيُّ، حَدَّثَنَا أَيُّوبُ بْنُ وَاقِدٍ الْكُوفِيُّ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ نَزَلَ عَلَى قَوْمٍ فَلَا يَصُومَنَّ تَطَوُّعًا إِلَّا بِإِذْنِهِمْ
+::ZOR//FICHE_TIRMIDHI_789::

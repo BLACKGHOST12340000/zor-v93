@@ -1,0 +1,15 @@
+textid: nasai:653
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:653
+arabe: أَخْبَرَنَا سُوَيْدٌ، قال: حَدَّثَنَا عَبْدُ اللَّهِ، عَنْ يُونُسَ بْنِ أَبِي إِسْحَاقَ، عَنْ مُحَارِبِ بْنِ دِثَارٍ، قال: حَدَّثَنِي الْأَسْوَدُ بْنُ يَزِيدَ، عَنْ أَبِي مَحْذُورَةَ،  أَنّ آخِرَ الْأَذَانِ: لَا إِلَهَ إِلَّا اللَّهُ .
+traduction: It was narrated that Muharib bin Dithar said: Al-Aswad bin Yazid narrated to me from Abu Mahdhurah that the final words of the Adhan are: 'La ilaha illahha (there is none worthy of worship except Allah).'
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدٌ، قال: حَدَّثَنَا عَبْدُ اللَّهِ، عَنْ يُونُسَ بْنِ أَبِي إِسْحَاقَ، عَنْ مُحَارِبِ بْنِ دِثَارٍ، قال: حَدَّثَنِي الْأَسْوَدُ بْنُ يَزِيدَ، عَنْ أَبِي مَحْذُورَةَ،  أَنّ آخِرَ الْأَذَانِ: لَا إِلَهَ إِلَّا اللَّهُ .
+::ZOR//FICHE_NASAI_653::

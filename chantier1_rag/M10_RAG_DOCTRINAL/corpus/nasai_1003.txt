@@ -1,0 +1,15 @@
+textid: nasai:1003
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1003
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنَا شُعْبَةُ، قال: حَدَّثَنِي أَبُو عَوْنٍ، قال: سَمِعْتُ جَابِرَ بْنَ سَمُرَةَ يَقُولُ: قال عُمَرُ، لِسَعْدٍ: قَدْ شَكَاكَ النَّاسُ فِي كُلِّ شَيْءٍ حَتَّى فِي الصَّلَاةِ فَقَالَ سَعْدٌ: أَتَّئِدُ فِي الْأُولَيَيْنِ وَأَحْذِفُ فِي الْأُخْرَيَيْنِ وَمَا آلُو مَا اقْتَدَيْتُ بِهِ مِنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: ذَاكَ الظَّنُّ بِكَ.
+traduction: Abu 'Awn said: I heard Jabir bin Samurah say: 'Umar said to Sa'eed': The people are complaining about everything about you, even about your prayer. Sa'd said: I take my time in the first two rak'ahs and I make the other two shorter. I do my best to follow the example of the Messenger of Allah (ﷺ) in prayer. 'Umar said: 'That is what I thought about you.'
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قال: حَدَّثَنَا شُعْبَةُ، قال: حَدَّثَنِي أَبُو عَوْنٍ، قال: سَمِعْتُ جَابِرَ بْنَ سَمُرَةَ يَقُولُ: قال عُمَرُ، لِسَعْدٍ: قَدْ شَكَاكَ النَّاسُ فِي كُلِّ شَيْءٍ حَتَّى فِي الصَّلَاةِ فَقَالَ سَعْدٌ: أَتَّئِدُ فِي الْأُولَيَيْنِ
+::ZOR//FICHE_NASAI_1003::

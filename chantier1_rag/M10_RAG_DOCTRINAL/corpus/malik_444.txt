@@ -1,0 +1,15 @@
+textid: malik:444
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:444
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ كَانَ يُصَلِّي يَوْمَ الْفِطْرِ قَبْلَ الصَّلاَةِ فِي الْمَسْجِدِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Hisham ibn Urwa that his father used to\npray on the day of Fitr before the prayer in the mosque.'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Two 'Ids
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ كَانَ يُصَلِّي يَوْمَ الْفِطْرِ قَبْلَ الصَّلاَةِ فِي الْمَسْجِدِ ‏.‏
+::ZOR//FICHE_MALIK_444::

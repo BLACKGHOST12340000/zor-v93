@@ -1,0 +1,15 @@
+textid: ibnmajah:1910
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1910
+arabe: حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ أَبُو خَيْثَمَةَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَلِيِّ بْنِ زَيْدِ بْنِ جُدْعَانَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: شَهِدْتُ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَلِيمَةً مَا فِيهَا لَحْمٌ، وَلَا خُبْزٌ ، قَالَ ابْن مَاجَةَ: لَمْ يُحَدِّثْ بِهِ إِلَّا ابْنُ عُيَيْنَةَ.
+traduction: It was narrated from Sufyan (Ibn 'Uyainah) from `Ali bin Zaid bin Ju`dan from Anas bin Malik who said: “I attended a wedding feast for the Prophet (PBUH) in which there was no meat and no bread.” Ibn Majah said: It was not narrated except by Ibn `Uyainah.
+grade: sahih
+chapitre: 11 - The Chapter on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ أَبُو خَيْثَمَةَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَلِيِّ بْنِ زَيْدِ بْنِ جُدْعَانَ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: شَهِدْتُ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَلِيمَةً مَا فِيهَا لَحْمٌ، وَلَا خُبْزٌ ، قَالَ ابْن مَاجَةَ: لَمْ يُحَدِّثْ بِهِ إِلَّا ابْنُ عُ
+::ZOR//FICHE_IBNMAJAH_1910::

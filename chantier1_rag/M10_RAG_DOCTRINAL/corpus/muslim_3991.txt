@@ -1,0 +1,15 @@
+textid: muslim:3991
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3991
+arabe: وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا سَعِيدٌ، ح وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، أَيْضًا حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنِي أَبِي، كِلَاهُمَا عَنْ قَتَادَةَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَقَالَا: «فَهُوَ أَحَقُّ بِهِ مِنَ الْغُرَمَاءِ»
+traduction: This hadith has been narrated on the authority of Qatada with the same chain of transmitters (but with a change of these words): He is more entitled to get it than any other creditor.
+grade: sahih
+chapitre: 23 - The Book Of Musaqah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، حَدَّثَنَا سَعِيدٌ، ح وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، أَيْضًا حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنِي أَبِي، كِلَاهُمَا عَنْ قَتَادَةَ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَقَالَا: «فَهُوَ أَحَقُّ بِهِ مِنَ الْغُرَمَاءِ»
+::ZOR//FICHE_MUSLIM_3991::

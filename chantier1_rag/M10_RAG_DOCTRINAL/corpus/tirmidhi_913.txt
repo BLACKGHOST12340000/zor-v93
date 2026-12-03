@@ -1,0 +1,15 @@
+textid: tirmidhi:913
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:913
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: حَلَقَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَحَلَقَ طَائِفَةٌ مِنْ أَصْحَابِهِ، وَقَصَّرَ بَعْضُهُمْ قَالَ ابْنُ عُمَرَ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: رَحِمَ اللَّهُ الْمُحَلِّقِينَ مَرَّةً أَوْ مَرَّتَيْنِ ثُمَّ قَالَ: وَالْمُقَصِّرِينَ . قَالَ: وَفِي الْبَاب عَنْ ابْنِ عَبَّاسٍ، وَابْنِ أُمِّ الْحُصَيْنِ، وَمَارِبَ، وَأَبِي سَعِيدٍ، وَأَبِي مَرْيَمَ، وَحُبْشِيِّ
+traduction: Ibn Umar narrated that: The Messenger of Allah said: May Allah have mercy upon those who shaved saying it one or two times, then he said: And those who shortened.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: حَلَقَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَحَلَقَ طَائِفَةٌ مِنْ أَصْحَابِهِ، وَقَصَّرَ بَعْضُهُمْ قَالَ ابْنُ عُمَرَ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: رَحِمَ اللَّهُ 
+::ZOR//FICHE_TIRMIDHI_913::

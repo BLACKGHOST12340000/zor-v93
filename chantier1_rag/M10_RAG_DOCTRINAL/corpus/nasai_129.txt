@@ -1,0 +1,15 @@
+textid: nasai:129
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:129
+arabe: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ أَبِي مُعَاوِيَةَ، عَنْ الْأَعْمَشِ، عَنْ الْحَكَمِ، عَنْ الْقَاسِمِ بْنِ مُخَيْمِرَةَ، عَنْ شُرَيْحِ بْنِ هَانِئٍ، قال: سَأَلْتُ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا عَنِ الْمَسْحِ عَلَى الْخُفَّيْنِ، فَقَالَتْ: ائْتِ عَلِيًّا فَإِنَّهُ أَعْلَمُ بِذَلِكَ مِنِّي، فَأَتَيْتُعَلِيًّا فَسَأَلْتُهُ عَنِ الْمَسْحِ، فَقَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَأْمُرُنَا أَنْ يَمْسَحَ الْمُقِيمُ يَوْمًا وَلَيْلَةً وَالْمُسَافِرُ ثَلَاثًا .
+traduction: It was narrated that Shuraih bin Hani' said: I asked 'Aishah about wiping over the Khuffs and she said: 'Go to 'Ali, for he knows more about that than I do.' So I went to 'Ali and asked him about wiping (over the Khuffs) and he said: 'The Messenger of Allah (ﷺ) used to tell us to wipe (over the Khuffs) for one day and one night for the resident, and three for the traveler.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ أَبِي مُعَاوِيَةَ، عَنْ الْأَعْمَشِ، عَنْ الْحَكَمِ، عَنْ الْقَاسِمِ بْنِ مُخَيْمِرَةَ، عَنْ شُرَيْحِ بْنِ هَانِئٍ، قال: سَأَلْتُ عَائِشَةَ رَضِيَ اللَّهُ عَنْهَا عَنِ الْمَسْحِ عَلَى الْخُفَّيْنِ، فَقَالَتْ: ائْتِ عَلِيًّا فَإِنَّهُ أَعْلَمُ بِذَلِكَ مِنِّ
+::ZOR//FICHE_NASAI_129::

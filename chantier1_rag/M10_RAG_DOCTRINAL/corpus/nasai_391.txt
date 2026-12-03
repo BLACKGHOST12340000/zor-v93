@@ -1,0 +1,15 @@
+textid: nasai:391
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:391
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ سَلَمَةَ، قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ الْقَاسِمِ، قال: أَخْبَرَنِي مَالِكٌ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْأَبِيهِ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، أَنَّهَا، قالت لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ صَفِيَّةَ بِنْتَ حُيَيٍّ قَدْ حَاضَتْ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَعَلَّهَا تَحْبِسُنَا، أَلَمْ تَكُنْ طَافَتْ مَعَكُنَّ بِالْبَيْتِ ؟ قَالَتْ: بَلَى، قَالَ: فَاخْرُجْنَ
+traduction: It was narrated from 'Aishah that she said to the Messenger of Allah (ﷺ): Safiyyah bint Huyai began menstruating. The Messenger of Allah (ﷺ) said: Perhaps she has detained us. Did she not circumambulate the House with you? She said: Yes. He said: Then you can leave.
+grade: sahih
+chapitre: 3 - The Book of Menstruation and Istihadah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ سَلَمَةَ، قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ الْقَاسِمِ، قال: أَخْبَرَنِي مَالِكٌ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي بَكْرٍ، عَنْأَبِيهِ، عَنْ عَمْرَةَ، عَنْ عَائِشَةَ، أَنَّهَا، قالت لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ صَفِيَّةَ بِنْتَ حُيَيٍّ قَد
+::ZOR//FICHE_NASAI_391::

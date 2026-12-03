@@ -1,0 +1,15 @@
+textid: tirmidhi:3329
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3329
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُوسَى بْنِ أَبِي عَائِشَةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أُنْزِلَ عَلَيْهِ الْقُرْآنُ يُحَرِّكُ بِهِ لِسَانَهُ يُرِيدُ أَنْ يَحْفَظَهُ، فَأَنْزَلَ اللَّهُ: لا تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ سورة القيامة آية 16، قَالَ: فَكَانَ يُحَرِّكُ بِهِ شَفَتَيْهِ ، وَحَرَّكَ سُفْيَانُ شَفَتَيْهِ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ
+traduction: Ibn Abbas said: “When the Quran was being revealed to the Messenger of Allah, he would move his tongue in attempt to memorize it. So Allah, Blessed is He and Most High, revealed: Move not your tongue concerning it to make haste therewith.” He said: “So he would move his two lips.” And Sufyan (a sub-narrator) would move his two lips.
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُوسَى بْنِ أَبِي عَائِشَةَ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا أُنْزِلَ عَلَيْهِ الْقُرْآنُ يُحَرِّكُ بِهِ لِسَانَهُ يُرِيدُ أَنْ يَحْفَظَهُ، 
+::ZOR//FICHE_TIRMIDHI_3329::

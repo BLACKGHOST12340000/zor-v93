@@ -1,0 +1,15 @@
+textid: tirmidhi:900
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:900
+arabe: حَدَّثَنَا يُوسُفُ بْنُ عِيسَى، حَدَّثَنَا ابْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ إِذَا رَمَى الْجِمَارَ مَشَى إِلَيْهَا ذَاهِبًا وَرَاجِعًا . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَقَدْ رَوَاهُ بَعْضُهُمْ عَنْ عُبَيْدِ اللَّهِ وَلَمْ يَرْفَعْهُ، وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَكْثَرِ أَهْلِ الْعِلْمِ، وقَالَ بَعْضُهُمْ: يَرْكَبُ يَوْمَ النَّحْرِ وَيَمْشِي فِي الْأَيَّامِ الَّتِي بَعْدَ يَوْمِ 
+traduction: Ibn Umar narrated: The Prophet (PBUH) would walk when stoning the Jimar, both going and returning.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يُوسُفُ بْنُ عِيسَى، حَدَّثَنَا ابْنُ نُمَيْرٍ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ إِذَا رَمَى الْجِمَارَ مَشَى إِلَيْهَا ذَاهِبًا وَرَاجِعًا . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَقَدْ رَوَاهُ بَع
+::ZOR//FICHE_TIRMIDHI_900::

@@ -1,0 +1,15 @@
+textid: tirmidhi:1700
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1700
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا وَكِيعٌ، عَنْ ابْنِ أَبِي ذِئْبٍ، عَنْ نَافِعِ بْنِ أَبِي نَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا سَبَقَ إِلَّا فِي نَصْلٍ، أَوْ خُفٍّ، أَوْ حَافِرٍ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ.
+traduction: Narrated Abu Hurairah: That the Prophet (PBUH) (ﷺ) said: No stake is acceptable except in archery, racing a camel, and racing a horse.
+grade: sahih
+chapitre: 24 - The Book on Jihad
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا وَكِيعٌ، عَنْ ابْنِ أَبِي ذِئْبٍ، عَنْ نَافِعِ بْنِ أَبِي نَافِعٍ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا سَبَقَ إِلَّا فِي نَصْلٍ، أَوْ خُفٍّ، أَوْ حَافِرٍ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ.
+::ZOR//FICHE_TIRMIDHI_1700::

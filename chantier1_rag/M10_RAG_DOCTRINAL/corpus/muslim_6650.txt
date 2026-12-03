@@ -1,0 +1,15 @@
+textid: muslim:6650
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6650
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ نَافِعٍ حَدَّثَنَا بَهْزٌ حَدَّثَنَا حَمَّادٌ بِهَذَا الْإِسْنَادِ نَحْوَه
+traduction: A hadith like this has been narrated on the authority of Humaid with the same chain of transmitters.
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ نَافِعٍ حَدَّثَنَا بَهْزٌ حَدَّثَنَا حَمَّادٌ بِهَذَا الْإِسْنَادِ نَحْوَه
+::ZOR//FICHE_MUSLIM_6650::

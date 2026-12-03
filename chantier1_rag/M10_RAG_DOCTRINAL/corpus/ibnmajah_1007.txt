@@ -1,0 +1,15 @@
+textid: ibnmajah:1007
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1007
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي الْحُسَيْنِ أَبُو جَعْفَرٍ، حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ الْكِلَابِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عَمْرٍو الرَّقِّيُّ، عَنْلَيْثِ بْنِ أَبِي سَلِيمٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قِيلَ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ مَيْسَرَةَ الْمَسْجِدِ تَعَطَّلَتْ، فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ عَمَّرَ مَيْسَرَةَ الْمَسْجِدِ كُتِبَ لَهُ كِفْلَانِ مِنَ الْأَجْرِ .
+traduction: It was narrated that Ibn ‘Umar said: “It was said to the Prophet (PBUH) (ﷺ): ‘The left side of the mosque has been abandoned. The Prophet (PBUH) (ﷺ) said: “Whoever frequents the left side of the mosque, two Kifl* of reward will be recorded for him.”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي الْحُسَيْنِ أَبُو جَعْفَرٍ، حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ الْكِلَابِيُّ، حَدَّثَنَا عُبَيْدُ اللَّهِ بْنُ عَمْرٍو الرَّقِّيُّ، عَنْلَيْثِ بْنِ أَبِي سَلِيمٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قِيلَ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ مَيْسَر
+::ZOR//FICHE_IBNMAJAH_1007::

@@ -1,0 +1,15 @@
+textid: nasai:4535
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4535
+arabe: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ حُمَيْدٍ الْأَعْرَجِ، عَنْ سُلَيْمَانَ بْنِ عَتِيكٍ، قَالَ قُتَيْبَةُ: عَتِيكٌ بِالْكَافِ وَالصَّوَابُ عَتِيقٌ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى عَنْ بَيْعِ الثَّمَرِ سِنِينَ .
+traduction: It was narrated from Jabir that: the Prophet forbade selling the harvest for a number of years (in advance.)
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ حُمَيْدٍ الْأَعْرَجِ، عَنْ سُلَيْمَانَ بْنِ عَتِيكٍ، قَالَ قُتَيْبَةُ: عَتِيكٌ بِالْكَافِ وَالصَّوَابُ عَتِيقٌ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى عَنْ بَيْعِ الثَّمَرِ سِنِينَ .
+::ZOR//FICHE_NASAI_4535::

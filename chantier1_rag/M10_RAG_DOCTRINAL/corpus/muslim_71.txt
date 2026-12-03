@@ -1,0 +1,15 @@
+textid: muslim:71
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:71
+arabe: وحَدَّثَنِي سَلَمَةُ بْنُ شَبِيبٍ، حَدَّثَنَا الْحُمَيْدِيُّ، حَدَّثَنَا سُفْيَانُ، قَالَ: سَمِعْتُ أَبَا مُوسَى، يَقُولُ: «حَدَّثَنَا عَمْرُو بْنُ عُبَيْدٍ قَبْلَ أَنْ يُحْدِثَ»
+traduction: Salamah bin Shabīb narrated to me, al-Humaydī narrated to us, Sufyān narrated to us, he said I heard Abū Mūsā [Isrā’īl bin Mūsā al-Basrī] saying: ‘Amr bin Ubayd narrated to us before what happened’ [i.e. before he became Mu’tazilī].
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي سَلَمَةُ بْنُ شَبِيبٍ، حَدَّثَنَا الْحُمَيْدِيُّ، حَدَّثَنَا سُفْيَانُ، قَالَ: سَمِعْتُ أَبَا مُوسَى، يَقُولُ: «حَدَّثَنَا عَمْرُو بْنُ عُبَيْدٍ قَبْلَ أَنْ يُحْدِثَ»
+::ZOR//FICHE_MUSLIM_71::

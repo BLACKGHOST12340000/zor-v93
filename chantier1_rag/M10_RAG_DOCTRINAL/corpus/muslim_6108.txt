@@ -1,0 +1,15 @@
+textid: muslim:6108
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6108
+arabe: وَحَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ الْحَنْظَلِيُّ، أَخْبَرَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي عُبَيْدَةَ، عَنْ أَبِي مُوسَى الْأَشْعَرِيِّ، قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُسَمِّي لَنَا نَفْسَهُ أَسْمَاءً، فَقَالَ: «أَنَا مُحَمَّدٌ، وَأَحْمَدُ، وَالْمُقَفِّي، وَالْحَاشِرُ، وَنَبِيُّ التَّوْبَةِ، وَنَبِيُّ الرَّحْمَةِ»
+traduction: Abu Musa Ash'ari reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) mentioned many names of his and said: I am Muhammad, Ahmad. Muqaffi (the last in succession), Hashir, the Prophet (PBUH) of repentance, and the Prophet (PBUH) of Mercy.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ الْحَنْظَلِيُّ، أَخْبَرَنَا جَرِيرٌ، عَنِ الْأَعْمَشِ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ أَبِي عُبَيْدَةَ، عَنْ أَبِي مُوسَى الْأَشْعَرِيِّ، قَالَ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يُسَمِّي لَنَا نَفْسَهُ أَسْمَاءً، فَقَالَ: «أَنَا مُحَمَّدٌ،
+::ZOR//FICHE_MUSLIM_6108::

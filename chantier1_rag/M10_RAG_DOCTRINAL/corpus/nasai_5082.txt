@@ -1,0 +1,15 @@
+textid: nasai:5082
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5082
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ أَشْعَثَ، قَالَ: حَدَّثَنِي مُحَمَّدُ بْنُ عِيسَى، قَالَ: حَدَّثَنَا هُشَيْمٌ، قَالَ: أَخْبَرَنِي ابْنُ أَبِي لَيْلَى، عَنْ الْأَجْلَحِ، فَلَقِيتُ الْأَجْلَحَ فَحَدَّثَنِي، عَنْ ابْنِ بُرَيْدَةَ، عَنْ أَبِي الْأَسْوَدِ الدِّيلِيِّ، عَنْ أَبِي ذَرٍّ، قَالَ: سَمِعْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: إِنَّ مِنْ أَحْسَنِ مَا غَيَّرْتُمْ بِهِ الشَّيْبَ الْحِنَّاءَ وَالْكَتَمَ .
+traduction: It was narrated that Abu Dharr said: I heard the Prophet [SAW] say: 'Some of the best things with which you can change gray hair are Henna and Katam.'
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الرَّحْمَنِ بْنِ أَشْعَثَ، قَالَ: حَدَّثَنِي مُحَمَّدُ بْنُ عِيسَى، قَالَ: حَدَّثَنَا هُشَيْمٌ، قَالَ: أَخْبَرَنِي ابْنُ أَبِي لَيْلَى، عَنْ الْأَجْلَحِ، فَلَقِيتُ الْأَجْلَحَ فَحَدَّثَنِي، عَنْ ابْنِ بُرَيْدَةَ، عَنْ أَبِي الْأَسْوَدِ الدِّيلِيِّ، عَنْ أَبِي ذَرٍّ،
+::ZOR//FICHE_NASAI_5082::

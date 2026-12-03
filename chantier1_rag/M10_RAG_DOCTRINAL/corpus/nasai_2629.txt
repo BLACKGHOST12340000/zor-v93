@@ -1,0 +1,15 @@
+textid: nasai:2629
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2629
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا جَرِيرٌ، عَنْ حَبِيبٍ وَهُوَ ابْنُ أَبِي عَمْرَةَ، عَنْ عَائِشَةَ بِنْتِ طَلْحَةَ، قَالَتْ: أَخْبَرَتْنِي أُمُّ الْمُؤْمِنِينَ عَائِشَةُ، قَالَت: قُلْتُ: يَا رَسُولَ اللَّهِ ! أَلَا نَخْرُجُ فَنُجَاهِدَ مَعَكَ فَإِنِّي لَا أَرَى عَمَلًا فِي الْقُرْآنِ أَفْضَلَ مِنَ الْجِهَادِ، قَالَ: لَا وَلَكُنَّ أَحْسَنُ الْجِهَادِ وَأَجْمَلُهُ حَجُّ الْبَيْتِ حَجٌّ مَبْرُورٌ .
+traduction: The Mother of the Believers, 'Aishah, said: I said: 'O Messenger of allah, shall we not go out and fight in jihad with you, for I do not think there is any deed in the qur'an that is better than jihad.' He said: 'No. the best and most beautiful (type) of jihad is Hajj to the House; Hajj Al-Mabrur. ''(sahih)
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا جَرِيرٌ، عَنْ حَبِيبٍ وَهُوَ ابْنُ أَبِي عَمْرَةَ، عَنْ عَائِشَةَ بِنْتِ طَلْحَةَ، قَالَتْ: أَخْبَرَتْنِي أُمُّ الْمُؤْمِنِينَ عَائِشَةُ، قَالَت: قُلْتُ: يَا رَسُولَ اللَّهِ ! أَلَا نَخْرُجُ فَنُجَاهِدَ مَعَكَ فَإِنِّي لَا أَرَى عَمَلًا فِي 
+::ZOR//FICHE_NASAI_2629::

@@ -1,0 +1,15 @@
+textid: tirmidhi:2334
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2334
+arabe: حدثنا سويد بن نصر اخبرنا عبد الله بن المبارك عن حماد بن سلمة عن عبيد الله بن ابي بكر بن انس عن انس بن مالك قال: قال رسول الله صلى الله عليه وسلم: هذا ابن آدم وهذا اجله ووضع يده عند قفاه ثم بسطها فقال: وثم امله وثم امله وثم امله قال ابو عيسى: هذا حديث حسن صحيح وفي الباب عن ابي سعيد.
+traduction: 
+grade: sahih
+chapitre: 37 - Chapter on Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا سويد بن نصر اخبرنا عبد الله بن المبارك عن حماد بن سلمة عن عبيد الله بن ابي بكر بن انس عن انس بن مالك قال: قال رسول الله صلى الله عليه وسلم: هذا ابن آدم وهذا اجله ووضع يده عند قفاه ثم بسطها فقال: وثم امله وثم امله وثم امله قال ابو عيسى: هذا حديث حسن صحيح وفي الباب عن ابي سعيد.
+::ZOR//FICHE_TIRMIDHI_2334::

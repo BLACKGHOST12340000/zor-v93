@@ -1,0 +1,15 @@
+textid: muslim:2233
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2233
+arabe: و حَدَّثَنَاه إِسْحَقُ بْنُ إِبْرَاهِيمَ أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ بِالْإِسْنَادَيْنِ جَمِيعًا نَحْوَ حَدِيثِ ابْنِ وَهْبٍ
+traduction: A hadith like this has been narrated through another chain of transmitters.
+grade: sahih
+chapitre: 12 - The Book of Prayer - Funerals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه إِسْحَقُ بْنُ إِبْرَاهِيمَ أَخْبَرَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ بِالْإِسْنَادَيْنِ جَمِيعًا نَحْوَ حَدِيثِ ابْنِ وَهْبٍ
+::ZOR//FICHE_MUSLIM_2233::

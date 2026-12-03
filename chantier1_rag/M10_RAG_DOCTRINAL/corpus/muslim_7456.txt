@@ -1,0 +1,15 @@
+textid: muslim:7456
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7456
+arabe: و حَدَّثَنَا أَبُو كُرَيْبٍ حَدَّثَنَا الْأَشْجَعِيُّ ح و حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ حَدَّثَنَا أَبُو أَحْمَدَ كِلَاهُمَا عَنْ سُفْيَانَ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّ فِي حَدِيثِهِمَا عَنْ سُفْيَانَ وَمَا شَبِعْنَا مِنْ الْأَسْوَدَيْنِ
+traduction: This hadith has been transmitted on the authority of Sufyan and the words are: We could not afford to eat to the fill even dates and water.
+grade: sahih
+chapitre: 54 - The Book of Zuhd and Softening of Hearts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا أَبُو كُرَيْبٍ حَدَّثَنَا الْأَشْجَعِيُّ ح و حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ حَدَّثَنَا أَبُو أَحْمَدَ كِلَاهُمَا عَنْ سُفْيَانَ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّ فِي حَدِيثِهِمَا عَنْ سُفْيَانَ وَمَا شَبِعْنَا مِنْ الْأَسْوَدَيْنِ
+::ZOR//FICHE_MUSLIM_7456::

@@ -1,0 +1,15 @@
+textid: tirmidhi:775
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:775
+arabe: حَدَّثَنَا بِشْرُ بْنُ هِلَالٍ الْبَصْرِيُّ، حَدَّثَنَا عَبْدُ الْوَارِثِ بْنُ سَعِيدٍ، حَدَّثَنَا أَيُّوبُ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: احْتَجَمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ مُحْرِمٌ صَائِمٌ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ صَحِيحٌ. هَكَذَا رَوَى وَهِيبٌ نَحْوَ رِوَايَةِ عَبْدِ الْوَارِثِ، وَرَوَى إِسْمَاعِيل بْنُ إِبْرَاهِيمَ، عَنْ أَيُّوبَ، عَنْ عِكْرِمَةَ مُرْسَلًا وَلَمْ يَذْكُرْ فِيهِ عَنْ ابْنِ عَبَّاسٍ.
+traduction: Ibn Abbas narrated: the Messenger of Allah was cupped while he was fasting and in Ihram.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بِشْرُ بْنُ هِلَالٍ الْبَصْرِيُّ، حَدَّثَنَا عَبْدُ الْوَارِثِ بْنُ سَعِيدٍ، حَدَّثَنَا أَيُّوبُ، عَنْ عِكْرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: احْتَجَمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَهُوَ مُحْرِمٌ صَائِمٌ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ صَحِيحٌ. هَكَذَا رَوَى وَه
+::ZOR//FICHE_TIRMIDHI_775::

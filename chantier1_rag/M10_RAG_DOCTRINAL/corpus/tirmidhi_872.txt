@@ -1,0 +1,15 @@
+textid: tirmidhi:872
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:872
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، وَنَصْرُ بْنُ عَلِيٍّ، قَالَا: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي إِسْحَاق نَحْوَهُ، وَقَالَا: زَيْدُ بْنُ يُثَيْعٍ وَهَذَا أَصَحُّ. قَالَ أَبُو عِيسَى: وَشُعْبَةُ وَهِمَ فِيهِ، فَقَالَ: زَيْدُ بْنُ أُثَيْلٍ.
+traduction: Zaid bin Uthai said: (Another chain) and they said: Zaid bin Yuthai and this is more correct.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، وَنَصْرُ بْنُ عَلِيٍّ، قَالَا: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ أَبِي إِسْحَاق نَحْوَهُ، وَقَالَا: زَيْدُ بْنُ يُثَيْعٍ وَهَذَا أَصَحُّ. قَالَ أَبُو عِيسَى: وَشُعْبَةُ وَهِمَ فِيهِ، فَقَالَ: زَيْدُ بْنُ أُثَيْلٍ.
+::ZOR//FICHE_TIRMIDHI_872::

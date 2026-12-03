@@ -1,0 +1,15 @@
+textid: muslim:7209
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7209
+arabe: حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ الْعَبْدِيُّ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ عَنْ هِشَامٍ صَاحِبِ الدَّسْتَوَائِيِّ حَدَّثَنَا قَتَادَةُ عَنْ مُطَرِّفٍ عَنْ عِيَاضِ بْنِ حِمَارٍ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَطَبَ ذَاتَ يَوْمٍ وَسَاقَ الْحَدِيثَ وَقَالَ فِي آخِرِهِ قَالَ يَحْيَى قَالَ شُعْبَةُ عَنْ قَتَادَةَ قَالَ سَمِعْتُ مُطَرِّفًا فِي هَذَا الْحَدِيثِ
+traduction: This hadith has been transmitted on the authority of 'Iyad b. Himar that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) gave an address one day. The rest of the hadith is the same.
+grade: sahih
+chapitre: 52 - The Book of Paradise, its Description, its Bounties and its Inhabitants
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ الْعَبْدِيُّ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ عَنْ هِشَامٍ صَاحِبِ الدَّسْتَوَائِيِّ حَدَّثَنَا قَتَادَةُ عَنْ مُطَرِّفٍ عَنْ عِيَاضِ بْنِ حِمَارٍ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ خَطَبَ ذَاتَ يَوْمٍ وَسَاقَ الْحَدِيثَ وَقَالَ فِي آخِرِ
+::ZOR//FICHE_MUSLIM_7209::

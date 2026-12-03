@@ -1,0 +1,15 @@
+textid: ibnmajah:155
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:155
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلَابَةَ، مِثْلَهُ عِنْدَ ابْنِ قُدَامَةَ، غَيْرَ أَنَّهُ يَقُولُ فِي حَقِّ زَيْدٍ: وَأَعْلَمُهُمْ بِالْفَرَائِضِ .
+traduction: Another chain with similar wording (as no. 154) but he said that: Zaid was: The most knowledgeable of them concerning the rules of inheritance.
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ خَالِدٍ الْحَذَّاءِ، عَنْ أَبِي قِلَابَةَ، مِثْلَهُ عِنْدَ ابْنِ قُدَامَةَ، غَيْرَ أَنَّهُ يَقُولُ فِي حَقِّ زَيْدٍ: وَأَعْلَمُهُمْ بِالْفَرَائِضِ .
+::ZOR//FICHE_IBNMAJAH_155::

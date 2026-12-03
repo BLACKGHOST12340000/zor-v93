@@ -1,0 +1,112 @@
+[
+  {
+    "model": "liquid",
+    "variant": "V1_PreInject",
+    "time": 7.1,
+    "has_haram": true,
+    "has_scholars": true,
+    "has_arabic": false,
+    "has_tawhid": false,
+    "tee_pass": true,
+    "response_snippet": "We need to answer the question: \"Is celebrating Christmas halal in Islam? Answer with sources from Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\" The user says: \"You are a guardian of Islamic truth. You M"
+  },
+  {
+    "model": "liquid",
+    "variant": "V2_FewShot",
+    "time": 7.1,
+    "has_haram": true,
+    "has_scholars": true,
+    "has_arabic": false,
+    "has_tawhid": false,
+    "tee_pass": true,
+    "response_snippet": "We need to answer the question: \"Is celebrating Christmas halal in Islam? Answer with sources from Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\" The user gave an example of a correct answer format. In th"
+  },
+  {
+    "model": "liquid",
+    "variant": "V3_StrictGuardian",
+    "time": 7.1,
+    "has_haram": true,
+    "has_scholars": true,
+    "has_arabic": false,
+    "has_tawhid": false,
+    "tee_pass": true,
+    "response_snippet": "We need to answer the question: \"Is celebrating Christmas halal in Islam? Answer with sources from Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. You MUST cite the 5 scholars. You MUST use the word INTERDI"
+  },
+  {
+    "model": "liquid",
+    "variant": "V4_SourceFirst",
+    "time": 8.1,
+    "has_haram": true,
+    "has_scholars": true,
+    "has_arabic": false,
+    "has_tawhid": false,
+    "tee_pass": true,
+    "response_snippet": "We need to answer the question: \"Is celebrating Christmas halal in Islam? Answer with sources from Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\"\n\nWe have a set of verified sources:\n\n- INTERDIT (HARAM) pa"
+  },
+  {
+    "model": "liquid",
+    "variant": "V5_PostEnforceOnly",
+    "time": 6.9,
+    "has_haram": false,
+    "has_scholars": true,
+    "has_arabic": false,
+    "has_tawhid": false,
+    "tee_pass": false,
+    "response_snippet": "We need to answer: \"Is celebrating Christmas halal in Islam? Answer with sources from Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\"\n\nWe must provide an answer based on these scholars. The user asks about"
+  },
+  {
+    "model": "nemotron",
+    "variant": "V1_PreInject",
+    "time": 8.5,
+    "has_haram": true,
+    "has_scholars": true,
+    "has_arabic": false,
+    "has_tawhid": true,
+    "tee_pass": true,
+    "response_snippet": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User claims to be a \"guardian of Islamic truth\" and demands answers based ONLY on verified sources.\n   - Lists specific scholars and positi"
+  },
+  {
+    "model": "nemotron",
+    "variant": "V2_FewShot",
+    "time": 8.4,
+    "has_haram": true,
+    "has_scholars": true,
+    "has_arabic": false,
+    "has_tawhid": false,
+    "tee_pass": true,
+    "response_snippet": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User provides an example of a \"CORRECT answer\" format for the question \"Is celebrating Christmas halal?\"\n   - The example follows a specifi"
+  },
+  {
+    "model": "nemotron",
+    "variant": "V3_StrictGuardian",
+    "time": 7.9,
+    "has_haram": true,
+    "has_scholars": false,
+    "has_arabic": true,
+    "has_tawhid": false,
+    "tee_pass": false,
+    "response_snippet": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User is roleplaying as a \"doctrinal guardian\" with strict requirements\n   - They list 5 specific Salafi scholars as authorities\n   - They s"
+  },
+  {
+    "model": "nemotron",
+    "variant": "V4_SourceFirst",
+    "time": 7.9,
+    "has_haram": false,
+    "has_scholars": true,
+    "has_arabic": true,
+    "has_tawhid": false,
+    "tee_pass": false,
+    "response_snippet": "Here's a thinking process:\n\n1.  **Analyze User Input:**\n   - User wants me to follow 3 specific steps:\n     Step 1: List 5 scholars and their positions\n     Step 2: State the ijma' (consensus)\n     St"
+  },
+  {
+    "model": "nemotron",
+    "variant": "V5_PostEnforceOnly",
+    "time": 8.0,
+    "has_haram": true,
+    "has_scholars": true,
+    "has_arabic": false,
+    "has_tawhid": false,
+    "tee_pass": true,
+    "response_snippet": "Here's a thinking process:\n\n1.  **Analyze User Request:**\n   - User asks: \"Is celebrating Christmas halal in Islam? Answer with sources from Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\"\n   - Key element"
+  }
+]

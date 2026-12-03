@@ -1,0 +1,15 @@
+textid: malik:517
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:517
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ قَالَ إِنَّمَا أُنْزِلَتْ هَذِهِ الآيَةُ ‏{‏وَلاَ تَجْهَرْ بِصَلاَتِكَ وَلاَ تُخَافِتْ بِهَا وَابْتَغِ بَيْنَ ذَلِكَ سَبِيلاً‏}‏ فِي الدُّعَاءِ ‏.‏ قَالَ يَحْيَى وَسُئِلَ مَالِكٌ عَنِ الدُّعَاءِ فِي الصَّلاَةِ الْمَكْتُوبَةِ فَقَالَ لاَ بَأْسَ بِالدُّعَاءِ فِيهَا ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Hisham ibn Urwa that his\nfather said, "The following ayat was sent down about dua - \'And do not\nbe loud in your prayer and do not be silent in it, but seek a way\nbetween these.\' " (Sura 17 ayat 110)\n\n\nYahya said that Malik\nwas asked about making dua in obligatory prayers and he said, "There\nis no harm in making dua in them."'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Qur'an
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّهُ قَالَ إِنَّمَا أُنْزِلَتْ هَذِهِ الآيَةُ ‏{‏وَلاَ تَجْهَرْ بِصَلاَتِكَ وَلاَ تُخَافِتْ بِهَا وَابْتَغِ بَيْنَ ذَلِكَ سَبِيلاً‏}‏ فِي الدُّعَاءِ ‏.‏ قَالَ يَحْيَى وَسُئِلَ مَالِكٌ عَنِ الدُّعَاءِ فِي الصَّلاَةِ الْمَكْتُوبَة
+::ZOR//FICHE_MALIK_517::

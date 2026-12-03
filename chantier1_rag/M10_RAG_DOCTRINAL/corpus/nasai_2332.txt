@@ -1,0 +1,15 @@
+textid: nasai:2332
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2332
+arabe: أَخْبَرَنِي صَفْوَانُ بْنُ عَمْرٍو، قَالَ: حَدَّثَنَا أَحْمَدُ بْنُ خَالِدٍ، قَالَ: حَدَّثَنَا إِسْرَائِيلُ، عَنْ سِمَاكِ بْنِ حَرْبٍ، قَالَ: حَدَّثَنِي رَجُلٌ، عَنْ عَائِشَةَ بِنْتِ طَلْحَةَ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، قَالَتْ: جَاءَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمًا، فَقَالَ: هَلْ عِنْدَكُمْ مِنْ طَعَامٍ ؟ ، قُلْتُ: لَا، قَالَ: إِذًا أَصُومُ ، قَالَتْ: وَدَخَلَ عَلَيَّ مَرَّةً أُخْرَى، فَقُلْتُ: يَا رَسُولَ اللَّهِ ! قَدْ أُهْدِيَ لَنَا حَيْسٌ، فَقَالَ: إِذًا 
+traduction: It was narrated that 'Aishah the mother of the Believers, said: The Messenger of Allah came one day and said: 'Do you have any food?' I said: 'No.' He came in to me on another occasion, and I said: 'O Messenger of Allah, we have been given some Hais.' He said: Then I will break my fast today, although I had started my day fasting. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي صَفْوَانُ بْنُ عَمْرٍو، قَالَ: حَدَّثَنَا أَحْمَدُ بْنُ خَالِدٍ، قَالَ: حَدَّثَنَا إِسْرَائِيلُ، عَنْ سِمَاكِ بْنِ حَرْبٍ، قَالَ: حَدَّثَنِي رَجُلٌ، عَنْ عَائِشَةَ بِنْتِ طَلْحَةَ، عَنْ عَائِشَةَ أُمِّ الْمُؤْمِنِينَ، قَالَتْ: جَاءَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْم
+::ZOR//FICHE_NASAI_2332::

@@ -1,0 +1,15 @@
+textid: ibnmajah:1811
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1811
+arabe: حَدَّثَنَا أَبُو بَدْرٍ عَبَّادُ بْنُ الْوَلِيدِ، حَدَّثَنَا أَبُو عَتَّابٍ، حَدَّثَنِي إِبْرَاهِيمُ بْنُ عَطَاءٍ مَوْلَى عِمْرَانَ، حَدَّثَنِي أَبِي، أَنَّ عِمْرَانَ بْنَ الْحُصَيْنِ، اسْتُعْمِلَ عَلَى الصَّدَقَةِ، فَلَمَّا رَجَعَ، قِيلَ لَهُ، أَيْنَ الْمَالُ؟، قَالَ: وَلِلْمَالِ أَرْسَلْتَنِي، أَخَذْنَاهُ مِنْ حَيْثُ كُنَّا نَأْخُذُهُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَوَضَعْنَاهُ حَيْثُ كُنَّا نَضَعُهُ.
+traduction: Ibrahim bin Ata, the freed slave of Imran bin Husain, said: “My father told me that 'Imran bin Hussain was appointed to collect the Sadaqah. When he came back, it was said to him: 'Where is the wealth?' He said: 'Was it for wealth that you sent me? We took it from where we used to take it at the time of the Messenger of Allah, and we distributed it where we used to distribute it.' ”
+grade: sahih
+chapitre: 10 - The Chapter Regarding Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَدْرٍ عَبَّادُ بْنُ الْوَلِيدِ، حَدَّثَنَا أَبُو عَتَّابٍ، حَدَّثَنِي إِبْرَاهِيمُ بْنُ عَطَاءٍ مَوْلَى عِمْرَانَ، حَدَّثَنِي أَبِي، أَنَّ عِمْرَانَ بْنَ الْحُصَيْنِ، اسْتُعْمِلَ عَلَى الصَّدَقَةِ، فَلَمَّا رَجَعَ، قِيلَ لَهُ، أَيْنَ الْمَالُ؟، قَالَ: وَلِلْمَالِ أَرْسَلْتَنِي، أَخ
+::ZOR//FICHE_IBNMAJAH_1811::

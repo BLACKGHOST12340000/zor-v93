@@ -1,0 +1,15 @@
+textid: malik:1735
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1735
+arabe: وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ رَجُلٍ، قَالَ دَخَلَ عَلَىَّ زَيْدُ بْنُ ثَابِتٍ وَأَنَا بِالأَسْوَافِ، قَدِ اصْطَدْتُ نُهَسًا فَأَخَذَهُ مِنْ يَدِي فَأَرْسَلَهُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from a man who said, "Zayd ibn\nThabit came across me while I was at al-Aswaf (on the outskirts of\nMadina). I had captured a hawk. He took it from my hands and set it\nfree."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Madina
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، عَنْ رَجُلٍ، قَالَ دَخَلَ عَلَىَّ زَيْدُ بْنُ ثَابِتٍ وَأَنَا بِالأَسْوَافِ، قَدِ اصْطَدْتُ نُهَسًا فَأَخَذَهُ مِنْ يَدِي فَأَرْسَلَهُ ‏.‏
+::ZOR//FICHE_MALIK_1735::

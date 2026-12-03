@@ -1,0 +1,15 @@
+textid: muslim:4018
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4018
+arabe: وحَدَّثَنِي حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا بِشْرٌ يَعْنِي ابْنَ الْمُفَضَّلِ، حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ أُمَيَّةَ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللهِ، قَالَ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَأْمُرُ بِقَتْلِ الْكِلَابِ، فَنَنْبَعِثُ فِي الْمَدِينَةِ وَأَطْرَافِهَا فَلَا نَدَعُ كَلْبًا إِلَّا قَتَلْنَاهُ، حَتَّى إِنَّا لَنَقْتُلُ كَلْبَ الْمُرَيَّةِ مِنْ أَهْلِ الْبَادِيَةِ يَتْبَعُهَا»
+traduction: Abdullah (b. Umar) (Allah be pleased with them) reported: Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) ordered the killing of dogs and we would send (men) in Medina and its corners and we did not spare any dog that we did not kill, so much so that we killed the dog that accompanied the wet she-camel belonging to the people of the desert.
+grade: sahih
+chapitre: 23 - The Book Of Musaqah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا بِشْرٌ يَعْنِي ابْنَ الْمُفَضَّلِ، حَدَّثَنَا إِسْمَاعِيلُ وَهُوَ ابْنُ أُمَيَّةَ، عَنْ نَافِعٍ، عَنْ عَبْدِ اللهِ، قَالَ: «كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَأْمُرُ بِقَتْلِ الْكِلَابِ، فَنَنْبَعِثُ فِي الْمَدِينَةِ وَأَطْرَافِهَا 
+::ZOR//FICHE_MUSLIM_4018::

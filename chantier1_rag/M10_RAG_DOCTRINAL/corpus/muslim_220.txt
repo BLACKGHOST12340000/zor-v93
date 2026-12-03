@@ -1,0 +1,15 @@
+textid: muslim:220
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:220
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّاءَ بْنِ أَبِي زَائِدَةَ، وَأَبُو مُعَاوِيَةَ، عَنْ عَاصِمٍ، عَنْ أَبِي عُثْمَانَ، عَنْ سَعْدٍ، وَأَبِي بَكْرَةَ كِلَاهُمَا، يَقُولُ: سَمِعَتْهُ أُذُنَايَ، وَوَعَاهُ قَلْبِي مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «مَنِ ادَّعَى إِلَى غَيْرِ أَبِيهِ، وَهُوَ يَعْلَمُ أَنَّهُ غَيْرُ أَبِيهِ فَالْجَنَّةُ عَلَيْهِ حَرَامٌ»
+traduction: Sa'd and Abu Bakra each one of them said: My ears heard and my hearing preserved it that Muhammad (peace and blessings be upon him) observed: He who claimed for another one his fatherhood besides his own father knowingly that he was not his father-to him Paradise is forbidden.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّاءَ بْنِ أَبِي زَائِدَةَ، وَأَبُو مُعَاوِيَةَ، عَنْ عَاصِمٍ، عَنْ أَبِي عُثْمَانَ، عَنْ سَعْدٍ، وَأَبِي بَكْرَةَ كِلَاهُمَا، يَقُولُ: سَمِعَتْهُ أُذُنَايَ، وَوَعَاهُ قَلْبِي مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُو
+::ZOR//FICHE_MUSLIM_220::

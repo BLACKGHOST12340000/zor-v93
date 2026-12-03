@@ -1,0 +1,15 @@
+textid: muslim:4205
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4205
+arabe: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، وَعَبْدُ اللهِ بْنُ نُمَيْرٍ، ح وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنِي أَبِي، كِلَاهُمَا عَنْ عُبَيْدِ اللهِ، بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّهُمَا قَالَا: «وَلَهُ شَيْءٌ يُوصِي فِيهِ»، وَلَمْ يَقُولَا: «يُرِيدُ أَنْ يُوصِيَ فِيهِ
+traduction: This hadith has been narrated on the authority of 'Ubaidullah with the same chain of transmitters. but with a slight variation of words.
+grade: sahih
+chapitre: 26 - The Book Of Wills
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، وَعَبْدُ اللهِ بْنُ نُمَيْرٍ، ح وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنِي أَبِي، كِلَاهُمَا عَنْ عُبَيْدِ اللهِ، بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّهُمَا قَالَا: «وَلَهُ شَيْءٌ يُوصِي فِيهِ»، وَلَمْ يَقُولَا: «يُرِيدُ أَ
+::ZOR//FICHE_MUSLIM_4205::

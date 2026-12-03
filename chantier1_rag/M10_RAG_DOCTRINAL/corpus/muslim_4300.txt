@@ -1,0 +1,15 @@
+textid: muslim:4300
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4300
+arabe: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، ح وحَدَّثَنِي مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، كِلَاهُمَا عَنْ سُفْيَانَ، عَنْ فِرَاسٍ، بِإِسْنَادِ شُعْبَةَ، وَأَبِي عَوَانَةَ، أَمَّا حَدِيثُ ابْنِ مَهْدِيٍّ، فَذَكَرَ فِيهِ «حَدًّا لَمْ يَأْتِهِ»، وَفِي حَدِيثِ وَكِيعٍ: «مَنْ لَطَمَ عَبْدَهُ»، وَلَمْ يَذْكُرِ الْحَدَّ
+traduction: This hadith has been narrated through another chain of transmitters with a slight variation of words.
+grade: sahih
+chapitre: 28 - The Book Of Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، ح وحَدَّثَنِي مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الرَّحْمَنِ، كِلَاهُمَا عَنْ سُفْيَانَ، عَنْ فِرَاسٍ، بِإِسْنَادِ شُعْبَةَ، وَأَبِي عَوَانَةَ، أَمَّا حَدِيثُ ابْنِ مَهْدِيٍّ، فَذَكَرَ فِيهِ «حَدًّا لَمْ يَأْتِهِ»، وَفِي
+::ZOR//FICHE_MUSLIM_4300::

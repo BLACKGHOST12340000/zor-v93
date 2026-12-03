@@ -1,0 +1,15 @@
+textid: tirmidhi:3013
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3013
+arabe: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، وَسَعِيدُ بْنُ عَامِرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ مَوْضِعَ سَوْطٍ فِي الْجَنَّةِ لَخَيْرٌ مِنَ الدُّنْيَا وَمَا فِيهَا اقْرَءُوا إِنْ شِئْتُمْ فَمَنْ زُحْزِحَ عَنِ النَّارِ وَأُدْخِلَ الْجَنَّةَ فَقَدْ فَازَ وَمَا الْحَيَاةُ الدُّنْيَا إِلا مَتَاعُ الْغُرُورِ سورة آل عمران آية 185 ، قَالَ أَبُو عِيسَى: هَذَا حَدِيث
+traduction: Narrated Abu Hurairah: that the Messenger of Allah (ﷺ) said: Indeed the space in Paradise taken up by a whip, is better than the world and what is in it. Recite if you wish: 'And whoever is moved away from the Fire and admitted to Paradise, he indeed is successful. The life of this world is only the enjoyment of deception (3:185).'
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، وَسَعِيدُ بْنُ عَامِرٍ، عَنْ مُحَمَّدِ بْنِ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ مَوْضِعَ سَوْطٍ فِي الْجَنَّةِ لَخَيْرٌ مِنَ الدُّنْيَا وَمَا فِيه
+::ZOR//FICHE_TIRMIDHI_3013::

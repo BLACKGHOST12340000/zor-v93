@@ -1,0 +1,15 @@
+textid: muslim:1370
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1370
+arabe: وَحَدَّثَنِي سَلَمَةُ بْنُ شَبِيبٍ، حَدَّثَنَا الْحَسَنُ بْنُ أَعْيَنَ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، قَالَ: «كَانَ بِلَالٌ يُؤَذِّنُ إِذَا دَحَضَتْ، فَلَا يُقِيمُ حَتَّى يَخْرُجَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَإِذَا خَرَجَ أَقَامَ الصَّلَاةَ حِينَ يَرَاهُ»
+traduction: Jabir b. Samura reported: Bilal summoned to prayer as the sun declined but did not pronounce Iqama till the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) came out and the Iqama was pronounced on seeing him.
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي سَلَمَةُ بْنُ شَبِيبٍ، حَدَّثَنَا الْحَسَنُ بْنُ أَعْيَنَ، حَدَّثَنَا زُهَيْرٌ، حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، قَالَ: «كَانَ بِلَالٌ يُؤَذِّنُ إِذَا دَحَضَتْ، فَلَا يُقِيمُ حَتَّى يَخْرُجَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَإِذَا خَرَجَ أَقَامَ ال
+::ZOR//FICHE_MUSLIM_1370::

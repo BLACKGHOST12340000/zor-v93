@@ -1,0 +1,15 @@
+textid: tirmidhi:1150
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1150
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى الصَّنْعَانِيُّ، قَالَ: حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، قَال: سَمِعْتُ أَيُّوبَ يُحَدِّثُ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي مُلَيْكَةَ، عَنْ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا تُحَرِّمُ الْمَصَّةُ وَلَا الْمَصَّتَانِ . قَالَ: وَفِي الْبَاب، عَنْ أُمِّ الْفَضْلِ، وَأَبِي هُرَيْرَةَ، وَالزُّبَيْرِ بْنِ الْعَوَّامِ، وَابْنِ الزُّبَيْرِ، وَرَوَى غَيْرُ وَاحِدٍ هَذَا الْحَد
+traduction: Abdullah bin Az-Zubair narrated from Aishah from the Prophet (PBUH) who said: “One sip or two sips do not make a prohibition.”
+grade: sahih
+chapitre: 13 - The Book on Suckling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى الصَّنْعَانِيُّ، قَالَ: حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، قَال: سَمِعْتُ أَيُّوبَ يُحَدِّثُ، عَنْ عَبْدِ اللَّهِ بْنِ أَبِي مُلَيْكَةَ، عَنْ عَبْدِ اللَّهِ بْنِ الزُّبَيْرِ، عَنْ عَائِشَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ:
+::ZOR//FICHE_TIRMIDHI_1150::

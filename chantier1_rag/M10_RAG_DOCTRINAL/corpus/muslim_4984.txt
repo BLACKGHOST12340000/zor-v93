@@ -1,0 +1,15 @@
+textid: muslim:4984
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4984
+arabe: وحَدَّثَنِي أَبُو الطَّاهِرِ، أَخْبَرَنَا ابْنُ وَهْبٍ، ح وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا الْمُقْرِئُ، كِلَاهُمَا عَنْ حَيْوَةَ، بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ ابْنِ الْمُبَارَكِ، غَيْرَ أَنَّ حَدِيثَ ابْنِ وَهْبٍ لَمْ يَذْكُرْ فِيهِ صَيْدَ الْقَوْسِ
+traduction: This hadith has been narrated on the authority of Haiwa with the same chain of transmitters, but with a slight variation of words.
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو الطَّاهِرِ، أَخْبَرَنَا ابْنُ وَهْبٍ، ح وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا الْمُقْرِئُ، كِلَاهُمَا عَنْ حَيْوَةَ، بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ ابْنِ الْمُبَارَكِ، غَيْرَ أَنَّ حَدِيثَ ابْنِ وَهْبٍ لَمْ يَذْكُرْ فِيهِ صَيْدَ الْقَوْسِ
+::ZOR//FICHE_MUSLIM_4984::

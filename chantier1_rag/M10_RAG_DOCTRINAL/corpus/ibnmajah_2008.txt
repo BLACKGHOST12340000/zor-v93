@@ -1,0 +1,15 @@
+textid: ibnmajah:2008
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2008
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا حَفْصُ بْنُ جُمَيْعٍ، حَدَّثَنَا سِمَاكٌ، عَنْ عِكرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، أَنَّ امْرَأَةً جَاءَتْ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَأَسْلَمَتْ فَتَزَوَّجَهَا رَجُلٌ، قَالَ: فَجَاءَ زَوْجُهَا الْأَوَّلُ، فَقَالَ: يَا رَسُولَ اللَّهِ، إِنِّي قَدْ كُنْتُ أَسْلَمْتُ مَعَهَا وَعَلِمَتْ بِإِسْلَامِي، قَالَ: فَانْتَزَعَهَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ زَوْجِهَا الْآخَرِ وَرَدَّهَا إِلَى زَوْجِهَا الْأَوَّلِ
+traduction: It was narrated from Ibn 'Abbas that: a woman came to the Prophet (PBUH) and became Muslim, and a man married her. Then her first husband came and said: O Messenger of Allah, I became Muslim with her, and she knew that I was Muslim. So the Messenger of Allah took her away from her second husband and returned her to her first husband.
+grade: sahih
+chapitre: 11 - The Chapter on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا حَفْصُ بْنُ جُمَيْعٍ، حَدَّثَنَا سِمَاكٌ، عَنْ عِكرِمَةَ، عَنْ ابْنِ عَبَّاسٍ، أَنَّ امْرَأَةً جَاءَتْ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَأَسْلَمَتْ فَتَزَوَّجَهَا رَجُلٌ، قَالَ: فَجَاءَ زَوْجُهَا الْأَوَّلُ، فَقَالَ: يَا رَسُولَ اللَّ
+::ZOR//FICHE_IBNMAJAH_2008::

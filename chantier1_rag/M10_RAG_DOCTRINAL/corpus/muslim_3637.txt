@@ -1,0 +1,15 @@
+textid: muslim:3637
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3637
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ مُحَارِبٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، قَالَ: تَزَوَّجْتُ امْرَأَةً، فَقَالَ لِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «هَلْ تَزَوَّجْتَ؟» قُلْتُ: نَعَمْ، قَالَ: «أَبِكْرًا، أَمْ ثَيِّبًا؟» قُلْتُ: ثَيِّبًا، قَالَ: «فَأَيْنَ أَنْتَ مِنَ الْعَذَارَى، وَلِعَابِهَا»، قَالَ شُعْبَةُ: فَذَكَرْتُهُ لِعَمْرِو بْنِ دِينَارٍ، فَقَالَ: قَدْ سَمِعْتَهُ مِنْ جَابِرٍ، وَإِنَّمَا قَالَ: «فَهَلَّا جَارِيَةً تُلَاعِ
+traduction: Jabir b. 'Abdullah (Allah be pleased with them) reported: I married a woman, whereupon Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said to me: Have you married? I said: Yes. He said: Is it a virgin or a previously married one (widow or divorced)? I said: With a previously married one, whereupon he said: Where had you been (away) from the amusements of virgins? Shu'ba said: I made a mention of it to 'Amr b. Dinar and he said: I too heard from Jabir making mention of that (that Allah's Apostle)
+grade: sahih
+chapitre: 18 - The Book of Suckling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ مُحَارِبٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، قَالَ: تَزَوَّجْتُ امْرَأَةً، فَقَالَ لِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «هَلْ تَزَوَّجْتَ؟» قُلْتُ: نَعَمْ، قَالَ: «أَبِكْرًا، أَمْ ثَيِّبًا؟» قُلْتُ: ثَيِّ
+::ZOR//FICHE_MUSLIM_3637::

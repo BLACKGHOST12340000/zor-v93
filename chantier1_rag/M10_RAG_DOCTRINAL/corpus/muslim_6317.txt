@@ -1,0 +1,15 @@
+textid: muslim:6317
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6317
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ سُلَيْمَانَ بْنِ الْمُغِيرَةِ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ: «انْطَلَقَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، إِلَى أُمِّ أَيْمَنَ، فَانْطَلَقْتُ مَعَهُ، فَنَاوَلَتْهُ إِنَاءً فِيهِ شَرَابٌ» قَالَ: فَلَا أَدْرِي أَصَادَفَتْهُ صَائِمًا أَوْ لَمْ يُرِدْهُ، فَجَعَلَتْ تَصْخَبُ عَلَيْهِ وَتَذَمَّرُ عَلَيْهِ
+traduction: Anas reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) went to Umm Aiman and I went along with him and she served him a drink in a vessel and he reported that the narrator said: I do not know whether it was because of the fasting (or for any other reason) that he (the Holy Prophet (PBUH)) refused to accept that. She raised her voice and showed annoyance to him.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ سُلَيْمَانَ بْنِ الْمُغِيرَةِ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، قَالَ: «انْطَلَقَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، إِلَى أُمِّ أَيْمَنَ، فَانْطَلَقْتُ مَعَهُ، فَنَاوَلَتْهُ إِنَاءً فِيهِ شَرَابٌ» قَالَ: فَل
+::ZOR//FICHE_MUSLIM_6317::

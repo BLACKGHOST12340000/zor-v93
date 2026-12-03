@@ -1,0 +1,15 @@
+textid: nasai:237
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:237
+arabe: أَخْبَرَنَا يَحْيَى بْنُ مُوسَى، عَنْ سُفْيَانَ، عَنْ عَمْرٍو، عَنْ جَابِرِ بْنِ زَيْدٍ، عَنْ ابْنِ عَبَّاسٍ، قال: أَخْبَرَتْنِي خَالَتِي مَيْمُونَةُ، أَنَّهَا كَانَتْ تَغْتَسِلُ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ إِنَاءٍ وَاحِدٍ .
+traduction: It was narrated that Ibn 'Abbas said: My maternal aunt Maimunah told me that she and the Messenger of Allah (ﷺ) used to perform Ghusl from one vessel.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَحْيَى بْنُ مُوسَى، عَنْ سُفْيَانَ، عَنْ عَمْرٍو، عَنْ جَابِرِ بْنِ زَيْدٍ، عَنْ ابْنِ عَبَّاسٍ، قال: أَخْبَرَتْنِي خَالَتِي مَيْمُونَةُ، أَنَّهَا كَانَتْ تَغْتَسِلُ وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ إِنَاءٍ وَاحِدٍ .
+::ZOR//FICHE_NASAI_237::

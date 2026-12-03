@@ -1,0 +1,15 @@
+textid: tirmidhi:636
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:636
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا أَبُو دَاوُدَ، عَنْ شُعْبَةَ، عَنْ الْأَعْمَشِ، قَال: سَمِعْتُ أَبَا وَائِلٍ يُحَدِّثُ، عَنْ عَمْرِو بْنِ الْحَارِثِ ابْنِ أَخِي زَيْنَبَ امْرَأَةِ عَبْدِ اللَّهِ، عَنْ زَيْنَبَ امْرَأَةِ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَحْوَهُ. قَالَ أَبُو عِيسَى: وَهَذَا أَصَحُّ مِنْ حَدِيثِ أَبِي مُعَاوِيَةَ، وَأَبُو مُعَاوِيَةَ وَهِمَ فِي حَدِيثِهِ، فَقَالَ: عَنْ عَمْرِو بْنِ الْحَارِثِ، عَنْ ابْنِ أَخِي زَيْنَبَ، وَالصَّحِيحُ
+traduction: Amr bin Al-Harith, the nephew of Zainab, the wife of Abdullah, narrated that : Zainab, the wife of Abdullah narrated similarly from the Prophet (PBUH).
+grade: sahih
+chapitre: 8 - The Book on Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا أَبُو دَاوُدَ، عَنْ شُعْبَةَ، عَنْ الْأَعْمَشِ، قَال: سَمِعْتُ أَبَا وَائِلٍ يُحَدِّثُ، عَنْ عَمْرِو بْنِ الْحَارِثِ ابْنِ أَخِي زَيْنَبَ امْرَأَةِ عَبْدِ اللَّهِ، عَنْ زَيْنَبَ امْرَأَةِ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم
+::ZOR//FICHE_TIRMIDHI_636::

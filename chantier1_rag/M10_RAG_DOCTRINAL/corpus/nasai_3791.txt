@@ -1,0 +1,15 @@
+textid: nasai:3791
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3791
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا وَكِيعٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أُتِيَ بِلَحْمٍ فَقَالَ: مَا هَذَا ؟ فَقِيلَ: تُصُدِّقَ بِهِ عَلَى بَرِيرَةَ، فَقَالَ: هُوَ لَهَا صَدَقَةٌ وَلَنَا هَدِيَّةٌ .
+traduction: It was narrated from Anas that some meat was brought to the Messenger of Allah and he said: What is this? It was said: It was given in charity to Barirah. He said: It is charity for her and a gift for us.
+grade: sahih
+chapitre: 35 - The Book of `Umra
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا وَكِيعٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ أَنَسٍ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أُتِيَ بِلَحْمٍ فَقَالَ: مَا هَذَا ؟ فَقِيلَ: تُصُدِّقَ بِهِ عَلَى بَرِيرَةَ، فَقَالَ: هُوَ لَهَا صَدَقَةٌ وَلَنَا هَدِيّ
+::ZOR//FICHE_NASAI_3791::

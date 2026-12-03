@@ -1,0 +1,15 @@
+textid: tirmidhi:1010
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1010
+arabe: حَدَّثَنَا أَبُو مُوسَى مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ، حَدَّثَنَا يُونُسُ بْنُ يَزِيدَ، عَنْ ابْنِ شِهَابٍ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَبَا بَكْرٍ، وَعُمَرَ، وَعُثْمَانَ كَانُوا يَمْشُونَ أَمَامَ الْجَنَازَةِ . قَالَ أَبُو عِيسَى: سَأَلْتُ مُحَمَّدًا عَنْ هَذَا الْحَدِيثِ، فَقَالَ: هَذَا حَدِيثٌ خَطَأٌ، أَخْطَأَ فِيهِ مُحَمَّدُ بْنُ بَكْرٍ، وَإِنَّمَا يُرْوَى هَذَا الْحَدِيثُ عَنْ يُونُسَ، عَنْ الزُّهْرِيِّ، أَنَّ النَّبِيَّ
+traduction: Anas bin Malik narrated: The Messenger of Allah would walk in front of the funeral, as did Abu Bakr, Umar and Uthman.
+grade: sahih
+chapitre: 11 - The Book on Jana`iz (Funerals)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو مُوسَى مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ بَكْرٍ، حَدَّثَنَا يُونُسُ بْنُ يَزِيدَ، عَنْ ابْنِ شِهَابٍ، عَنْ أَنَسٍ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَبَا بَكْرٍ، وَعُمَرَ، وَعُثْمَانَ كَانُوا يَمْشُونَ أَمَامَ الْجَنَازَةِ . قَالَ أَبُو عِيسَ
+::ZOR//FICHE_TIRMIDHI_1010::

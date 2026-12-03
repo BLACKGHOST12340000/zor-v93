@@ -1,0 +1,15 @@
+textid: muslim:3206
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3206
+arabe: وحَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، قَالَ: سَمِعْتُ عَائِشَةَ، وَهِيَ مِنْ وَرَاءِ الْحِجَابِ تُصَفِّقُ، وَتَقُولُ: «كُنْتُ أَفْتِلُ قَلَائِدَ هَدْيِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِيَدَيَّ، ثُمَّ يَبْعَثُ بِهَا وَمَا يُمْسِكُ عَنْ شَيْءٍ، مِمَّا يُمْسِكُ عَنْهُ الْمُحْرِمُ، حَتَّى يُنْحَرَ هَدْيُهُ»
+traduction: Masruq reported: I heard 'A'isha (Allah be pleased with her) clapping her hands behind the curtain and saying: I used to weave garlands for the sacrificial animals of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) with my own hands, and then he (the Holy Prophet (PBUH)) sent them (to Mecca), and he did not avoid doing anything which a Muhritn avoids until his animal was sacrificed.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا إِسْمَاعِيلُ بْنُ أَبِي خَالِدٍ، عَنِ الشَّعْبِيِّ، عَنْ مَسْرُوقٍ، قَالَ: سَمِعْتُ عَائِشَةَ، وَهِيَ مِنْ وَرَاءِ الْحِجَابِ تُصَفِّقُ، وَتَقُولُ: «كُنْتُ أَفْتِلُ قَلَائِدَ هَدْيِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِي
+::ZOR//FICHE_MUSLIM_3206::

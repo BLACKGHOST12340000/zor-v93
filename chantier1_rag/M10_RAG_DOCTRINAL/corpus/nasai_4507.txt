@@ -1,0 +1,15 @@
+textid: nasai:4507
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4507
+arabe: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، عَنْ مَالِكٍ، وَاللَّيْثُ، وَاللَّفْظُ لَهُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ: لَا يَبِيعُ أَحَدُكُمْ عَلَى بَيْعِ أَخِيهِ .
+traduction: It was narrated from Ibn 'Umar that the Prophet said: No one of you should urge someone to cancel a sale he has already agreed upon with his brother so as to sell him his own goods.
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، عَنْ مَالِكٍ، وَاللَّيْثُ، وَاللَّفْظُ لَهُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ: لَا يَبِيعُ أَحَدُكُمْ عَلَى بَيْعِ أَخِيهِ .
+::ZOR//FICHE_NASAI_4507::

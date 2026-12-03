@@ -1,0 +1,15 @@
+textid: tirmidhi:802
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:802
+arabe: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا يَحْيَى بْنُ الْيَمَانِ، عَنْ مَعْمَرٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْفِطْرُ يَوْمَ يُفْطِرُ النَّاسُ، وَالْأَضْحَى يَوْمَ يُضَحِّي النَّاسُ . قَالَ أَبُو عِيسَى: سَأَلْتُ مُحَمَّدًا، قُلْتُ لَهُ: مُحَمَّدُ بْنُ الْمُنْكَدِرِ سَمِعَ مِنْ عَائِشَةَ، قَالَ: نَعَمْ، يَقُولُ فِي حَدِيثِهِ: سَمِعْتُ عَائِشَةَ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ صَحِيحٌ مِن
+traduction: Aishah narrated that: The Messenger of Allah said: Al-Fitr is the day that the people break the fast, and Al-Adha is the day that the people sacrifice.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا يَحْيَى بْنُ الْيَمَانِ، عَنْ مَعْمَرٍ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْفِطْرُ يَوْمَ يُفْطِرُ النَّاسُ، وَالْأَضْحَى يَوْمَ يُضَحِّي النَّاسُ . قَالَ أَبُو عِيسَى: سَأَ
+::ZOR//FICHE_TIRMIDHI_802::

@@ -1,0 +1,15 @@
+textid: muslim:4307
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4307
+arabe: وَحَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا جَرِيرٌ، ح وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا مُحَمَّدُ بْنُ حُمَيْدٍ وَهُوَ الْمَعْمَرِيُّ، عَنْ سُفْيَانَ، ح وحَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا سُفْيَانُ، ح وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَفَّانُ، حَدَّثَنَا أَبُو عَوَانَةَ، كُلُّهُمْ عَنِ الْأَعْمَشِ بِإِسْنَادِ عَبْدِ الْوَاحِدِ نَحْوَ حَدِيثِهِ، غَيْرَ أَنَّ فِي حَدِيثِ جَرِيرٍ، فَسَقَطَ مِنْ يَدِي السَّوْ
+traduction: This hadith has been narrated on the authorityo A'mash but with this variation of words: There fell from my hand the whip on account of his (the Prophet (PBUH)'s) awe.
+grade: sahih
+chapitre: 28 - The Book Of Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا جَرِيرٌ، ح وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا مُحَمَّدُ بْنُ حُمَيْدٍ وَهُوَ الْمَعْمَرِيُّ، عَنْ سُفْيَانَ، ح وحَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا سُفْيَانُ، ح وحَدَّثَنَا أَبُو بَكْرِ بْنُ أ
+::ZOR//FICHE_MUSLIM_4307::

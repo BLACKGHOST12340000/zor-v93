@@ -1,0 +1,15 @@
+textid: muslim:49
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:49
+arabe: وَحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَرِيرٌ، عَنْ حَمْزَةَ الزَّيَّاتِ، قَالَ: سَمِعَ مُرَّةُ الْهَمْدَانِيُّ، مِنَ الْحَارِثِ شَيْئًا، فَقَالَ لَهُ: «اقْعُدْ بِالْبَابِ»، قَالَ: فَدَخَلَ مُرَّةُ، وَأَخَذَ سَيْفَهُ، قَالَ: وَأَحَسَّ الْحَارِثُ بِالشَّرِّ، فَذَهَبَ
+traduction: Qutaybah bin Sa’īd narrated to us, Jarīr narrated to us, on authority of Hamzah az-Zayyāt, he said: ‘Murrah al-Hamdānī heard something from al-Hārith and said to him: ‘sit by the door’. [Hamzah] said: ‘So Murrah went inside and took his sword and al-Hārith sensed evil and left’.
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا جَرِيرٌ، عَنْ حَمْزَةَ الزَّيَّاتِ، قَالَ: سَمِعَ مُرَّةُ الْهَمْدَانِيُّ، مِنَ الْحَارِثِ شَيْئًا، فَقَالَ لَهُ: «اقْعُدْ بِالْبَابِ»، قَالَ: فَدَخَلَ مُرَّةُ، وَأَخَذَ سَيْفَهُ، قَالَ: وَأَحَسَّ الْحَارِثُ بِالشَّرِّ، فَذَهَبَ
+::ZOR//FICHE_MUSLIM_49::

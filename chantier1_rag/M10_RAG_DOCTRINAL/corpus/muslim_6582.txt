@@ -1,0 +1,15 @@
+textid: muslim:6582
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6582
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ اللَّهِ بْنِ يُونُسَ حَدَّثَنَا زُهَيْرٌ حَدَّثَنَا أَبُو الزُّبَيْرِ عَنْ جَابِرٍ قَالَ اقْتَتَلَ غُلَامَانِ غُلَامٌ مِنْ الْمُهَاجِرِينَ وَغُلَامٌ مِنْ الْأَنْصَارِ فَنَادَى الْمُهَاجِرُ أَوْ الْمُهَاجِرُونَ يَا لَلْمُهَاجِرِينَ وَنَادَى الْأَنْصَارِيُّ يَا لَلْأَنْصَارِ فَخَرَجَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ مَا هَذَا دَعْوَى أَهْلِ الْجَاهِلِيَّةِ قَالُوا لَا يَا رَسُولَ اللَّهِ إِلَّا أَنَّ غُلَامَيْنِ اقْتَتَلَا فَكَسَعَ أَحَدُهُم
+traduction: Jabir b. Abdullah reported that two young men, one from the Muhajirin (emigrants) and the other one from the Angr (helpers) fell into dispute and the Muhajir called his fellow Muhajirin, and the Ansari (the helper) called the Ansar (for help). In the meanwhile, Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) came there and said: What is this, the proclamation of the days of jahiliya (ignorance)? They said: Allah's Messenger, there is nothing serious. The two young men fell into dispute and the on
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدِ اللَّهِ بْنِ يُونُسَ حَدَّثَنَا زُهَيْرٌ حَدَّثَنَا أَبُو الزُّبَيْرِ عَنْ جَابِرٍ قَالَ اقْتَتَلَ غُلَامَانِ غُلَامٌ مِنْ الْمُهَاجِرِينَ وَغُلَامٌ مِنْ الْأَنْصَارِ فَنَادَى الْمُهَاجِرُ أَوْ الْمُهَاجِرُونَ يَا لَلْمُهَاجِرِينَ وَنَادَى الْأَنْصَارِيُّ يَا لَلْأَنْ
+::ZOR//FICHE_MUSLIM_6582::

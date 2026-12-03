@@ -1,0 +1,15 @@
+textid: nasai:873
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:873
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، قال: حَدَّثَنِي أَبُو أُسَامَةَ، قال: حَدَّثَنِي الْوَلِيدُ بْنُ كَثِيرٍ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قال: صَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَوْمًا، ثُمَّ انْصَرَفَ فَقَالَ: يَا فُلَانُ أَلَا تُحَسِّنُ صَلَاتَكَ أَلَا يَنْظُرُ الْمُصَلِّي كَيْفَ يُصَلِّي لِنَفْسِهِ إِنِّي أُبْصِرُ مِنْ وَرَائِي كَمَا أُبْصِرُ بَيْنَ يَدَيَّ .
+traduction: It was narrated that Abu Hurairah said: The Messenger of Allah (ﷺ) prayed one day then left and said: '0 so-and-so, why don't you improve your prayer? Shouldn't the one who is praying reflection how he prays it for himself? I can see behind me just as I can see in front of me. '
+grade: sahih
+chapitre: 10 - The Book of Leading the Prayer (Al-Imamah)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْمُبَارَكِ، قال: حَدَّثَنِي أَبُو أُسَامَةَ، قال: حَدَّثَنِي الْوَلِيدُ بْنُ كَثِيرٍ، عَنْ سَعِيدِ بْنِ أَبِي سَعِيدٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قال: صَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَوْمًا، ثُمَّ انْصَرَفَ فَقَالَ
+::ZOR//FICHE_NASAI_873::

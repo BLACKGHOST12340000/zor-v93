@@ -1,0 +1,15 @@
+textid: muslim:7241
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7241
+arabe: حَدَّثَنَاه أَحْمَدُ بْنُ يُونُسَ حَدَّثَنَا زُهَيْرٌ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ رُفَيْعٍ بِهَذَا الْإِسْنَادِ وَفِي حَدِيثِهِ قَالَ فَلَقِيتُ أَبَا جَعْفَرٍ فَقُلْتُ إِنَّهَا إِنَّمَا قَالَتْ بِبَيْدَاءَ مِنْ الْأَرْضِ فَقَالَ أَبُو جَعْفَرٍ كَلَّا وَاللَّهِ إِنَّهَا لَبَيْدَاءُ الْمَدِينَةِ
+traduction: This hadith has been narrated on the authority of 'Abdullah b. Rufai, with the same chain of transmitters (but with the addition of these words): When I met Abu Ja'far I told him that she (simply) meant the plain ground. Thereupon Abu Ja'far said: No, by God, she meant the plain ground of Medina.
+grade: sahih
+chapitre: 53 - The Book of Tribulations and Portents of the Last Hour
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَاه أَحْمَدُ بْنُ يُونُسَ حَدَّثَنَا زُهَيْرٌ حَدَّثَنَا عَبْدُ الْعَزِيزِ بْنُ رُفَيْعٍ بِهَذَا الْإِسْنَادِ وَفِي حَدِيثِهِ قَالَ فَلَقِيتُ أَبَا جَعْفَرٍ فَقُلْتُ إِنَّهَا إِنَّمَا قَالَتْ بِبَيْدَاءَ مِنْ الْأَرْضِ فَقَالَ أَبُو جَعْفَرٍ كَلَّا وَاللَّهِ إِنَّهَا لَبَيْدَاءُ الْمَدِينَةِ
+::ZOR//FICHE_MUSLIM_7241::

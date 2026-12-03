@@ -1,0 +1,15 @@
+textid: nasai:3501
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3501
+arabe: أَخْبَرَنَا يَحْيَى بْنُ مُحَمَّدِ بْنِ السَّكَنِ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ جَهْضَمٍ، عَنْ إِسْمَاعِيل بْنِ جَعْفَرٍ، عَنْ يَحْيَى، قَالَ: سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ الْقَاسِمِ يُحَدِّثُ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، أَنَّهُ قَالَ: ذُكِرَ التَّلَاعُنُ عِنْدَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ عَاصِمُ بْنُ عَدِيٍّ فِي ذَلِكَ قَوْلًا ثُمَّ انْصَرَفَ، فَلَقِيَهُ رَجُلٌ مِنْ قَوْمِهِ، فَذَكَرَ: أَنَّهُ وَجَدَ مَعَ امْرَأَتِهِ رَجُلًا، فَذَهَب
+traduction: It was narrated that 'Abdullah bin 'Abbas said: Mention of Li'an was made in the presence of the Messenger of Allah and 'Asim bin 'Adiyy said something about that, then he went away. He was met by a man from among his people who told him that he had found a man with his wife. He took him to the Messenger of Allah and told him of the situation in which he found his wife. That man was pale and slim with straight hair, and the one whom he claimed to have found with his wife was dark and well built,
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَحْيَى بْنُ مُحَمَّدِ بْنِ السَّكَنِ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ جَهْضَمٍ، عَنْ إِسْمَاعِيل بْنِ جَعْفَرٍ، عَنْ يَحْيَى، قَالَ: سَمِعْتُ عَبْدَ الرَّحْمَنِ بْنَ الْقَاسِمِ يُحَدِّثُ، عَنْ أَبِيهِ، عَنْ عَبْدِ اللَّهِ بْنِ عَبَّاسٍ، أَنَّهُ قَالَ: ذُكِرَ التَّلَاعُنُ عِنْدَ رَسُولِ
+::ZOR//FICHE_NASAI_3501::

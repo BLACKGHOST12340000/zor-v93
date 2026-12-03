@@ -1,0 +1,15 @@
+textid: ahmad:204
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:204
+arabe: حَدَّثَنَا أَبُو النَّضْرِ، حَدَّثَنَا الْمَسْعُودِيُّ، عَنْ حَكِيمِ بْنِ جُبَيْرٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنِ ابْنِ الْحَوْتَكِيَّةِ، قَالَ أُتِيَ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ بِطَعَامٍ فَدَعَا إِلَيْهِ رَجُلًا فَقَالَ إِنِّي صَائِمٌ ثُمَّ قَالَ وَأَيُّ الصِّيَامِ تَصُومُ لَوْلَا كَرَاهِيَةُ أَنْ أَزِيدَ أَوْ أَنْقُصَ لَحَدَّثْتُكُمْ بِحَدِيثِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِينَ جَاءَهُ الْأَعْرَابِيُّ بِالْأَرْنَبِ وَلَكِنْ أَرْسِلُوا إِلَى عَمَّارٍ فَلَمَّ
+traduction: {'narrator': 'It was narrated that Ibn al-Hawtakiyyah said:', 'text': "Some food was brought to 'Umar bin al-Khattab and he called a man to join him, but he said, I am fasting.  said: I saw blood on it, but he (the Prophet (ﷺ) said: `Eat it.` (The Bedouin) said: I am fasting. (The Prophet (ﷺ) said: `What fast are you observing?” He said: The beginning and end of the month. He said: “If you want to fast, then fast the thirteenth, fourteenth and fifteenth (of the month).`"}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا أَبُو النَّضْرِ، حَدَّثَنَا الْمَسْعُودِيُّ، عَنْ حَكِيمِ بْنِ جُبَيْرٍ، عَنْ مُوسَى بْنِ طَلْحَةَ، عَنِ ابْنِ الْحَوْتَكِيَّةِ، قَالَ أُتِيَ عُمَرُ بْنُ الْخَطَّابِ رَضِيَ اللَّهُ عَنْهُ بِطَعَامٍ فَدَعَا إِلَيْهِ رَجُلًا فَقَالَ إِنِّي صَائِمٌ ثُمَّ قَالَ وَأَيُّ الصِّيَامِ تَصُومُ لَوْ
+::ZOR//FICHE_AHMAD_204::

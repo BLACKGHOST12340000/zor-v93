@@ -1,0 +1,15 @@
+textid: ahmad:1311
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1311
+arabe: حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيلَ، قَالَ قَالَ قَيْسٌ رَأَيْتُ طَلْحَةَ يَدُهُ شَلَّاءُ وَقَى بِهَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمَ أُحُدٍ‏.‏
+traduction: {'narrator': 'It was narrated that Isma`eel said:', 'text': 'I saw Talhah with his hand paralysed; he had protected the Messenger of Allah (ﷺ) with it on the day of Uhud.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad of Abu Muhammad Talhah bin 'Ubaidullah
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيلَ، قَالَ قَالَ قَيْسٌ رَأَيْتُ طَلْحَةَ يَدُهُ شَلَّاءُ وَقَى بِهَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمَ أُحُدٍ‏.‏
+::ZOR//FICHE_AHMAD_1311::

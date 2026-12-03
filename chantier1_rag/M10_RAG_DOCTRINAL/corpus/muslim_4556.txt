@@ -1,0 +1,15 @@
+textid: muslim:4556
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4556
+arabe: وحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ سِمَاكٍ، عَنْ مُصْعَبِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، قَالَ: أَخَذَ أَبِي مِنَ الْخُمْسِ سَيْفًا، فَأَتَى بِهِ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: «هَبْ لِي هَذَا»، فَأَبَى، فَأَنْزَلَ اللهُ عَزَّ وَجَلَّ: {يَسْأَلُونَكَ عَنِ الْأَنْفَالِ قُلِ الْأَنْفَالُ لِلَّهِ وَالرَّسُولِ} [الأنفال: 1]
+traduction: A hadith has been narrated by Mus'ab b. Sa'd who heard it from his father as saying: My father took a sword from Khums and brought it to the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and said: Grant it to me. He refused. At this Allah revealed (the Qur'anic verse): They ask thee concerning the spoils of war. Say: The spoils of war are for Allah and the Apostle (viii. 1).
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ سِمَاكٍ، عَنْ مُصْعَبِ بْنِ سَعْدٍ، عَنْ أَبِيهِ، قَالَ: أَخَذَ أَبِي مِنَ الْخُمْسِ سَيْفًا، فَأَتَى بِهِ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: «هَبْ لِي هَذَا»، فَأَبَى، فَأَنْزَلَ اللهُ عَزَّ وَجَلَّ: {يَسْأَلُون
+::ZOR//FICHE_MUSLIM_4556::

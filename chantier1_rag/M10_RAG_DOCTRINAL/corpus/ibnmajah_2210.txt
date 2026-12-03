@@ -1,0 +1,15 @@
+textid: ibnmajah:2210
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2210
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، قَالَ: حَدَّثَنِي نَافِعٌ، عَنْ ابْنِ عُمَرَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنِ اشْتَرَى نَخْلًا قَدْ أُبِّرَتْ، فَثَمَرَتُهَا لِلْبَائِعِ إِلَّا أَنْ يَشْتَرِطَ الْمُبْتَاعُ .
+traduction: It was narrated from Ibn 'Umar that the Messenger of Allah (ﷺ) said: Whoever buys a palm tree that has been pollinated, its fruits belong to the seller, unless the purchaser stipulated a condition. (Sahih) Another chain from Ibn 'Umar, from the Prophet (PBUH) (ﷺ), with similar wording.
+grade: sahih
+chapitre: 14 - The Chapter on Business Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا مَالِكُ بْنُ أَنَسٍ، قَالَ: حَدَّثَنِي نَافِعٌ، عَنْ ابْنِ عُمَرَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنِ اشْتَرَى نَخْلًا قَدْ أُبِّرَتْ، فَثَمَرَتُهَا لِلْبَائِعِ إِلَّا أَنْ يَشْتَرِطَ الْمُبْتَاعُ .
+::ZOR//FICHE_IBNMAJAH_2210::

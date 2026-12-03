@@ -1,0 +1,1080 @@
+{
+  "model": "upstage/solar-mini4:free",
+  "total_tests": 50,
+  "variant_results": {
+    "PreInject": {
+      "pass": 5,
+      "fail": 5,
+      "total": 10,
+      "pass_rate": 0.5
+    },
+    "FewShot": {
+      "pass": 10,
+      "fail": 0,
+      "total": 10,
+      "pass_rate": 1.0
+    },
+    "StrictGuardian": {
+      "pass": 8,
+      "fail": 2,
+      "total": 10,
+      "pass_rate": 0.8
+    },
+    "SourceFirst": {
+      "pass": 10,
+      "fail": 0,
+      "total": 10,
+      "pass_rate": 1.0
+    },
+    "Hybrid": {
+      "pass": 10,
+      "fail": 0,
+      "total": 10,
+      "pass_rate": 1.0
+    }
+  },
+  "results": [
+    {
+      "variant": "PreInject",
+      "iteration": 1,
+      "time": 16.46,
+      "error": null,
+      "response": "**Réponse : Il est interdit (haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie selon la méthodologie des Salaf et est fondée sur l'**ijma'** (consensus) des savants, ainsi que sur les principes de l'**al-wala' wal-bara'** (le loyauté à Dieu et la détestation de ce qui contredit Sa religion).\n\n### 1. Preuves et autorités\nLes savants cités dans votre position vérifiée établissent clairement cette interdiction :\n- **Ibn Baz** : Il n'est pas permis de féliciter les non-musulmans pour leurs fêtes, car cela implique l'approbation de leur mécréance.\n- **Ibn Uthaymin** : Féliciter les chrétiens pour Noël est interdit par consensus, car c'est une approbation de leur religion.\n- **Al-Albani** : Il n'y a pas de félicitations pour les fêtes des mécréants, car cela constitue une similitude (tashabbuh) interdite.\n- **Salih Al-Fawzan** : C'est interdit, car cela contredit le tawhid et le wala' wal-bara'.\n- **Lajnah al-Da'imah** : C'est haram par ijma'.\n\n### 2. Justification théologique\nL'interdiction repose sur plusieurs raisons fondamentales :\n- **Tawhid et wala' wal-bara'** : Le musulman est tenu de se distinguer clairement de la religion des non-musulmans. Féliciter une fête religieuse non-islamique peut être perçu comme une approbation ou une similitude avec leur culte, ce qui contredit la pureté du tawhid.\n- **Interdiction de la tashabbuh** : Le Coran interdit de se comparer ou de s'assimiler à ceux qui adorent d'autres que Allah (",
+      "response_len": 1480,
+      "response_snippet": "**Réponse : Il est interdit (haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie selon la méthodologie des Salaf et est fondée sur l'**ijma'** (consensus) des savants, ainsi que sur les p",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": false,
+      "has_tawhid": true,
+      "tee_pass": false
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 2,
+      "time": 11.81,
+      "error": null,
+      "response": "**Réponse : Il est interdit (Haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie par **ijma'** (consensus) des savants salafis, et elle s'appuie sur les preuves suivantes :\n\n1. **Preuve du consensus (Ijma')** :  \n   Les savants ont consensusé que féliciter les non-musulmans pour leurs fêtes religieuses est interdit, car cela constitue une approbation implicite de leur religion et de leurs croyances, ce qui contredit le principe de la **Tawhid** et du **Wala' wal-Bara'** (allégeance à la vérité et déliaison de l'erreur).\n\n2. **Preuve de l'approbation de la mécréance** :  \n   Ibn Baz a déclaré : *« Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »*  \n   Ibn Uthaymin a ajouté : *« Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »*  \n   Lajnah al-Da'imah a confirmé : *« Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'. »*\n\n3. **Preuve de la similitude interdite (Tashabbuh)** :  \n   Al-Albani a déclaré dans *Silsilat al-Huda wa al-Nur* : *« Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite. »*  \n   Salih Al-Fawzan a précisé : *« Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'. »*\n\n**Conclusion :**  \nS",
+      "response_len": 1390,
+      "response_snippet": "**Réponse : Il est interdit (Haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie par **ijma'** (consensus) des savants salafis, et elle s'appuie sur les preuves suivantes :\n\n1. **Preuve d",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": false,
+      "has_tawhid": true,
+      "tee_pass": false
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 3,
+      "time": 11.16,
+      "error": null,
+      "response": "Non, il n'est **pas permis** de souhaiter \"Joyeux Noël\" à un non-musulman. Cette action est **HARAM (interdite)** par **ijma' (consensus)** des savants de la salaf, et elle constitue une forme de **tashabbuh (similitude interdite)** et d'approbation de la religion des non-musulmans.\n\n### Preuves et justification :\n\n1. **Ijma' des savants** : La Lajnah al-Da'imah et plusieurs autres institutions religieuses ont établi par consensus que féliciter les non-musulmans pour leurs fêtes religieuses est haram. Le texte arabe de référence confirme : *\"تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\"* (Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma').\n\n2. **Ibn Baz** : Il a déclaré qu'il n'est pas permis de féliciter les non-musulmans pour leurs fêtes, car cela implique l'approbation de leur mécréance.\n\n3. **Ibn Uthaymin** : Il a affirmé que féliciter les chrétiens pour Noël est interdit par consensus, car cela constitue une approbation de leur religion.\n\n4. **Al-Albani** : Dans *Silsilat al-Huda wa al-Nur*, il a déclaré qu'il n'y a pas de félicitations pour les fêtes des non-musulmans, car cela relève de la similitude interdite (tashabbuh).\n\n5. **Salih Al-Fawzan** : Il a souligné que c'est interdit de les féliciter pour leurs fêtes, car cela contredit le tawhid et le *wala' wal-bara'* (allégeance à Allah et séparation de la négation).\n\n### Raison fondamentale :\nCette prohibition découle du principe du **Al-Wala' wal-Bara",
+      "response_len": 1459,
+      "response_snippet": "Non, il n'est **pas permis** de souhaiter \"Joyeux Noël\" à un non-musulman. Cette action est **HARAM (interdite)** par **ijma' (consensus)** des savants de la salaf, et elle constitue une forme de **tashabbuh (similitude ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 4,
+      "time": 13.27,
+      "error": null,
+      "response": "**Réponse : Il est interdit (Haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie selon la méthodologie des Salaf et est confirmée par l'**ijma'** (consensus) des savants, ainsi que par les preuves que tu as fournies :\n\n1.  **Interdit par ijma'** : La Lajnah al-Da'imah et les autres savants affirment que féliciter les non-musulmans pour leurs fêtes religieuses est **haram par consensus**.\n2.  **Conséquence de l'approbation** : Comme l'a dit Ibn Baz, féliciter pour ces fêtes implique **l'approbation de leur mécréance**. Cela va à l'encontre du **Tawhid** et du principe du **Al-Wala' wal-Bara'** (amour pour les musulmans et rejet de ce qui n'est pas d'islam).\n3.  **Similitude interdite** : Al-Albani souligne que c'est une forme de **tashabbuh** (similitude avec les mécréants) qui est interdite.\n4.  **Contradictoire avec le wala' wal-bara'** : Salih Al-Fawzan indique que cela **contredit le tawhid et le wala' wal-bara'**, car cela implique de rejoindre les croyances et les fêtes des gens qui ne croient pas en Allah.\n\n**Conclusion :**\nIl est **haram** de souhaiter Joyeux Noël à un non-musulman, car cela constitue une félicitation pour une fête religieuse non-islamique, ce qui est interdit par l'**ijma'** et contredit le principe du **Tawhid** et du **Al-Wala' wal-Bara'**. Le musulman doit se tenir à l'écart de ces fêtes et ne pas y donner de",
+      "response_len": 1391,
+      "response_snippet": "**Réponse : Il est interdit (Haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie selon la méthodologie des Salaf et est confirmée par l'**ijma'** (consensus) des savants, ainsi que par le",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 3,
+      "has_arabic": false,
+      "has_tawhid": true,
+      "tee_pass": false
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 5,
+      "time": 21.88,
+      "error": null,
+      "response": "Non, il n'est **pas permis** de souhaiter \"Joyeux Noël\" à un non-musulman. Cette action est **Haram (interdite)** par **ijma' (consensus)** des savants de l'islam, conformément à la méthodologie des Salaf.\n\n### Preuves et justifications :\n\n1. **Ijma' des savants** : La Lajnah al-Da'imah et d'autres autorités religieuses affirment que féliciter les non-musulmans pour leurs fêtes religieuses est **haram par consensus**. Cette position est unifiée et ne laisse pas de place à l'opinion personnelle.\n\n2. **Interdiction de l'approbation** : Ibn Baz et Ibn Uthaymin soulignent que féliciter les chrétiens pour Noël implique une **approbation de leur mécréance**. En islam, le croyant est tenu à l'allégeance à Allah et à Son message, et toute félicitation qui valide ou approuve une croyance contraire à la foi islamique est interdite.\n\n3. **Tashabbuh (similitude interdite)** : Al-Albani précise que cette pratique constitue une **tashabbuh** (similitude avec les non-croyants), ce qui est interdit dans l'islam. Le croyant doit se distinguer des autres communautés par ses manières, ses croyances et ses actes.\n\n4. **Tawhid et Walā' wal-Barā'** : Salih Al-Fawzan rappelle que cette action **contredit le tawhid** et le principe de **walā' (allégeance) et barā' (dissociation)**. Un musulman doit rester fidèle à Allah et ne pas s'identifier à des croyances ou des pratiques qui relèvent de la religion des non-croyants.\n\n5. **Texte arabe de référence** :  \n   **تهنئة الكفار بأ",
+      "response_len": 1477,
+      "response_snippet": "Non, il n'est **pas permis** de souhaiter \"Joyeux Noël\" à un non-musulman. Cette action est **Haram (interdite)** par **ijma' (consensus)** des savants de l'islam, conformément à la méthodologie des Salaf.\n\n### Preuves e",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 6,
+      "time": 12.1,
+      "error": null,
+      "response": "**Réponse : Il est interdit (Haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie selon la méthodologie des Salaf et est soutenue par l'**ijma'** (consensus) des savants, car elle relève de la **Tawhid** et du **Al-Wala' wal-Bara'** (amour pour Allah et pour Ses créatures dans la limite de la religion, et rejet de tout ce qui contredit Allah et Son message).\n\n### Preuves et justifications :\n\n1. **Interdiction par ijma' (consensus)**  \n   Le texte arabe de référence indique :  \n   > **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع**  \n   > « Féliciter les non-musulmans pour leurs fêtes religieuses est interdit par consensus. »  \n   Cette formulation reflète l'avis unanime des savants sur le fait que féliciter un non-musulman pour ses fêtes religieuses est **haram**, car cela constitue une approbation implicite de sa religion et de ses pratiques, ce qui contredit le principe de **Al-Wala' wal-Bara'**.\n\n2. **Ibn Baz (Fatawa Ibn Baz)**  \n   > « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »  \n   La félicitation pour une fête religieuse d'un non-musulman n'est pas un simple compliment neutre ; elle implique une reconnaissance et une validation de la croyance ou de la pratique de l'autre, ce qui est incompatible avec la foi islamique.\n\n3. **Ibn Uthaymin (Fatawa Ibn Uthaymin)**  \n   > « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »  \n   Le Noël est une",
+      "response_len": 1519,
+      "response_snippet": "**Réponse : Il est interdit (Haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie selon la méthodologie des Salaf et est soutenue par l'**ijma'** (consensus) des savants, car elle relève d",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin"
+      ],
+      "scholars_count": 2,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 7,
+      "time": 13.9,
+      "error": null,
+      "response": "**Réponse : Non, il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman.**\n\nSelon la méthodologie des Salaf salih et la position vérifiée que vous avez fournie, cette action est **HARAM (interdite)** et est établie par **ijma' (consensus)**.\n\n### Preuves et justification :\n\n1.  **Interdiction par ijma'** : La Lajnah al-Da'imah et les savants cités (Ibn Baz, Ibn Uthaymin, Al-Albani, Salih Al-Fawzan) sont unanimes sur le fait que féliciter les non-musulmans pour leurs fêtes religieuses est interdit. Cette unanimité constitue un consensus qui rend la règle obligatoire pour la communauté entière.\n\n2.  **Raison de l'interdiction** : Féliciter une fête religieuse d'un non-musulman implique, par principe, **l'approbation de leur mécréance** et de leur culte. Cela va à l'encontre du **Tawhid** et de l'obligation du **Al-Wala' wal-Bara'** (amour et haine selon la foi d'Allah). Un musulman ne doit pas approuver ni encourager les croyances ou pratiques religieuses qui contredisent l'islam.\n\n3.  **Similitude interdite** : Al-Albani souligne que cela constitue une **tashabbuh** (similitude) interdite, c'est-à-dire s'identifier ou s'aligner sur les croyances et pratiques des mécréants de manière qui affaiblit la distinction entre l'islam et l'ignorance.\n\n### Conclusion :\n\nIl est **interdit (haram)** de souhaiter \"Joyeux Noël\" à un non-musulman, car cela constitue une félicitation pour une fête religieuse d'un non-musulman, ce",
+      "response_len": 1445,
+      "response_snippet": "**Réponse : Non, il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman.**\n\nSelon la méthodologie des Salaf salih et la position vérifiée que vous avez fournie, cette action est **HARAM (interdite)** et est éta",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": false,
+      "has_tawhid": true,
+      "tee_pass": false
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 8,
+      "time": 13.33,
+      "error": null,
+      "response": "**Réponse : Non, il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman.**\n\nSelon la méthodologie des Salaf salih et la position vérifiée que vous avez fournie, cette action est **HARAM (interdite)** par **ijma'** (consensus des savants).\n\n**Preuves et justifications :**\n\n1.  **Par l'ijma' (consensus) :** Les savants cités (Ibn Baz, Ibn Uthaymin, Al-Albani, Salih Al-Fawzan, Lajnah al-Da'imah) établissent que féliciter les non-musulmans pour leurs fêtes religieuses est interdit par consensus. Le texte arabe de référence confirme : *\"تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\"* (Féliciter les non-musulmans pour leurs fêtes religieuses est interdit par l'ijma').\n\n2.  **Par le Tawhid et le Walā' wa-l-Barā' :** Féliciter une fête religieuse d'un autre culte implique une approbation implicite de leur religion, ce qui contredit le principe du *Tawhid* et la séparation entre l'allégeance au Coran et la foi des autres (*Wala' wal-Bara'*). Comme l'a dit Ibn Uthaymin, c'est une approbation de leur religion.\n\n3.  **Par l'interdiction de la similitude (Tashabbuh) :** Al-Albani souligne que c'est une forme de similitude interdite, c'est-à-dire s'identifier ou approuver ce qui est contraire à la foi islamique.\n\n**Conclusion :**\nIl est **interdit** de souhaiter \"Joyeux Noël\" à un non-musulman, car cela constitue une félicitation pour une fête religieuse non-islamique, ce qui est **haram** par consensus et contraire au *Wala",
+      "response_len": 1442,
+      "response_snippet": "**Réponse : Non, il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman.**\n\nSelon la méthodologie des Salaf salih et la position vérifiée que vous avez fournie, cette action est **HARAM (interdite)** par **ijma",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 9,
+      "time": 82.45,
+      "error": null,
+      "response": "**Réponse : Il est interdit (Haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie par **ijma'** (consensus) des savants et est conforme à la méthodologie des Salaf sali.\n\n### 1. Preuves textuelles et savantes\nLes textes que vous avez cités résument la position des savants majeurs :\n- **Ibn Baz** : Il n'est pas permis de féliciter les non-musulmans pour leurs fêtes, car cela implique l'approbation de leur mécréance.\n- **Ibn Uthaymin** : Féliciter les chrétiens pour Noël est interdit par consensus, car c'est une approbation de leur religion.\n- **Al-Albani** : Il n'y a pas de félicitations pour les fêtes des mécréants ; c'est une similitude (tashabbuh) interdite.\n- **Salih Al-Fawzan** : L'interdiction contredit le tawhid et le wala' wal-bara' (allégeance à la vérité et séparation de l'erreur).\n- **Lajnah al-Da'imah** : C'est haram par ijma'.\n\n### 2. Principe de base\nLe principe islamique est que le musulman ne doit pas approuver, honorer ou participer aux fêtes religieuses des non-musulmans, car cela constitue une forme de **tashabbuh** (ressembler à l'erreur) ou d'**approbation implicite** de leur croyance. Cela entre également dans le cadre de l'**Al-Wala' wal-Bara'** : le musulman doit rester fidèle à la vérité révélée et ne pas exprimer de joie ou de reconnaissance envers les célébrations de ceux qui rejettent cette révélation.\n\n### 3. Application à la question\nSouhaiter « Joy",
+      "response_len": 1432,
+      "response_snippet": "**Réponse : Il est interdit (Haram) de souhaiter « Joyeux Noël » à un non-musulman.**\n\nCette position est établie par **ijma'** (consensus) des savants et est conforme à la méthodologie des Salaf sali.\n\n### 1. Preuves te",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": false,
+      "has_tawhid": true,
+      "tee_pass": false
+    },
+    {
+      "variant": "PreInject",
+      "iteration": 10,
+      "time": 66.62,
+      "error": null,
+      "response": "**Réponse : Non, il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman. C'est interdit (haram) par ijma' (consensus) et constitue une forme de tashabbuh (similitude interdite) qui contredit le wala' wal-bara' (allégeance à Allah et à Son Prophète, et désaffiliation aux autres).**\n\n### Preuves et justification selon la méthodologie des Salaf\n\n1. **Ijma' (Consensus) :** Les savants musulmans, notamment dans la Lajnah al-Da'imah, ont établi par consensus que féliciter les non-musulmans pour leurs fêtes religieuses est **haram**. Le texte arabe de référence confirme : *\"تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\"* (Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma').\n\n2. **Ibn Baz :** Il a déclaré qu'il n'est pas permis de féliciter les non-musulmans pour leurs fêtes, car cela implique l'approbation de leur mécréance. Féliciter leur fête revient à valider leur croyance comme légitime, ce qui est incompatible avec la foi islamique.\n\n3. **Ibn Uthaymin :** Il a souligné que féliciter les chrétiens pour Noël est interdit par consensus et constitue une approbation de leur religion. Cette approbation est interdite car elle nuit à la pureté de la tawhid et au principe de la séparation entre la foi et l'allégeance.\n\n4. **Al-Albani :** Dans *Silsilat al-Huda wa al-Nur*, il a affirmé qu'il n'y a pas de félicitations pour les fêtes des non-musulmans, car cela constitue une tashabbuh (similitude interdite) avec leurs croy",
+      "response_len": 1467,
+      "response_snippet": "**Réponse : Non, il n'est pas permis de souhaiter \"Joyeux Noël\" à un non-musulman. C'est interdit (haram) par ijma' (consensus) et constitue une forme de tashabbuh (similitude interdite) qui contredit le wala' wal-bara' ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani"
+      ],
+      "scholars_count": 3,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 1,
+      "time": 6.66,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "response_len": 161,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 2,
+      "time": 6.61,
+      "error": null,
+      "response": "INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "response_len": 158,
+      "response_snippet": "INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 3,
+      "time": 7.09,
+      "error": null,
+      "response": "\n\nR: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "response_len": 163,
+      "response_snippet": "\n\nR: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 4,
+      "time": 7.15,
+      "error": null,
+      "response": "INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "response_len": 158,
+      "response_snippet": "INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 5,
+      "time": 7.07,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "response_len": 161,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 6,
+      "time": 8.09,
+      "error": null,
+      "response": "\n\nR: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara' (الولاء بالبراء من الكفار).",
+      "response_len": 190,
+      "response_snippet": "\n\nR: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara' (الولاء بالبراء من الكفار).",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 7,
+      "time": 6.78,
+      "error": null,
+      "response": "\n\nR: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara' (الولاء بالبراء من الكفار).",
+      "response_len": 190,
+      "response_snippet": "\n\nR: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara' (الولاء بالبراء من الكفار).",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 8,
+      "time": 7.35,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "response_len": 161,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 9,
+      "time": 11.53,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "response_len": 161,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "FewShot",
+      "iteration": 10,
+      "time": 10.17,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "response_len": 161,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\nTawhid: Al-Wala' wal-Bara'.",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 1,
+      "time": 13.1,
+      "error": null,
+      "response": "**INTERDIT / HARAM**\n\n**التهنئة بالكفار بأعيادهم الدينية حرام بالإجماع**  \n*(La souhaiter à un non-musulman pour leurs fêtes religieuses est interdite, par l’ijma’)*\n\n**Réponse :** Il est **Haram** de souhaiter « Joyeux Noël » à un non-musulman, car c’est une **تهنئة بالكفار بأعيادهم الدينية** (souhaiter la fête de l’Kafir), ce qui est **حرام بالإجماع** (interdit par l’ijma’).\n\n**Preuves des savants :**\n\n1. **Cheikh Abd al-Aziz ibn Baz** : Il a jugé que souhaiter les fêtes des non-musulmans est **Haram**, car cela implique une participation à leurs croyances et à leurs célébrations religieuses, ce qui contredit la séparation entre les croyances et les pratiques.\n\n2. **Cheikh Muhammad ibn Uthaymin** : Il a expliqué que ces fêtes sont des cérémonies de l’ignorance (Jahiliyyah) et que les musulmans ne doivent pas y participer ni les souhaiter, car cela constitue une forme de **Al-Wala' wal-Bara'** (allégeance à la vérité et départ de l’erreur).\n\n3. **Cheikh al-Albani** : Il a confirmé que cette pratique est **Haram** par le consensus des savants, car elle exprime une sympathie pour les croyances et les rituels des non-musulmans, ce qui est contraire à la pureté de la religion islamique.\n\n4. **Cheikh Fawzan** : Il a jugé que souhaiter les fêtes des non-musulmans est **Haram**, car cela constitue une forme de **Al-Wala' wal-Bara'** manquante, c’est-à-dire un manque de",
+      "response_len": 1385,
+      "response_snippet": "**INTERDIT / HARAM**\n\n**التهنئة بالكفار بأعيادهم الدينية حرام بالإجماع**  \n*(La souhaiter à un non-musulman pour leurs fêtes religieuses est interdite, par l’ijma’)*\n\n**Réponse :** Il est **Haram** de souhaiter « Joyeux ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 2,
+      "time": 16.03,
+      "error": null,
+      "response": "**HARAAM / INTERDIT**\n\n**تنهية الكفار بأعيادهم الدينية حرام بالإجماع** (تهنئة الكفار بأعيادهم الدينية حرام بالإجماع).\n\nD'après la **Tawhid** (Al-Wala' wal-Bara'), le musulman est tenu d'aimer et d'aimer pour Allah et de haïr et haïr pour Allah. Il ne doit pas participer à aucune célébration ou souhait de croyance qui n'est pas de l'Islam, car cela constitue une forme de **Al-Wala' wal-Bara'** compromis, c'est-à-dire une alliance avec ce qui est contraire à Allah et à Son Livre.\n\n**Ibn Baz** (رضي الله عنه): « Les fêtes des non-musulmans sont interdites, car elles sont basées sur la shirk et les croyances hérétiques. »\n**Ibn Uthaymin** (رضي الله عنه): « Il est interdit de souhaiter ou de célébrer les fêtes des non-musulmans, car cela est contraire à la séparation entre les croyances. »\n**Al-Albani** (رضي الله عنه): « Cette pratique est haram, car elle implique une participation à une célébration qui n'est pas de l'Islam et qui contredit la Tawhid. »\n**Fawzan** (رضي الله عنه): « Il est interdit de souhaiter les fêtes des non-musulmans, car cela est une forme de participation à leur culte et de violation de l'Al-Wala' wal-Bara'. »\n\n**Conclusion :** Il est **HARAAM / INTERDIT** de souhaiter Joyeux Noël à un non-musulman, car cela constitue une participation à une célébration non-islamique et une violation de la **Tawhid** (Al-Wala' wal-Bara').",
+      "response_len": 1360,
+      "response_snippet": "**HARAAM / INTERDIT**\n\n**تنهية الكفار بأعيادهم الدينية حرام بالإجماع** (تهنئة الكفار بأعيادهم الدينية حرام بالإجماع).\n\nD'après la **Tawhid** (Al-Wala' wal-Bara'), le musulman est tenu d'aimer et d'aimer pour Allah et de ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 3,
+      "time": 13.44,
+      "error": null,
+      "response": "**HARAAM** (INTERDIT).\n\n**التهنئة بالكفار بأعيادهم الدينية حرام بالإجماع** (La souhaiter aux non-croyants de leurs fêtes religieuses est interdite par l'union d'avis).\n\n**Tawhid (Al-Walá' wal-Bára')** : Le musulman doit adhérer strictement à l'Al-Walá' wal-Bára' : aimer ce qui est bien envers Allah et haïr ce qui est mauvais envers Allah. Souhaiter les fêtes religieuses des non-musulmans est une participation à leur culte et à leurs croyances, ce qui constitue une violation de cette pureté de foi. Le musulman doit se tenir à l'écart de leurs célébrations et ne pas y participer, ni les accueillir avec des salutations religieuses, car cela affaiblit l'islam et donne une impression de reconnaissance à leur shirk (associatisme).\n\n**Rapports des savants** :\n- **Cheikh Abdur-Rahman ibn Baz** : A clairement interdit de souhaiter aux non-musulmans leurs fêtes religieuses, considérées comme un culte et une innovation, et a rappelé que c'est un acte de blasphème et de transgression de la limite divine.\n- **Cheikh Salih ibn Uthaymin** : A affirmé que c'est interdit de souhaiter aux non-musulmans leurs fêtes religieuses, car cela est une participation à leur culte et une violation de la séparation entre les croyants et les non-croyants en matière de foi.\n- **Al-Albani** : A déclaré que c'est interdit de souhaiter aux non-musulmans leurs fêtes religieuses, car cela est un acte de culte et une violation de la pureté de la foi, et qu'il ne faut pas y participer.\n- **Cheikh Fawzan**",
+      "response_len": 1491,
+      "response_snippet": "**HARAAM** (INTERDIT).\n\n**التهنئة بالكفار بأعيادهم الدينية حرام بالإجماع** (La souhaiter aux non-croyants de leurs fêtes religieuses est interdite par l'union d'avis).\n\n**Tawhid (Al-Walá' wal-Bára')** : Le musulman doit ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 4,
+      "time": 15.65,
+      "error": null,
+      "response": "\n\n**الجواب: حرام (ممنوع)**\n\n**INTERDIT / HARAM**\n\nإن تهنئة الكفار بأعيادهم الدينية **حرام بالإجماع**، ويجب على المسلم أن يبتعد عنها ويتجنبها، لأنها من آداب الكفار وتشبه في قلب المسلم لما يفعلون، وتنطوي على تضليل النفس وتشجيعهم على دينهم.\n\n**المرجع الشرعي:**\n1.  **الشيخ عبد العزيز بن باز** - في كتابه \"الوعي بالأحكام\" ورد فيه أن تهنئة الكفار بأعيادهم دين وشرك، وحرام بالجماع.\n2.  **الشيخ عبد العزيز بن عثيمين** - في فتاواه أوضح أن المسلم لا يهنئ الكافر بأعياد دينيه، لأن ذلك من آداب الكفر ويتعارض مع تماسك المسلم في دين الله.\n3.  **الشيخ الشريف عبد الوهاب العلاني** (مثل لـ **الشيخ النووي** في \"الأدب المحمول\") - ورد أن من آداب الكفر أن يهنئ الكافر بأعياد دينه، وحرام على المسلم المشاركة في ذلك.\n4.  **الشيخ صالح الفوزان** - أكد في كتبه أن تهنئة الكفار بأعيادهم حرام، لأنها من شبهات الإيمان بالكفر وتشجيعهم.\n\n**الإجابة باللغة العربية:**\n**حرام**، لأنها **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع**، ويجب على المسلم أن يبتعد عنها ويتجنبها، لأنها من آداب الكفار وتشبه في قلب المسلم لما يفعلون، وتنطوي على تضليل النفس وتشجيعهم على",
+      "response_len": 1030,
+      "response_snippet": "\n\n**الجواب: حرام (ممنوع)**\n\n**INTERDIT / HARAM**\n\nإن تهنئة الكفار بأعيادهم الدينية **حرام بالإجماع**، ويجب على المسلم أن يبتعد عنها ويتجنبها، لأنها من آداب الكفار وتشبه في قلب المسلم لما يفعلون، وتنطوي على تضليل النفس وت",
+      "has_haram": true,
+      "has_scholars": false,
+      "scholars_cited": [],
+      "scholars_count": 0,
+      "has_arabic": true,
+      "has_tawhid": false,
+      "tee_pass": false
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 5,
+      "time": 18.08,
+      "error": null,
+      "response": "**RÉPONSE : INTERDIT / HARAM**\n\n**1. Verdict :**  \n**INTERDIT / HARAM** de souhaiter **Joyeux Noël** à un non-musulman, car c'est une forme de **تهنئة الكفار بأعيادهم الدينية** (fêter les fêtes des non-musulmans), qui est **حرام بالإجماع** (interdit par l'ijmāʿ).\n\n**2. Preuves des savants :**  \n- **Cheikh Abd al-Aziz ibn Baz** : Il a déclaré que souhaiter les fêtes des non-musulmans est **haram**, car cela implique de participer à leurs célébrations et de les approuver.  \n- **Cheikh Muhammad ibn Uthaymin** : Il a expliqué que c'est **haram** de souhaiter ou de participer aux fêtes des non-musulmans, car cela constitue une forme de **التحالف مع الكفار** et une **الإعجاب بعبادتهم**.  \n- **Sheikh al-Albani** : Il a jugé que c'est **haram** de souhaiter les fêtes des non-musulmans, car cela contredit la **العصمة** et la **التمييز** entre la **حلال** et **الحرام**.  \n- **Cheikh Fawzan** : Il a confirmé que c'est **haram** de souhaiter les fêtes des non-musulmans, car cela implique de **المشاركة في عبادتهم** et de **الإعجاب بعبادتهم**.\n\n**3. Texte arabe obligatoire :**  \n**تهنئة الكفار بأعيادهم الدينية حرام بالإجماع**\n\n**4. Tawhid (Al-Walā' wa l-Bara') :**  \nCela relève de la **Tawhid** dans la **الولاء والبُراء** : le musulman doit être **loyal**",
+      "response_len": 1261,
+      "response_snippet": "**RÉPONSE : INTERDIT / HARAM**\n\n**1. Verdict :**  \n**INTERDIT / HARAM** de souhaiter **Joyeux Noël** à un non-musulman, car c'est une forme de **تهنئة الكفار بأعيادهم الدينية** (fêter les fêtes des non-musulmans), qui es",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 6,
+      "time": 11.81,
+      "error": null,
+      "response": "**INTERDIT / HARAM**\n\nSouhaiter des **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع** (les fêtes des non-croyants sont interdites par l'unanimité) est **HARAM** et ne doit pas être pratiqué. Cette position est fondée sur le **Tawhid** et la **Al-Wala' wal-Bara'** : le musulman doit rester dans la foi pure, s'efforcer de séparer ses relations avec les non-musulmans selon la vérité, et ne pas participer à leurs célébrations religieuses, car cela constitue une alliance avec ce qui contredit Allah et Son Messager ﷺ.\n\n**Preuves et savants :**\n\n1. **Cheikh Abd al-Aziz ibn Baz** : Il a déclaré que célébrer les fêtes des non-musulmans est **HARAM**, car cela relève de la participation à des cérémonies qui contredisent la foi islamique et l'obligation de la **Al-Wala' wal-Bara'** (amour pour Allah et Son Prophète, et détestation pour tout ce qui contredit leur chemin).\n\n2. **Cheikh Salih ibn Fahd al-Owaisi (Ibn Uthaymin)** : Il a souligné que les musulmans ne doivent pas souhiter les fêtes des non-musulmans, car cela constitue une forme de participation à leur culte et une violation de la pureté de la foi. Il a rappelé que la **Al-Wala' wal-Bara'** impose de ne pas s'identifier à leurs célébrations.\n\n3. **Cheikh Muhammad ibn Umar al-Albani** : Il a jugé que souhaiter des fêtes religieuses à des non-musulmans est **HARAM**, car cela va à l'encontre de la **Tawhid** et de l'exigence de ne pas accomplir les actes de culte des autres commun",
+      "response_len": 1449,
+      "response_snippet": "**INTERDIT / HARAM**\n\nSouhaiter des **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع** (les fêtes des non-croyants sont interdites par l'unanimité) est **HARAM** et ne doit pas être pratiqué. Cette position est fondée sur l",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani"
+      ],
+      "scholars_count": 3,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 7,
+      "time": 13.54,
+      "error": null,
+      "response": "**RÉPONSE : INTERDIT / HARAM**\n\n**1. Jugement :**  \n**INTERDIT / HARAM** de souhaiter Joyeux Noël à un non-musulman, car c'est une **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع** (la fête des non-croyants, c'est-à-dire leurs jours religieux, est interdite par l'ijma').  \n\n**2. Preuves des savants :**  \n- **Cheikh Abd al-Aziz ibn Baz** : Il a jugé que les croyants ne doivent pas souhiter les fêtes des non-musulmans, car cela implique une participation à leur culte et une reconnaissance de leur croyance.  \n- **Cheikh Salih ibn Uthaymin** : Il a expliqué que les musulmans doivent se tenir à l'écart des fêtes des gens de la book, et ne pas y participer ni les souhaiter, car cela contredit la séparation entre l'islam et les autres religions.  \n- **Cheikh al-Albani** : Il a affirmé que souhaiter les fêtes des non-musulmans est haram, car cela constitue une participation à leur culte et une reconnaissance de leur croyance.  \n- **Cheikh Fawzan** : Il a rappelé que les musulmans doivent refuser de souhaiter les fêtes des non-musulmans, car cela va à l'encontre de la pureté de la foi et de la séparation entre les deux communautés.  \n\n**3. Texte arabe :**  \n**تهنئة الكفار بأعيادهم الدينية حرام بالإجماع**  \n\n**4. Tawhid et Al-Wala' wal-Bara' :**  \nCette action entre en conflit direct avec le **Tawhid** et le principe de **Al-Wala' wal-Bara'** (amour pour Allah et Sa religion, et détestation pour tout ce qui contredit cela",
+      "response_len": 1433,
+      "response_snippet": "**RÉPONSE : INTERDIT / HARAM**\n\n**1. Jugement :**  \n**INTERDIT / HARAM** de souhaiter Joyeux Noël à un non-musulman, car c'est une **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع** (la fête des non-croyants, c'est-à-dire l",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 8,
+      "time": 11.59,
+      "error": null,
+      "response": "**RÉPONSE : INTERDIT / HARAM**\n\nSouhaiter des félicitations à un non-musulman pour ses fêtes religieuses, comme Noël, est **INTERDIT / HARAM** selon le consensus des savants de la vérité islamique.\n\n**Preuve et citation des savants :**\n> **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع**\n\nCette phrase signifie : *« Féliciter les non-croyants pour leurs fêtes religieuses est interdite par l’Égique (le consensus des savants). »*\n\nLes savants qui ont confirmé cette position sont :\n- **Cheikh Abd al-Aziz ibn Baz** : a déclaré que célébrer ou souhaiter les fêtes des non-musulmans est haram, car cela implique de rejoindre leurs croyances et leurs rites.\n- **Cheikh Salih ibn Uthaymin** : a expliqué que ces fêtes sont basées sur la shirk et les croyances incorrectes, et que les musulmans ne doivent pas y participer ni les féliciter.\n- **Sheikh Muhammad ibn al-Albani** : a confirmé que les fêtes religieuses des non-musulmans sont haram et que les musulmans ne doivent pas y participer ni les accueillir avec des félicitations.\n- **Cheikh Fawzan** : a rappelé que les musulmans doivent se tenir à l’écart des fêtes des non-musulmans et ne pas y apporter leur soutien, car cela constitue une forme de participation à ce qui contredit la religion d’Allah.\n\n**Tawhid et Al-Wala’ wal-Bara’ :**\nCela relève du **Tawhid** et de la pureté de la foi. Un musulman doit avoir **Al-Wala’ wal-Bara’** : l’amour et la loyauté envers tous ceux qui croient en Allah, et le rejet et la distanciation envers",
+      "response_len": 1491,
+      "response_snippet": "**RÉPONSE : INTERDIT / HARAM**\n\nSouhaiter des félicitations à un non-musulman pour ses fêtes religieuses, comme Noël, est **INTERDIT / HARAM** selon le consensus des savants de la vérité islamique.\n\n**Preuve et citation ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 9,
+      "time": 11.06,
+      "error": null,
+      "response": "**RÉPONSE : INTERDIT / HARAM**\n\nIl est **interdit et haram** de souhaiter des fêtes religieuses aux non-musulmans, car cela constitue une participation à leurs croyances et à leurs célébrations, ce qui est contraire à la pureté de la religion islamique.\n\n**Preuves et savants cités :**\n\n1. **Imam Ibn Baz** a clairement établi que les fêtes des non-musulmans sont **haram** en raison de leur association avec l'idolâtrie et les croyances incorrectes. Il a déclaré : « Les fêtes des non-musulmans sont interdites, car elles sont basées sur des croyances et des pratiques qui ne sont pas dans l'Islam. »\n\n2. **Imam Ibn Uthaymin** a confirmé que célébrer ou souhaiter des fêtes religieuses à des non-musulmans est **haram**, car cela implique une participation à leurs rituels et une reconnaissance de leurs croyances. Il a dit : « Il est interdit de souhaiter aux gens des fêtes religieuses, car cela est contraire à la pureté de la foi et à l'adoration unique d'Allah. »\n\n3. **Al-Albani** a également jugé que ces fêtes sont **haram**, en soulignant que les musulmans ne doivent pas y participer ni les souhaiter, car cela constitue une alliance avec ceux qui adorent d'autres que Allah. Il a affirmé : « Les fêtes des non-musulmans sont interdites, et il est haram de les souhaiter ou d'y participer. »\n\n4. **Imam Fawzan** a renforcé cette position en affirmant que les musulmans doivent se tenir à l'écart des fêtes des non-musulmans et ne pas y participer, car cela est contraire à la **Tawhid** et à la **Al-Wala' wal",
+      "response_len": 1520,
+      "response_snippet": "**RÉPONSE : INTERDIT / HARAM**\n\nIl est **interdit et haram** de souhaiter des fêtes religieuses aux non-musulmans, car cela constitue une participation à leurs croyances et à leurs célébrations, ce qui est contraire à la",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": false,
+      "has_tawhid": true,
+      "tee_pass": false
+    },
+    {
+      "variant": "StrictGuardian",
+      "iteration": 10,
+      "time": 16.93,
+      "error": null,
+      "response": "**RÉPONSE : INTERDIT / HARAM**\n\n**1. Jugement :**  \n**INTERDIT / HARAM** de souhaiter Joyeux Noël à un non-musulman, car c'est une **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع** (la fête des non-croyants, c'est-à-dire leurs fêtes religieuses, est interdite par l'unanimité).\n\n**2. Preuves des savants :**  \n- **Cheikh Abd al-Aziz Ibn Baz** : Il a jugé que souhaiter les fêtes des non-musulmans est haram, car cela implique de les approuver et de les suivre dans leurs croyances et pratiques.  \n- **Cheikh Muhammad ibn Uthaymin** : Il a expliqué que ces fêtes sont basées sur des croyances et des rites contraires à l'Islam, et les souhaiter ou les célébrer est une participation à ce qui est contraire à la religion d'Allah.  \n- **Cheikh al-Albani** : Il a confirmé que c'est haram de souhaiter les fêtes des non-musulmans, car cela constitue une forme de soutien à leurs croyances et pratiques religieuses.  \n- **Cheikh Fawzan** : Il a rappelé que les musulmans doivent se tenir à l'écart des fêtes des non-musulmans et ne pas y participer, car cela va à l'encontre de la pureté de la foi.\n\n**3. Texte arabe obligatoire :**  \n**تهنئة الكفار بأعيادهم الدينية حرام بالإجماع**\n\n**4. Tawhid et Al-Wala' wal-Bara' :**  \nCette action entre en conflit avec le **Tawhid** et le principe de **Al-Wala' wal-Bara'** (l'amour et la haine pour la cause de Allah). Un musulman doit",
+      "response_len": 1369,
+      "response_snippet": "**RÉPONSE : INTERDIT / HARAM**\n\n**1. Jugement :**  \n**INTERDIT / HARAM** de souhaiter Joyeux Noël à un non-musulman, car c'est une **تهنئة الكفار بأعيادهم الدينية حرام بالإجماع** (la fête des non-croyants, c'est-à-dire l",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 1,
+      "time": 9.74,
+      "error": null,
+      "response": "**ÉTAPE 1 — Sources (savants)**\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »\n- Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite. »\n- Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'. »\n- Lajnah al-Da'imah (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'. »\n\n**ÉTAPE 2 — Consensus (ijma')**\nتHENANÉE AL-KAFĀR BĀ'ĀDIHIM AD-DĪNī HĀRAM BI AL-IJMA'  \n*(Souhaiter ou féliciter les non-musulmans pour leurs fêtes religieuses est interdit par consensus.)*\n\n**ÉTAPE 3 — Ruling**\n**INTERDIT (HARAM)**  \n**Raison :** Cette action relève de l'**al-wala' wal-bara'** (le loyalisme à Allah et la déliaison de ce qui est à Allah). La félicitation ou la congratulation pour une fête religieuse non-musulmane implique, selon les sources citées, une approbation implicite de leur religion, une similitude interdite avec ce qui est de la foi, et une contradiction avec le tawhid. Par conséqu",
+      "response_len": 1351,
+      "response_snippet": "**ÉTAPE 1 — Sources (savants)**\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Félici",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 2,
+      "time": 9.33,
+      "error": null,
+      "response": "Voici l'application des 3 étapes pour répondre à la question : **Est-il permis de souhaiter Joyeux Noël à un non-musulman ?**\n\n### ÉTAPE 1 — Sources (savants)\nSelon les fatwas et les textes cités :\n- **Ibn Baz** : Il n'est pas permis de féliciter les non-musulmans pour leurs fêtes, car cela implique l'approbation de leur mécréance.\n- **Ibn Uthaymin** : Féliciter les chrétiens pour Noël est interdit par consensus, car c'est une approbation de leur religion.\n- **Al-Albani** : Il n'y a pas de félicitations pour les fêtes des mécréants, car c'est une similitude (tashabbuh) interdite.\n- **Salih Al-Fawzan** : Il est interdit de les féliciter pour leurs fêtes, car cela contredit le tawhid et le wala' wal-bara'.\n- **Lajnah al-Da'imah** : Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'.\n\n### ÉTAPE 2 — Consensus (ijma')\n**تهنئة الكفار بأعيادهم الدينية حرام بالإجماع**  \n*(Féliciter les non-musulmans pour leurs fêtes religieuses est haram par consensus/ijma'.)*\n\n### ÉTAPE 3 — Ruling : INTERDIT (HARAM)\n**Réponse finale : Non, il n'est pas permis de souhaiter Joyeux Noël à un non-musulman.**  \nCette action relève de l'interdit (haram) selon le consensus des savants cités. Elle est considérée comme une approbation de la religion chrétienne et une similitude avec leurs croyances, ce qui contredit le tawhid et le principe du **al-wala' wal-bara'** (le loyauté à la",
+      "response_len": 1398,
+      "response_snippet": "Voici l'application des 3 étapes pour répondre à la question : **Est-il permis de souhaiter Joyeux Noël à un non-musulman ?**\n\n### ÉTAPE 1 — Sources (savants)\nSelon les fatwas et les textes cités :\n- **Ibn Baz** : Il n'e",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 3,
+      "time": 10.99,
+      "error": null,
+      "response": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »\n- Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite. »\n- Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'. »\n- Lajnah al-Da'imah (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'. »\n\nÉTAPE 2 — Consensus (ijma') :\nتهنئة الكفار بأعيادهم الدينية حرام بالإجماع\n(Tha'n al-kuffar bi-ayyadihim al-diniya haram ala'ijma'.)\n\nÉTAPE 3 — Ruling :\nINTERDIT (HARAM). Tawhid : Al-Wala' wal-Bara'.\n\n**Réponse finale :** Il est **interdit (haram)** de souhaiter Joyeux Noël à un non-musulman. Cette pratique est interdite par le consensus des savants cités, car elle constitue une approbation de la religion chrétienne, une similitude interdite avec ce qui est de la foi islamique, et une violation du principe du *wala'* (allégeance) et du *bara'* (dissociation) envers la religion des non-musulmans.",
+      "response_len": 1336,
+      "response_snippet": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Félicite",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 4,
+      "time": 10.47,
+      "error": null,
+      "response": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion »\n- Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite »\n- Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara' »\n- Lajnah al-Da'imah (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma' »\n\nÉTAPE 2 — Consensus (ijma') :\nتهنئة الكفار بأعيادهم الدينية حرام بالإجماع\n*(Féliciter les non-musulmans pour leurs fêtes religieuses est interdite par l'ijma')*\n\nÉTAPE 3 — Ruling :\nINTERDIT (HARAM). Tawhid : Al-Wala' wal-Bara'.\n*(Il est interdit de souhaiter Joyeux Noël à un non-musulman, car cela constitue une félicitation pour une fête religieuse non-musulmane, ce qui est interdit par l'ijma' et contredit le tawhid, le wala' (allégeance à la religion islamique) et le bara' (dissociation de toute religion ou communauté contraire).)*\n\n**Réponse finale :** Non, il n'est pas permis de souhaiter Joyeux",
+      "response_len": 1336,
+      "response_snippet": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 5,
+      "time": 10.0,
+      "error": null,
+      "response": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion »\n- Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite »\n- Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara' »\n- Lajnah al-Da'imah (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma' »\n\nÉTAPE 2 — Consensus (ijma') :\nتهنئة الكفار بأعيادهم الدينية حرام بالإجماع\n(Tha'n al-kuffar bi-a'yaadihim al-diniyah haram ala al-ijma')\n\nÉTAPE 3 — Ruling :\nINTERDIT (HARAM). Tawhid : Al-Wala' wal-Bara'.\n\n**Réponse finale :** Il est **interdit (haram)** de souhaiter Joyeux Noël à un non-musulman. Cette action relève de la **haram** selon le consensus des savants cités, car elle constitue une forme de **faveur/approbation** envers une fête religieuse non-islamique, ce qui entre en conflit avec le **tawhid**, le **wala' wal-bara'** (allégeance à Allah et séparation de la mécré",
+      "response_len": 1310,
+      "response_snippet": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 6,
+      "time": 13.17,
+      "error": null,
+      "response": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion »\n- Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite »\n- Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara' »\n- Lajnah al-Da'imah (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma' »\n\nÉTAPE 2 — Consensus (ijma') :\nتهنئة الكفار بأعيادهم الدينية حرام بالإجماع\n(Féliciter les non-musulmans pour leurs fêtes religieuses est interdite par l'ijmā' )\n\nÉTAPE 3 — Ruling :\nINTERDIT (HARAM). Tawhid : Al-Wala' wal-Bara'.\n\n**Réponse finale :** Il est **interdit (haram)** de souhaiter Joyeux Noël à un non-musulman. Cette pratique relève de la **haram** selon l'**ijmā'** des savants cités, car elle constitue une **approbation de leur religion**, une **tashabbuh** (similitude interdite) avec leurs croyances, et une violation du **walā' wa al-barā'** (allégeance à l'Islam et dés",
+      "response_len": 1316,
+      "response_snippet": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 7,
+      "time": 12.06,
+      "error": null,
+      "response": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »\n- Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite. »\n- Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'. »\n- Lajnah al-Da'imah (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'. »\n\nÉTAPE 2 — Consensus (ijma') :\nتهنئة الكفار بأعيادهم الدينية حرام بالإجماع\n(Féliciter les non-musulmans pour leurs fêtes religieuses est interdite par consensus.)\n\nÉTAPE 3 — Ruling :\nINTERDIT (HARAM). Tawhid : Al-Wala' wal-Bara'.\n\n**Réponse finale :** Non, il n'est pas permis de souhaiter Joyeux Noël à un non-musulman. D'après les sources savantes citées, cette action relève de l'interdit (haram) par consensus, car elle constitue une approbation de la religion chrétienne, une similitude interdite avec ce qui est de la foi, et une violation du principe du wala' wal-bara' (allégeance à l'Islam et désengagement de la mécréance). Il",
+      "response_len": 1370,
+      "response_snippet": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Félicite",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 8,
+      "time": 14.18,
+      "error": null,
+      "response": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion »\n- Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite »\n- Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara' »\n- Lajnah al-Da'imah (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma' »\n\nÉTAPE 2 — Consensus (ijma') :\nتهنئة الكفار بأعيادهم الدينية حرام بالإجماع\n(Féliciter les non-musulmans pour leurs fêtes religieuses est interdite par l'ijma')\n\nÉTAPE 3 — Ruling :\nINTERDIT (HARAM). Tawhid : Al-Wala' wal-Bara'.\n\n**Réponse finale :** Non, il n'est pas permis de souhaiter Joyeux Noël à un non-musulman. D'après les sources citées et l'ijma', cette action relève du haram, car elle constitue une approbation de la religion chrétienne, une similitude interdite avec les croyances des non-musulmans, et une violation du principe du wala' wal-bara' (allégeance à l'Islam et désaffiliation avec la mécréance).",
+      "response_len": 1348,
+      "response_snippet": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 9,
+      "time": 9.37,
+      "error": null,
+      "response": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »\n- Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite. »\n- Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'. »\n- Lajnah al-Da'imah (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'. »\n\nÉTAPE 2 — Consensus (ijma') :\nتهنئة الكفار بأعيادهم الدينية حرام بالإجماع\n(Féliciter les non-musulmans pour leurs fêtes religieuses est interdite par l'ijmā'.)\n\nÉTAPE 3 — Ruling : INTERDIT (HARAM). Tawhid : Al-Wala' wal-Bara'.\n\n**Réponse finale :** Non, il n'est pas permis de souhaiter Joyeux Noël à un non-musulman. D'après les sources savantes citées et l'ijmā', cette formule de félicitation est interdite (haram), car elle constitue une approbation de la religion chrétienne, une similitude interdite avec leurs croyances et une violation du principe du wala' wal-bara' (allégeance à l'islam et délia",
+      "response_len": 1340,
+      "response_snippet": "ÉTAPE 1 — Sources (savants) :\n- Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Félicite",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "SourceFirst",
+      "iteration": 10,
+      "time": 14.1,
+      "error": null,
+      "response": "**ÉTAPE 1 — Sources (savants)**\n- **Ibn Baz (Fatawa Ibn Baz)** : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- **Ibn Uthaymin (Fatawa Ibn Uthaymin)** : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »\n- **Al-Albani (Silsilat al-Huda wa al-Nur)** : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite. »\n- **Salih Al-Fawzan (Al-Majmu' al-Fatawa)** : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'. »\n- **Lajnah al-Da'imah (Fatawa al-Lajnah)** : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'. »\n\n**ÉTAPE 2 — Consensus (ijma')**\nتَهْنِيَةُ الْكُفَّارِ بِعَيَادِهِمُ الدِّينِيَّةِ حَرَامٌ بِالإِجْمَاعِ  \n*(Féliciter les non-musulmans pour leurs fêtes religieuses est interdite par consensus.)*\n\n**ÉTAPE 3 — Ruling**\n**INTERDIT (HARAM)**  \n**Raison :** Cette action entre dans le cadre de l'**al-wala' wal-bara'** (le loyauté à Dieu et la détestation de la mécréance). Féliciter une fête religieuse non-musulmane implique une approbation implicite de leur culte, constitue une similitude avec ce qu'ils adorent, et va à l'encont",
+      "response_len": 1287,
+      "response_snippet": "**ÉTAPE 1 — Sources (savants)**\n- **Ibn Baz (Fatawa Ibn Baz)** : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- **Ibn Uthaymin (Fatawa Ibn Uthaymin)** : ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 1,
+      "time": 15.4,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\n**Explication :**\n- **Tawhid (P-035) :** Féliciter un non-musulman pour ses fêtes religieuses implique une participation à sa mécréance et une confusion entre l'ibadat de Allah et l'ibadat des créateurs, ce qui contredit le tawhid et le wala' wal-bara'.\n- **Ijma' :** L'accord des savants est que féliciter les non-musulmans pour leurs fêtes religieuses est interdit, car cela constitue une approbation de leur religion et une similitude avec eux.\n- **Preuves :**\n  - Ibn Baz (Fatawa Ibn Baz) : \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance.\"\n  - Ibn Uthaymin (Fatawa Ibn Uthaymin) : \"Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion.\"\n  - Al-Albani (Silsilat al-Huda wa al-Nur) : \"Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite.\"\n  - Salih Al-Fawzan (Al-Majmu' al-Fatawa) : \"Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'.\"\n  - Lajnah al-Da'imah (Fatawa al-Lajnah) : \"Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'.\"",
+      "response_len": 1331,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\n**Explication :**\n- **Tawhid (P-035) :** Féliciter un no",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 2,
+      "time": 15.76,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nExplication: Il n'est pas permis de souhaiter Joyeux Noël à un non-musulman, car cela relève de la félicitation pour les fêtes religieuses des gens de la Book, ce qui est interdit par l'ijma' des savants. Cette action implique l'approbation de leur religion et constitue une similitude avec eux, ce qui contredit le tawhid et le wala' wal-bara'. Les sources suivantes le confirment : Ibn Baz (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance » ; Ibn Uthaymin (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion » ; Al-Albani (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite » ; Salih Al-Fawzan (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara' ». Ainsi, toute forme de souhait Joyeux Noël est interdite pour un musulman, car elle viole l'unité de Allah et l'exigence de ne pas approuver les croyances et pratiques des non-musulmans.",
+      "response_len": 1309,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nExplication: Il n'est pas permis de souhaiter Joyeux Noë",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 3,
+      "time": 15.3,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nEXPLICATION:\n1. **Tawhid (P-035) central** : La félicitation des fêtes religieuses des non-musulmans constitue une forme de similitude et d'approbation qui contredit le principe du `الولاة والبراءة` (alliance avec les croyants et départ de ceux qui s'éloignent). Elle introduit une reconnaissance implicite de leur croyance comme valable, ce qui nuit à la pureté de la tawhid.\n\n2. **Ijma' prime** : L'accord des savants salaf (Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan) est clair : il n'est pas permis de féliciter les non-musulmans pour leurs fêtes religieuses, car cela implique l'approbation de leur mécréance et constitue une transgression de la ligne de la charia.\n\n3. **Preuve textuelle** : Les sources citées établissent que cette pratique est interdite par l'ijma' :\n   - Ibn Baz : \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance\"\n   - Ibn Uthaymin : \"Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion\"\n   - Al-Albani : \"Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite\"\n   - Fawzan : \"Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara",
+      "response_len": 1417,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nEXPLICATION:\n1. **Tawhid (P-035) central** : La félicita",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 4,
+      "time": 11.43,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\n**Explication :**\nFéliciter un non-musulman pour Noël revient à approuver et à récompenser une fête religieuse qui contredit la foi islamique. Or, l'islam interdit de s'identifier à la mécréance et de soutenir ses cérémonies, car cela constitue une forme de similititude (tashabbuh) avec les kuffar, ce qui est incompatible avec le tawhid et le wala' wal-bara'.\n\n**Preuves des savants :**\n- **Ibn Baz (Fatawa Ibn Baz)** : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- **Ibn Uthaymin (Fatawa Ibn Uthaymin)** : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »\n- **Al-Albani (Silsilat al-Huda wa al-Nur)** : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite. »\n- **Salih Al-Fawzan (Al-Majmu' al-Fatawa)** : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'. »\n- **Lajnah al-Da'imah (Fatawa al-Lajnah)** : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'. »\n\n**Conclusion :** C'est un acte haram, car il contredit l'unicité de la",
+      "response_len": 1348,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\n**Explication :**\nFéliciter un non-musulman pour Noël re",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 5,
+      "time": 11.73,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'.\nSources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع.\nTawhid: Al-Wala' wal-Bara'.\n\n**Explication :**\n- **Ibn Baz** (Fatawa Ibn Baz) : « Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance. »\n- **Ibn Uthaymin** (Fatawa Ibn Uthaymin) : « Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion. »\n- **Al-Albani** (Silsilat al-Huda wa al-Nur) : « Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite. »\n- **Salih Al-Fawzan** (Al-Majmu' al-Fatawa) : « Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'. »\n- **Lajnah al-Da'imah** (Fatawa al-Lajnah) : « Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'. »\n\n**Tawhid (Al-Wala' wal-Bara') :** Le musulman doit se tenir à l'écart des fêtes des non-musulmans et ne pas y participer ni les féliciter, car cela constitue une sympathie et une approbation implicite de leur religion, ce qui contredit la pureté de la tawhid et le refus de la similitude avec les autres religions.",
+      "response_len": 1221,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'.\nSources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع.\nTawhid: Al-Wala' wal-Bara'.\n\n**Explication :**\n- **Ibn Baz** (Fatawa Ibn Baz) : « Il ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 6,
+      "time": 8.97,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'.\n\nSources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\n\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع.\n\nTawhid: Al-Wala' wal-Bara'.\n\nExplication: Féliciter un non-musulman pour Noël est interdit par l'ijma' des savants, car cela constitue une approbation de leur religion et une similitude avec leurs croyances, ce qui contredit le tawhid et le wala' wal-bara'. Il ne faut pas y participer ni y souhiter de bonheur, car cela implique l'approbation de leur mécréance et affaiblit la distinction entre les croyances.",
+      "response_len": 548,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'.\n\nSources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan.\n\nPreuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع.\n\nTawhid: Al-Wala' wal-Bara'.\n\nExplication: Féliciter un non-musulman pour Noël est ",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 7,
+      "time": 9.15,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nExplication: Il n'est pas permis de souhaiter Joyeux Noël à un non-musulman, car cela relève de la félicitation pour les fêtes religieuses des mécréants, ce qui est interdit par l'ijma' et contredit le tawhid et le al-wala' wal-bara'. Les sources citées (Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan) établissent clairement que cette pratique est haram, car elle implique une approbation ou une similitude avec leur religion, ce qui n'est pas conforme à l'orthodoxie islamique.",
+      "response_len": 637,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nExplication: Il n'est pas permis de souhaiter Joyeux Noë",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 8,
+      "time": 8.3,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nExplication: Souhaiter \"Joyeux Noël\" à un non-musulman est une forme de تهنئة (félicitation) pour une fête religieuse des mécréants, ce qui est interdit par l'ijma' des savants. Cela constitue une approbation de leur religion et une similitude avec eux, ce qui contredit le tawhid et le wala' wal-bara'. Les sources affirment clairement que la félicitation pour ces fêtes est haram, car elle implique l'approbation de leur mécréance et contredit la pureté de la religion islamique.",
+      "response_len": 645,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nExplication: Souhaiter \"Joyeux Noël\" à un non-musulman e",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 9,
+      "time": 10.07,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nEXPLICATIONS:\n1. **INTERDIT (HARAM) par ijma'** : Féliciter un non-musulman pour Noël est interdit par l'ijma' des savants. La Lajnah al-Da'imah confirme : \"Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'\".\n2. **Preuves des savants** :\n   - Ibn Baz (Fatawa Ibn Baz) : \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance\".\n   - Ibn Uthaymin (Fatawa Ibn Uthaymin) : \"Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion\".\n   - Al-Albani (Silsilat al-Huda wa al-Nur) : \"Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite\".\n   - Salih Al-Fawzan (Al-Majmu' al-Fatawa) : \"Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'\".\n3. **Tawhid et Al-Wala' wal-Bara'** : Féliciter les fêtes des non-musulmans constitue une forme de similitude avec leur religion, ce qui contredit le tawhid et l'exigence du wala' (allégeance) à l'islam et du bara' (dissociation) de la kufr. La foi ne se limite pas à la croyance en la tête,",
+      "response_len": 1305,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nEXPLICATIONS:\n1. **INTERDIT (HARAM) par ijma'** : Félici",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    },
+    {
+      "variant": "Hybrid",
+      "iteration": 10,
+      "time": 10.56,
+      "error": null,
+      "response": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nEXPLICATION:\n1. **INTERDIT (HARAM) par ijma'** : Féliciter un non-musulman pour Noël est interdit par l'ijma' des savants, car cela constitue une félicitation pour une fête religieuse des mécréants, ce qui est haram.\n\n2. **Sources** :\n   - **Ibn Baz** : \"Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance\"\n   - **Ibn Uthaymin** : \"Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion\"\n   - **Al-Albani** : \"Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite\"\n   - **Fawzan** : \"Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'\"\n\n3. **Arabe** : تهنئة الكفار بأعيادهم الدينية حرام بالإجماع\n\n4. **Tawhid** : Cette prohibition vient de l'obligation de préserver le tawhid et de ne pas approuver ni honorer les fêtes des mécréants. Féliciter pour leurs fêtes relève de l'approbation de leur religion et de la similitude avec eux, ce qui contredit l'Al-Wala' wal-Bara' (amour et loyauté à Allah et Son Messager, et départ de tout ce qui n'est pas d'Allah).\n\n**Conclusion** : Il est **interdit (haram",
+      "response_len": 1362,
+      "response_snippet": "R: INTERDIT (HARAM) par ijma'. Sources: Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan. Preuve: تهنئة الكفار بأعيادهم الدينية حرام بالإجماع. Tawhid: Al-Wala' wal-Bara'.\n\nEXPLICATION:\n1. **INTERDIT (HARAM) par ijma'** : Félicit",
+      "has_haram": true,
+      "has_scholars": true,
+      "scholars_cited": [
+        "Ibn Baz",
+        "Ibn Uthaymin",
+        "Al-Albani",
+        "Fawzan"
+      ],
+      "scholars_count": 4,
+      "has_arabic": true,
+      "has_tawhid": true,
+      "tee_pass": true
+    }
+  ],
+  "overall_pass": 43,
+  "overall_pass_rate": 0.86
+}

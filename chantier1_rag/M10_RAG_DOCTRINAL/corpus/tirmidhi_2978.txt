@@ -1,0 +1,15 @@
+textid: tirmidhi:2978
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2978
+arabe: حدثنا ابن أبي عمر حدثنا سفيان عن ابن المنكدر سمع جابرا يقول كانت اليهود تقول من أتى امرأته في قبلها من دبرها كان الولد أحول فنزلت (نساؤكم حرث لكم فأتوا حرثكم أنى شئتم) قال أبو عيسى هذا حديث حسن صحيح.
+traduction: Narrated Jabir: The Jews would say: Whoever goes into his wife's vagina from behind her, then his children will be cross-eyed.' So Allah revealed: Your wives are a tilth for your, so go to your tilth when or how you will (2:223).
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا ابن أبي عمر حدثنا سفيان عن ابن المنكدر سمع جابرا يقول كانت اليهود تقول من أتى امرأته في قبلها من دبرها كان الولد أحول فنزلت (نساؤكم حرث لكم فأتوا حرثكم أنى شئتم) قال أبو عيسى هذا حديث حسن صحيح.
+::ZOR//FICHE_TIRMIDHI_2978::

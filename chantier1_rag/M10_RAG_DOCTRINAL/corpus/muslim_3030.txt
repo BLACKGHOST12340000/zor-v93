@@ -1,0 +1,15 @@
+textid: muslim:3030
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3030
+arabe: وحَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، وَعَمْرٌو النَّاقِدُ، وَزُهَيْرُ بْنُ حَرْبٍ، جَمِيعًا عَنِ ابْنِ عُيَيْنَةَ، قَالَ سَعِيدٌ: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، حَدَّثَنِي الزُّهْرِيُّ، عَنْ حَنْظَلَةَ الْأَسْلَمِيِّ، قَالَ: سَمِعْتُ أَبَا هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ، يُحَدِّثُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «وَالَّذِي نَفْسِي بِيَدِهِ، لَيُهِلَّنَّ ابْنُ مَرْيَمَ بِفَجِّ الرَّوْحَاءِ، حَاجًّا أَوْ مُعْتَمِرًا، أَوْ لَيَثْنِيَنَّهُمَا»
+traduction: Hanzala al-Aslami reported: I heard Abu Huraira (Allah be pleased with him) as narrating from Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) who said: By Him in Whose Hand is my life. Ibn Maryam (Jesus Christ) would certainly pronounce Talbiya for Hajj or for Umra or for both (simultaneously as a Qiran) In the valley of Rauha
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا سَعِيدُ بْنُ مَنْصُورٍ، وَعَمْرٌو النَّاقِدُ، وَزُهَيْرُ بْنُ حَرْبٍ، جَمِيعًا عَنِ ابْنِ عُيَيْنَةَ، قَالَ سَعِيدٌ: حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، حَدَّثَنِي الزُّهْرِيُّ، عَنْ حَنْظَلَةَ الْأَسْلَمِيِّ، قَالَ: سَمِعْتُ أَبَا هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ، يُحَدِّثُ عَنِ النَّبِ
+::ZOR//FICHE_MUSLIM_3030::

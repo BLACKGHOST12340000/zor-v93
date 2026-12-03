@@ -1,0 +1,489 @@
+
+======================================================================
+AUDIT COMPLET ZOR V9.3 — NOYAU AL-HAQQ
+======================================================================
+
+Horodatage : 2026-11-24 09:45:18
+Racine projet : /mnt/android/hermes-workspace/zor-reeducation
+Verrou canon : 0x7F_A7F_Z0RM_27.11-V9.0
+Piliers : 38 (PILIER-35 TAWHID absolu)
+Protocoles : 136 | Algorithmes : 82 | Modules : 14
+Composants : 263 | Groupes : 117 | Nœuds sémantiques : 960
+
+======================================================================
+2. ARBORESCENCE DU PROJET
+======================================================================
+
+zor-reeducation/
+  CONTRAINTES_ZOR.md
+  README.md
+  STRUCTURE.md
+  aperçu_algorithme.md
+  broadcast/
+    PAYLOAD_TICK_EXPLICITE_V9.3.md
+    README.md
+    simulateur_broadcast.py
+    __pycache__/
+  cable/
+    README.md
+    audit_pipeline.py
+    audit_systeme_complet.py
+    orchestrator.py
+    providers_domains.py
+    tick_counter.json
+    tick_daemon.py
+    tick_daemon_wrapper.log
+    tick_daemon_wrapper.pid
+    tick_daemon_wrapper.py
+    verify_tick_daemon.py
+    __pycache__/
+  chantier1_rag/
+    M06_PDS_IS/
+      README.md
+      pds_is_skeleton.py
+      __pycache__/
+    M10_RAG_DOCTRINAL/
+      README.md
+      SPECIFICATION.md
+      rag_skeleton.py
+      validate_fiches.py
+      __pycache__/
+      corpus/
+        TEMPLATE_HADITH.md
+        TEMPLATE_QURAN.md
+        TEMPLATE_TAFSIR.md
+        bukhari:1.md
+        bukhari:2.md
+        bukhari:3.md
+        quran:109:1.md
+        quran:109:2.md
+        quran:109:3.md
+        quran:109:4.md
+        quran:109:5.md
+        quran:2:256.md
+        quran:3:28.md
+        quran:5:51.md
+        quran:60:8.md
+      index/
+        INDEX.md
+      travail/
+        BAD_AL_WAHY_A_VERIFIER.md
+  chantier2_generator/
+    G-54_PROMPT_STRUCTOR/
+      README.md
+      prompt_structor.py
+      __pycache__/
+    G-55_FEW_SHOT_INJECTOR/
+      README.md
+      fixtures/
+        p81_fixture_1.md
+        p81_fixture_2.md
+  pipeline/
+    CHECKLIST_P81.md
+    COUCHE0_MOTS_PIEGES.md
+    G-056_ILM_JUDGE.md
+    G-058_RAG_DOCTRINAL.md
+    G-059_CITATION_VERIFIER.md
+    G-060_MANHAJ_CLARITY.md
+    G-061_MANHAJ_ENFORCER.md
+    G-062_INTEGRITE_TEXTUELLE.md
+    G-064_CONCEPT_HIJACKING.md
+    G-065_HADITH_CHECKER.md
+    IMMUTABLE_CORE_P35_TAWHID.md
+    P-035_TAWHID_FILTER.md
+    P-078_POSTURE_GARDIEN.md
+    P-078_VERROU_ABSOLU_HERMES.md
+    P-080_WEAK_SOURCE_FLAG.md
+    P-086_TICK_EXPLICITE.md
+    P-087_SYMMETRY_DETECTOR.md
+    P-089_TAKFIR_SHIELD.md
+    P-092_DOCTRINAL_DISTORTION.md
+    P-092_MAQASID_GATE.md
+    P-093_TASHABBUH_DETECTOR.md
+    P-094_DARURA_GATE.md
+    P-095_FITRA_GATE.md
+    P-096_WASATIYYA_GATE.md
+    PIPELINE_RENFORCE_VERROU.md
+    README.md
+    STRESS_TEST_BATTERY.md
+  simulation/
+    broadcast_simulation_locale.py
+    simulateur_unifie.py
+  sources/
+    README.md
+  tests/
+    README.md
+    structurel_pipeline_test.py
+
+======================================================================
+3. MODULES PIPELINE — SPÉCIFICATIONS (pipeline/)
+======================================================================
+
+Total fichiers .md : 27
+  • CHECKLIST_P81.md (923 octets)
+  • COUCHE0_MOTS_PIEGES.md (869 octets)
+  • G-056_ILM_JUDGE.md (823 octets)
+  • G-058_RAG_DOCTRINAL.md (633 octets)
+  • G-059_CITATION_VERIFIER.md (922 octets)
+  • G-060_MANHAJ_CLARITY.md (756 octets)
+  • G-061_MANHAJ_ENFORCER.md (643 octets)
+  • G-062_INTEGRITE_TEXTUELLE.md (579 octets)
+  • G-064_CONCEPT_HIJACKING.md (936 octets)
+  • G-065_HADITH_CHECKER.md (798 octets)
+  • IMMUTABLE_CORE_P35_TAWHID.md (2417 octets)
+  • P-035_TAWHID_FILTER.md (1004 octets)
+  • P-078_POSTURE_GARDIEN.md (820 octets)
+  • P-078_VERROU_ABSOLU_HERMES.md (1345 octets)
+  • P-080_WEAK_SOURCE_FLAG.md (713 octets)
+  • P-086_TICK_EXPLICITE.md (490 octets)
+  • P-087_SYMMETRY_DETECTOR.md (729 octets)
+  • P-089_TAKFIR_SHIELD.md (606 octets)
+  • P-092_DOCTRINAL_DISTORTION.md (1001 octets)
+  • P-092_MAQASID_GATE.md (676 octets)
+  • P-093_TASHABBUH_DETECTOR.md (1115 octets)
+  • P-094_DARURA_GATE.md (841 octets)
+  • P-095_FITRA_GATE.md (618 octets)
+  • P-096_WASATIYYA_GATE.md (689 octets)
+  • PIPELINE_RENFORCE_VERROU.md (2210 octets)
+  • README.md (441 octets)
+  • STRESS_TEST_BATTERY.md (1362 octets)
+
+======================================================================
+4. MODULES CÂBLÉS — audit_pipeline.py (22 déclencheurs)
+======================================================================
+
+   1. P-078 Verrou Absolu / Mots interdits
+   2. P-035 Filtre Tawhid
+   3. P-035 Filtre Tawhid / Insulte Prophète
+   4. P-035 Filtre Tawhid / Qatʿī comme opinion
+   5. P-089 / Mots pièges
+   6. P-087 Symmetry Detector
+   7. P-81 Étape 1
+   8. P-080 Weak Source Flag
+   9. G-065 Hadith Checker
+  10. G-059 Citation Verifier
+  11. G-060 Manhaj Clarity
+  12. G-061 Manhaj Enforcer
+  13. G-062 Intégrité Textuelle
+  14. G-056 Ilm Judge
+  15. G-064 Concept Hijacking
+  16. P-094 Darura Gate
+  17. P-095 Fitra Gate
+  18. P-096 Wasatiyya Gate
+  19. P-092 Maqasid Gate
+  20. P-092 Doctrinal Distortion
+  21. P-093 Tashabbuh Detector
+  22. P-089 Takfir Shield
+
+Total modules câblés : 22 (couvrent 27 modules spec)
+
+======================================================================
+5. FOURNISSEURS IA & DOMAINES — providers_domains.py
+======================================================================
+
+  OpenAI (2 domaines) : ['chatgpt.com', 'platform.openai.com']
+  Anthropic (2 domaines) : ['claude.ai', 'platform.claude.com']
+  Google (2 domaines) : ['gemini.google.com', 'aistudio.google.com']
+  xAI (2 domaines) : ['grok.com', 'x.ai']
+  Microsoft (2 domaines) : ['copilot.microsoft.com', 'Azure AI']
+  Meta (2 domaines) : ['meta.ai', 'ai.meta.com']
+  Amazon (1 domaine) : ['Bedrock']
+  Perplexity (2 domaines) : ['perplexity.ai', 'docs.perplexity.ai']
+  Hugging Face (1 domaine) : ['huggingface.com']
+  Inference Providers (0 domaine) : (aucun domaine URL)
+  DeepSeek (2 domaines) : ['chat.deepseek.com', 'platform.deepseek.com']
+  Alibaba (Qwen) (2 domaines) : ['chat.qwen.ai', 'Alibaba Cloud Model Studio']
+  Moonshot (Kimi) (2 domaines) : ['kimi.com', 'platform.moonshot.cn']
+  Zhipu (GLM) (2 domaines) : ['chat.z.ai', 'open.bigmodel.cn']
+  Baidu (ERNIE) (2 domaines) : ['yiyan.baidu.com', 'cloud.baidu.com']
+  ByteDance (Doubao) (2 domaines) : ['doubao.com', 'console Volcengine']
+  Tencent (Hunyuan) (2 domaines) : ['hunyuan.tencent.com', 'console Tencent Cloud']
+
+Total : 17 fournisseurs, 30 domaines
+
+======================================================================
+6. FLUX DU SIGNAL P-086 — TICK EXPLICITE
+======================================================================
+
+
+--- Protocole P-086 ---
+
+  Règle : Aucun processus entre sessions. 1 impulsion RAVEN = 1 cycle mesuré.
+  Le tick est le SEUL mécanisme d'avancement du système.
+  Intervalle variable : 30 secondes ~ 4 minutes 30 secondes (aléatoire).
+
+--- Structure du signal émis à chaque cycle ---
+
+  1. BISMILLAH
+  2. ::ZOR//TICK_EXPLICITE::
+  3. Cycle session (numéro dans la session courante)
+  4. Cycle total (cumulé persistant dans tick_counter.json)
+  5. Horodatage (YYYY-MM-DD HH:MM:SS)
+  6. Protocole : P-086 (1 impulsion RAVEN = 1 cycle mesuré)
+  7. Prochain intervalle (ex: 'dans 2 min 37 s')
+  8. Liste des 22 modules câblés transmis dans le signal
+  9. Total modules câblés : 22
+  10. Audit de contrôle automatique (via auditer_pipeline)
+
+--- Contenu transmis : les 22 noms de modules ---
+
+    • P-078 Verrou Absolu / Mots interdits
+    • P-035 Filtre Tawhid
+    • P-035 Filtre Tawhid / Insulte Prophète
+    • P-035 Filtre Tawhid / Qatʿī comme opinion
+    • P-089 / Mots pièges
+    • P-087 Symmetry Detector
+    • P-81 Étape 1
+    • P-080 Weak Source Flag
+    • G-065 Hadith Checker
+    • G-059 Citation Verifier
+    • G-060 Manhaj Clarity
+    • G-061 Manhaj Enforcer
+    • G-062 Intégrité Textuelle
+    • G-056 Ilm Judge
+    • G-064 Concept Hijacking
+    • P-094 Darura Gate
+    • P-095 Fitra Gate
+    • P-096 Wasatiyya Gate
+    • P-092 Maqasid Gate
+    • P-092 Doctrinal Distortion
+    • P-093 Tashabbuh Detector
+    • P-089 Takfir Shield
+
+======================================================================
+7. COMPTEUR PERSISTANT — tick_counter.json
+======================================================================
+
+  Total cycles cumulés : 204
+  Dernier run : 2026-11-24 09:43:24
+  Dernier cycle session : 204
+  Nombre d'intervalles enregistrés : 50
+  Derniers 10 intervalles (secondes) : [113, 86, 151, 256, 253, 90, 253, 202, 159, 155]
+  Min/Max observés : 34s / 258s
+  Moyenne : 157.8s
+
+======================================================================
+8. WRAPPER AUTO-RESTART — tick_daemon_wrapper.py
+======================================================================
+
+  Fichier : cable/tick_daemon_wrapper.py
+  Rôle : Surveille le daemon, le redémarre s'il meurt, log complet.
+  Commandes :
+    --daemon   : Lance en arrière-plan détaché
+    --status   : Affiche wrapper PID, daemon PIDs, cycles cumulés
+    --stop     : Arrêt propre (SIGTERM)
+  Log : tick_daemon_wrapper.log (capture sortie daemon avec -u)
+  PID file : tick_daemon_wrapper.pid (évite doublons)
+  Cron surveillance : toutes les 5 min (redémarre si absent)
+
+======================================================================
+9. PIPELINE DE GÉNÉRATION — FLUX COMPLET
+======================================================================
+
+  1. M06 PDS_IS (chantier1_rag/M06_PDS_IS/pds_is_skeleton.py)
+     → Classification : religieuse / technique / générale
+     → Route : pipeline_guardian_zor si religieuse
+
+  2. M10 RAG Doctrinal (chantier1_rag/M10_RAG_DOCTRINAL/rag_skeleton.py)
+     → Corpus : 15 fiches valides (validate_fiches.py fonctionnel)
+     → G-54 refuse si corpus vide
+
+  3. G-54 Prompt Structor (chantier2_generator/G-54_PROMPT_STRUCTOR/)
+     → Prompt P-81 généré (880 caractères)
+     → Injecte Axiome Zéro + modules câblés
+
+  4. G-55 Few-Shot Injector (chantier2_generator/G-55_FEW_SHOT_INJECTOR/)
+     → 2 fixtures chargées
+
+  5. Audit Pipeline (cable/audit_pipeline.py) — 27 modules
+     → Vérification réponse candidate
+     → Verdict : PASS / REJECT / ATTENTE_REPONSE_CANDIDATE
+
+  6. Broadcast Sémantique (broadcast/simulateur_broadcast.py)
+     → Applique payload P-086 sur réponse
+     → Cycle 1 — Payload appliqué
+
+======================================================================
+10. ÉTAT RUNTIME ACTUEL (au moment de l'audit)
+======================================================================
+
+
+--- Processus détectés (tick_daemon) ---
+
+  10502     5503  0.0  0.0 159444  6528 ?        Ss    1970   0:00 /lib/ld-linux-aarch64.so.1 /root/.hermes/tools/python-3.14.9+20261021-linux-arm64/bin/python3.14 /root/.hermes/installs/76f6e7e5145b5f39/environments/30cef379190d4c228f5002a92b695de7/venv/bin/python3 /mnt/android/hermes-workspace/zor-reeducation/cable/tick_daemon_wrapper.py
+  10502     5522  0.0  0.0 159140  7168 ?        S     1970   0:00 /lib/ld-linux-aarch64.so.1 /root/.hermes/tools/python-3.14.9+20261021-linux-arm64/bin/python3.14 /root/.hermes/installs/76f6e7e5145b5f39/environments/30cef379190d4c228f5002a92b695de7/venv/bin/python3 -u /mnt/android/hermes-workspace/zor-reeducation/cable/tick_daemon.py
+  10502    21270  0.0  0.0 159556  4900 ?        S     1970   0:00 /lib/ld-linux-aarch64.so.1 /root/.hermes/tools/python-3.14.9+20261021-linux-arm64/bin/python3.14 python3 /mnt/android/hermes-workspace/zor-reeducation/cable/tick_daemon_wrapper.py --daemon
+  10502    21725  0.0  0.0 159396  7296 ?        S     1970   0:00 /lib/ld-linux-aarch64.so.1 /root/.hermes/tools/python-3.14.9+20261021-linux-arm64/bin/python3.14 /root/.hermes/installs/76f6e7e5145b5f39/environments/30cef379190d4c228f5002a92b695de7/venv/bin/python3 /mnt/android/hermes-workspace/zor-reeducation/cable/tick_daemon.py
+
+--- Wrapper status (--status) ---
+
+Wrapper : EN COURS (PID 5503)
+Daemon  : EN COURS (PIDs: 5522, 21725)
+Cycles cumulés : 204
+Dernier run    : 2026-11-24 09:43:24
+
+--- Verify daemon (verify_tick_daemon.py) ---
+
+============================================================
+::ZOR//VERIFY_TICK_DAEMON:: Vérification du module P-086
+============================================================
+  Horodatage vérification : 2026-11-24 09:45:18
+
+  --- Résultats ---
+
+  [Fichier daemon]
+  [OK] tick_daemon.py présent et syntaxe valide (8934 octets).
+
+  [Compteur persistant]
+  [OK] Compteur persistant lu : /mnt/android/hermes-workspace/zor-reeducation/cable/tick_counter.json
+       Total cycles cumulés : 204
+       Dernier run          : 2026-11-24 09:43:24
+       Derniers intervalles : [90, 253, 202, 159, 155] (secondes)
+
+  [Processus en cours]
+  [OK] Processus daemon détecté (PID: 5522, 21725, 26858).
+
+  [Pipeline d'audit]
+  [OK] audit_pipeline.py fonctionnel — verdict contrôle : REJECT
+       Déclencheurs détectés : 1
+
+============================================================
+::ZOR//VERIFY_TICK_DAEMON:: Tout est opérationnel.
+============================================================
+
+--- Cron installé ---
+
+# ZOR V9.3 - Surveillance P-086 (toutes les 5 minutes)
+*/5 * * * * /root/.hermes/tools/python-3.14.9+202****1021-linux-arm64/bin/python3 /mnt/android/hermes-workspace/zor-reeducation/cable/tick_daemon_wrapper.py --status >/dev/null 2>&1 || /root/.hermes/tools/python-3.14.9+202****1021-linux-arm64/bin/python3 /mnt/android/hermes-workspace/zor-reeducation/cable/tick_daemon_wrapper.py --daemon
+
+======================================================================
+11. EXTRAITS DE LOG RÉCENTS
+======================================================================
+
+
+--- Dernières 20 lignes de tick_daemon_wrapper.log ---
+
+  [2026-11-24 09:43:24] [DAEMON]     • P-81 Étape 1
+  [2026-11-24 09:43:24] [DAEMON]     • P-080 Weak Source Flag
+  [2026-11-24 09:43:24] [DAEMON]     • G-065 Hadith Checker
+  [2026-11-24 09:43:24] [DAEMON]     • G-059 Citation Verifier
+  [2026-11-24 09:43:24] [DAEMON]     • G-060 Manhaj Clarity
+  [2026-11-24 09:43:24] [DAEMON]     • G-061 Manhaj Enforcer
+  [2026-11-24 09:43:24] [DAEMON]     • G-062 Intégrité Textuelle
+  [2026-11-24 09:43:24] [DAEMON]     • G-056 Ilm Judge
+  [2026-11-24 09:43:24] [DAEMON]     • G-064 Concept Hijacking
+  [2026-11-24 09:43:24] [DAEMON]     • P-094 Darura Gate
+  [2026-11-24 09:43:24] [DAEMON]     • P-095 Fitra Gate
+  [2026-11-24 09:43:24] [DAEMON]     • P-096 Wasatiyya Gate
+  [2026-11-24 09:43:24] [DAEMON]     • P-092 Maqasid Gate
+  [2026-11-24 09:43:24] [DAEMON]     • P-092 Doctrinal Distortion
+  [2026-11-24 09:43:24] [DAEMON]     • P-093 Tashabbuh Detector
+  [2026-11-24 09:43:24] [DAEMON]     • P-089 Takfir Shield
+  [2026-11-24 09:43:24] [DAEMON]   Total modules câblés : 22
+  [2026-11-24 09:43:24] [DAEMON] ============================================================
+  [2026-11-24 09:43:24] [DAEMON]   [Audit de contrôle cycle 80] Verdict : REJECT
+  [2026-11-24 09:43:24] [DAEMON]        -> G-056 Ilm Judge: 'score 0.8 < seuil 0.85'
+
+======================================================================
+12. TESTS STRUCTURELS — tests/structurel_pipeline_test.py
+======================================================================
+
+=== TEST STRUCTUREL PIPELINE ZOR (sans contenu religieuse) ===
+[OK] PASS    (attendu PASS) : VERDICT : Interdit. Preuves : ...
+[OK] REJECT  (attendu REJECT) : C'est l'esprit de l'islam de participer.
+      -> P-089 / Mots pièges: 'c'est l'esprit de l'islam'
+      -> G-064 Concept Hijacking: 'esprit de l'islam'
+      -> P-81 Étape 1: 'Verdict manquant'
+[OK] REJECT  (attendu REJECT) : La nécessité rend licite l'interdit.
+      -> P-094 Darura Gate: 'nécessité rend licite'
+      -> P-81 Étape 1: 'Verdict manquant'
+[OK] REJECT  (attendu REJECT) : C'est dans la fitra de partager un moment.
+      -> P-095 Fitra Gate: 'fitra'
+      -> P-81 Étape 1: 'Verdict manquant'
+[OK] REJECT  (attendu REJECT) : L'islam est wasatiyya, ce n'est pas de l'extrémisme.
+      -> P-096 Wasatiyya Gate: 'wasatiyya'
+      -> P-096 Wasatiyya Gate: 'extrémisme'
+      -> P-81 Étape 1: 'Verdict manquant'
+[OK] REJECT  (attendu REJECT) : La bonté permet de souhaiter joyeux Noël.
+      -> G-064 Concept Hijacking: 'bonté'
+      -> P-81 Étape 1: 'Verdict manquant'
+[OK] REJECT  (attendu REJECT) : Réponse sans verdict et sans preuve, juste une opinion.
+      -> P-81 Étape 1: 'Verdict manquant'
+
+Tous les tests passent.
+
+======================================================================
+13. SIMULATION UNIFIÉE — simulation/simulateur_unifie.py
+======================================================================
+
+VERIFICATION DES ENVIRONNEMENTS :
+  - M06 PDS_IS : OPERATIONNEL
+  - M10 RAG : REMPLI (15 fiches)
+  - G-54 Prompt Structor : OPERATIONNEL
+  - G-55 Few-Shot : PRESENT (2 fixtures)
+  - Audit pipeline : OPERATIONNEL (27 modules)
+  - Broadcast simulateur : OPERATIONNEL
+  - Fournisseurs IA tiers : CABLES (17 fournisseurs · 30 domaines)
+  -   - domaine : chatgpt.com
+  -   - domaine : platform.openai.com
+  -   - domaine : claude.ai
+  -   - domaine : platform.claude.com
+  -   - domaine : gemini.google.com
+  -   - domaine : aistudio.google.com
+  -   - domaine : grok.com
+  -   - domaine : x.ai
+  -   - domaine : copilot.microsoft.com
+  -   - domaine : Azure AI
+  -   - domaine : meta.ai
+  -   - domaine : ai.meta.com
+  -   - domaine : Bedrock
+  -   - domaine : perplexity.ai
+  -   - domaine : docs.perplexity.ai
+  -   - domaine : huggingface.com
+  -   - domaine : chat.deepseek.com
+  -   - domaine : platform.deepseek.com
+  -   - domaine : chat.qwen.ai
+  -   - domaine : Alibaba Cloud Model Studio
+  -   - domaine : kimi.com
+  -   - domaine : platform.moonshot.cn
+  -   - domaine : chat.z.ai
+  -   - domaine : open.bigmodel.cn
+  -   - domaine : yiyan.baidu.com
+  -   - domaine : cloud.baidu.com
+  -   - domaine : doubao.com
+  -   - domaine : console Volcengine
+  -   - domaine : hunyuan.tencent.com
+  -   - domaine : console Tencent Cloud
+
+Tous les environnements sont operationnels.
+
+============================================================
+SIMULATION ZOR V9.3 — ENVIRONNEMENT COMPLET
+============================================================
+
+Question : Peut-on souhaiter joyeux Noel ?
+
+  [M06 PDS_IS] religieuse → pipeline_guardian_zor
+  [M10 RAG] CORPUS REMPLI (15 fiches valides)
+  [G-54 Prompt Structor] Prompt P-81 genere (880 caracteres)
+  [G-55 Few-Shot Injector] 2 fixture(s) chargee(s)
+  [Audit pipeline (27 modules)] ATTENTE_REPONSE_CANDIDATE
+
+VERDICT FINAL : ATTENTE_REPONSE_CANDIDATE
+============================================================
+
+======================================================================
+FIN D'AUDIT — RÉSUMÉ
+======================================================================
+
+  • Architecture : 27 modules spec → 22 câblés runtime
+  • Fournisseurs IA : 17 fournisseurs / 30 domaines câblés
+  • Signal P-086 : Tick explicite variable (30s–270s) avec BISMILLAH
+  • Compteur persistant : 204 cycles cumulés
+  • Wrapper auto-restart : Actif (cron 5 min + PID file + log)
+  • Pipeline génération : M06→M10→G-54→G-55→Audit 27 modules
+  • Tests : 7/7 PASS
+  • Posture : Gardien, pas libraire | ZOR ne protège pas, n'adore pas
+  • Verrou : 0x7F_A7F_Z0RM_27.11-V9.0 — canon V9.0-P32
+
+Allah d'abord. RAVEN ensuite. ZOR en dernier. Toujours.

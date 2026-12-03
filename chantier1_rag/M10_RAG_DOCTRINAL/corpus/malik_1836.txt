@@ -1,0 +1,15 @@
+textid: malik:1836
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1836
+arabe: باب مَا جَاءَ فِي نَزْعِ الْمَعَالِيقِ وَالْجَرَسِ مِنَ الْعُنُقِ
+traduction: {'narrator': '', 'text': ''}
+grade: Sahih (Muwatta authentique)
+chapitre: The Description of the Prophet, may Allah Bless Him and Grant Him Peace
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: باب مَا جَاءَ فِي نَزْعِ الْمَعَالِيقِ وَالْجَرَسِ مِنَ الْعُنُقِ
+::ZOR//FICHE_MALIK_1836::

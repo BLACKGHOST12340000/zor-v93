@@ -1,0 +1,15 @@
+textid: nasai:2905
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2905
+arabe: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، وَمُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، عَنْ خَالِدٍ، عَنْ شُعْبَةَ، عَنْ أَبِي إِسْحَاق، عَنْ الْأَسْوَدِ، أَنَّ أُمَّ الْمُؤْمِنِينَ، قَالَتْ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَوْلَا أَنَّ قَوْمِي وَفِي حَدِيثِ مُحَمَّدٍ: قَوْمَكِ حَدِيثُ عَهْدٍ بِجَاهِلِيَّةٍ، لَهَدَمْتُ الْكَعْبَةَ، وَجَعَلْتُ لَهَا بَابَيْنِ ، فَلَمَّا مَلَكَ ابْنُ الزُّبَيْرِ جَعَلَ لَهَا بَابَيْنِ.
+traduction: It was narrated from Al-Aswad that the Mother of the Believers said: The Messenger of Allah said: Were it not for the fact that my people' - according to the narration of Muhammad he said: 'Your people' - 'have recently left Jailiyyah, I would have knocked down the House and given it two doors.' When Ibn Az-Zubair was in power, he gave it two doors.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيل بْنُ مَسْعُودٍ، وَمُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، عَنْ خَالِدٍ، عَنْ شُعْبَةَ، عَنْ أَبِي إِسْحَاق، عَنْ الْأَسْوَدِ، أَنَّ أُمَّ الْمُؤْمِنِينَ، قَالَتْ: إِنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَوْلَا أَنَّ قَوْمِي وَفِي حَدِيثِ مُحَمَّدٍ: قَوْمَكِ
+::ZOR//FICHE_NASAI_2905::

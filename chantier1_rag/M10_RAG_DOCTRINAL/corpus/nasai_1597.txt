@@ -1,0 +1,15 @@
+textid: nasai:1597
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1597
+arabe: أَخْبَرَنَا إِسْحَاقُ بْنُ مُوسَى، قال: حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، قال: حَدَّثَنَا الْأَوْزَاعِيُّ، قال: حَدَّثَنِي الزُّهْرِيُّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، قال: دَخَلَ عُمَرُ وَالْحَبَشَةُ يَلْعَبُونَ فِي الْمَسْجِدِ، فَزَجَرَهُمْ عُمَرُ رَضِيَ اللَّهُ عَنْهُ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: دَعْهُمْ يَا عُمَرُ فَإِنَّمَا هُمْ بَنُو أَرْفِدَةَ .
+traduction: It was narrated that Abu Hurairah said: Umar came in when the Ethiopians were playing in the masjid. Umar, may Allah (SWT) be pleased with him, rebuked them, but the Messenger of Allah (ﷺ) said: 'Let them be there, O Umar, for they are Banu Arfidah.'
+grade: sahih
+chapitre: 19 - The Book of the Prayer for the Two `Eids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاقُ بْنُ مُوسَى، قال: حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، قال: حَدَّثَنَا الْأَوْزَاعِيُّ، قال: حَدَّثَنِي الزُّهْرِيُّ، عَنْ سَعِيدِ بْنِ الْمُسَيِّبِ، عَنْ أَبِي هُرَيْرَةَ، قال: دَخَلَ عُمَرُ وَالْحَبَشَةُ يَلْعَبُونَ فِي الْمَسْجِدِ، فَزَجَرَهُمْ عُمَرُ رَضِيَ اللَّهُ عَنْهُ، 
+::ZOR//FICHE_NASAI_1597::

@@ -1,0 +1,15 @@
+textid: tirmidhi:3415
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3415
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، حَدَّثَنَا مَسْلَمَةُ بْنُ عَمْرٍو، قَالَ: كَانَ عُمَيْرُ بْنُ هَانِئٍ يُصَلِّي كُلَّ يَوْمٍ أَلْفَ سَجْدَةٍ، وَيُسَبِّحُ مِائَةَ أَلْفِ تَسْبِيحَة.
+traduction: Maslamah bin `Amr said: “`Umair bin Hani used to perform a thousand prostrations every day and recite a hundred thousand Tasbīḥs every day.”
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ، حَدَّثَنَا مَسْلَمَةُ بْنُ عَمْرٍو، قَالَ: كَانَ عُمَيْرُ بْنُ هَانِئٍ يُصَلِّي كُلَّ يَوْمٍ أَلْفَ سَجْدَةٍ، وَيُسَبِّحُ مِائَةَ أَلْفِ تَسْبِيحَة.
+::ZOR//FICHE_TIRMIDHI_3415::

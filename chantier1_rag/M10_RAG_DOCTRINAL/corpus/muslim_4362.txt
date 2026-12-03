@@ -1,0 +1,15 @@
+textid: muslim:4362
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4362
+arabe: وحَدَّثَنِي يَحْيَى بْنُ حَبِيبٍ الْحَارِثِيُّ، حَدَّثَنَا خَالِدٌ يَعْنِي ابْنَ الْحَارِثِ، ح وحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا ابْنُ إِدْرِيسَ، كِلَاهُمَا عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ نَحْوَهُ، وَفِي حَدِيثِ ابْنِ إِدْرِيسَ: فَرَضَخَ رَأْسَهُ بَيْنَ حَجَرَيْنِ
+traduction: This hadith has been narrated on the authority of Shu'ba with the same chain of transmitters and in the hadith narrated on the authority of Ibn Idris (the words are): He (commanded) to crush his head between two stones.
+grade: sahih
+chapitre: 29 - The Book of Oaths, Muharibin, Qasas (Retaliation), and Diyat (Blood Money)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي يَحْيَى بْنُ حَبِيبٍ الْحَارِثِيُّ، حَدَّثَنَا خَالِدٌ يَعْنِي ابْنَ الْحَارِثِ، ح وحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا ابْنُ إِدْرِيسَ، كِلَاهُمَا عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ نَحْوَهُ، وَفِي حَدِيثِ ابْنِ إِدْرِيسَ: فَرَضَخَ رَأْسَهُ بَيْنَ حَجَرَيْنِ
+::ZOR//FICHE_MUSLIM_4362::

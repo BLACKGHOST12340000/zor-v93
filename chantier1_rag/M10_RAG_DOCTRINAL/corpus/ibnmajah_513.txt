@@ -1,0 +1,15 @@
+textid: ibnmajah:513
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:513
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، قَالَ: أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدٍ،  وَعَبَّادُ بْنُ تَمِيمٍ، عَنْ عَمِّهِ، قَالَ: شُكِيَ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الرَّجُلُ يَجِدُ الشَّيْءَ فِي الصَّلَاةِ، فَقَالَ: لَا حَتَّى يَجِدَ رِيحًا، أَوْ يَسْمَعَ صَوْتًا .
+traduction: Abbad bin Tamim narrated that his paternal uncle said: A complaint was made to the Prophet (PBUH) about a man who sensed something (some doubt about his ablution) during prayer. He said: 'No (he does not have to perform ablution) unless he notices a smell or hears a sound.'
+grade: sahih
+chapitre: 2 - The Book of Purification and its Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، قَالَ: أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنِ الزُّهْرِيِّ، عَنْ سَعِيدٍ،  وَعَبَّادُ بْنُ تَمِيمٍ، عَنْ عَمِّهِ، قَالَ: شُكِيَ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الرَّجُلُ يَجِدُ الشَّيْءَ فِي الصَّلَاةِ، فَقَالَ: لَا حَتَّى يَجِدَ رِيحًا،
+::ZOR//FICHE_IBNMAJAH_513::

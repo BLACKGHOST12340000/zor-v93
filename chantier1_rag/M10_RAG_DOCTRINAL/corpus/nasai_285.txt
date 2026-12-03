@@ -1,0 +1,15 @@
+textid: nasai:285
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:285
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ جَابِرِ بْنِ صُبْحٍ، قال: سَمِعْتُ خِلَاسًا، يُحَدِّثُ عَنْ عَائِشَةَ، قالت: كُنْتُ أَنَا وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيتُ فِي الشِّعَارِ الْوَاحِدِ وَأَنَا طَامِثٌ أَوْ حَائِضٌ، فَإِنْ أَصَابَهُ مِنِّي شَيْءٌ غَسَلَ مَكَانَهُ وَلَمْ يَعْدُهُ وَصَلَّى فِيهِ، ثُمَّ يَعُودُ فَإِنْ أَصَابَهُ مِنِّي شَيْءٌ فَعَلَ مِثْلَ ذَلِكَ وَلَمْ يَعْدُهُ وَصَلَّى فِيهِ .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah (ﷺ) and I would sleep under a single blanket when I was menstruating. If anything got on him from me, he would wash that spot and no more, and pray in it, then come back. If anything got on it again from me, he would do likewise and no more, and he would pray in it.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ جَابِرِ بْنِ صُبْحٍ، قال: سَمِعْتُ خِلَاسًا، يُحَدِّثُ عَنْ عَائِشَةَ، قالت: كُنْتُ أَنَا وَرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيتُ فِي الشِّعَارِ الْوَاحِدِ وَأَنَا طَامِثٌ أَوْ حَائِضٌ، فَإِنْ أَصَ
+::ZOR//FICHE_NASAI_285::

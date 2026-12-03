@@ -1,0 +1,15 @@
+textid: nasai:5682
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5682
+arabe: أَخْبَرَنَا أَبُو بَكْرِ بْنُ عَلِيٍّ، قَالَ: أَنْبَأَنَا إِبْرَاهِيمُ بْنُ حَجَّاجٍ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ سِمَاكٍ، عَنْ قِرْصَافَةَ امْرَأَةٍ مِنْهُمْ، عَنْ عَائِشَةَ، قَالَتْ: اشْرَبُوا وَلَا تَسْكَرُوا . قَالَ أَبُو عَبْد الرَّحْمَنِ: وَهَذَا أَيْضًا غَيْرُ ثَابِتٍ، وَقِرْصَافَةُ هَذِهِ لَا نَدْرِي مَنْ هِيَ، وَالْمَشْهُورُ عَنْ عَائِشَةَ خِلَافُ مَا رَوَتْ عَنْهَا قِرْصَافَةُ.
+traduction: It was narrated from Simak, from Qirsafah, one of their womenfolk, that: 'Aishah said: Drink but do not become intoxicated.
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو بَكْرِ بْنُ عَلِيٍّ، قَالَ: أَنْبَأَنَا إِبْرَاهِيمُ بْنُ حَجَّاجٍ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ سِمَاكٍ، عَنْ قِرْصَافَةَ امْرَأَةٍ مِنْهُمْ، عَنْ عَائِشَةَ، قَالَتْ: اشْرَبُوا وَلَا تَسْكَرُوا . قَالَ أَبُو عَبْد الرَّحْمَنِ: وَهَذَا أَيْضًا غَيْرُ ثَابِتٍ، وَقِرْصَافَ
+::ZOR//FICHE_NASAI_5682::

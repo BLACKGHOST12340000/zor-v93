@@ -1,0 +1,15 @@
+textid: nasai:4127
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4127
+arabe: أَخْبَرَنَا أَحْمَدُ بْنُ فَضَالَةَ، قَالَ: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ: أَنْبَأَنَا مَعْمَرٌ، عَنْ أَيُّوبَ، عَنْ الْحَسَنِ، عَنْ الْأَحْنَفِ بْنِ قَيْسٍ، عَنْ أَبِي بَكْرَةَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: إِذَا تَوَاجَهَ الْمُسْلِمَانِ بِسَيْفَيْهِمَا، فَقَتَلَ أَحَدُهُمَا صَاحِبَهُ، فَالْقَاتِلُ وَالْمَقْتُولُ فِي النَّارِ ، قَالُوا: يَا رَسُولَ اللَّهِ، هَذَا الْقَاتِلُ، فَمَا بَالُ الْمَقْتُولِ ؟، قَالَ: إِنَّهُ أَرَادَ قَتْلَ صَاحِبِهِ 
+traduction: It was narrated that Abu Bakrah said: I heard the Messenger of Allah [SAW] say: 'If two Muslims confront each other with their swords and one of them kills the other, both the killer and the slain will be in Hell.' They said: O Messenger of Allah, (we understand about) the killer, but what about the one who is killed? He said: He wanted to kill his companion.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَحْمَدُ بْنُ فَضَالَةَ، قَالَ: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ: أَنْبَأَنَا مَعْمَرٌ، عَنْ أَيُّوبَ، عَنْ الْحَسَنِ، عَنْ الْأَحْنَفِ بْنِ قَيْسٍ، عَنْ أَبِي بَكْرَةَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: إِذَا تَوَاجَهَ الْمُسْلِمَانِ بِسَيْفَ
+::ZOR//FICHE_NASAI_4127::

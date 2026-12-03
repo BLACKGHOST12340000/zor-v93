@@ -1,0 +1,15 @@
+textid: ibnmajah:959
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:959
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنِي أَبُو الْمِقْدَامِ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يُصَلَّى خَلْفَ الْمُتَحَدِّثِ وَالنَّائِمِ .
+traduction: It was narrated that Ibn ‘Abbas said: “The Messenger of Allah (ﷺ) forbade performing prayer behind one who is engaged in conversation or one who is sleeping.”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل، حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ، حَدَّثَنِي أَبُو الْمِقْدَامِ، عَنْ مُحَمَّدِ بْنِ كَعْبٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يُصَلَّى خَلْفَ الْمُتَحَدِّثِ وَالنَّائِمِ .
+::ZOR//FICHE_IBNMAJAH_959::

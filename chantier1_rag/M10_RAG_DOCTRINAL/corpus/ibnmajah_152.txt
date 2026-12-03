@@ -1,0 +1,15 @@
+textid: ibnmajah:152
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:152
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عُمَرَ بْنِ حَمْزَةَ، عَنْ سَالِمٍ: أَنَّ شَاعِرًا مَدَحَ بِلَالَ بْنَ عَبْدِ اللَّهِ، فَقَالَ: بِلَالُ بْنُ عَبْدِ اللَّهِ خَيْرُ بِلَالٍ، فَقَالَ ابْنُ عُمَرَ: كَذَبْتَ لَا، بَلْ بِلَالُ رَسُولِ اللَّهِ خَيْرُ بِلَالٍ .
+traduction: It was narrated from Salim that: A poet praised Bilal bin 'Abdullah and said: Bilal bin 'Abdullah is better than any other Bilal. Ibn 'Umar said: 'You are lying. The Bilal of the Messenger of Allah is better than any other Bilal.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا أَبُو أُسَامَةَ، عَنْ عُمَرَ بْنِ حَمْزَةَ، عَنْ سَالِمٍ: أَنَّ شَاعِرًا مَدَحَ بِلَالَ بْنَ عَبْدِ اللَّهِ، فَقَالَ: بِلَالُ بْنُ عَبْدِ اللَّهِ خَيْرُ بِلَالٍ، فَقَالَ ابْنُ عُمَرَ: كَذَبْتَ لَا، بَلْ بِلَالُ رَسُولِ اللَّهِ خَيْرُ بِلَالٍ .
+::ZOR//FICHE_IBNMAJAH_152::

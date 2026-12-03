@@ -1,0 +1,15 @@
+textid: nasai:1275
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1275
+arabe: أَخْبَرَنِي أَحْمَدُ بْنُ يَحْيَى الصُّوفِيُّ، قَالَ: حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ: حَدَّثَنَا عِصَامُ بْنُ قُدَامَةَ الْجَدَلِيُّ قَالَ: حَدَّثَنِي مَالِكُ بْنُ نُمَيْرٍ الْخُزَاعِيُّ مِنْ أَهْلِ الْبَصْرَةِ، أَنَّ أَبَاهُ حَدَّثَهُ، أَنَّهُ: رَأَى رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَاعِدًا فِي الصَّلَاةِ، وَاضِعًا ذِرَاعَهُ الْيُمْنَى عَلَى فَخِذِهِ الْيُمْنَى، رَافِعًا أُصْبُعَهُ السَّبَّابَةَ قَدْ أَحْنَاهَا شَيْئًا وَهُوَ يَدْعُو .
+traduction: Malik bin Numair Al-Khuza'I, one of the inhabitants of Al-Basrah, narrated that: His father told him that he saw the Messenger of Allah (ﷺ) sitting when praying, putting his right forearm on his right thigh and raising his forefinger, which he had bent slightly, and he was supplicating.
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي أَحْمَدُ بْنُ يَحْيَى الصُّوفِيُّ، قَالَ: حَدَّثَنَا أَبُو نُعَيْمٍ، قَالَ: حَدَّثَنَا عِصَامُ بْنُ قُدَامَةَ الْجَدَلِيُّ قَالَ: حَدَّثَنِي مَالِكُ بْنُ نُمَيْرٍ الْخُزَاعِيُّ مِنْ أَهْلِ الْبَصْرَةِ، أَنَّ أَبَاهُ حَدَّثَهُ، أَنَّهُ: رَأَى رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلّ
+::ZOR//FICHE_NASAI_1275::

@@ -1,0 +1,15 @@
+textid: muslim:4828
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4828
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ عَاصِمٍ بِهَذَا الْإِسْنَادِ، قَالَ: فَلَقِيتُ أَخَاهُ، فَقَالَ: صَدَقَ مُجَاشِعٌ، وَلَمْ يَذْكُرْ أَبَا مَعْبَدٍ
+traduction: Another version of the tradition transmitted on the authority of Asim has the same wording but does not mention the name of Abu Ma'bad.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ عَاصِمٍ بِهَذَا الْإِسْنَادِ، قَالَ: فَلَقِيتُ أَخَاهُ، فَقَالَ: صَدَقَ مُجَاشِعٌ، وَلَمْ يَذْكُرْ أَبَا مَعْبَدٍ
+::ZOR//FICHE_MUSLIM_4828::

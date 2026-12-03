@@ -1,0 +1,15 @@
+textid: nasai:2140
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2140
+arabe: أَخْبَرَنَا أَبُو دَاوُدَ، قَالَ: حَدَّثَنَا هَارُونُ، قَالَ: حَدَّثَنَا عَلِيٌّ هُوَ ابْنُ الْمُبَارَكِ، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الشَّهْرُ يَكُونُ تِسْعَةً وَعِشْرِينَ، وَيَكُونُ ثَلَاثِينَ، فَإِذَا رَأَيْتُمُوهُ فَصُومُوا، وَإِذَا رَأَيْتُمُوهُ فَأَفْطِرُوا، فَإِنْ غُمَّ عَلَيْكُمْ فَأَكْمِلُوا الْعِدَّةَ .
+traduction: It was narrated that Abu Hurairah said: The Messenger of Allah said: The month may be twenty-nine days or it may be thirty. When you see it, then stop fasting, and it is obscured from you (too cloudy), then complete the count. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو دَاوُدَ، قَالَ: حَدَّثَنَا هَارُونُ، قَالَ: حَدَّثَنَا عَلِيٌّ هُوَ ابْنُ الْمُبَارَكِ، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الشَّهْرُ يَكُونُ تِسْعَةً وَعِشْرِينَ، وَيَكُونُ ثَلَاثِين
+::ZOR//FICHE_NASAI_2140::

@@ -1,0 +1,15 @@
+textid: malik:1269
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1269
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ سَمِعْتُ أَبَا بَكْرِ بْنَ عَبْدِ الرَّحْمَنِ، يَقُولُ مَا أَدْرَكْتُ أَحَدًا مِنْ فُقَهَائِنَا إِلاَّ وَهُوَ يَقُولُ هَذَا ‏.‏ يُرِيدُ قَوْلَ عَائِشَةَ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Ibn Shihab said that he heard\nAbu Bakr ibn Abd ar-Rahman say, "I have never seen any of our fuqaha\nwho did not say that this was what the statement of A\'isha meant."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ سَمِعْتُ أَبَا بَكْرِ بْنَ عَبْدِ الرَّحْمَنِ، يَقُولُ مَا أَدْرَكْتُ أَحَدًا مِنْ فُقَهَائِنَا إِلاَّ وَهُوَ يَقُولُ هَذَا ‏.‏ يُرِيدُ قَوْلَ عَائِشَةَ ‏.‏
+::ZOR//FICHE_MALIK_1269::

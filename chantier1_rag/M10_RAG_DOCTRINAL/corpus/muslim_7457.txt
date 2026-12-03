@@ -1,0 +1,15 @@
+textid: muslim:7457
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7457
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبَّادٍ وَابْنُ أَبِي عُمَرَ قَالَا حَدَّثَنَا مَرْوَانُ يَعْنِيَانِ الْفَزَارِيَّ عَنْ يَزِيدَ وَهُوَ ابْنُ كَيْسَانَ عَنْ أَبِي حَازِمٍ عَنْ أَبِي هُرَيْرَةَ قَالَ وَالَّذِي نَفْسِي بِيَدِهِ و قَالَ ابْنُ عَبَّادٍ وَالَّذِي نَفْسُ أَبِي هُرَيْرَةَ بِيَدِهِ مَا أَشْبَعَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَهْلَهُ ثَلَاثَةَ أَيَّامٍ تِبَاعًا مِنْ خُبْزِ حِنْطَةٍ حَتَّى فَارَقَ الدُّنْيَا
+traduction: Abu Huraira reported: By Him in Whose Hand is my life and Ibn 'Abbad also said: By One in Whose hand is the life of Abu Huraira, Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) could not afford to provide adequate food to his family which could (fill their bellies) with bread and wheat for three days successively until he left the world.
+grade: sahih
+chapitre: 54 - The Book of Zuhd and Softening of Hearts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبَّادٍ وَابْنُ أَبِي عُمَرَ قَالَا حَدَّثَنَا مَرْوَانُ يَعْنِيَانِ الْفَزَارِيَّ عَنْ يَزِيدَ وَهُوَ ابْنُ كَيْسَانَ عَنْ أَبِي حَازِمٍ عَنْ أَبِي هُرَيْرَةَ قَالَ وَالَّذِي نَفْسِي بِيَدِهِ و قَالَ ابْنُ عَبَّادٍ وَالَّذِي نَفْسُ أَبِي هُرَيْرَةَ بِيَدِهِ مَا أَشْبَعَ ر
+::ZOR//FICHE_MUSLIM_7457::

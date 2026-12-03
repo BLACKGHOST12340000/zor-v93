@@ -1,0 +1,15 @@
+textid: tirmidhi:195
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:195
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ الْحَسَنِ، حَدَّثَنَا الْمُعَلَّى بْنُ أَسَدٍ، حَدَّثَنَا عَبْدُ الْمنْعِم صَاحِبُ السِّقَاءِ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ مُسْلِمٍ، عَنْ الْحَسَنِ، وَعَطَاءٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ لِبِلَالٍ: يَا بِلَالُ إِذَا أَذَّنْتَ فَتَرَسَّلْ فِي أَذَانِكَ، وَإِذَا أَقَمْتَ فَاحْدُرْ، وَاجْعَلْ بَيْنَ أَذَانِكَ وَإِقَامَتِكَ قَدْرَ مَا يَفْرُغُ الْآكِلُ مِنْ أَكْلِهِ وَالشَّارِبُ مِنْ شُرْبِهِ وَالْمُعْتَ
+traduction: Allah's Messenger said to Bilal: O Bilal! When you call the Adhan then do so deliberately and slowly, and when you call the Iqamah then be quick. Allow enough time between your Adhan and Iqamah for the person eating to finish what he is eating, the person drinking to finish what he is drinking, and the one who needs time to relive himself, and do not stand until you see me.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ الْحَسَنِ، حَدَّثَنَا الْمُعَلَّى بْنُ أَسَدٍ، حَدَّثَنَا عَبْدُ الْمنْعِم صَاحِبُ السِّقَاءِ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ مُسْلِمٍ، عَنْ الْحَسَنِ، وَعَطَاءٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ لِبِلَالٍ: يَا ب
+::ZOR//FICHE_TIRMIDHI_195::

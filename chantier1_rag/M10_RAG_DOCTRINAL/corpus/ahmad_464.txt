@@ -1,0 +1,15 @@
+textid: ahmad:464
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:464
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي الْحَكَمُ بْنُ مُوسَى أَبُو صَالِحٍ، حَدَّثَنَا سَعِيدُ بْنُ مَسْلَمَةَ، عَنْ إِسْمَاعِيلَ بْنِ أُمَيَّةَ، عَنْ مُوسَى بْنِ عِمْرَانَ بْنِ مَنَّاحٍ، عَنْ أَبَانَ بْنِ عُثْمَانَ، رَضِيَ اللَّهُ عَنْهُ أَنَّهُ رَأَى جَنَازَةً مُقْبِلَةً فَلَمَّا رَآهَا قَامَ وَقَالَ رَأَيْتُ عُثْمَانَ يَفْعَلُ ذَلِكَ وَأَخْبَرَنِي أَنَّهُ رَأَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَفْعَلُهُ‏.‏
+traduction: {'narrator': 'It was narrated from Aban bin `Uthman (رضي الله عنه) that he saw a funeral coming towards him. When he saw it, stood up and said:', 'text': 'I saw Uthman (رضي الله عنه) do that and he told me that he saw the Prophet (ﷺ) do that.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي الْحَكَمُ بْنُ مُوسَى أَبُو صَالِحٍ، حَدَّثَنَا سَعِيدُ بْنُ مَسْلَمَةَ، عَنْ إِسْمَاعِيلَ بْنِ أُمَيَّةَ، عَنْ مُوسَى بْنِ عِمْرَانَ بْنِ مَنَّاحٍ، عَنْ أَبَانَ بْنِ عُثْمَانَ، رَضِيَ اللَّهُ عَنْهُ أَنَّهُ رَأَى جَنَازَةً مُقْبِلَةً فَلَمَّا رَآهَا قَامَ وَقَال
+::ZOR//FICHE_AHMAD_464::

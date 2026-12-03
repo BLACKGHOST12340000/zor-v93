@@ -1,0 +1,15 @@
+textid: nasai:920
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:920
+arabe: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنِ ابْنِ أُكَيْمَةَ اللَّيْثِيِّ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ انْصَرَفَ مِنْ صَلَاةٍ جَهَرَ فِيهَا بِالْقِرَاءَةِ فَقَالَ: هَلْ قَرَأَ مَعِي أَحَدٌ مِنْكُمْ آنِفًا قَالَ رَجُلٌ: نَعَمْ يَا رَسُولَ اللَّهِ قَالَ: إِنِّي أَقُولُ مَا لِي أُنَازَعُ الْقُرْآنَ قَالَ: فَانْتَهَى النَّاسُ عَنِ الْقِرَاءَةِ فِيمَا جَهَرَ فِيهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِالْقِرَاءَةِ مِنَ
+traduction: It was narrated from Abu Hurairah: The Messenger of Allah (ﷺ) finished a prayer in which he recited out loud, then he said: 'Did any one of you recite with me just now?' A man said: 'Yes, O Messenger of Allah.' He said: 'I was wondering what was distracting me in reciting Quran.' So the people stopped reciting in prayers in which the Messenger of Allah (ﷺ) recited out loud when they heard that.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنِ ابْنِ أُكَيْمَةَ اللَّيْثِيِّ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ انْصَرَفَ مِنْ صَلَاةٍ جَهَرَ فِيهَا بِالْقِرَاءَةِ فَقَالَ: هَلْ قَرَأَ مَعِي أَحَدٌ مِنْكُمْ آنِفًا قَالَ رَجُلٌ: نَعَمْ يَا ر
+::ZOR//FICHE_NASAI_920::

@@ -1,0 +1,15 @@
+textid: tirmidhi:493
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:493
+arabe: وروي عن الزهري عن عبد الله بن عبد الله بن عمر عن ابيه عن النبي صلى الله عليه وسلم هذا الحديث ايضا حدثنا بذلك قتيبة حدثنا الليث بن سعد عن ابن شهاب عن عبد الله بن عبد الله بن عمر عن ابيه ان النبي صلى الله عليه وسلم مثله وقال محمد: وحديث الزهري عن سالم عن ابيه وحديث عبد الله بن عبد الله عن ابيه كلا الحديثين صحيح وقال بعض اصحاب الزهري عن الزهري قال: حدثني آل عبد الله بن عمر عن عبد الله بن عمر قال ابو عيسى: وقد روي عن ابن عمر عن عمر عن النبي صلى الله عليه وسلم في الغسل يوم الجمعة ايضا وهو حديث حسن صح
+traduction: Salim narrated: (Another chain) from Abdullah bin Umar from the Prophet (PBUH) which is similar
+grade: sahih
+chapitre: 5 - The Book on the Day of Friday
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: وروي عن الزهري عن عبد الله بن عبد الله بن عمر عن ابيه عن النبي صلى الله عليه وسلم هذا الحديث ايضا حدثنا بذلك قتيبة حدثنا الليث بن سعد عن ابن شهاب عن عبد الله بن عبد الله بن عمر عن ابيه ان النبي صلى الله عليه وسلم مثله وقال محمد: وحديث الزهري عن سالم عن ابيه وحديث عبد الله بن عبد الله عن ابيه كلا الح
+::ZOR//FICHE_TIRMIDHI_493::

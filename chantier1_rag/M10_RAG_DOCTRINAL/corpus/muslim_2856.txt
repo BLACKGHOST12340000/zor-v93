@@ -1,0 +1,15 @@
+textid: muslim:2856
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2856
+arabe: وحَدَّثَنَاه مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، ح وحَدَّثَنِي الْقَاسِمُ بْنُ زَكَرِيَّا، حَدَّثَنَا عُبَيْدُ اللهِ، عَنْ شَيْبَانَ، جَمِيعًا عَنْ عُثْمَانَ بْنِ عَبْدِ اللهِ بْنِ مَوْهَبٍ، بِهَذَا الْإِسْنَادِ فِي رِوَايَةِ شَيْبَانَ، فَقَالَ: رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ «أَمِنْكُمْ أَحَدٌ أَمَرَهُ أَنْ يَحْمِلَ عَلَيْهَا أَوْ أَشَارَ إِلَيْهَا؟» وَفِي رِوَايَةِ شُعْبَةَ قَالَ: «أَشَرْتُمْ أَوْ أَعَنْتُمْ أَوْ أَصَدْتُمْ؟» قَال
+traduction: This hadith is narrated'on the authority of 'Uthman b. 'Abdullah b. Mauhab with the same chain of transmitters. And in the narration transmitted on the authority of Shaiban (the words are): The Messenoer of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: Did any one of you command him to attack it or point towards it? And in the narration transmitted by Shu'ba (the words are): Did you point out or did you help or did you hunt? Shu'ba said: I do not know whether he said: Did you help or did you hunt?
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، ح وحَدَّثَنِي الْقَاسِمُ بْنُ زَكَرِيَّا، حَدَّثَنَا عُبَيْدُ اللهِ، عَنْ شَيْبَانَ، جَمِيعًا عَنْ عُثْمَانَ بْنِ عَبْدِ اللهِ بْنِ مَوْهَبٍ، بِهَذَا الْإِسْنَادِ فِي رِوَايَةِ شَيْبَانَ، فَقَالَ: رَسُو
+::ZOR//FICHE_MUSLIM_2856::

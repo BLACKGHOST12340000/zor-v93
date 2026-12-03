@@ -1,0 +1,15 @@
+textid: nasai:5628
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5628
+arabe: أَخْبَرَنَا جَعْفَرُ بْنُ مُسَافِرٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ حسَّانَ، قَالَ: حَدَّثَنَا وُهَيْبٌ، قَالَ: حَدَّثَنَا ابْنُ طَاوُسٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنِ الدُّبَّاءِ .
+traduction: It was narrated from Ibn 'Umar that: The Messenger of Allah [SAW] forbade Ad-Dubba' (gourds).
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا جَعْفَرُ بْنُ مُسَافِرٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ حسَّانَ، قَالَ: حَدَّثَنَا وُهَيْبٌ، قَالَ: حَدَّثَنَا ابْنُ طَاوُسٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنِ الدُّبَّاءِ .
+::ZOR//FICHE_NASAI_5628::

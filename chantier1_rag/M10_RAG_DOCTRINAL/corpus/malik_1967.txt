@@ -1,0 +1,15 @@
+textid: malik:1967
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1967
+arabe: وَحَدَّثَنِي مَالِكٌ، عَنْ عَمِّهِ أَبِي سُهَيْلِ بْنِ مَالِكٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ قَالَ أَتُرَوْنَهَا حَمْرَاءَ كَنَارِكُمْ هَذِهِ لَهِيَ أَسْوَدُ مِنَ الْقَارِ ‏"‏ ‏.‏ وَالْقَارُ الزِّفْتُ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik related to me from his paternal uncle Abu Suhayl ibn Malik\nfrom his father that Abu Hurayra said, "Do you think that it is red\nlike this fire of yours? It is blacker than tar."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Jahannam
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي مَالِكٌ، عَنْ عَمِّهِ أَبِي سُهَيْلِ بْنِ مَالِكٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ قَالَ أَتُرَوْنَهَا حَمْرَاءَ كَنَارِكُمْ هَذِهِ لَهِيَ أَسْوَدُ مِنَ الْقَارِ ‏"‏ ‏.‏ وَالْقَارُ الزِّفْتُ ‏.‏
+::ZOR//FICHE_MALIK_1967::

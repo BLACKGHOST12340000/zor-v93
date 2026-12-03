@@ -1,0 +1,15 @@
+textid: muslim:6546
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6546
+arabe: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ مُسْلِمِ بْنِ أَبِي مَرْيَمَ، عَنْ أَبِي صَالِحٍ، سَمِعَ أَبَا هُرَيْرَةَ، رَفَعَهُ مَرَّةً قَالَ: تُعْرَضُ الْأَعْمَالُ فِي كُلِّ يَوْمِ خَمِيسٍ وَاثْنَيْنِ، فَيَغْفِرُ اللهُ عَزَّ وَجَلَّ فِي ذَلِكَ الْيَوْمِ، لِكُلِّ امْرِئٍ لَا يُشْرِكُ بِاللهِ شَيْئًا، إِلَّا امْرَأً كَانَتْ بَيْنَهُ وَبَيْنَ أَخِيهِ شَحْنَاءُ، فَيُقَالُ: ارْكُوا هَذَيْنِ حَتَّى يَصْطَلِحَا، ارْكُوا هَذَيْنِ حَتَّى يَصْطَلِحَا
+traduction: Abu Huraim reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying The deeds of people would be presented every week on two days, viz. Monday and Thursday, and every believing servant would be granted pardon except the one in whose (heart) there is rancour against his brother and it would he said: Leave them and put them off until they are turned to reconciliation.
+grade: sahih
+chapitre: 46 - The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ مُسْلِمِ بْنِ أَبِي مَرْيَمَ، عَنْ أَبِي صَالِحٍ، سَمِعَ أَبَا هُرَيْرَةَ، رَفَعَهُ مَرَّةً قَالَ: تُعْرَضُ الْأَعْمَالُ فِي كُلِّ يَوْمِ خَمِيسٍ وَاثْنَيْنِ، فَيَغْفِرُ اللهُ عَزَّ وَجَلَّ فِي ذَلِكَ الْيَوْمِ، لِكُلِّ امْرِئٍ لَا يُشْرِكُ ب
+::ZOR//FICHE_MUSLIM_6546::

@@ -1,0 +1,15 @@
+textid: muslim:3736
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3736
+arabe: وَحَدَّثَنَاهُ شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا عَبْدُ الْعَزِيزِ يَعْنِي ابْنَ مُسْلِمٍ، حَدَّثَنَا عَبْدُ اللهِ بْنُ دِينَارٍ، عَنْ نَافِعٍ، بِإِسْنَادِ حَدِيثِ اللَّيْثِ مِثْلَ رِوَايَتِهِ
+traduction: A hadith like this is transmitted on the authority of Nafi'.
+grade: sahih
+chapitre: 19 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ شَيْبَانُ بْنُ فَرُّوخَ، حَدَّثَنَا عَبْدُ الْعَزِيزِ يَعْنِي ابْنَ مُسْلِمٍ، حَدَّثَنَا عَبْدُ اللهِ بْنُ دِينَارٍ، عَنْ نَافِعٍ، بِإِسْنَادِ حَدِيثِ اللَّيْثِ مِثْلَ رِوَايَتِهِ
+::ZOR//FICHE_MUSLIM_3736::

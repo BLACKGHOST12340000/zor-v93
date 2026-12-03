@@ -1,0 +1,15 @@
+textid: tirmidhi:864
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:864
+arabe: حَدَّثَنَا يُوسُفُ بْنُ عِيسَى، حَدَّثَنَا ابْنُ فُضَيْلٍ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ كَثِيرِ بْنِ جُمْهَانَ، قَالَ: رَأَيْتُ ابْنَ عُمَرَ يَمْشِي فِي السَّعْيِ، فَقُلْتُ لَهُ: أَتَمْشِي فِي السَّعْيِ بَيْنَ الصَّفَا، وَالْمَرْوَةِ، قَالَ: لَئِنْ سَعَيْتُ لَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَسْعَى، وَلَئِنْ مَشَيْتُ لَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَمْشِي وَأَنَا شَيْخٌ كَبِيرٌ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَح
+traduction: Kathir bin Jumhan said: I saw Ibn Umar walking at the place of Sa'i so I said to him: 'Do you walk at the place of Sa'i between As-Safa and Al-Marwah?' He said: 'If I performed Sa'i, then it is because I saw the Messenger of Allah performing Sa'i there, and if I walked, then it is because I have seen the Messenger of Allah walking. And I am an old man.'
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يُوسُفُ بْنُ عِيسَى، حَدَّثَنَا ابْنُ فُضَيْلٍ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ كَثِيرِ بْنِ جُمْهَانَ، قَالَ: رَأَيْتُ ابْنَ عُمَرَ يَمْشِي فِي السَّعْيِ، فَقُلْتُ لَهُ: أَتَمْشِي فِي السَّعْيِ بَيْنَ الصَّفَا، وَالْمَرْوَةِ، قَالَ: لَئِنْ سَعَيْتُ لَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلّ
+::ZOR//FICHE_TIRMIDHI_864::

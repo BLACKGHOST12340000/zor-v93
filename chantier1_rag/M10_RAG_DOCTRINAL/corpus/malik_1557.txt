@@ -1,0 +1,16 @@
+textid: malik:1557
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1557
+arabe: حَدَّثَنِي مَالِكٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ مُخَنَّثًا، كَانَ عِنْدَ أُمِّ سَلَمَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم ‏.‏ فَقَالَ لِعَبْدِ اللَّهِ بْنِ أَبِي أُمَيَّةَ وَرَسُولُ اللَّهِ صلى الله عليه وسلم يَسْمَعُ يَا عَبْدَ اللَّهِ إِنْ فَتَحَ اللَّهُ عَلَيْكُمُ الطَّائِفَ غَدًا فَأَنَا أَدُلُّكَ عَلَى ابْنَةِ غَيْلاَنَ فَإِنَّهَا تُقْبِلُ بِأَرْبَعٍ وَتُدْبِرُ بِثَمَانٍ ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ لاَ يَدْخُلَنَّ هَؤُلاَءِ عَلَيْكُمْ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik said from Hisham ibn Urwa from his father that an\neffeminate man was with Umm Salama, the wife of the Prophet, may Allah\nbless him and grant him peace. He said to Abdullah ibn Abi Umayya\nwhile the Messenger of Allah, may Allah bless him and grant him peace,\nwas listening. "Abdullah! If Allah grants you victory over Ta\'if\ntomorrow, I will lead you to the daughter of Ghailan. She has four\nfolds on her front and eight folds on her back." The Messenger of\nAlla
+grade: Sahih (Muwatta authentique)
+chapitre: Wills and Testaments
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي مَالِكٌ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ مُخَنَّثًا، كَانَ عِنْدَ أُمِّ سَلَمَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم ‏.‏ فَقَالَ لِعَبْدِ اللَّهِ بْنِ أَبِي أُمَيَّةَ وَرَسُولُ اللَّهِ صلى الله عليه وسلم يَسْمَعُ يَا عَبْدَ اللَّهِ إِنْ فَتَحَ اللَّهُ عَلَيْكُمُ الطَّائِف
+::ZOR//FICHE_MALIK_1557::

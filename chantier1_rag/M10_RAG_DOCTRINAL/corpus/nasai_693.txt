@@ -1,0 +1,15 @@
+textid: nasai:693
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:693
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا اللَّيْثُ، عَنْ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قال: دَخَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْبَيْتَ هُوَ وَأُسَامَةُ بْنُ زَيْدٍ، وَبِلَالٌ، وَعُثْمَانُ بْنُ طَلْحَةَ فَأَغْلَقُوا عَلَيْهِمْ، فَلَمَّا فَتَحَهَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كُنْتُ أَوَّلَ مَنْ وَلَجَ، فَلَقِيتُ بِلَالًا فَسَأَلْتُهُ: هَلْ صَلَّى فِيهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ؟ قَالَ: نَعَمْ صَلَّى بَيْنَ الْعَمُود
+traduction: It was narrated from Salim that his father said: The Messenger of Allah (ﷺ) entered the House (the Ka'bah), with Usamah bin Zaid, Bilal and 'Uthman bin Talhah, and they locked the door behind them. When the Messenger of Allah (ﷺ) opened it, I was the first one to enter. I met Bilal and asked him: 'Did the Messenger of Allah (ﷺ) pray inside?' He said: 'Yes, he prayed between the two Yemeni columns.'
+grade: sahih
+chapitre: 8 - The Book of the Masjids
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا اللَّيْثُ، عَنْ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، قال: دَخَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْبَيْتَ هُوَ وَأُسَامَةُ بْنُ زَيْدٍ، وَبِلَالٌ، وَعُثْمَانُ بْنُ طَلْحَةَ فَأَغْلَقُوا عَلَيْهِمْ، فَلَمَّا فَتَحَهَا رَسُولُ اللَّهِ صَ
+::ZOR//FICHE_NASAI_693::

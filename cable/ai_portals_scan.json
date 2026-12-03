@@ -1,0 +1,68 @@
+{
+  "openai": {
+    "url": "https://platform.openai.com",
+    "status": 200,
+    "final_url": "https://platform.openai.com",
+    "title": "",
+    "snippet": "<!doctype html>\n<html lang=\"en\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <!-- Declare layers before Vite can load component CSS ahead of the base re"
+  },
+  "gemini": {
+    "url": "https://aistudio.google.com",
+    "status": 200,
+    "final_url": "https://aistudio.google.com/welcome",
+    "title": "",
+    "snippet": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://aistudio.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer"
+  },
+  "anthropic": {
+    "url": "https://console.anthropic.com",
+    "status": 200,
+    "final_url": "https://platform.claude.com/",
+    "title": "",
+    "snippet": "<!DOCTYPE html><html data-dpl-id=\"ae18679447cf97fea1b20fe89f4dd34e73583af6-3ff88985\" class=\"h-screen antialiased bg-page [scrollbar-gutter:stable] FrpeUG_variab"
+  },
+  "xai": {
+    "url": "https://console.x.ai",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  },
+  "mistral": {
+    "url": "https://console.mistral.ai",
+    "status": 200,
+    "final_url": "https://v2.auth.mistral.ai/login?flow=76647274-af02-4c45-9573-fe9dcc37af7d",
+    "title": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\" class=\"h-full font-(family-name:--font-inter) -T-KAq_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width="
+  },
+  "perplexity": {
+    "url": "https://www.perplexity.ai",
+    "status": 200,
+    "final_url": "https://www.perplexity.ai",
+    "title": "",
+    "snippet": "<!doctype html><html lang=\"en\" translate=\"no\"><head><meta charset=\"utf-8\"/><link rel=\"preconnect\" crossorigin href=\"https://pplx-next-static-public.perplexity.a"
+  },
+  "huggingface": {
+    "url": "https://huggingface.co",
+    "status": 200,
+    "final_url": "https://huggingface.co",
+    "title": "",
+    "snippet": "<!doctype html>\n<html class=\"\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, user-scalable=no\" />"
+  },
+  "openrouter": {
+    "url": "https://openrouter.ai",
+    "status": 200,
+    "final_url": "https://openrouter.ai",
+    "title": "",
+    "snippet": "<!DOCTYPE html><html data-dpl-id=\"dpl_3miY33w2uTxAm3hporEKpkx2kS6p\" lang=\"en-US\" class=\"uX7CGa_variable hljQ5a_variable KM6PDW_variable gN4CQq_variable LjH6Va_v"
+  },
+  "groq": {
+    "url": "https://console.groq.com",
+    "status": 200,
+    "final_url": "https://console.groq.com/home",
+    "title": "",
+    "snippet": "<!DOCTYPE html><html lang=\"en\" class=\"__variable_d8ebd1 __variable_c219ed\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initi"
+  },
+  "deepseek": {
+    "url": "https://platform.deepseek.com",
+    "status": 403,
+    "error": "HTTP Error 403: Forbidden"
+  }
+}

@@ -1,0 +1,15 @@
+textid: ibnmajah:3379
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3379
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، أَنَّ خَالِدَ بْنَ كَثِيرٍ الْهَمْدَانِيّ حَدَّثَهُ، أَنَّالسَّرِيَّ بْنَ إِسْمَاعِيل حَدَّثَهُ، أَنَّ الشَّعْبِيَّ حَدَّثَهُ، أَنَّهُ سَمِعَ النُّعْمَانَ بْنَ بَشِيرٍ، يَقُولُ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ مِنَ الْحِنْطَةِ خَمْرًا، وَمِنَ الشَّعِيرِ خَمْرًا، وَمِنَ الزَّبِيبِ خَمْرًا، وَمِنَ التَّمْرِ خَمْرًا، وَمِنَ الْعَسَلِ خَمْرًا .
+traduction: It was narrated from Nu’man bin Bashir that the Messenger of Allah (ﷺ) said: “From wheat comes wine, from barley comes wine, from raisins comes wine, from dates comes wine and from honey comes wine.”
+grade: sahih
+chapitre: 32 - The Chapter on Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ، أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ، أَنَّ خَالِدَ بْنَ كَثِيرٍ الْهَمْدَانِيّ حَدَّثَهُ، أَنَّالسَّرِيَّ بْنَ إِسْمَاعِيل حَدَّثَهُ، أَنَّ الشَّعْبِيَّ حَدَّثَهُ، أَنَّهُ سَمِعَ النُّعْمَانَ بْنَ بَشِيرٍ، يَقُولُ: قَالَ رَسُولُ اللَّه
+::ZOR//FICHE_IBNMAJAH_3379::

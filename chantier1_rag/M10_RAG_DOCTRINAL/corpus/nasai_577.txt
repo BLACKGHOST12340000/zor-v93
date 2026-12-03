@@ -1,0 +1,15 @@
+textid: nasai:577
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:577
+arabe: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، عَنْ خَالِدِ بْنِ الْحَارِثِ، عَنْ شُعْبَةَ، عَنْ أَبِي إِسْحَاقَ، قال: سَمِعْتُ مَسْرُوقًا، وَالْأَسْوَدَ، قَالَا: نَشْهَدُ عَلَى عَائِشَةَ أَنَّهَا، قالت: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا كَانَ عِنْدِي بَعْدَ الْعَصْرِ صَلَّاهُمَا .
+traduction: It was narrated that Abu Ishaq said: I heard Masruq and Al-Aswad say: We bear witness that 'Aishah said: 'When the Messenger of Allah (ﷺ) was with me after 'Asr, he would pray them (these two Rak'ahs).'
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، عَنْ خَالِدِ بْنِ الْحَارِثِ، عَنْ شُعْبَةَ، عَنْ أَبِي إِسْحَاقَ، قال: سَمِعْتُ مَسْرُوقًا، وَالْأَسْوَدَ، قَالَا: نَشْهَدُ عَلَى عَائِشَةَ أَنَّهَا، قالت: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا كَانَ عِنْدِي بَعْدَ الْعَصْرِ صَلَّاهُم
+::ZOR//FICHE_NASAI_577::

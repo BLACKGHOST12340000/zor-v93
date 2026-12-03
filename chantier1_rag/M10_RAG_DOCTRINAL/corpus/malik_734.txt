@@ -1,0 +1,15 @@
+textid: malik:734
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:734
+arabe: وَحَدَّثَنِي زِيَادٌ، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، كَانَ يَقُولُ مَنْ شَهِدَ الْعِشَاءَ مِنْ لَيْلَةِ الْقَدْرِ فَقَدْ أَخَذَ بِحَظِّهِ مِنْهَا ‏.‏
+traduction: {'narrator': '', 'text': 'Ziyad related to me from Malik that he had heard that Said ibn\nal-Musayyab used to say, "Whoever is present at isha on Laylat al-Qadr\nhas taken his portion from it."'}
+grade: Sahih (Muwatta authentique)
+chapitre: I'tikaf in Ramadan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي زِيَادٌ، عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ، كَانَ يَقُولُ مَنْ شَهِدَ الْعِشَاءَ مِنْ لَيْلَةِ الْقَدْرِ فَقَدْ أَخَذَ بِحَظِّهِ مِنْهَا ‏.‏
+::ZOR//FICHE_MALIK_734::

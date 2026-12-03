@@ -1,0 +1,15 @@
+textid: muslim:95
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:95
+arabe: وحَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، حَدَّثَنَا عُثْمَانُ بْنُ غِيَاثٍ، حَدَّثَنَا عَبْدُ اللهِ بْنُ بُرَيْدَةَ، عَنْ يَحْيَى بْنِ يَعْمَرَ، وَحُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ قَالَا: لَقِينَا عَبْدَ اللهِ بْنَ عُمَرَ، فَذَكَرْنَا الْقَدَرَ، وَمَا يَقُولُونَ فِيهِ، فَاقْتَصَّ الْحَدِيثَ كَنَحْوِ حَدِيثِهِمْ، عَنْ عُمَرَ رَضِيَ اللهُ عَنْهُ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَفِيهِ شَيْءٌ مِنْ زِيَادَةٍ وَقَدْ نَقَصَ مِنْهُ شَيْئًا.
+traduction: It is narrated on the authority of Yahya b. Ya'mur and Humaid b. 'Abdur-Rahman that they said: We met Abdullah b. 'Umar and we discussed about the Divine Decree, and what they talked about it and he narrated the hadith that has been transmitted by 'Umar (may Allah be pleased with him) from the Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). There is a slight variation in that.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، حَدَّثَنَا عُثْمَانُ بْنُ غِيَاثٍ، حَدَّثَنَا عَبْدُ اللهِ بْنُ بُرَيْدَةَ، عَنْ يَحْيَى بْنِ يَعْمَرَ، وَحُمَيْدِ بْنِ عَبْدِ الرَّحْمَنِ قَالَا: لَقِينَا عَبْدَ اللهِ بْنَ عُمَرَ، فَذَكَرْنَا الْقَدَرَ، وَمَا يَقُولُو
+::ZOR//FICHE_MUSLIM_95::

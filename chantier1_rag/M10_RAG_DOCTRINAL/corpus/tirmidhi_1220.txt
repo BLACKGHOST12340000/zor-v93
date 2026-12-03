@@ -1,0 +1,15 @@
+textid: tirmidhi:1220
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1220
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، أَخْبَرَنَا سُلَيْمَانُ التَّيْمِيُّ، عَنْ أَبِي عُثْمَانَ، عَنْ ابْنِ مَسْعُودٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ: نَهَى عَنْ تَلَقِّي الْبُيُوعِ ، قَالَ: وَفِي الْبَاب، عَنْ عَلِيٍّ، وَابْنِ عَبَّاسٍ، وَأَبِي هُرَيْرَةَ، وَأَبِي سَعِيدٍ، وَابْنِ عُمَرَ، وَرَجُلٍ مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.
+traduction: Narrated Ibn Mas'ud: From the Prophet (PBUH) (ﷺ): He prohibited meeting the owners of the goods. [He said:] There are narrations on this topic from 'Ali, Ibn 'Abbas, Abu Hurairah, Abu Sa'eed, Ibn 'Umar, and a man from the Companions of the Prophet (PBUH) (ﷺ).
+grade: sahih
+chapitre: 15 - The Book on Business
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا ابْنُ الْمُبَارَكِ، أَخْبَرَنَا سُلَيْمَانُ التَّيْمِيُّ، عَنْ أَبِي عُثْمَانَ، عَنْ ابْنِ مَسْعُودٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ: نَهَى عَنْ تَلَقِّي الْبُيُوعِ ، قَالَ: وَفِي الْبَاب، عَنْ عَلِيٍّ، وَابْنِ عَبَّاسٍ، وَأَبِي هُرَيْرَةَ، 
+::ZOR//FICHE_TIRMIDHI_1220::

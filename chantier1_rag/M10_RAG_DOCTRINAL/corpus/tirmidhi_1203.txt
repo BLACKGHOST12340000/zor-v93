@@ -1,0 +1,15 @@
+textid: tirmidhi:1203
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1203
+arabe: حَدَّثَنَا قُتَيْبَةُ، أَنْبَأَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: لَاعَنَ رَجُلٌ امْرَأَتَهُ، وَفَرَّقَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَيْنَهُمَا، وَأَلْحَقَ الْوَلَدَ بِالْأُمِّ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَهْلِ الْعِلْمِ.
+traduction: Ibn Umar narrated: A man pronounced the Li'an on his wife, and the Prophet (PBUH) separated the two of them, and he decide that the child belonged to the mother.
+grade: sahih
+chapitre: 14 - The Book on Divorce and Li'an
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، أَنْبَأَنَا مَالِكُ بْنُ أَنَسٍ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: لَاعَنَ رَجُلٌ امْرَأَتَهُ، وَفَرَّقَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بَيْنَهُمَا، وَأَلْحَقَ الْوَلَدَ بِالْأُمِّ. قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَالْعَمَلُ عَلَى هَذَا ع
+::ZOR//FICHE_TIRMIDHI_1203::

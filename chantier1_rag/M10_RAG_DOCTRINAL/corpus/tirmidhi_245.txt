@@ -1,0 +1,15 @@
+textid: tirmidhi:245
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:245
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، قَالَ: حَدَّثَنِي إِسْمَاعِيل بْنُ حَمَّادٍ، عَنْ أَبِي خَالِدٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَفْتَتِحُ صَلَاتَهُ بْ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ سورة الفاتحة آية 1 . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ لَيْسَ إِسْنَادُهُ بِذَاكَ، وَقَدْ قَالَ: بِهَذَا عِدَّةٌ مِنْ أَهْلِ الْعِلْمِ مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، مِنْهُمْ
+traduction: Ibn Abbas narrated: The Prophet (PBUH) would open his Salat with (Bismillahir-Rahmanir-Rahim).
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ، حَدَّثَنَا الْمُعْتَمِرُ بْنُ سُلَيْمَانَ، قَالَ: حَدَّثَنِي إِسْمَاعِيل بْنُ حَمَّادٍ، عَنْ أَبِي خَالِدٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَفْتَتِحُ صَلَاتَهُ بْ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ سورة
+::ZOR//FICHE_TIRMIDHI_245::

@@ -1,0 +1,15 @@
+textid: malik:624
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:624
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زِيَادِ بْنِ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ لاَ يُؤْخَذُ فِي صَدَقَةِ النَّخْلِ الْجُعْرُورُ وَلاَ مُصْرَانُ الْفَارَةِ وَلاَ عَذْقُ ابْنِ حُبَيْقٍ ‏.‏ قَالَ وَهُوَ يُعَدُّ عَلَى صَاحِبِ الْمَالِ وَلاَ يُؤْخَذُ مِنْهُ فِي الصَّدَقَةِ ‏.‏ قَالَ مَالِكٌ وَإِنَّمَا مِثْلُ ذَلِكَ الْغَنَمُ تُعَدُّ عَلَى صَاحِبِهَا بِسِخَالِهَا وَالسَّخْلُ لاَ يُؤْخَذُ مِنْهُ فِي الصَّدَقَةِ وَقَدْ يَكُونُ فِي الأَمْوَالِ ثِمَارٌ لاَ تُؤْخَذُ الصَّدَقَةُ مِنْهَا مِنْ ذَلِكَ 
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ziyad ibn Sad that Ibn Shihab\nsaid, "Neither jurur, nor musran al-fara, nor adhq ibn hubayq should\nbe taken as zakat from dates. They should be included in the\nassessment but not taken as zakat. "\n\n\nMalik said, "This is the\nsame as with sheep and goats, whose young are included in the\nassessment but are not (actually) taken as zakat. There are also\ncertain kinds of fruit which are not taken as zakat, such as burdi\ndates (one
+grade: Sahih (Muwatta authentique)
+chapitre: Zakat
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ زِيَادِ بْنِ سَعْدٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ لاَ يُؤْخَذُ فِي صَدَقَةِ النَّخْلِ الْجُعْرُورُ وَلاَ مُصْرَانُ الْفَارَةِ وَلاَ عَذْقُ ابْنِ حُبَيْقٍ ‏.‏ قَالَ وَهُوَ يُعَدُّ عَلَى صَاحِبِ الْمَالِ وَلاَ يُؤْخَذُ مِنْهُ فِي الصَّدَقَةِ ‏.‏ قَالَ مَالِكٌ وَإِن
+::ZOR//FICHE_MALIK_624::

@@ -1,0 +1,15 @@
+textid: tirmidhi:755
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:755
+arabe: حدثنا قتيبة حدثنا عبد الوارث عن يونس عن الحسن عن ابن عباس قال: امر رسول الله صلى الله عليه وسلم بصوم عاشوراء يوم العاشر . قال ابو عيسى: حديث ابن عباس حديث حسن صحيح واختلف اهل العلم في يوم عاشوراء فقال بعضهم: يوم التاسع وقال بعضهم: يوم العاشر وروي عن ابن عباس انه قال: صوموا التاسع والعاشر وخالفوا اليهود وبهذا الحديث يقول الشافعي واحمد وإسحاق.
+traduction: Ibn Abbas narrated: The Messenger of Allah ordered fasting the tenth day for the Day of Ashura.
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حدثنا قتيبة حدثنا عبد الوارث عن يونس عن الحسن عن ابن عباس قال: امر رسول الله صلى الله عليه وسلم بصوم عاشوراء يوم العاشر . قال ابو عيسى: حديث ابن عباس حديث حسن صحيح واختلف اهل العلم في يوم عاشوراء فقال بعضهم: يوم التاسع وقال بعضهم: يوم العاشر وروي عن ابن عباس انه قال: صوموا التاسع والعاشر وخالفوا الي
+::ZOR//FICHE_TIRMIDHI_755::

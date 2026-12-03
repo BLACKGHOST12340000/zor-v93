@@ -1,0 +1,15 @@
+textid: muslim:290
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:290
+arabe: وَحَدَّثَنِي شَيْبَانُ بْنُ فَرُّوخَ، وَعَبْدُ اللهِ بْنُ مُحمَّدِ بْنِ أَسْمَاءَ الضُّبُعِيُّ، قَالَا: حَدَّثَنَا مَهْدِيٌّ وَهُوَ ابْنُ مَيْمُونٍ، حَدَّثَنَا وَاصِلٌ الْأَحْدَبُ، عَنْ أَبِي وَائِلٍ، عَنْ حُذيْفَةَ، أَنَّهُ بَلَغَهُ أَنَّ رَجُلًا يَنِمُّ الْحَدِيثَ فَقَالَ حُذَيْفَةُ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «لَا يَدْخُلُ الْجَنَّةَ نَمَّامٌ»
+traduction: It is reported from Hudhaifa that news reached him (the Holy Prophet (PBUH)) that a certain man carried tales. Upon this Hudhaifa remarked: I heard Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) saying: The tale-bearer shall not enter Paradise.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي شَيْبَانُ بْنُ فَرُّوخَ، وَعَبْدُ اللهِ بْنُ مُحمَّدِ بْنِ أَسْمَاءَ الضُّبُعِيُّ، قَالَا: حَدَّثَنَا مَهْدِيٌّ وَهُوَ ابْنُ مَيْمُونٍ، حَدَّثَنَا وَاصِلٌ الْأَحْدَبُ، عَنْ أَبِي وَائِلٍ، عَنْ حُذيْفَةَ، أَنَّهُ بَلَغَهُ أَنَّ رَجُلًا يَنِمُّ الْحَدِيثَ فَقَالَ حُذَيْفَةُ: سَمِعْتُ رَسُ
+::ZOR//FICHE_MUSLIM_290::

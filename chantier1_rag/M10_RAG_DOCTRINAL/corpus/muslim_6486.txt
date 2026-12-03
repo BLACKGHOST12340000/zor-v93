@@ -1,0 +1,15 @@
+textid: muslim:6486
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6486
+arabe: حَدَّثَنِي إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا أَبُو الْوَلِيدِ، أَخْبَرَنَا أَبُو عَوَانَةَ، عَنْ حُصَيْنٍ، عَنْ سَالِمٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، قَالَ: قَالَ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَا مِنْ نَفْسٍ مَنْفُوسَةٍ، تَبْلُغُ مِائَةَ سَنَةٍ» فَقَالَ سَالِمٌ: تَذَاكَرْنَا ذَلِكَ عِنْدَهُ، إِنَّمَا هِيَ كُلُّ نَفْسٍ مَخْلُوقَةٍ يَوْمَئِذٍ
+traduction: Jabir b. 'Abdullah reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: None amongst the created beings (from my Companions) would survive after one hundred years. Salim said: We made a mention of it to him (Jabir), whereupon he said: It means those who had been living on that day.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي إِسْحَاقُ بْنُ مَنْصُورٍ، أَخْبَرَنَا أَبُو الْوَلِيدِ، أَخْبَرَنَا أَبُو عَوَانَةَ، عَنْ حُصَيْنٍ، عَنْ سَالِمٍ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، قَالَ: قَالَ نَبِيُّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَا مِنْ نَفْسٍ مَنْفُوسَةٍ، تَبْلُغُ مِائَةَ سَنَةٍ» فَقَالَ سَالِمٌ: تَذَاكَرْنَ
+::ZOR//FICHE_MUSLIM_6486::

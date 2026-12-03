@@ -1,0 +1,15 @@
+textid: ibnmajah:2101
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2101
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ سَمُرَةَ، حَدَّثَنَا أَسْبَاطُ بْنُ مُحَمَّدٍ، عَنْ مُحَمَّدِ بْنِ عَجْلَانَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: سَمِعَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَجُلًا يَحْلِفُ بِأَبِيهِ، فَقَالَ: لَا تَحْلِفُوا بِآبَائِكُمْ مَنْ حَلَفَ بِاللَّهِ فَلْيَصْدُقْ، وَمَنْ حُلِفَ لَهُ بِاللَّهِ فَلْيَرْضَ، وَمَنْ لَمْ يَرْضَ بِاللَّهِ فَلَيْسَ مِنَ اللَّهِ .
+traduction: It was narrated that Ibn 'Umar said: The Messenger of Allah (ﷺ) heard a man taking an oath by his father and said: 'Do not make oaths by your forefathers. Whoever makes an oath by Allah, let him fulfill his oath, and if an oath is sworn for a person by Allah, let him accept it. Whoever is not content with Allah has nothing to do with Allah.'
+grade: sahih
+chapitre: 13 - The Chapter on Expiation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ سَمُرَةَ، حَدَّثَنَا أَسْبَاطُ بْنُ مُحَمَّدٍ، عَنْ مُحَمَّدِ بْنِ عَجْلَانَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: سَمِعَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَجُلًا يَحْلِفُ بِأَبِيهِ، فَقَالَ: لَا تَحْلِفُوا بِآبَائِكُمْ مَنْ حَلَفَ بِاللَّهِ 
+::ZOR//FICHE_IBNMAJAH_2101::

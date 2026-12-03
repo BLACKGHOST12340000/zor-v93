@@ -1,0 +1,15 @@
+textid: muslim:2386
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2386
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ وَمُحَمَّدُ بْنُ حَاتِمٍ وَأَحْمَدُ بْنُ عَبْدَةَ جَمِيعًا عَنْ يَحْيَى الْقَطَّانِ قَالَ ابْنُ بَشَّارٍ حَدَّثَنَا يَحْيَى حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ قَالَ سَمِعْتُ مُوسَى بْنَ طَلْحَةَ يُحَدِّثُ أَنَّ حَكِيمَ بْنَ حِزَامٍ حَدَّثَهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ أَفْضَلُ الصَّدَقَةِ أَوْ خَيْرُ الصَّدَقَةِ عَنْ ظَهْرِ غِنًى وَالْيَدُ الْعُلْيَا خَيْرٌ مِنْ الْيَدِ السُّفْلَى وَابْدَأْ بِمَنْ تَعُولُ
+traduction: Hakim b. Hizam reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) having said this: The most excellent Sadaqa or the best of Sadaqa is that after giving which the (giver) remains rich and the upper hand is better than the lower hand, and begin from the members of your household.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ وَمُحَمَّدُ بْنُ حَاتِمٍ وَأَحْمَدُ بْنُ عَبْدَةَ جَمِيعًا عَنْ يَحْيَى الْقَطَّانِ قَالَ ابْنُ بَشَّارٍ حَدَّثَنَا يَحْيَى حَدَّثَنَا عَمْرُو بْنُ عُثْمَانَ قَالَ سَمِعْتُ مُوسَى بْنَ طَلْحَةَ يُحَدِّثُ أَنَّ حَكِيمَ بْنَ حِزَامٍ حَدَّثَهُ أَنَّ رَسُولَ اللَّهِ صَ
+::ZOR//FICHE_MUSLIM_2386::

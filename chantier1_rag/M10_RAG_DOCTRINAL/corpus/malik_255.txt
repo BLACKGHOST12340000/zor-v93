@@ -1,0 +1,15 @@
+textid: malik:255
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:255
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ ذَكْوَانَ أَبَا عَمْرٍو، - وَكَانَ عَبْدًا لِعَائِشَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم فَأَعْتَقَتْهُ عَنْ دُبُرٍ مِنْهَا - كَانَ يَقُومُ يَقْرَأُ لَهَا فِي رَمَضَانَ ‏.‏
+traduction: {'narrator': '', 'text': "Yahya related to me from Malik from Hisham ibn Urwa from his\nfather that Dhakwan Abu Amr (a slave belonging to A'isha, the wife of\nthe Prophet, may Allah bless him and grant him peace, who was freed by\nher after her death) used to stand in prayer and recite for her in\nRamadan."}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer in Ramadan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ أَبِيهِ، أَنَّ ذَكْوَانَ أَبَا عَمْرٍو، - وَكَانَ عَبْدًا لِعَائِشَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم فَأَعْتَقَتْهُ عَنْ دُبُرٍ مِنْهَا - كَانَ يَقُومُ يَقْرَأُ لَهَا فِي رَمَضَانَ ‏.‏
+::ZOR//FICHE_MALIK_255::

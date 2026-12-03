@@ -1,0 +1,15 @@
+textid: nasai:3307
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3307
+arabe: أَخْبَرَنِي إِبْرَاهِيمُ بْنُ مُحَمَّدٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ جَابِرِ بْنِ زَيْدٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: ذُكِرَ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِنْتُ حَمْزَةَ، فَقَالَ: إِنَّهَا ابْنَةُ أَخِي مِنَ الرَّضَاعَةِ ، قَالَ شُعْبَةُ: هَذَا سَمِعَهُ قَتَادَةُ مِنْ جَابِرِ بْنِ زَيْدٍ.
+traduction: It was narrated that Ibn 'Abbas said: Mention was made to the Messenger of Allah of the daughter of Hamzah (as a potential wife). He said: 'She is the daughter of my brother through breast-feeding.' (One of the narrators) Shu'bah said: Qatadah heard this from Jabir bin Zaid.
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي إِبْرَاهِيمُ بْنُ مُحَمَّدٍ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، عَنْ قَتَادَةَ، عَنْ جَابِرِ بْنِ زَيْدٍ، عَنْ ابْنِ عَبَّاسٍ، قَالَ: ذُكِرَ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِنْتُ حَمْزَةَ، فَقَالَ: إِنَّهَا ابْنَةُ أَخِي مِنَ الرَّضَاعَةِ ، قَالَ 
+::ZOR//FICHE_NASAI_3307::

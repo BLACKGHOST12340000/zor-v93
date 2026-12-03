@@ -1,0 +1,15 @@
+textid: muslim:1689
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1689
+arabe: و حَدَّثَنَا يَحْيَى بْنُ حَبِيبٍ حَدَّثَنَا مُعْتَمِرٌ قَالَ قَالَ أَبِي حَدَّثَنَا قَتَادَةُ عَنْ زُرَارَةَ عَنْ سَعْدِ بْنِ هِشَامٍ عَنْ عَائِشَةَ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ فِي شَأْنِ الرَّكْعَتَيْنِ عِنْدَ طُلُوعِ الْفَجْرِ لَهُمَا أَحَبُّ إِلَيَّ مِنْ الدُّنْيَا جَمِيعًا
+traduction: A'isha reported that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said about the two (supererogatory) rak'ahs of the dawn: They are dearer to me than the whole world.
+grade: sahih
+chapitre: 6 - The Book of Prayer - Travellers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا يَحْيَى بْنُ حَبِيبٍ حَدَّثَنَا مُعْتَمِرٌ قَالَ قَالَ أَبِي حَدَّثَنَا قَتَادَةُ عَنْ زُرَارَةَ عَنْ سَعْدِ بْنِ هِشَامٍ عَنْ عَائِشَةَ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ فِي شَأْنِ الرَّكْعَتَيْنِ عِنْدَ طُلُوعِ الْفَجْرِ لَهُمَا أَحَبُّ إِلَيَّ مِنْ الدُّ
+::ZOR//FICHE_MUSLIM_1689::

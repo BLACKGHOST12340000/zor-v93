@@ -1,0 +1,15 @@
+textid: nasai:149
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:149
+arabe: أَخْبَرَنَا قُتَيْبَةُ، عَنْ خَلَفٍ وَهُوَ ابْنُ خَلِيفَةَ، عَنْ أَبِي مَالِكٍ الْأَشْجَعِيِّ، عَنْ أَبِي حَازِمٍ، قال: كُنْتُ خَلْفَ أَبِي هُرَيْرَةَ وَهُوَ يَتَوَضَّأُ لِلصَّلَاةِ وَكَانَ يَغْسِلُ يَدَيْهِ حَتَّى يَبْلُغَ إِبْطَيْهِ، فَقُلْتُ: يَا أَبَا هُرَيْرَةَ، مَا هَذَا الْوُضُوءُ ؟ فَقَالَ لِي: يَا بَنِي فَرُّوخَ، أَنْتُمْ هَاهُنَا، لَوْ عَلِمْتُ أَنَّكُمْ هَاهُنَا مَا تَوَضَّأْتُ هَذَا الْوُضُوءَ، سَمِعْتُ خَلِيلِي صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: تَبْلُغُ حِلْيَةُ الْمُؤْمِن
+traduction: It was narrated that Abu Hazim said: I was behind Abu Hurairah when he performed Wudu' for Salah. He washed his hand up to the armpit, and I said: 'O Abu Hurairah! What is this Wudu'?' He said to me: 'O Banu Farrukh! You are here! If I had known that you were here I would not have performed Wudu' like this. I heard my close friend (i.e., the Prophet (ﷺ)) says: The jewelry of the believer will reach as far as his Wudu reached.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، عَنْ خَلَفٍ وَهُوَ ابْنُ خَلِيفَةَ، عَنْ أَبِي مَالِكٍ الْأَشْجَعِيِّ، عَنْ أَبِي حَازِمٍ، قال: كُنْتُ خَلْفَ أَبِي هُرَيْرَةَ وَهُوَ يَتَوَضَّأُ لِلصَّلَاةِ وَكَانَ يَغْسِلُ يَدَيْهِ حَتَّى يَبْلُغَ إِبْطَيْهِ، فَقُلْتُ: يَا أَبَا هُرَيْرَةَ، مَا هَذَا الْوُضُوءُ ؟ فَقَالَ ل
+::ZOR//FICHE_NASAI_149::

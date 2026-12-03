@@ -1,0 +1,15 @@
+textid: tirmidhi:203
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:203
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِنَّ بِلَالًا يُؤَذِّنُ بِلَيْلٍ فَكُلُوا وَاشْرَبُوا حَتَّى تَسْمَعُوا تَأْذِينَ ابْنِ أُمِّ مَكْتُومٍ . قَالَ أَبُو عِيسَى: وَفِي الْبَاب عَنْ ابْنِ مَسْعُودٍ، وَعَائِشَةَ، وَأُنَيْسَةَ، وَأَنَسٍ، وَأَبِي ذَرٍّ، وَسَمُرَةَ. قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَرَ حَسَنٌ صَحِيحٌ، وَقَدِ اخْتَلَفَ أَهْلُ الْعِلْمِ فِي الْأَذَانِ بِاللَّيْلِ، فَقَ
+traduction: The Prophet (PBUH) said: Indeed Bilal calls the Adhan in the night, so eat and drink until you hear the Adhan of Ibn Umm Maktum.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ ابْنِ شِهَابٍ، عَنْ سَالِمٍ، عَنْ أَبِيهِ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِنَّ بِلَالًا يُؤَذِّنُ بِلَيْلٍ فَكُلُوا وَاشْرَبُوا حَتَّى تَسْمَعُوا تَأْذِينَ ابْنِ أُمِّ مَكْتُومٍ . قَالَ أَبُو عِيسَى: وَفِي الْبَاب عَنْ ابْن
+::ZOR//FICHE_TIRMIDHI_203::

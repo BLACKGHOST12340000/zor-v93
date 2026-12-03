@@ -1,0 +1,15 @@
+textid: tirmidhi:1809
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1809
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ أَبِيهِ، عَنْ أَبِي إِسْحَاق، عَنْ شَرِيكِ بْنِ حَنْبَلٍ، عَنْ عَلِيٍّ قَالَ: لَا يَصْلُحُ أَكْلُ الثُّومِ إِلَّا مَطْبُوخًا ، قَالَ أَبُو عِيسَى: هَذَا الْحَدِيثُ لَيْسَ إِسْنَادُهُ بِذَلِكَ الْقَوِيِّ وَقَدْ رُوِيَ هَذَا عَنْ عَلِيٍّ قَوْلُهُ، وَرُوِي عَنْ شَرِيكِ بْنِ حَنْبَلٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُرْسَلًا، قَالَ مُحَمَّدٌ الْجَرَّاحُ بْنُ مَلِيحٍ صَدُوقٌ، وَالْجَرَّاحُ بْنُ الضَّحَّاكِ مُقَارِبُ الْحَدِيثِ.
+traduction: Narrated Sharik bin Hanbal: That 'Ali said: Eating garlic is no good, except when cooked. [Abu 'Eisa said:] This chain of this Hadith is not strong. It has been reported as a saying of 'Ali and it has been reported from Sharik bin Hanbal from the Prophet (PBUH) (ﷺ) in Mursal form. Muhammad said: Al-Jarrah bin Malih (one of the narratos) is truthful, and Al-Jarrah bin Ad-Dahhak is Muqarib (average) in Hadith.
+grade: sahih
+chapitre: 26 - The Book on Food
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا وَكِيعٌ، عَنْ أَبِيهِ، عَنْ أَبِي إِسْحَاق، عَنْ شَرِيكِ بْنِ حَنْبَلٍ، عَنْ عَلِيٍّ قَالَ: لَا يَصْلُحُ أَكْلُ الثُّومِ إِلَّا مَطْبُوخًا ، قَالَ أَبُو عِيسَى: هَذَا الْحَدِيثُ لَيْسَ إِسْنَادُهُ بِذَلِكَ الْقَوِيِّ وَقَدْ رُوِيَ هَذَا عَنْ عَلِيٍّ قَوْلُهُ، وَرُوِي 
+::ZOR//FICHE_TIRMIDHI_1809::

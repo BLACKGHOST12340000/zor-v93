@@ -1,0 +1,15 @@
+textid: tirmidhi:1582
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1582
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّهُ قَالَ: رُمِيَ يَوْمَ الْأَحْزَابِ سَعْدُ بْنُ مُعَاذٍ فَقَطَعُوا أَكْحَلَهُ أَوْ أَبْجَلَهُ، فَحَسَمَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِالنَّارِ، فَانْتَفَخَتْ يَدُهُ، فَتَرَكَهُ، فَنَزَفَهُ الدَّمُ، فَحَسَمَهُ أُخْرَى، فَانْتَفَخَتْ يَدُهُ، فَلَمَّا رَأَى ذَلِكَ قَالَ: اللَّهُمَّ لَا تُخْرِجْ نَفْسِي حَتَّى تُقِرَّ عَيْنِي مِنْ بَنِي قُرَيْظَةَ، فَاسْتَمْسَكَ عِرْقُهُ، فَمَا قَطَرَ قَط
+traduction: Narrated Jabir: On the day of (the battle of) Al-Ahzab, Sa'd bin Mu'adh was struck by an arrow such that the upper vein or lower vein of his forearm was severed. So the Messenger of Allah (ﷺ) tried to stop it with fire, but it made his arm bleed profusely so he left it. Then he did it another time but it caused it to bleed profusely. Upon seeing that he said: 'O Allah! Do not allow my soul depart until my eyes are comforted by elimination of Banu Quraizah.' He pressed his vein closed and it did 
+grade: sahih
+chapitre: 22 - The Book on Military Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّهُ قَالَ: رُمِيَ يَوْمَ الْأَحْزَابِ سَعْدُ بْنُ مُعَاذٍ فَقَطَعُوا أَكْحَلَهُ أَوْ أَبْجَلَهُ، فَحَسَمَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِالنَّارِ، فَانْتَفَخَتْ يَدُهُ، فَتَرَكَهُ، فَنَزَفَه
+::ZOR//FICHE_TIRMIDHI_1582::

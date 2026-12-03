@@ -1,0 +1,15 @@
+textid: muslim:228
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:228
+arabe: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ السَّعْدِيُّ، حَدَّثَنَا إِسْمَاعِيلُ يَعْنِي ابْنَ عُلَيَّةَ، عَنْ مَنْصُورِ بْنِ عَبْدِ الرَّحْمَنِ، عَنِ الشَّعْبِيِّ، عَنْ جَرِيرٍ أَنَّهُ سَمِعَهُ يَقُولُ: «أَيُّمَا عَبْدٍ أَبَقَ مِنْ مَوَالِيهِ فَقَدْ كَفَرَ حَتَّى يَرْجِعَ إِلَيْهِمْ» قَالَ مَنْصُورٌ: «قَدْ وَاللهِ رُوِيَ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَلَكِنِّي أَكْرَهُ أَنْ يُرْوَى عَنِّي هَاهُنَا بِالْبَصْرَةِ»
+traduction: It is narrated on the authority of Jarir that he heard (the Holy Prophet (PBUH)) saying, The slave who fled from his master committed an act of infidelity as long as he would not return to him. Mansur observed: By God, this hadith was narrated from the Apostle (may peace and blessings be upon him), but I do not like that this should be narrated on my authority here in Basra.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ حُجْرٍ السَّعْدِيُّ، حَدَّثَنَا إِسْمَاعِيلُ يَعْنِي ابْنَ عُلَيَّةَ، عَنْ مَنْصُورِ بْنِ عَبْدِ الرَّحْمَنِ، عَنِ الشَّعْبِيِّ، عَنْ جَرِيرٍ أَنَّهُ سَمِعَهُ يَقُولُ: «أَيُّمَا عَبْدٍ أَبَقَ مِنْ مَوَالِيهِ فَقَدْ كَفَرَ حَتَّى يَرْجِعَ إِلَيْهِمْ» قَالَ مَنْصُورٌ: «قَدْ وَا
+::ZOR//FICHE_MUSLIM_228::

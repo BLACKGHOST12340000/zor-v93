@@ -1,0 +1,15 @@
+textid: nasai:980
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:980
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قال: حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ سِمَاكٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقْرَأُ فِي الظُّهْرِ وَالْعَصْرِ بِالسَّمَاءِ ذَاتِ الْبُرُوجِ، وَالسَّمَاءِ وَالطَّارِقِ وَنَحْوِهِمَا .
+traduction: It was narrated from Jabir bin Samurah that : The Prophet (ﷺ) used to recite By the heaven holding the big stars and: By the heaven, and At-Tariq (the night-comer, i.e. the bright star) and similar surahs in Zuhr and 'Asr.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قال: حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ سِمَاكٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَقْرَأُ فِي الظُّهْرِ وَالْعَصْرِ بِالسَّمَاءِ ذَاتِ الْبُرُوجِ، وَالسَّمَاءِ وَالطَّارِقِ 
+::ZOR//FICHE_NASAI_980::

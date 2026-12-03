@@ -1,0 +1,15 @@
+textid: ibnmajah:253
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:253
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَمَّادُ بْنُ عَبْدِ الرَّحْمَنِ، حَدَّثَنَا أَبُو كَرِبٍ الْأَزْدِيُّ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ طَلَبَ الْعِلْمَ لِيُمَارِيَ بِهِ السُّفَهَاءَ، أَوْ لِيُبَاهِيَ بِهِ الْعُلَمَاءَ، أَوْ لِيَصْرِفَ وُجُوهَ النَّاسِ إِلَيْهِ، فَهُوَ فِي النَّارِ .
+traduction: It was narrated from Ibn 'Umar that: The Messenger of Allah said: Whoever seeks knowledge in order to argue with the foolish, or to show off before the scholars, or to attract people's attention, will be in Hell.
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا حَمَّادُ بْنُ عَبْدِ الرَّحْمَنِ، حَدَّثَنَا أَبُو كَرِبٍ الْأَزْدِيُّ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ طَلَبَ الْعِلْمَ لِيُمَارِيَ بِهِ السُّفَهَاءَ، أَوْ لِيُبَاهِيَ بِهِ الْعُلَمَاءَ، أَوْ
+::ZOR//FICHE_IBNMAJAH_253::

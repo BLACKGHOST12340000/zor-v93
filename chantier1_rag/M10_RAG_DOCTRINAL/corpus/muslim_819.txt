@@ -1,0 +1,15 @@
+textid: muslim:819
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:819
+arabe: وَحَدَّثَنَا أَبُو كَامِلٍ الْجَحْدَرِيُّ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، حَدَّثَنَا الْأَعْمَشُ، عَنْ شَقِيقٍ، قَالَ: قَالَ أَبُو مُوسَى، لِعَبْدِ اللهِ: وَسَاقَ الْحَدِيثَ بِقِصَّتِهِ نَحْوَ حَدِيثِ أَبِي مُعَاوِيَةَ غَيْرَ أَنَّهُ قَالَ: فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «إِنَّمَا كَانَ يَكْفِيكَ أَنْ تَقُولَ هَكَذَا» وَضَرَبَ بِيَدَيْهِ إِلَى الْأَرْضِ فَنَفَضَ يَدَيْهِ فَمَسَحَ وَجْهَهُ وَكَفَّيْهِ
+traduction: This hadith is narrated by Shaqiq with the same chain of transmitters but with the alteration of these words: He (the Holy Prophet (PBUH)) struck hands upon the earth, and then shook them and then wiped his face and palm.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو كَامِلٍ الْجَحْدَرِيُّ، حَدَّثَنَا عَبْدُ الْوَاحِدِ، حَدَّثَنَا الْأَعْمَشُ، عَنْ شَقِيقٍ، قَالَ: قَالَ أَبُو مُوسَى، لِعَبْدِ اللهِ: وَسَاقَ الْحَدِيثَ بِقِصَّتِهِ نَحْوَ حَدِيثِ أَبِي مُعَاوِيَةَ غَيْرَ أَنَّهُ قَالَ: فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «إِنّ
+::ZOR//FICHE_MUSLIM_819::

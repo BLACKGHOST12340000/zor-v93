@@ -1,0 +1,15 @@
+textid: muslim:4520
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4520
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنِ ابْنِ عَوْنٍ بِهَذَا الْإِسْنَادِ مِثْلَهُ. وَقَالَ: جُوَيْرِيَةَ بِنْتَ الْحَارِثِ وَلَمْ يَشُكَّ
+traduction: This hadith has been narrated on the authority of Ibn 'Aun and the name of Juwairiya bint al-Harith was mentioned beyond any doubt.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنِ ابْنِ عَوْنٍ بِهَذَا الْإِسْنَادِ مِثْلَهُ. وَقَالَ: جُوَيْرِيَةَ بِنْتَ الْحَارِثِ وَلَمْ يَشُكَّ
+::ZOR//FICHE_MUSLIM_4520::

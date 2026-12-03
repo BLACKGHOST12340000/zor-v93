@@ -1,0 +1,15 @@
+textid: muslim:4606
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4606
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ الْعَبْدِيُّ، حَدَّثَنَا بَهْزُ بْنُ أَسَدٍ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنِي حُمَيْدُ بْنُ هِلَالٍ، قَالَ: سَمِعْتُ عَبْدَ اللهِ بْنَ مُغَفَّلٍ، يَقُولُ: رُمِيَ إِلَيْنَا جِرَابٌ فِيهِ طَعَامٌ، وَشَحْمٌ يَوْمَ خَيْبَرَ، فَوَثَبْتُ لِآخُذَهُ، قَالَ: فَالْتَفَتُّ فَإِذَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَاسْتَحْيَيْتُ مِنْهُ‘وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّه
+traduction: This tradition has been transmitted by a different chain of narrators with a different wording, the last in the chain being the same narrator, (i. e. 'Abdullah b. Mughaffal), who said: A bag containing food and fat was thrown to us. I lept forward to catch it. Then I turned round and saw (to my surprise) the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) and I felt ashamed of my act in his presence. This hadith has been transmitted on the authority of Shu'ba with a slight variation of words.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ الْعَبْدِيُّ، حَدَّثَنَا بَهْزُ بْنُ أَسَدٍ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنِي حُمَيْدُ بْنُ هِلَالٍ، قَالَ: سَمِعْتُ عَبْدَ اللهِ بْنَ مُغَفَّلٍ، يَقُولُ: رُمِيَ إِلَيْنَا جِرَابٌ فِيهِ طَعَامٌ، وَشَحْمٌ يَوْمَ خَيْبَرَ، فَوَثَبْتُ لِآخُذَهُ، قَالَ: فَالْتَفَتُّ فَإ
+::ZOR//FICHE_MUSLIM_4606::

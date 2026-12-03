@@ -1,0 +1,15 @@
+textid: ibnmajah:4131
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4131
+arabe: حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنْ مُحَمَّدِ بْنِ عَجْلَانَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْأَكْثَرُونَ هُمُ الْأَسْفَلُونَ، إِلَّا مَنْ قَالَ: هَكَذَا وَهَكَذَا وَهَكَذَا ، ثَلَاثًا.
+traduction: It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said: “The wealthiest will be the lowest, except one who does such and such,’ three things.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ الْقَطَّانُ، عَنْ مُحَمَّدِ بْنِ عَجْلَانَ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْأَكْثَرُونَ هُمُ الْأَسْفَلُونَ، إِلَّا مَنْ قَالَ: هَكَذَا وَهَكَذَا وَهَكَذَا ، ثَلَا
+::ZOR//FICHE_IBNMAJAH_4131::

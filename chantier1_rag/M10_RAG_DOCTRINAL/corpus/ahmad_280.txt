@@ -1,0 +1,15 @@
+textid: ahmad:280
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:280
+arabe: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا الثَّوْرِيُّ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، قَالَ سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ يَقُولُ كَانَ أَهْلُ الْجَاهِلِيَّةِ لَا يُفِيضُونَ مِنْ جَمْعٍ حَتَّى يَرَوْا الشَّمْسَ عَلَى ثَبِيرٍ وَكَانُوا يَقُولُونَ أَشْرِقْ ثَبِيرُ كَيْمَا نُغِيرُ فَأَفَاضَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَبْلَ طُلُوعِ الشَّمْسِ‏.‏
+traduction: {'narrator': 'It was narrated that `Amr bin Maimoon said:', 'text': 'l heard `Umar bin al Khattab say: The people of Jahiliyyah used not to move on from Jam` until they saw the sun shining on (the mountain of) Thabeer, and they would say: Shine Thabeer, then we will move on swiftly. So the Messenger of Allah (ﷺ) moved on before the sun rose.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا الثَّوْرِيُّ، عَنْ أَبِي إِسْحَاقَ، عَنْ عَمْرِو بْنِ مَيْمُونٍ، قَالَ سَمِعْتُ عُمَرَ بْنَ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ يَقُولُ كَانَ أَهْلُ الْجَاهِلِيَّةِ لَا يُفِيضُونَ مِنْ جَمْعٍ حَتَّى يَرَوْا الشَّمْسَ عَلَى ثَبِيرٍ وَكَانُوا يَقُولُونَ أَشْرِ
+::ZOR//FICHE_AHMAD_280::

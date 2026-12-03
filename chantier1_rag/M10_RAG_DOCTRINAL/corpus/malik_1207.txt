@@ -1,0 +1,15 @@
+textid: malik:1207
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1207
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ قَالَ ثَلاَثٌ لَيْسَ فِيهِنَّ لَعِبٌ النِّكَاحُ وَالطَّلاَقُ وَالْعِتْقُ ‏.‏
+traduction: {'narrator': 'Yahya related to me from Malik from Yahya ibn Said that Said ibn\nal-Musayyab said, "There are three things in which there is no jest:', 'text': 'marriage, divorce, and setting free."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Marriage
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ يَحْيَى بْنِ سَعِيدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ قَالَ ثَلاَثٌ لَيْسَ فِيهِنَّ لَعِبٌ النِّكَاحُ وَالطَّلاَقُ وَالْعِتْقُ ‏.‏
+::ZOR//FICHE_MALIK_1207::

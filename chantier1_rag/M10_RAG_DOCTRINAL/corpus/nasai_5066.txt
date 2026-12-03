@@ -1,0 +1,15 @@
+textid: nasai:5066
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5066
+arabe: أَخْبَرَنَا الْحَسَنُ بْنُ إِسْمَاعِيل بْنِ سُلَيْمَانَ، قَالَ: حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنِ الْأَعْمَشِ، عَنْ أَبِي إِسْحَاق، عَنْ هُبَيْرَةَ بْنِ يَرِيمَ، قَالَ: قَالَ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ: عَلَى قِرَاءَةِ مَنْ تَأْمُرُونِّي أَقْرَأُ ؟، لَقَدْ قَرَأْتُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِضْعًا وَسَبْعِينَ سُورَةً، وَإِنَّ زَيْدًا لَصَاحِبُ ذُؤَابَتَيْنِ، يَلْعَبُ مَعَ الصِّبْيَانِ .
+traduction: Abdullah bin Mas'ud said: According to whose recitation do you want me to recite? Because I recited seventy-odd Surahs to the Messenger of Allah [SAW] when Zaid had two braids, and was playing with the other boys.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْحَسَنُ بْنُ إِسْمَاعِيل بْنِ سُلَيْمَانَ، قَالَ: حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنِ الْأَعْمَشِ، عَنْ أَبِي إِسْحَاق، عَنْ هُبَيْرَةَ بْنِ يَرِيمَ، قَالَ: قَالَ عَبْدُ اللَّهِ بْنُ مَسْعُودٍ: عَلَى قِرَاءَةِ مَنْ تَأْمُرُونِّي أَقْرَأُ ؟، لَقَدْ قَرَأْتُ عَلَى رَسُولِ اللَّهِ 
+::ZOR//FICHE_NASAI_5066::

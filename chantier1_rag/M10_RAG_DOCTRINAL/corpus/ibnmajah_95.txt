@@ -1,0 +1,15 @@
+textid: ibnmajah:95
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:95
+arabe: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ، عَنْ الْحَسَنِ بْنِ عُمَارَةَ، عَنْ فِرَاسٍ، عَنْ الشَّعْبِيِّ، عَنْ الْحَارِثِ، عَنْ عَلِيٍّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَبُو بَكْرٍ، وَعُمَرُ سَيِّدَا كُهُولِ أَهْلِ الْجَنَّةِ مِنَ الْأَوَّلِينَ، وَالْآخِرِينَ، إِلَّا النَّبِيِّينَ، وَالْمُرْسَلِينَ، لَا تُخْبِرْهُمَا يَا عَلِيُّ مَا دَامَا حَيَّيْنِ .
+traduction: It was narrated that 'Ali said: The Messenger of Allah said: 'Abu Bakr and 'Umar are the leaders of the mature people of Paradise, and the first and the last, except for the Prophets and Messengers, but do not tell them about that, O 'Ali, as long as they are still alive.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هِشَامُ بْنُ عَمَّارٍ، حَدَّثَنَا سُفْيَانُ، عَنْ الْحَسَنِ بْنِ عُمَارَةَ، عَنْ فِرَاسٍ، عَنْ الشَّعْبِيِّ، عَنْ الْحَارِثِ، عَنْ عَلِيٍّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَبُو بَكْرٍ، وَعُمَرُ سَيِّدَا كُهُولِ أَهْلِ الْجَنَّةِ مِنَ الْأَوَّلِينَ، وَالْآخ
+::ZOR//FICHE_IBNMAJAH_95::

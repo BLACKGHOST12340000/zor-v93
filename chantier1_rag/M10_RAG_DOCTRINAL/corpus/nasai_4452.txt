@@ -1,0 +1,15 @@
+textid: nasai:4452
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4452
+arabe: أَخْبَرَنِي عُثْمَانُ بْنُ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنِي سَهْلُ بْنُ بَكَّارٍ، قَالَ: حَدَّثَنَا وُهَيْبُ بْنُ خَالِدٍ، عَنِ ابْنِ طَاوُسٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ أَبِيهِ مُحَمَّدِ بْنِ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ مَرَّةً: عَنْ أَبِيهِ، وَقَالَ مَرَّةً: عَنْ جَدِّهِ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: نَهَى يَوْمَ خَيْبَرَ عَنْ لُحُومِ الْحُمُرِ الْأَهْلِيَّةِ، وَعَنِ الْجَلَّالَةِ، وَعَنْ رُكُوبِهَا، وَعَنْ أَكْلِ لَحْمِهَا .
+traduction: It was narrated from 'Amr bin Shu'aib, from his father, from his father Muhammad bin 'Abdullah bin 'Amr - or on one occasion he said: from his father, form his grandfather - the on the Day of Kahaibar, the Messenger of Allah forbade the flesh of domesticated donkeys and of al-Jallalah (animals that eat dung), and (he forbade) riding them and eating their mat.
+grade: sahih
+chapitre: 44 - The Book of Ad-Dahaya (Sacrifices)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي عُثْمَانُ بْنُ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنِي سَهْلُ بْنُ بَكَّارٍ، قَالَ: حَدَّثَنَا وُهَيْبُ بْنُ خَالِدٍ، عَنِ ابْنِ طَاوُسٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ أَبِيهِ مُحَمَّدِ بْنِ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قَالَ مَرَّةً: عَنْ أَبِيهِ، وَقَالَ مَرَّةً: عَنْ جَدِّه
+::ZOR//FICHE_NASAI_4452::

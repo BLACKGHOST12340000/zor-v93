@@ -1,0 +1,15 @@
+textid: tirmidhi:805
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:805
+arabe: حَدَّثَنَا بِذَلِكَ قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، وَعَمْرَةَ، عَنْ عَائِشَةَ. وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَهْلِ الْعِلْمِ إِذَا اعْتَكَفَ الرَّجُلُ أَنْ لَا يَخْرُجَ مِنَ اعْتِكَافِهِ إِلَّا لِحَاجَةِ الْإِنْسَانِ، وَاجْتَمَعُوا عَلَى هَذَا أَنَّهُ يَخْرُجُ لِقَضَاءِ حَاجَتِهِ لِلْغَائِطِ وَالْبَوْلِ، ثُمَّ اخْتَلَفَ أَهْلُ الْعِلْمِ فِي عِيَادَةِ الْمَرِيضِ وَشُهُودِ الْجُمُعَةِ وَالْجَنَازَةِ لِلْمُعْتَكِفِ، فَرَأَى بَعْضُ أَهْلِ الْعِلْمِ
+traduction: That was narrated to us by Quraibah : From Al-Laith (a similar narration as no. 804)
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بِذَلِكَ قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ بْنُ سَعْدٍ، عَنْ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، وَعَمْرَةَ، عَنْ عَائِشَةَ. وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَهْلِ الْعِلْمِ إِذَا اعْتَكَفَ الرَّجُلُ أَنْ لَا يَخْرُجَ مِنَ اعْتِكَافِهِ إِلَّا لِحَاجَةِ الْإِنْسَانِ، وَاجْتَمَعُوا عَلَى هَذَا أَنّ
+::ZOR//FICHE_TIRMIDHI_805::

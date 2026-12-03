@@ -1,0 +1,15 @@
+textid: nasai:2757
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2757
+arabe: أَخْبَرَنِي عِمْرَانُ بْنُ يَزِيدَ، قَالَ: أَنْبَأَنَا شُعَيْبٌ، قَالَ: أَخْبَرَنِي ابْنُ جُرَيْجٍ، قَالَ: سَمِعْتُ جَعْفَرَ بْنَ مُحَمَّدٍ يُحَدِّثُ، عَنْ أَبِيهِ، عَنْ جَابِرٍ،  فِي حَجَّةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمَّا أَتَى ذَا الْحُلَيْفَةِ صَلَّى وَهُوَ صَامِتٌ، حَتَّى أَتَى الْبَيْدَاءَ .
+traduction: It was narrated from Jabir: Concerning the Hajj of the Prophet, that when he came to Dhul-Hulaifah, he prayed and then he remained silent until he came to Al-Baida'.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي عِمْرَانُ بْنُ يَزِيدَ، قَالَ: أَنْبَأَنَا شُعَيْبٌ، قَالَ: أَخْبَرَنِي ابْنُ جُرَيْجٍ، قَالَ: سَمِعْتُ جَعْفَرَ بْنَ مُحَمَّدٍ يُحَدِّثُ، عَنْ أَبِيهِ، عَنْ جَابِرٍ،  فِي حَجَّةِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمَّا أَتَى ذَا الْحُلَيْفَةِ صَلَّى وَهُوَ صَامِتٌ، حَتَّى 
+::ZOR//FICHE_NASAI_2757::

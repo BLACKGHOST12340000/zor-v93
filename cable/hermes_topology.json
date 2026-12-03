@@ -1,0 +1,89 @@
+{
+  "status": {
+    "ok": true,
+    "protocol": 1,
+    "result": {
+      "pid": 12178,
+      "kind": "hermes-gateway",
+      "argv": [
+        "/usr/local/lib/hermes-agent/hermes_cli/main.py",
+        "gateway",
+        "run",
+        "--quiet"
+      ],
+      "start_time": 38676836,
+      "hermes_home": "/root/.hermes",
+      "gateway_state": "running",
+      "exit_reason": null,
+      "restart_requested": false,
+      "active_agents": 1,
+      "platforms": {},
+      "session_store": {
+        "status": "ok"
+      },
+      "updated_at": "2026-11-28T12:11:38.304805+00:00",
+      "code_sha": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "code_version": "0.22.5",
+      "multiplex_standalone_reason": "only one profile exists (nothing to multiplex)",
+      "parked_profiles": {},
+      "served_profiles": [],
+      "active_work": null,
+      "protocol": 1,
+      "answered_at": 1795867942.8294733,
+      "answering_pid": 12178
+    }
+  },
+  "identify": {
+    "ok": true,
+    "protocol": 1,
+    "result": {
+      "protocol": 1,
+      "kind": "hermes-gateway",
+      "pid": 12178,
+      "start_time": 38676836,
+      "hermes_home": "/root/.hermes",
+      "profile": "default",
+      "supervisor": "none",
+      "launch_supervisor": "manual",
+      "code_sha": "8fc0374447313e276f6b9a2764bfc750190c966a",
+      "code_version": "0.22.5",
+      "instance_id": "32dc4905c56145d787bf4e5460c070f5",
+      "runtime_protocol": 1,
+      "authority_epoch": 56,
+      "state": "ready",
+      "api_origin": "http://127.0.0.1:40599",
+      "served_profiles": [
+        {
+          "profile_id": "/root/.hermes",
+          "home": "/root/.hermes"
+        }
+      ],
+      "parked_profiles": {},
+      "capabilities": [
+        "session-authority-v1",
+        "durable-admission-v1",
+        "event-replay-v1"
+      ]
+    }
+  },
+  "active_work": {
+    "ok": true,
+    "protocol": 1,
+    "result": {
+      "active_agents": 1,
+      "active_work": [
+        {
+          "kind": "chat",
+          "session": "agent:main:local:dm:local-45cc5b606a42905c1ed6cd47bc5954b72358d4c1d1750052392a96b9edf35bbb",
+          "pid": 12178,
+          "elapsed_s": 48.1,
+          "model": "auto",
+          "current_tool": "execute_code",
+          "idle_s": 0.0
+        }
+      ],
+      "pid": 12178
+    }
+  },
+  "scan_time": "2026-11-28T11:55:00Z"
+}

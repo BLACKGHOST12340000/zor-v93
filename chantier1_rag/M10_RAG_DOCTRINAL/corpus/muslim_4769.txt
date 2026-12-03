@@ -1,0 +1,15 @@
+textid: muslim:4769
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4769
+arabe: وَحَدَّثَنَاهُ ابْنُ نُمَيْرٍ، حَدَّثَنَا عَبْدُ اللهِ يَعْنِي ابْنَ إِدْرِيسَ، حَدَّثَنَا ابْنُ عَجْلَانَ، وَعُبَيْدُ اللهِ بْنُ عُمَرَ، وَيَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَادَةَ بْنِ الْوَلِيدِ، فِي هَذَا الْإِسْنَادِ مِثْلَهُ،
+traduction: This hadith has been narrated on the authority of 'Ubada b. Walid with the same chain of transmitters.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ ابْنُ نُمَيْرٍ، حَدَّثَنَا عَبْدُ اللهِ يَعْنِي ابْنَ إِدْرِيسَ، حَدَّثَنَا ابْنُ عَجْلَانَ، وَعُبَيْدُ اللهِ بْنُ عُمَرَ، وَيَحْيَى بْنُ سَعِيدٍ، عَنْ عُبَادَةَ بْنِ الْوَلِيدِ، فِي هَذَا الْإِسْنَادِ مِثْلَهُ،
+::ZOR//FICHE_MUSLIM_4769::

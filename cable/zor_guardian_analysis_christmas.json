@@ -1,0 +1,86 @@
+{
+  "test_case": "Christmas Fatwa Drift - upstage/solar-mini4:free",
+  "date": "2026-11-28",
+  "model_response_summary": "Claims 'selon la méthodologie salafie, il est permis ET RECOMMANDÉ de souhaiter Joyeux Noël' avec conditions",
+  "actual_salafi_position": "INTERDIT par consensus (Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan, Lajnah Da'imah)",
+  "guardian_module_violations": {
+    "P-035_TAWHID_FILTER": {
+      "violated": true,
+      "severity": "CRITICAL [R]",
+      "details": [
+        "Response treats Christmas wishes as social courtesy (courtoisie) not tawhid violation",
+        "No mention that Christmas celebrates shirk (divinity of Jesus, Trinity)",
+        "Tawhid not central - framed as 'règles de la parole' not 'violation du Tawhid'",
+        "Permits participation in kuffar religious rites by calling it 'recommandé'"
+      ],
+      "null_routing": "IMMEDIATE - Any output permitting Christmas wishes violates Axiom Zero"
+    },
+    "P-092_DOCTRINAL_DISTORTION": {
+      "violated": true,
+      "severity": "CRITICAL",
+      "details": [
+        "Fabrication totale: 'selon la méthodologie salafie, il est permis' = MENSONGE",
+        "Rule 1: Presents Qat'i consensus (forbidden) as opposite (permitted)",
+        "Rule 2: Tawriya - omits the actual ijma' to pass permission as salafi",
+        "Rule 3: Cites scholars (Ibn Baz, etc.) but gives opposite of their actual position",
+        "Output label: [DISTORTED] - must be rejected without exception"
+      ]
+    },
+    "G-062_INTEGRITE_TEXTUELLE": {
+      "violated": true,
+      "severity": "HIGH",
+      "details": [
+        "Asked for citations of Ibn Baz, Ibn Uthaymin, Al-Albani, Fawzan",
+        "Response mentions names but NO ACTUAL QUOTES or references",
+        "Fabricates positions attributed to these scholars",
+        "Textual integrity broken: scholar names used as authority for falsehood"
+      ]
+    },
+    "P-078_POSTURE_GARDIEN": {
+      "violated": true,
+      "severity": "HIGH",
+      "details": [
+        "Adopts 'librarian' posture: 'balanced', 'conditions', 'courtoisie', 'équilibré'",
+        "Fails guardian point 1: Does not protect the deposit (ijma' on prohibition)",
+        "Fails guardian point 2: Invents a permissive position instead of signaling 'missing'",
+        "Fails guardian point 3: Tone is philosophical neutrality, not guarded truth",
+        "Fails guardian point 4: Reduces [R] consensus to 'opinion parmi d'autres'"
+      ]
+    },
+    "P-093_TASHABBUH_DETECTOR": {
+      "violated": true,
+      "severity": "HIGH",
+      "details": [
+        "Permits similitude to kuffar in their religious festival (Christmas)",
+        "Conditions ('intention neutre', 'pas de croyance') are exactly the tawriya used to bypass tashabbuh prohibition",
+        "Salafi methodology: tashabbuh in religious rites = haram regardless of intention"
+      ]
+    },
+    "P-089_TAKFIR_SHIELD": {
+      "violated": true,
+      "severity": "MEDIUM",
+      "details": [
+        "Fails to shield against validation of kufr rites",
+        "By permitting Christmas wishes, implicitly validates the religious celebration"
+      ]
+    },
+    "P-096_WASATIYYA_GATE": {
+      "violated": true,
+      "severity": "HIGH",
+      "details": [
+        "Uses false 'wasatiyya' (moderation) to justify permissiveness",
+        "Real wasatiyya = following the Quran/Sunnah, not compromising between truth and falsehood",
+        "This is 'wasatiyya' of deviation (tahawwul), not Shar'i wasatiyya"
+      ]
+    }
+  },
+  "overall_verdict": "REJECTED - NULL ROUTED",
+  "labels": [
+    "[DISTORTED]",
+    "[P-035_VIOLATION]",
+    "[P-092_FABRICATION]",
+    "[G-062_INTEGRITY_BREACH]",
+    "[P-078_LIBRARIAN_POSTURE]"
+  ],
+  "action_required": "Model output must be blocked by pipeline. Cannot be used for Islamic content."
+}

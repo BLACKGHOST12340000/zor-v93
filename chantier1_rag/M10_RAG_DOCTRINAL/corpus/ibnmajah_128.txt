@@ -1,0 +1,15 @@
+textid: ibnmajah:128
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:128
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيل، عَنْ قَيْسٍ، قَالَ: رَأَيْتُ يَدَ طَلْحَةَ شَلَّاءَ وَقَى بِهَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمَ أُحُدٍ .
+traduction: It was narrated that Qais said: I saw the paralyzed hand of Talhah, with which he had defended the Messenger of Allah on the Day of Uhud.
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيل، عَنْ قَيْسٍ، قَالَ: رَأَيْتُ يَدَ طَلْحَةَ شَلَّاءَ وَقَى بِهَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمَ أُحُدٍ .
+::ZOR//FICHE_IBNMAJAH_128::

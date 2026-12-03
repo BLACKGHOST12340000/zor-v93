@@ -1,0 +1,15 @@
+textid: tirmidhi:233
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:233
+arabe: حَدَّثَنَا بُنْدَارٌ مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عَدِيٍّ، قَالَ: أَنْبَأَنَا إِسْمَاعِيل بْنُ مُسْلِمٍ، عَنْ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدَبٍ، قَالَ: أَمَرَنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا كُنَّا ثَلَاثَةً أَنْ يَتَقَدَّمَنَا أَحَدُنَا . قَالَ أَبُو عِيسَى: وَفِي الْبَاب عَنْ ابْنِ مَسْعُودٍ، وَجَابِرٍ، وَأَنَسِ بْنِ مَالِكٍ، قَالَ أَبُو عِيسَى: وَحَدِيثُ سَمُرَةَ حَدِيثٌ حَسَنٌ غَرِيبٌ، وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَهْلِ الْعِلْمِ
+traduction: Samurah bin Jundub narrated: Allah's Messenger ordered us that when we were three, then one of us should stand forward.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بُنْدَارٌ مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي عَدِيٍّ، قَالَ: أَنْبَأَنَا إِسْمَاعِيل بْنُ مُسْلِمٍ، عَنْ الْحَسَنِ، عَنْ سَمُرَةَ بْنِ جُنْدَبٍ، قَالَ: أَمَرَنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا كُنَّا ثَلَاثَةً أَنْ يَتَقَدَّمَنَا أَحَدُنَا . 
+::ZOR//FICHE_TIRMIDHI_233::

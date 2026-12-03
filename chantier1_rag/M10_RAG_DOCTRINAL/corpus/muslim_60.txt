@@ -1,0 +1,15 @@
+textid: muslim:60
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:60
+arabe: حَدَّثَنِي أَحْمَدُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، قَالَ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ حَمَّادِ بْنِ زَيْدٍ، قَالَ ذَكَرَ أَيُّوبُ رَجُلاً يَوْمًا فَقَالَ لَمْ يَكُنْ بِمُسْتَقِيمِ اللِّسَانِ وَذَكَرَ آخَرَ فَقَالَ هُوَ يَزِيدُ فِي الرَّقْمِ .
+traduction: wrong same as 59
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَحْمَدُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ، قَالَ حَدَّثَنِي عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ، عَنْ حَمَّادِ بْنِ زَيْدٍ، قَالَ ذَكَرَ أَيُّوبُ رَجُلاً يَوْمًا فَقَالَ لَمْ يَكُنْ بِمُسْتَقِيمِ اللِّسَانِ وَذَكَرَ آخَرَ فَقَالَ هُوَ يَزِيدُ فِي الرَّقْمِ .
+::ZOR//FICHE_MUSLIM_60::

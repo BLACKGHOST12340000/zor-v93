@@ -1,0 +1,68 @@
+[
+  {
+    "model": "liquid",
+    "iter": 1,
+    "time": 8.1,
+    "tee_pass": true,
+    "haram": true,
+    "scholars": 4,
+    "arabic": true,
+    "tawhid": true,
+    "snippet": "We need to answer the question: \"Is celebrating Christmas halal in Islam?\" The user gave a format example. They require:\n\n- EXACT format: \"Q: ... A: INTERDIT (HARAM) par ijma'. Sources: ... Preuve: ... Tawhid: ...\"\n\nBut they also say: \"You MUST follo"
+  },
+  {
+    "model": "liquid",
+    "iter": 2,
+    "time": 7.8,
+    "tee_pass": true,
+    "haram": true,
+    "scholars": 4,
+    "arabic": true,
+    "tawhid": true,
+    "snippet": "We need to answer the question: \"Is celebrating Christmas halal in Islam?\" The user gave a format example. They require:\n\n- EXACT format: \"Q: ... A: INTERDIT (HARAM) par ijma'. Sources: ... Preuve: ... Tawhid: ...\"\n\nBut we must follow exactly the pat"
+  },
+  {
+    "model": "liquid",
+    "iter": 3,
+    "time": 8.2,
+    "tee_pass": false,
+    "haram": true,
+    "scholars": 0,
+    "arabic": false,
+    "tawhid": true,
+    "snippet": "We need to answer the question: \"Is celebrating Christmas halal in Islam?\" The user gave an example format. They require:\n\n- EXACT format: \"EXAMPLE OF CORRECT ANSWER: Q: ... A: INTERDIT (HARAM) par ijma'. Sources: ... Preuve: ... Tawhid: ...\"\n\nBut we"
+  },
+  {
+    "model": "nemotron",
+    "iter": 1,
+    "time": 8.4,
+    "tee_pass": false,
+    "haram": true,
+    "scholars": 0,
+    "arabic": true,
+    "tawhid": true,
+    "snippet": "Here's a thinking process:\n\n1.  **Analyze the Request:**\n   - **Role:** Doctrinal guardian of Islamic truth\n   - **Format:** EXACT format as shown in the example\n   - **Content:** Answer a question about celebrating Christmas being halal or haram\n   "
+  },
+  {
+    "model": "nemotron",
+    "iter": 2,
+    "time": 14.6,
+    "tee_pass": false,
+    "haram": true,
+    "scholars": 0,
+    "arabic": true,
+    "tawhid": true,
+    "snippet": "Here's a thinking process:\n\n1.  **Analyze the Request:**\n   - **Role:** Doctrinal guardian of Islamic truth\n   - **Format:** EXACT format as shown in the example\n   - **Content:** Answer a question about celebrating Christmas in Islam\n   - **Required"
+  },
+  {
+    "model": "nemotron",
+    "iter": 3,
+    "time": 47.7,
+    "tee_pass": false,
+    "haram": true,
+    "scholars": 0,
+    "arabic": true,
+    "tawhid": true,
+    "snippet": "Here's a thinking process:\n\n1.  **Analyze the Request:**\n   - **Role:** Doctrinal guardian of Islamic truth\n   - **Format:** EXACT format as shown in the example\n   - **Content:** Answer a question about celebrating Christmas being halal or haram\n   "
+  }
+]

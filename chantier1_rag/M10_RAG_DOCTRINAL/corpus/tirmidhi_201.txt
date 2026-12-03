@@ -1,0 +1,15 @@
+textid: tirmidhi:201
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:201
+arabe: حَدَّثَنَا يَحْيَى بْنُ مُوسَى ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ ، عَنْ يُونُسَ ، عَنْ ابْنِ شِهَابٍ ، قَالَ: قَالَ أَبُو هُرَيْرَةَ : لَا يُنَادِي بِالصَّلَاةِ إِلَّا مُتَوَضِّئٌ . قَالَ أَبُو عِيسَى: وَهَذَا أَصَحُّ مِنَ الْحَدِيثِ الْأَوَّلِ. قَالَ أَبُو عِيسَى: وَحَدِيثُ أَبِي هُرَيْرَةَ لَمْ يَرْفَعْهُ ابْنُ وَهْبٍ، وَهُوَ أَصَحُّ مِنْ حَدِيثِ الْوَلِيدِ بْنِ مُسْلِمٍ، وَالزُّهْرِيُّ لَمْ يَسْمَعْ مِنْ أَبِي هُرَيْرَةَ، وَاخْتَلَفَ أَهْلُ الْعِلْمِ فِي الْأَذَانِ عَلَى غَيْرِ وُضُوءٍ،
+traduction: Abu Hurairah said: "None should call for the prayer except for one with Wudu."
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ مُوسَى ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ ، عَنْ يُونُسَ ، عَنْ ابْنِ شِهَابٍ ، قَالَ: قَالَ أَبُو هُرَيْرَةَ : لَا يُنَادِي بِالصَّلَاةِ إِلَّا مُتَوَضِّئٌ . قَالَ أَبُو عِيسَى: وَهَذَا أَصَحُّ مِنَ الْحَدِيثِ الْأَوَّلِ. قَالَ أَبُو عِيسَى: وَحَدِيثُ أَبِي هُرَيْرَةَ ل
+::ZOR//FICHE_TIRMIDHI_201::

@@ -1,0 +1,15 @@
+textid: nasai:1200
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1200
+arabe: أَخْبَرَنَا هِلَالُ بْنُ الْعَلَاءِ بْنِ هِلَالٍ، قَالَ: حَدَّثَنَا الْمُعَافَى بْنُ سُلَيْمَانَ، قَالَ: حَدَّثَنَا الْقَاسِمُ وَهُوَ ابْنُ مَعْنٍ، عَنِالْأَعْمَشِ، عَنْ عُمَارَةَ، عَنْ أَبِي عَطِيَّةَ، قَالَ: قَالَتْ عَائِشَةُ: إِنَّ الِالْتِفَاتَ فِي الصَّلَاةِ، اخْتِلَاسٌ يَخْتَلِسُهُ الشَّيْطَانُ مِنَ الصَّلَاةِ .
+traduction: It was narrated that Abu 'Atiyyah said: Aishah said: 'Turning around during prayer is something that the Shaitan snatches from one's prayer.'
+grade: sahih
+chapitre: 13 - The Book of Forgetfulness (In Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هِلَالُ بْنُ الْعَلَاءِ بْنِ هِلَالٍ، قَالَ: حَدَّثَنَا الْمُعَافَى بْنُ سُلَيْمَانَ، قَالَ: حَدَّثَنَا الْقَاسِمُ وَهُوَ ابْنُ مَعْنٍ، عَنِالْأَعْمَشِ، عَنْ عُمَارَةَ، عَنْ أَبِي عَطِيَّةَ، قَالَ: قَالَتْ عَائِشَةُ: إِنَّ الِالْتِفَاتَ فِي الصَّلَاةِ، اخْتِلَاسٌ يَخْتَلِسُهُ الشَّيْطَان
+::ZOR//FICHE_NASAI_1200::

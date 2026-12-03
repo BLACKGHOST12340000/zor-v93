@@ -1,0 +1,15 @@
+textid: nasai:5630
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5630
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، عَنْ سُلَيْمَانَ، عَنْ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ الْحَارِثِ بْنِ سُوَيْدٍ، عَنْ عَلِيٍّ كَرَّمَ اللَّهُ وَجْهَهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَنَّهُ نَهَى عَنِ الدُّبَّاءِ، وَالْمُزَفَّتِ .
+traduction: It was narrated from 'Ali - may Allah honor his face - that: The Prophet [SAW] forbade Ad-Dubba' (gourds) and Al-Muzaffat.
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، عَنْ سُلَيْمَانَ، عَنْ إِبْرَاهِيمَ التَّيْمِيِّ، عَنْ الْحَارِثِ بْنِ سُوَيْدٍ، عَنْ عَلِيٍّ كَرَّمَ اللَّهُ وَجْهَهُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَنَّهُ نَهَى عَنِ الدُّبَّاءِ، وَالْمُزَفَّتِ .
+::ZOR//FICHE_NASAI_5630::

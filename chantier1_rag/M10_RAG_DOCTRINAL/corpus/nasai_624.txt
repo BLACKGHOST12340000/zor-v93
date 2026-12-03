@@ -1,0 +1,15 @@
+textid: nasai:624
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:624
+arabe: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا يَحْيَى، عَنْ يَزِيدَ بْنِ كَيْسَانَ، قال: حَدَّثَنِي أَبُو حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قال: عَرَّسْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمْ نَسْتَيْقِظْ حَتَّى طَلَعَتِ الشَّمْسُ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لِيَأْخُذْ كُلُّ رَجُلٍ بِرَأْسِ رَاحِلَتِهِ، فَإِنَّ هَذَا مَنْزِلٌ حَضَرَنَا فِيهِ الشَّيْطَانُ ، قَالَ: فَفَعَلْنَا، فَدَعَا بِالْمَاءِ فَتَوَضَّأَ، ثُمَّ صَلَّى سَجْدَتَي
+traduction: It was narrated that Abu Hurairah said: We stopped to camp at the end of the night with the Messenger of Allah (ﷺ), and we did not wake up until the sun had risen. The Messenger of Allah (ﷺ) said: 'Let each man take hold of his camel's head (and leave), for the Shaitan was here in this place with us.' We did that, then he called for water and performed Wudu', then he prayed two Rak'ahs, then the Iqamah was said and he prayed Al-Ghadah (Fajr).
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ، قال: حَدَّثَنَا يَحْيَى، عَنْ يَزِيدَ بْنِ كَيْسَانَ، قال: حَدَّثَنِي أَبُو حَازِمٍ، عَنْ أَبِي هُرَيْرَةَ، قال: عَرَّسْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمْ نَسْتَيْقِظْ حَتَّى طَلَعَتِ الشَّمْسُ، فَقَالَ رَسُولُ اللَّهِ صَلَّى ال
+::ZOR//FICHE_NASAI_624::

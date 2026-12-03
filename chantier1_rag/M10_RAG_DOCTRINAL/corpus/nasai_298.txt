@@ -1,0 +1,15 @@
+textid: nasai:298
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:298
+arabe: أخبرنا عمرو بن يزيد قال حدثنا بهز قال حدثنا شعبة قال الحكم أخبرني عن إبراهيم عن همام بن الحرث أن عائشة قالت: لقد رأيتني وما أزيد على أن أفركه من ثوب رسول الله صلى الله عليه وسلم .
+traduction: It was narrated from Hammam bin Al-Harith that 'Aishah said: I remember when I could do no more than rub it form the garment of the Messenger of Allah (ﷺ).
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا عمرو بن يزيد قال حدثنا بهز قال حدثنا شعبة قال الحكم أخبرني عن إبراهيم عن همام بن الحرث أن عائشة قالت: لقد رأيتني وما أزيد على أن أفركه من ثوب رسول الله صلى الله عليه وسلم .
+::ZOR//FICHE_NASAI_298::

@@ -1,0 +1,15 @@
+textid: muslim:2296
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2296
+arabe: حَدَّثَنَا إِسْحَقُ بْنُ إِبْرَاهِيمَ أَخْبَرَنَا عَبْدُ الرَّزَّاقِ ح و حَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ وَاللَّفْظُ لَهُ حَدَّثَنَا عَبْدُ الرَّزَّاقِ أَخْبَرَنَا ابْنُ جُرَيْجٍ أَخْبَرَنِي أَبُو الزُّبَيْرِ أَنَّهُ سَمِعَ جَابِرَ بْنَ عَبْدِ اللَّهِ الْأَنْصَارِيَّ يَقُولُ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ مَا مِنْ صَاحِبِ إِبِلٍ لَا يَفْعَلُ فِيهَا حَقَّهَا إِلَّا جَاءَتْ يَوْمَ الْقِيَامَةِ أَكْثَرَ مَا كَانَتْ قَطُّ وَقَعَدَ لَهَا بِقَاعٍ قَرْقَرٍ تَسْتَنّ
+traduction: Jabir b. 'Abdullah al-Ansari reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: The owner of a camel who does not pay what is due on it (would be punished in this way) that on the Day of Resurrection many more (along with his camel) would come and the owner would be made to sit on a soft sandy ground and they would trample him with their feet and hooves. And no owner of the cattle who does not pay what is due on them (would be spared the punishment) but on the Day of Resurrection
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا إِسْحَقُ بْنُ إِبْرَاهِيمَ أَخْبَرَنَا عَبْدُ الرَّزَّاقِ ح و حَدَّثَنِي مُحَمَّدُ بْنُ رَافِعٍ وَاللَّفْظُ لَهُ حَدَّثَنَا عَبْدُ الرَّزَّاقِ أَخْبَرَنَا ابْنُ جُرَيْجٍ أَخْبَرَنِي أَبُو الزُّبَيْرِ أَنَّهُ سَمِعَ جَابِرَ بْنَ عَبْدِ اللَّهِ الْأَنْصَارِيَّ يَقُولُ سَمِعْتُ رَسُولَ اللَّ
+::ZOR//FICHE_MUSLIM_2296::

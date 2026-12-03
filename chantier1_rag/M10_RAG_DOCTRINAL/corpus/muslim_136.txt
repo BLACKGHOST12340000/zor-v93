@@ -1,0 +1,15 @@
+textid: muslim:136
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:136
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، كِلَاهُمَا عَنْ إِسْمَاعِيلَ بْنِ إِبْرَاهِيمَ، قَالَ أَبُو بَكْرٍ: حَدَّثَنَا ابْنُ عُلَيَّةَ، عَنْ خَالِدٍ، قَالَ: حَدَّثَنِي الْوَلِيدُ بْنُ مُسْلِمٍ، عَنْ حُمْرَانَ، عَنْ عُثْمَانَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لَا إِلَهَ إِلَّا اللهُ، دَخَلَ الْجَنَّةَ»
+traduction: It is narrated on the authority of 'Uthman that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said. He who died knowing (fully well) that there is no god but Allah entered Paradise.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَزُهَيْرُ بْنُ حَرْبٍ، كِلَاهُمَا عَنْ إِسْمَاعِيلَ بْنِ إِبْرَاهِيمَ، قَالَ أَبُو بَكْرٍ: حَدَّثَنَا ابْنُ عُلَيَّةَ، عَنْ خَالِدٍ، قَالَ: حَدَّثَنِي الْوَلِيدُ بْنُ مُسْلِمٍ، عَنْ حُمْرَانَ، عَنْ عُثْمَانَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَي
+::ZOR//FICHE_MUSLIM_136::

@@ -1,0 +1,15 @@
+textid: ibnmajah:2557
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2557
+arabe: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى، حَدَّثَنَا شَرِيكٌ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: رَجَمَ يَهُودِيًّا وَيَهُودِيَّةً .
+traduction: It was narrated from Jabir bin Samurah that : the Prophet (PBUH) (ﷺ) stoned a Jewish man and a Jewish woman.
+grade: sahih
+chapitre: 22 - The Chapter on Legal Punishments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى، حَدَّثَنَا شَرِيكٌ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ جَابِرِ بْنِ سَمُرَةَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: رَجَمَ يَهُودِيًّا وَيَهُودِيَّةً .
+::ZOR//FICHE_IBNMAJAH_2557::

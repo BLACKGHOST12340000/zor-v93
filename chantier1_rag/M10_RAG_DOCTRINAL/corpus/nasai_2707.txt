@@ -1,0 +1,15 @@
+textid: nasai:2707
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2707
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، عَنْ إِسْمَاعِيل، عَنْ عَبْدِ الْعَزِيزِ، عَنْ أَنَسٍ، قَالَ: نَهَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يَتَزَعْفَرَ الرَّجُلُ .
+traduction: It was narrated that Anas Said: The Prophet forbade men to perfume themselves with saffron. (Shahih)
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، عَنْ إِسْمَاعِيل، عَنْ عَبْدِ الْعَزِيزِ، عَنْ أَنَسٍ، قَالَ: نَهَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ يَتَزَعْفَرَ الرَّجُلُ .
+::ZOR//FICHE_NASAI_2707::

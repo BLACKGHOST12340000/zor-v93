@@ -1,0 +1,15 @@
+textid: malik:1214
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1214
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ، كَانَ يَقُولُ فِي الرَّجُلِ يَقُولُ لاِمْرَأَتِهِ أَنْتِ عَلَىَّ حَرَامٌ إِنَّهَا ثَلاَثُ تَطْلِيقَاتٍ ‏.‏ قَالَ مَالِكُ وَذَلِكَ أَحْسَنُ مَا سَمِعْتُ فِي ذَلِكَ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that Ali ibn Abi\nTalib used to say that if a man said to his wife, "You are haram for\nme," it counted as three pronouncements of divorce.\n\n\nMalik\nsaid, "That is the best of what I have heard on the subject."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Divorce
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ، كَانَ يَقُولُ فِي الرَّجُلِ يَقُولُ لاِمْرَأَتِهِ أَنْتِ عَلَىَّ حَرَامٌ إِنَّهَا ثَلاَثُ تَطْلِيقَاتٍ ‏.‏ قَالَ مَالِكُ وَذَلِكَ أَحْسَنُ مَا سَمِعْتُ فِي ذَلِكَ ‏.‏
+::ZOR//FICHE_MALIK_1214::

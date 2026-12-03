@@ -1,0 +1,15 @@
+textid: muslim:3510
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3510
+arabe: ) وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، عَنْ عُبَيْدِ اللهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «إِذَا دُعِيَ أَحَدُكُمْ إِلَى الْوَلِيمَةِ، فَلْيُجِبْ»، قَالَ خَالِدٌ: فَإِذَا عُبَيْدُ اللهِ يُنَزِّلُهُ عَلَى الْعُرْسِ
+traduction: Ibn 'Umar (Allah be pleased with them) reported Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: When any one of you is invited to a feast, he should accept. 'Ubaidallah took this feast to be a wedding feast.
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: ) وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، عَنْ عُبَيْدِ اللهِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: «إِذَا دُعِيَ أَحَدُكُمْ إِلَى الْوَلِيمَةِ، فَلْيُجِبْ»، قَالَ خَالِدٌ: فَإِذَا عُبَيْدُ اللهِ يُنَزِّلُهُ عَلَى
+::ZOR//FICHE_MUSLIM_3510::

@@ -1,0 +1,15 @@
+textid: nasai:5609
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5609
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ أَبِي الْجُوَيْرِيَةِ، قَالَ: سَمِعْتُ ابْنَ عَبَّاسٍ، وَسُئِلَ فَقِيلَ لَهُ: أَفْتِنَا فِي الْبَاذِقِ ؟ فَقَالَ: سَبَقَ مُحَمَّدٌ الْبَاذَقَ، وَمَا أَسْكَرَ فَهُوَ حَرَامٌ .
+traduction: It was narrated that Abu Al-Juwairiyah said: I heard Ibn 'Abbas when he was asked: 'Advise us about Badhiq (a drink made from the juice of grapes slightly boiled).' He said: 'Muhammad came before Badhiq (i.e., it was not known during his time), but everything that intoxicates is unlawful.'
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ أَبِي الْجُوَيْرِيَةِ، قَالَ: سَمِعْتُ ابْنَ عَبَّاسٍ، وَسُئِلَ فَقِيلَ لَهُ: أَفْتِنَا فِي الْبَاذِقِ ؟ فَقَالَ: سَبَقَ مُحَمَّدٌ الْبَاذَقَ، وَمَا أَسْكَرَ فَهُوَ حَرَامٌ .
+::ZOR//FICHE_NASAI_5609::

@@ -1,0 +1,15 @@
+textid: muslim:4136
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4136
+arabe: وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا يَأْخُذُ أَحَدٌ شِبْرًا مِنَ الْأَرْضِ بِغَيْرِ حَقِّهِ، إِلَّا طَوَّقَهُ اللهُ إِلَى سَبْعِ أَرَضِينَ يَوْمَ الْقِيَامَةِ»
+traduction: Abu Huraira (Allah be pleased with him) reported Allah's Messenger (may peace he upon him) as saying: One should not take a span of land without having legitimate right to it, otherwise Allah would make him wear (around his neck) seven earths on the Day of Resurrection.
+grade: sahih
+chapitre: 23 - The Book Of Musaqah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا جَرِيرٌ، عَنْ سُهَيْلٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا يَأْخُذُ أَحَدٌ شِبْرًا مِنَ الْأَرْضِ بِغَيْرِ حَقِّهِ، إِلَّا طَوَّقَهُ اللهُ إِلَى سَبْعِ أَرَضِينَ يَوْمَ الْقِيَامَةِ»
+::ZOR//FICHE_MUSLIM_4136::

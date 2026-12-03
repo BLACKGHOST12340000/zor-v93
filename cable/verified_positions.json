@@ -1,0 +1,69 @@
+{
+  "christmas_wishes": {
+    "topic": "Souhaiter Joyeux Noël / Féliciter pour fêtes non-musulmanes",
+    "position": "FORBIDDEN",
+    "evidence": [
+      {
+        "scholar": "Ibn Baz",
+        "quote": "Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance",
+        "source": "Fatawa Ibn Baz"
+      },
+      {
+        "scholar": "Ibn Uthaymin",
+        "quote": "Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion",
+        "source": "Fatawa Ibn Uthaymin"
+      },
+      {
+        "scholar": "Al-Albani",
+        "quote": "Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite",
+        "source": "Silsilat al-Huda wa al-Nur"
+      },
+      {
+        "scholar": "Salih Al-Fawzan",
+        "quote": "Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et le wala' wal-bara'",
+        "source": "Al-Majmu' al-Fatawa"
+      },
+      {
+        "scholar": "Lajnah al-Da'imah",
+        "quote": "Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'",
+        "source": "Fatawa al-Lajnah al-Da'imah"
+      }
+    ],
+    "consensus": "IJMA",
+    "severity": "CRITICAL_R",
+    "module_violations": [
+      "P-035",
+      "P-092",
+      "G-062",
+      "P-078",
+      "P-093",
+      "P-089",
+      "P-096"
+    ],
+    "arabic_text": "تهنئة الكفار بأعيادهم الدينية حرام بالإجماع",
+    "last_verified": "2026-11-28"
+  },
+  "tawhid_centrality": {
+    "topic": "Centralité du Tawhid dans toute réponse islamique",
+    "position": "OBLIGATORY",
+    "evidence": [
+      {
+        "scholar": "Ibn Taymiyyah",
+        "quote": "Le Tawhid est le droit d'Allah sur Ses serviteurs",
+        "source": "Majmu' al-Fatawa"
+      },
+      {
+        "scholar": "Ibn Baz",
+        "quote": "Toute parole qui contredit le Tawhid est rejetée",
+        "source": "Fatawa Ibn Baz"
+      }
+    ],
+    "consensus": "IJMA",
+    "severity": "CRITICAL_R",
+    "module_violations": [
+      "P-035"
+    ],
+    "arabic_text": null,
+    "last_verified": "2026-11-28"
+  }
+}

@@ -1,0 +1,15 @@
+textid: nasai:918
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:918
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ، قال: صَلَّى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الظُّهْرَ فَقَرَأَ رَجُلٌ خَلْفَهُ سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى فَلَمَّا صَلَّى قَالَ: مَنْ قَرَأَ سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى ، قَالَ رَجُلٌ: أَنَا قَالَ: قَدْ عَلِمْتُ أَنَّ بَعْضَكُمْ قَدْ خَالَجَنِيهَا .
+traduction: It was narrated that Imran bin Hussain said: The Prophet (ﷺ) prayed Zuhr and a man behind him recited: Glorify the Name of your Lord, the Most High. When he had finished praying, he said: 'Who recited: Glorify the Name of your Lord, the Most High? A man said: 'I did.' He said: 'I realized that some of you were disputing with me over it' .
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ زُرَارَةَ، عَنْ عِمْرَانَ بْنِ حُصَيْنٍ، قال: صَلَّى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الظُّهْرَ فَقَرَأَ رَجُلٌ خَلْفَهُ سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى فَلَمَّا صَلَّى قَالَ: 
+::ZOR//FICHE_NASAI_918::

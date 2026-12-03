@@ -1,0 +1,15 @@
+textid: tirmidhi:1571
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1571
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ بُكَيْرِ بْنِ عَبْدِ اللَّهِ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: بَعَثَنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي بَعْثٍ، فَقَالَ: إِنْ وَجَدْتُمْ فُلَانًا وَفُلَانًا لِرَجُلَيْنِ مِنْ قُرَيْشٍ فَأَحْرِقُوهُمَا بِالنَّارِ ، ثُمَّ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حِينَ أَرَدْنَا الْخُرُوجَ: إِنِّي كُنْتُ أَمَرْتُكُمْ أَنْ تُحْرِقُوا فُلَانًا وَفُلَانًا بِالنَّارِ، وَإِنَّ النَّارَ لَا
+traduction: Narrated Abu Hurairah: The Messenger of Allah (ﷺ) sent us with an army and said: 'If you see so-and-so, and so-and-so' referring to two men from the Quraish: 'then burn them with fire.' Then, upon our departure, the Messenger of Allah (ﷺ) said: 'I ordered you to burn so-and-so, and so-and-so with fire, and indeed, none punishes with fire except Allah. So if you see them, then kill them.' There are narrations on this topic from Ibn 'Abbas and Hamzah bin 'Amr Al-Aslami. [Abu 'Eisa said:] The Hadit
+grade: sahih
+chapitre: 22 - The Book on Military Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ بُكَيْرِ بْنِ عَبْدِ اللَّهِ، عَنْ سُلَيْمَانَ بْنِ يَسَارٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: بَعَثَنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي بَعْثٍ، فَقَالَ: إِنْ وَجَدْتُمْ فُلَانًا وَفُلَانًا لِرَجُلَيْنِ مِنْ قُرَيْشٍ فَأَحْرِقُوهُمَ
+::ZOR//FICHE_TIRMIDHI_1571::

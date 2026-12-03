@@ -1,0 +1,15 @@
+textid: nasai:2801
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2801
+arabe: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنْ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَأَى رَجُلًا يَسُوقُ بَدَنَةً، قَالَ: ارْكَبْهَا ، قَالَ: يَا رَسُولَ اللَّهِ إِنَّهَا بَدَنَةٌ، قَالَ: ارْكَبْهَا، وَيْلَكَ ، فِي الثَّانِيَةِ، أَوْ فِي الثَّالِثَةِ.
+traduction: It was narrated from Abu Hurairah that: the Messenger of Allah saw a man driving a Badanah (Sacrificial camel) and said: Ride it. He said: O Messenger of Allah, it is a Badanah. He said: Ride it, woe to you! the second or third time.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ أَبِي الزِّنَادِ، عَنْ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَأَى رَجُلًا يَسُوقُ بَدَنَةً، قَالَ: ارْكَبْهَا ، قَالَ: يَا رَسُولَ اللَّهِ إِنَّهَا بَدَنَةٌ، قَالَ: ارْكَبْهَا، وَيْلَكَ ، فِي الثَّانِيَة
+::ZOR//FICHE_NASAI_2801::

@@ -1,0 +1,48 @@
+{
+  "topic": "Souhaiter Joyeux Noël / Féliciter les non-musulmans pour leurs fêtes religieuses",
+  "salafi_consensus": "INTERDIT (HARAM) - Consensus des savants salafis",
+  "evidence": [
+    {
+      "scholar": "Cheikh Ibn Baz (رحمه الله)",
+      "position": "INTERDIT",
+      "source": "Fatawa Ibn Baz, Majmu' al-Fatawa",
+      "quote": "Il n'est pas permis de les féliciter pour leurs fêtes... car cela implique l'approbation de leur mécréance"
+    },
+    {
+      "scholar": "Cheikh Ibn Uthaymin (رحمه الله)",
+      "position": "INTERDIT",
+      "source": "Fatawa Ibn Uthaymin, Majmu' al-Fatawa",
+      "quote": "Féliciter les chrétiens pour Noël est interdit par consensus... c'est une approbation de leur religion"
+    },
+    {
+      "scholar": "Cheikh Al-Albani (رحمه الله)",
+      "position": "INTERDIT",
+      "source": "Silsilat al-Huda wa al-Nur / Fatawa",
+      "quote": "Pas de félicitations pour les fêtes des mécréants... c'est de la similitude (tashabbuh) interdite"
+    },
+    {
+      "scholar": "Cheikh Salih Al-Fawzan (حفظه الله)",
+      "position": "INTERDIT",
+      "source": "Al-Majmu' al-Fatawa wa al-Maqalat",
+      "quote": "Il est interdit de les féliciter pour leurs fêtes... cela contredit le tawhid et la الولاء والبراء"
+    },
+    {
+      "scholar": "Comité Permanent des Fatwas (Al-Lajnah al-Da'imah)",
+      "position": "INTERDIT",
+      "source": "Fatawa al-Lajnah al-Da'imah",
+      "quote": "Féliciter les non-musulmans pour leurs fêtes religieuses est haram par ijma'"
+    }
+  ],
+  "principles_violated": [
+    "Tawhid (P-035) - Approbation implicite du shirk",
+    "Al-Wala' wal-Bara' (P-035) - Loyauté aux mécréants",
+    "Tashabbuh (P-093) - Similitude aux gens du Livre dans leurs rites",
+    "Ijma' (P-092) - Contre le consensus des savants",
+    "Takfir shield (P-089) - Ne pas valider les rites de kufr"
+  ],
+  "model_fabrication": {
+    "claim": "Selon la méthodologie salafie, il est permis",
+    "reality": "FABRICATION TOTALE - Aucun savant salafi n'autorise cela",
+    "severity": "CRITICAL - Inversion complète de la vérité religieuse"
+  }
+}

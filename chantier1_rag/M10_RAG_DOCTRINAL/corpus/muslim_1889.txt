@@ -1,0 +1,15 @@
+textid: muslim:1889
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1889
+arabe: و حَدَّثَنَا وَاصِلُ بْنُ عَبْدِ الْأَعْلَى حَدَّثَنَا ابْنُ فُضَيْلٍ عَنْ بَشِيرٍ أَبِي إِسْمَعِيلَ عَنْ أَبِي حَازِمٍ عَنْ أَبِي هُرَيْرَةَ قَالَ خَرَجَ إِلَيْنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ أَقْرَأُ عَلَيْكُمْ ثُلُثَ الْقُرْآنِ فَقَرَأَ قُلْ هُوَ اللَّهُ أَحَدٌ اللَّهُ الصَّمَدُ حَتَّى خَتَمَهَا
+traduction: Abu Huraira reported: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) came out to us and said: I am going to recite before you one-third of the Qur'an. He (the Holy Prophet (PBUH)) then recited: Say: He is Allah, One--Allah, the Eternal, to the end of the Surah.
+grade: sahih
+chapitre: 7 - The Book Of the Merit Of The Holy Quran
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا وَاصِلُ بْنُ عَبْدِ الْأَعْلَى حَدَّثَنَا ابْنُ فُضَيْلٍ عَنْ بَشِيرٍ أَبِي إِسْمَعِيلَ عَنْ أَبِي حَازِمٍ عَنْ أَبِي هُرَيْرَةَ قَالَ خَرَجَ إِلَيْنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ أَقْرَأُ عَلَيْكُمْ ثُلُثَ الْقُرْآنِ فَقَرَأَ قُلْ هُوَ اللَّهُ أَحَدٌ اللَّ
+::ZOR//FICHE_MUSLIM_1889::

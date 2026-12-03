@@ -1,0 +1,15 @@
+textid: nasai:179
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:179
+arabe: أَخْبَرَنَا هِشَامُ بْنُ عَبْدِ الْمَلِكِ، قال: حَدَّثَنَا مُحَمَّدٌ، قال: حَدَّثَنَا الزُّبَيْدِيُّ، قال: أَخْبَرَنِي الزُّهْرِيُّ، أَنَّ عَبْدَ الْمَلِكِ بْنَ أَبِي بَكْرٍ أَخْبَرَهُ، أَنَّ خَارِجَةَ بْنَ زَيْدِ بْنِ ثَابِتٍ أَخْبَرَهُ، أَنَّ زَيْدَ بْنَ ثَابِتٍ، قال: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: تَوَضَّئُوا مِمَّا مَسَّتِ النَّارُ .
+traduction: Zaid bin Thabit said: I heard the Messenger of Allah (ﷺ) say: 'Perform Wudu' from that which has been touched by fire.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هِشَامُ بْنُ عَبْدِ الْمَلِكِ، قال: حَدَّثَنَا مُحَمَّدٌ، قال: حَدَّثَنَا الزُّبَيْدِيُّ، قال: أَخْبَرَنِي الزُّهْرِيُّ، أَنَّ عَبْدَ الْمَلِكِ بْنَ أَبِي بَكْرٍ أَخْبَرَهُ، أَنَّ خَارِجَةَ بْنَ زَيْدِ بْنِ ثَابِتٍ أَخْبَرَهُ، أَنَّ زَيْدَ بْنَ ثَابِتٍ، قال: سَمِعْتُ رَسُولَ اللَّهِ صَلّ
+::ZOR//FICHE_NASAI_179::

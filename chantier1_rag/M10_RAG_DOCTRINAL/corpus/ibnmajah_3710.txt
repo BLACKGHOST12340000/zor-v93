@@ -1,0 +1,15 @@
+textid: ibnmajah:3710
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3710
+arabe: حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنْ عَبْدِ اللَّهِ بْنِ مُسْلِمٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ سَابِطٍ، عَنْ جَابِرٍ، قَالَ: قُلْتُ: كَيْفَ أَصْبَحْتَ يَا رَسُولَ اللَّهِ؟ قَالَ: بِخَيْرٍ، مِنْ رَجُلٍ لَمْ يُصْبِحْ صَائِمًا، وَلَمْ يَعُدْ سَقِيمًا .
+traduction: It was narrated that Jabir said: I said: 'How are you this morning, O Messenger of Allah?' He said: 'I am better than one who did not get up fasting, and who did not visit and sick.'
+grade: sahih
+chapitre: 35 - Etiquette
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرٍ، حَدَّثَنَا عِيسَى بْنُ يُونُسَ، عَنْ عَبْدِ اللَّهِ بْنِ مُسْلِمٍ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ سَابِطٍ، عَنْ جَابِرٍ، قَالَ: قُلْتُ: كَيْفَ أَصْبَحْتَ يَا رَسُولَ اللَّهِ؟ قَالَ: بِخَيْرٍ، مِنْ رَجُلٍ لَمْ يُصْبِحْ صَائِمًا، وَلَمْ يَعُدْ سَقِيمًا .
+::ZOR//FICHE_IBNMAJAH_3710::

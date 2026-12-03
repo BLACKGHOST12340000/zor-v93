@@ -1,0 +1,15 @@
+textid: tirmidhi:1509
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1509
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا يَأْكُلُ أَحَدُكُمْ مِنْ لَحْمِ أُضْحِيَّتِهِ فَوْقَ ثَلَاثَةِ أَيَّامٍ ، قَالَ: وَفِي الْبَاب، عَنْ عَائِشَةَ، وَأَنَسٍ، قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَرَ حَدِيثٌ حَسَنٌ صَحِيحٌ، وَإِنَّمَا كَانَ النَّهْيُ مِنَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مُتَقَدِّمًا، ثُمَّ رَخَّصَ بَعْدَ ذَلِكَ.
+traduction: Narrated Ibn 'Umar: That the Prophet (PBUH) (ﷺ) said: None of you should eat from the meat of his sacrificial animal beyond three days.
+grade: sahih
+chapitre: 20 - The Book on Sacrifices
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا يَأْكُلُ أَحَدُكُمْ مِنْ لَحْمِ أُضْحِيَّتِهِ فَوْقَ ثَلَاثَةِ أَيَّامٍ ، قَالَ: وَفِي الْبَاب، عَنْ عَائِشَةَ، وَأَنَسٍ، قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَر
+::ZOR//FICHE_TIRMIDHI_1509::

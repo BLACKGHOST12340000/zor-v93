@@ -1,0 +1,15 @@
+textid: tirmidhi:223
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:223
+arabe: حَدَّثَنَا عَبَّاسٌ الْعَنْبَرِيُّ، حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ أَبُو غَسَّانَ الْعَبَرِيُّ، عَنْ إِسْمَاعِيل الْكَحَّالِ، عَنْ عَبْدِ اللَّهِ بْنِ أَوْسٍ الْخُزَاعِيِّ، عَنْ بُرَيْدَةَ الْأَسْلَمِيِّ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: بَشِّرِ الْمَشَّائِينَ فِي الظُّلَمِ إِلَى الْمَسَاجِدِ بِالنُّورِ التَّامِّ يَوْمَ الْقِيَامَةِ قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ مِنْ هَذَا الْوَجْهِ، مَرْفُوعٌ هُوَ صَحِيحٌ مُسْنَدٌ، وَمَوْقُوفٌ إِلَى أَصْحَابِ النَّبِيِّ صَلّ
+traduction: The Prophet (PBUH) said: "Give glad tiding to those who walk to the Masajid in the dark; of a complete light on the Day of Resurrection."
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبَّاسٌ الْعَنْبَرِيُّ، حَدَّثَنَا يَحْيَى بْنُ كَثِيرٍ أَبُو غَسَّانَ الْعَبَرِيُّ، عَنْ إِسْمَاعِيل الْكَحَّالِ، عَنْ عَبْدِ اللَّهِ بْنِ أَوْسٍ الْخُزَاعِيِّ، عَنْ بُرَيْدَةَ الْأَسْلَمِيِّ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: بَشِّرِ الْمَشَّائِينَ فِي الظُّلَمِ 
+::ZOR//FICHE_TIRMIDHI_223::

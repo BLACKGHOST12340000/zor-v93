@@ -1,0 +1,15 @@
+textid: nasai:3292
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3292
+arabe: أَخْبَرَنِي إِبْرَاهِيمُ بْنُ يَعْقُوبَ، قَالَ: حَدَّثَنَا ابْنُ أَبِي مَرْيَمَ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، أَنَّ جَعْفَرَ بْنَ رَبِيعَةَ حَدَّثَهُ، عَنْ عِرَاكِ بْنِ مَالِكٍ، وَعَبْدِ الرَّحْمَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ نَهَى أَنْ تُنْكَحَ الْمَرْأَةُ عَلَى عَمَّتِهَا، أَوْ خَالَتِهَا .
+traduction: It was narrated from Abu Hurairah that the Messenger of Allah forbade being married to a woman and her paternal aunt or maternal aunt at the same time.
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي إِبْرَاهِيمُ بْنُ يَعْقُوبَ، قَالَ: حَدَّثَنَا ابْنُ أَبِي مَرْيَمَ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ أَيُّوبَ، أَنَّ جَعْفَرَ بْنَ رَبِيعَةَ حَدَّثَهُ، عَنْ عِرَاكِ بْنِ مَالِكٍ، وَعَبْدِ الرَّحْمَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّم
+::ZOR//FICHE_NASAI_3292::

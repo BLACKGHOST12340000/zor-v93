@@ -1,0 +1,15 @@
+textid: muslim:4462
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4462
+arabe: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ، وَزَادَ فِي الْحَدِيثِ، فَتَلَا عَلَيْنَا آيَةَ النِّسَاءِ: {أَنْ لَا يُشْرِكْنَ بِاللهِ شَيْئًا} [الممتحنة: 12] الْآيَةَ
+traduction: This hadith has been narrated on the authority of Zuhri with the same chain of transmitters with this addition: He recited to us the verse pertaining to women, viz, that they will not associate anything with Allah.
+grade: sahih
+chapitre: 30 - The Book Of Legal Punishments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ، وَزَادَ فِي الْحَدِيثِ، فَتَلَا عَلَيْنَا آيَةَ النِّسَاءِ: {أَنْ لَا يُشْرِكْنَ بِاللهِ شَيْئًا} [الممتحنة: 12] الْآيَةَ
+::ZOR//FICHE_MUSLIM_4462::

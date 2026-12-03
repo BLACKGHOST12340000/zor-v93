@@ -1,0 +1,15 @@
+textid: muslim:4280
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4280
+arabe: حَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا بَهْزٌ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ، قَالَ: سَمِعْتُ تَمِيمَ بْنَ طَرَفَةَ، قَالَ: سَمِعْتُ عَدِيَّ بْنَ حَاتِمٍ، أَنَّ رَجُلًا سَأَلَهُ، فَذَكَرَ مِثْلَهُ، وَزَادَ وَلَكَ أَرْبَعَمِائَةٍ فِي عَطَائِي
+traduction: Tamim b. Tarafa reported: I heard 'Adi b. Hatim say that a person asked that and then narrated (the hadith) like one (mentioned above), but he made this addition: Here are four hundred (dirhams) for you out of my gift.
+grade: sahih
+chapitre: 28 - The Book Of Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا بَهْزٌ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنَا سِمَاكُ بْنُ حَرْبٍ، قَالَ: سَمِعْتُ تَمِيمَ بْنَ طَرَفَةَ، قَالَ: سَمِعْتُ عَدِيَّ بْنَ حَاتِمٍ، أَنَّ رَجُلًا سَأَلَهُ، فَذَكَرَ مِثْلَهُ، وَزَادَ وَلَكَ أَرْبَعَمِائَةٍ فِي عَطَائِي
+::ZOR//FICHE_MUSLIM_4280::

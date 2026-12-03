@@ -1,0 +1,15 @@
+textid: muslim:4708
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4708
+arabe: حَدَّثَنَا هَدَّابُ بْنُ خَالِدٍ الْأَزْدِيُّ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، قَالَ: سَمِعْتُ جَابِرَ بْنَ سَمُرَةَ، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «لَا يَزَالُ الْإِسْلَامُ عَزِيزًا إِلَى اثْنَيْ عَشَرَ خَلِيفَةً»، ثُمَّ قَالَ كَلِمَةً لَمْ أَفْهَمْهَا، فَقُلْتُ لِأَبِي: مَا قَالَ؟ فَقَالَ: «كُلُّهُمْ مِنْ قُرَيْشٍ
+traduction: It has been narrated on the authority of Jabir b. Samura who said: I heard the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) say: Islam will continue to be triumphant until there have been twelve Caliphs. Then the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said something which I could not understand. I asked my father: What did he say? He said: He has said that all of them (twelve Caliphs) will be from the Quraish.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا هَدَّابُ بْنُ خَالِدٍ الْأَزْدِيُّ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ سِمَاكِ بْنِ حَرْبٍ، قَالَ: سَمِعْتُ جَابِرَ بْنَ سَمُرَةَ، يَقُولُ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «لَا يَزَالُ الْإِسْلَامُ عَزِيزًا إِلَى اثْنَيْ عَشَرَ خَلِيفَةً»، ثُمَّ قَالَ 
+::ZOR//FICHE_MUSLIM_4708::

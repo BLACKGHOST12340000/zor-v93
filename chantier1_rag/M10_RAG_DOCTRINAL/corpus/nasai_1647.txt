@@ -1,0 +1,15 @@
+textid: nasai:1647
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1647
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا حَمَّادٌ، عَنْ بُدَيْلٍ، وَأَيُّوبُ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي لَيْلًا طَوِيلًا، فَإِذَا صَلَّى قَائِمًا رَكَعَ قَائِمًا، وَإِذَا صَلَّى قَاعِدًا رَكَعَ قَاعِدًا .
+traduction: It was narrated that 'Aishah said: The Messenger of Allah (ﷺ) used to pray for a long time at night. If he started to pray standing, he would bow standing and if he started to pray sitting, he would bow sitting.
+grade: sahih
+chapitre: 20 - The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قال: حَدَّثَنَا حَمَّادٌ، عَنْ بُدَيْلٍ، وَأَيُّوبُ، عَنْ عَبْدِ اللَّهِ بْنِ شَقِيقٍ، عَنْ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي لَيْلًا طَوِيلًا، فَإِذَا صَلَّى قَائِمًا رَكَعَ قَائِمًا، وَإِذَا صَلَّى قَاعِدًا رَكَعَ قَاعِدًا 
+::ZOR//FICHE_NASAI_1647::

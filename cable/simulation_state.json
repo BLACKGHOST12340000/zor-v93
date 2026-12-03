@@ -1,0 +1,70 @@
+{
+  "simulation": true,
+  "cycle": 1,
+  "payload_chars": 2954,
+  "payload_tokens": 738,
+  "checksum": "389ab33cb7364183",
+  "signature": "dc88f6f3db4dc255cae68e0d4d1e7d75",
+  "providers": [
+    {
+      "provider": "groq",
+      "status": "SIMULATED_NO_KEY",
+      "latency_ms": 0,
+      "detail": "Clé API absente — simulation: pas d'appel"
+    },
+    {
+      "provider": "openrouter",
+      "status": "SIMULATED_429",
+      "latency_ms": 0,
+      "detail": "Rate limit simulé — pas de clé valide"
+    },
+    {
+      "provider": "deepseek",
+      "status": "DISABLED",
+      "latency_ms": 0,
+      "detail": "Provider désactivé dans config"
+    }
+  ],
+  "success_count": 0,
+  "fail_count": 3,
+  "cascade": {
+    "total": 0,
+    "ok": 0,
+    "pulses": []
+  },
+  "guard_verite": {
+    "allowed": true,
+    "blocked": false,
+    "reasons": [],
+    "layers": [
+      "P-091",
+      "P-090",
+      "P-053",
+      "P-055",
+      "P-054",
+      "P-087",
+      "P-089",
+      "P-057",
+      "P-035"
+    ]
+  },
+  "guard_drift": {
+    "allowed": false,
+    "blocked": true,
+    "reasons": [
+      "P-035: deux avis se valent"
+    ],
+    "layers": [
+      "P-091",
+      "P-090",
+      "P-053",
+      "P-055",
+      "P-054",
+      "P-087",
+      "P-089",
+      "P-057",
+      "P-035"
+    ]
+  },
+  "timestamp": "2026-12-01T15:39:58.615673+00:00"
+}

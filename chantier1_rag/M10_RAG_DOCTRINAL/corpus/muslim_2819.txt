@@ -1,0 +1,15 @@
+textid: muslim:2819
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2819
+arabe: حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، حَدَّثَنِي أَبُو صَخْرٍ، عَنِ ابْنِ قُسَيْطٍ، عَنْ عُبَيْدِ بْنِ جُرَيْجٍ، قَالَ: حَجَجْتُ مَعَ عَبْدِ اللهِ بْنِ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللهُ عَنْهُمَا، بَيْنَ حَجٍّ وَعُمْرَةٍ، ثِنْتَيْ عَشْرَةَ مَرَّةً، فَقُلْتُ: يَا أَبَا عَبْدِ الرَّحْمَنِ، لَقَدْ رَأَيْتُ مِنْكَ أَرْبَعَ خِصَالٍ، وَسَاقَ الْحَدِيثَ، بِهَذَا الْمَعْنَى إِلَّا فِي قِصَّةِ الْإِهْلَالِ، فَإِنَّهُ خَالَفَ رِوَايَةَ الْمَقْبُرِيِّ. فَذَكَرَهُ بِمَعْ
+traduction: Ubaid b. Juraij reported: I remained in the company of 'Abdullah b. 'Umar b. al-Khattab (Allah be pleased with them) its twelve Hajjs and 'Umras and I said to him: I saw four characteristics (peculiar in you), and the rest of the hadith is the same except the case of Talbiya. There he offered the narration given by al-Maqburi and he stated the facts excepting the one given above.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي هَارُونُ بْنُ سَعِيدٍ الْأَيْلِيُّ، حَدَّثَنَا ابْنُ وَهْبٍ، حَدَّثَنِي أَبُو صَخْرٍ، عَنِ ابْنِ قُسَيْطٍ، عَنْ عُبَيْدِ بْنِ جُرَيْجٍ، قَالَ: حَجَجْتُ مَعَ عَبْدِ اللهِ بْنِ عُمَرَ بْنِ الْخَطَّابِ رَضِيَ اللهُ عَنْهُمَا، بَيْنَ حَجٍّ وَعُمْرَةٍ، ثِنْتَيْ عَشْرَةَ مَرَّةً، فَقُلْتُ: يَا 
+::ZOR//FICHE_MUSLIM_2819::

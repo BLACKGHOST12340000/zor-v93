@@ -1,0 +1,17 @@
+textid: malik:1985
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1985
+arabe: حَدَّثَنِي مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ مُحَمَّدِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏
+"‏ لِي خَمْسَةُ أَسْمَاءٍ أَنَا مُحَمَّدٌ وَأَنَا أَحْمَدُ وَأَنَا الْمَاحِي الَّذِي يَمْحُو اللَّهُ بِيَ الْكُفْرَ وَأَنَا الْحَاشِرُ الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَمِي وَأَنَا الْعَاقِبُ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik related to me from Ibn Shihab from Muhammad ibn Jubayr ibn\nMutim that the Prophet, may Allah bless him and grant him peace, said,\n"I have five names. I am Muhammad. I am Ahmad. I am al-Mahi (the\neffacer), by whom Allah effaces kufr. I am al-Hashir (the gatherer),\nbefore whom people are gathered. I am al-Aqib (the last)."'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Names of the Prophet, may Allah Bless Him and Grant Him Peace
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي مَالِكٌ، عَنِ ابْنِ شِهَابٍ، عَنْ مُحَمَّدِ بْنِ جُبَيْرِ بْنِ مُطْعِمٍ، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏
+"‏ لِي خَمْسَةُ أَسْمَاءٍ أَنَا مُحَمَّدٌ وَأَنَا أَحْمَدُ وَأَنَا الْمَاحِي الَّذِي يَمْحُو اللَّهُ بِيَ الْكُفْرَ وَأَنَا الْحَاشِرُ الَّذِي يُحْشَرُ النَّاسُ عَلَى قَدَم
+::ZOR//FICHE_MALIK_1985::

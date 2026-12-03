@@ -1,0 +1,15 @@
+textid: nasai:4005
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4005
+arabe: قَالَ: وَأَخْبَرَنِي أَزْهَرُ بْنُ جَمِيلٍ الْبَصْرِيُّ، قَالَ: حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنِ الْمُغِيرَةِ بْنِ النُّعْمَانِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، قَالَ: اخْتَلَفَ أَهْلُ الْكُوفَةِ فِي هَذِهِ الْآيَةِ وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا سورة النساء آية 93 فَرَحَلْتُ إِلَى ابْنِ عَبَّاسٍ، فَسَأَلْتُهُ ؟ فَقَالَ: لَقَدْ أُنْزِلَتْ فِي آخِرِ مَا أُنْزِلَ، ثُمَّ مَا نَسَخَهَا شَيْءٌ .
+traduction: It was narrated that Sa'eed bin Jubair said: The people of Al-Kufah differed concerning this Verse: And whoever kills a believer intentionally. So I went to Ibn 'Abbas and asked him, and he said: 'It was revealed among the last of what was revealed, and nothing of it was abrogated after that.'
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: قَالَ: وَأَخْبَرَنِي أَزْهَرُ بْنُ جَمِيلٍ الْبَصْرِيُّ، قَالَ: حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنِ الْمُغِيرَةِ بْنِ النُّعْمَانِ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، قَالَ: اخْتَلَفَ أَهْلُ الْكُوفَةِ فِي هَذِهِ الْآيَةِ وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا سورة النساء آ
+::ZOR//FICHE_NASAI_4005::

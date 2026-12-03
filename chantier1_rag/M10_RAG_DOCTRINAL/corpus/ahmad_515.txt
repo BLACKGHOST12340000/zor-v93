@@ -1,0 +1,15 @@
+textid: ahmad:515
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:515
+arabe: حَدَّثَنَا حَسَنُ بْنُ مُوسَى، حَدَّثَنَا أَبُو هِلَالٍ، حَدَّثَنَا قَتَادَةُ، أَنَّ عُثْمَانَ، قُتِلَ وَهُوَ ابْنُ تِسْعِينَ سَنَةً أَوْ ثَمَانٍ وَثَمَانِينَ‏.‏
+traduction: {'narrator': '', 'text': 'Qatadah narrated that `Uthman (رضي الله عنه) was killed when he was ninety years old or eighty-eight years old.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا حَسَنُ بْنُ مُوسَى، حَدَّثَنَا أَبُو هِلَالٍ، حَدَّثَنَا قَتَادَةُ، أَنَّ عُثْمَانَ، قُتِلَ وَهُوَ ابْنُ تِسْعِينَ سَنَةً أَوْ ثَمَانٍ وَثَمَانِينَ‏.‏
+::ZOR//FICHE_AHMAD_515::

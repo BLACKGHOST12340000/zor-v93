@@ -1,0 +1,15 @@
+textid: muslim:3668
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3668
+arabe: وحَدَّثَنِيهِ يَحْيَى بْنُ حَبِيبٍ، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، ح وحَدَّثَنِيهِ عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ، حَدَّثَنَا بَهْزٌ، قَالَا: حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّ فِي حَدِيثِهِمَا: «لِيَرْجِعْهَا»، وَفِي حَدِيثِهِمَا: قَالَ: قُلْتُ لَهُ: أَتَحْتَسِبُ بِهَا؟ قَالَ: فَمَهْ
+traduction: This hadith has been narrated on the authority of Shu'ba with the same chain of transmitters but with a slight variation in wording.
+grade: sahih
+chapitre: 19 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ يَحْيَى بْنُ حَبِيبٍ، حَدَّثَنَا خَالِدُ بْنُ الْحَارِثِ، ح وحَدَّثَنِيهِ عَبْدُ الرَّحْمَنِ بْنُ بِشْرٍ، حَدَّثَنَا بَهْزٌ، قَالَا: حَدَّثَنَا شُعْبَةُ، بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّ فِي حَدِيثِهِمَا: «لِيَرْجِعْهَا»، وَفِي حَدِيثِهِمَا: قَالَ: قُلْتُ لَهُ: أَتَحْتَسِبُ بِهَا؟ قَ
+::ZOR//FICHE_MUSLIM_3668::

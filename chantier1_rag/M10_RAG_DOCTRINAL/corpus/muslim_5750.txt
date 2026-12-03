@@ -1,0 +1,15 @@
+textid: muslim:5750
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5750
+arabe: و حَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَأَبُو كُرَيْبٍ قَالَ أَبُو بَكْرٍ حَدَّثَنَا وَكِيعٌ و قَالَ أَبُو كُرَيْبٍ وَاللَّفْظُ لَهُ أَخْبَرَنَا وَكِيعٌ عَنْ مِسْعَرٍ عَنْ عَمْرِو بْنِ عَامِرٍ الْأَنْصَارِيِّ قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يَقُولُ احْتَجَمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَكَانَ لَا يَظْلِمُ أَحَدًا أَجْرَهُ
+traduction: Anas b. Malik reported that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) got himself cupped and never withheld the wages of anyone.
+grade: sahih
+chapitre: 40 - The Book of Greetings
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَأَبُو كُرَيْبٍ قَالَ أَبُو بَكْرٍ حَدَّثَنَا وَكِيعٌ و قَالَ أَبُو كُرَيْبٍ وَاللَّفْظُ لَهُ أَخْبَرَنَا وَكِيعٌ عَنْ مِسْعَرٍ عَنْ عَمْرِو بْنِ عَامِرٍ الْأَنْصَارِيِّ قَالَ سَمِعْتُ أَنَسَ بْنَ مَالِكٍ يَقُولُ احْتَجَمَ رَسُولُ اللَّهِ صَلَّى اللَّه
+::ZOR//FICHE_MUSLIM_5750::

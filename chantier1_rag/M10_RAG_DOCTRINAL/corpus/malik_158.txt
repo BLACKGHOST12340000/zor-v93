@@ -1,0 +1,15 @@
+textid: malik:158
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:158
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ لاَ يَزِيدُ عَلَى الإِقَامَةِ فِي السَّفَرِ إِلاَّ فِي الصُّبْحِ فَإِنَّهُ كَانَ يُنَادِي فِيهَا وَيُقِيمُ وَكَانَ يَقُولُ إِنَّمَا الأَذَانُ لِلإِمَامِ الَّذِي يَجْتَمِعُ النَّاسُ إِلَيْهِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that on a journey\nAbdullah ibn Umar did no more than the iqama, except for subh, when he\ncalled both the adhan and the iqama. Abdullah ibn Umar used to say,\n"The adhan is for an imam whom people join ."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ لاَ يَزِيدُ عَلَى الإِقَامَةِ فِي السَّفَرِ إِلاَّ فِي الصُّبْحِ فَإِنَّهُ كَانَ يُنَادِي فِيهَا وَيُقِيمُ وَكَانَ يَقُولُ إِنَّمَا الأَذَانُ لِلإِمَامِ الَّذِي يَجْتَمِعُ النَّاسُ إِلَيْهِ ‏.‏
+::ZOR//FICHE_MALIK_158::

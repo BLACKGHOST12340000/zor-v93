@@ -1,0 +1,15 @@
+textid: ibnmajah:149
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:149
+arabe: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى،  وَسُوَيْدُ بْنُ سَعِيدٍ، قَالَا: حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي رَبِيعَةَ الْإِيَادِيِّ، عَنْ ابْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ اللَّهَ أَمَرَنِي بِحُبِّ أَرْبَعَةٍ، وَأَخْبَرَنِي أَنَّهُ يُحِبُّهُمْ ، قِيلَ يَا رَسُولَ اللَّهِ مَنْ هُمْ؟ قَالَ: عَلِيٌّ مِنْهُمْ ، يَقُولُ ذَلِكَ ثَلَاثًا: وَأَبُو ذَرٍّ، وَسَلْمَانُ، وَالْمِقْدَادُ .
+traduction: Ibn Buraidah narrated that his father said: The Messenger of Allah said: 'Allah has commanded me to love four people, and He told me that He also loves them.' He was asked: 'O Messenger of Allah, who are they?' He said: ''Ali is one of them,' and he said that three times, 'and Abu Dharr, Salman and Miqdad.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى،  وَسُوَيْدُ بْنُ سَعِيدٍ، قَالَا: حَدَّثَنَا شَرِيكٌ، عَنْ أَبِي رَبِيعَةَ الْإِيَادِيِّ، عَنْ ابْنِ بُرَيْدَةَ، عَنْ أَبِيهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ اللَّهَ أَمَرَنِي بِحُبِّ أَرْبَعَةٍ، وَأَخْبَرَنِي أَنَّهُ يُحِبُّ
+::ZOR//FICHE_IBNMAJAH_149::

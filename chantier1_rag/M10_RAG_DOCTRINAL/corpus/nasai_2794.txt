@@ -1,0 +1,15 @@
+textid: nasai:2794
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2794
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا اللَّيْثُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّهُمْ كَانُوا إِذَا كَانُوا حَاضِرِينَ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِالْمَدِينَةِ، بَعَثَ بِالْهَدْيِ، فَمَنْ شَاءَ أَحْرَمَ، وَمَنْ شَاءَ تَرَكَ .
+traduction: It was narrated from Jabir: That when they were present with the Messenger of Allah in Al-Madinah, he sent the Hadi, and whoever wanted to enter Ihram did so, and whoever did not want to, did not.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا اللَّيْثُ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، أَنَّهُمْ كَانُوا إِذَا كَانُوا حَاضِرِينَ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِالْمَدِينَةِ، بَعَثَ بِالْهَدْيِ، فَمَنْ شَاءَ أَحْرَمَ، وَمَنْ شَاءَ تَرَكَ .
+::ZOR//FICHE_NASAI_2794::

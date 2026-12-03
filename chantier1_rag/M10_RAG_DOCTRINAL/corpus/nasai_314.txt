@@ -1,0 +1,15 @@
+textid: nasai:314
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:314
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عُبَيْدِ بْنِ مُحَمَّدٍ، قال: حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنْ نَاجِيَةَ بْنِ خُفَافٍ، عَنْ عَمَّارِ بْنِ يَاسِرٍ، قال: أَجْنَبْتُ وَأَنَا فِي الْإِبِلِ فَلَمْ أَجِدْ مَاءً، فَتَمَعَّكْتُ فِي التُّرَابِ تَمَعُّكَ الدَّابَّةِ، فَأَتَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَأَخْبَرْتُهُ بِذَلِكَ، فَقَالَ: إِنَّمَا كَانَ يَجْزِيكَ مِنْ ذَلِكَ التَّيَمُّمُ .
+traduction: It was narrated that 'Ammar bin Yasir said: I became Junub while I was on a camel and I could not find any water, so I rolled in the dust like an animal. I came to the Messenger of Allah (ﷺ) and told him about that, and he said: 'Tayammum would have been sufficient for you.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عُبَيْدِ بْنِ مُحَمَّدٍ، قال: حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ أَبِي إِسْحَاقَ، عَنْ نَاجِيَةَ بْنِ خُفَافٍ، عَنْ عَمَّارِ بْنِ يَاسِرٍ، قال: أَجْنَبْتُ وَأَنَا فِي الْإِبِلِ فَلَمْ أَجِدْ مَاءً، فَتَمَعَّكْتُ فِي التُّرَابِ تَمَعُّكَ الدَّابَّةِ، فَأَتَيْتُ رَسُولَ اللّ
+::ZOR//FICHE_NASAI_314::

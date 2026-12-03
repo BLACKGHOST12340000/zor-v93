@@ -1,0 +1,15 @@
+textid: muslim:7270
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7270
+arabe: و حَدَّثَنَا ابْنُ أَبِي عُمَرَ حَدَّثَنَا سُفْيَانُ عَنْ جَامِعِ بْنِ أَبِي رَاشِدٍ وَالْأَعْمَشُ عَنْ أَبِي وَائِلٍ عَنْ حُذَيْفَةَ قَالَ قَالَ عُمَرُ مَنْ يُحَدِّثُنَا عَنْ الْفِتْنَةِ وَاقْتَصَّ الْحَدِيثَ بِنَحْوِ حَدِيثِهِمْ
+traduction: Hudhaifa reported that Umar said: Who would narrate to us (the ahadith pertaining to turmoil) and he reported a hadith similar to these ahadith.
+grade: sahih
+chapitre: 53 - The Book of Tribulations and Portents of the Last Hour
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا ابْنُ أَبِي عُمَرَ حَدَّثَنَا سُفْيَانُ عَنْ جَامِعِ بْنِ أَبِي رَاشِدٍ وَالْأَعْمَشُ عَنْ أَبِي وَائِلٍ عَنْ حُذَيْفَةَ قَالَ قَالَ عُمَرُ مَنْ يُحَدِّثُنَا عَنْ الْفِتْنَةِ وَاقْتَصَّ الْحَدِيثَ بِنَحْوِ حَدِيثِهِمْ
+::ZOR//FICHE_MUSLIM_7270::

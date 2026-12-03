@@ -1,0 +1,15 @@
+textid: muslim:6232
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6232
+arabe: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْوَهَّابِ، سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ يَقُولُ: سَمِعْتُ عَبْدَ اللهِ بْنَ عَامِرِ بْنِ رَبِيعَةَ، يَقُولُ: قَالَتْ عَائِشَةُ: أَرِقَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ذَاتَ لَيْلَةٍ، بِمِثْلِ حَدِيثِ سُلَيْمَانَ بْنِ بِلَالٍ
+traduction: Abdullah b. 'Amir b. Rabi reported A'isha as saying: Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) went to bed one night; the rest of the hadith is the same.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْوَهَّابِ، سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ يَقُولُ: سَمِعْتُ عَبْدَ اللهِ بْنَ عَامِرِ بْنِ رَبِيعَةَ، يَقُولُ: قَالَتْ عَائِشَةُ: أَرِقَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ذَاتَ لَيْلَةٍ، بِمِثْلِ حَدِيثِ سُلَيْمَانَ بْنِ بِلَا
+::ZOR//FICHE_MUSLIM_6232::

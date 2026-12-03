@@ -1,0 +1,15 @@
+textid: muslim:7509
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7509
+arabe: حَدَّثَنَا هَارُونُ بْنُ مَعْرُوفٍ حَدَّثَنَا بِهِ سُفْيَانُ بْنُ عُيَيْنَةَ عَنْ هِشَامٍ عَنْ أَبِيهِ قَالَ كَانَ أَبُو هُرَيْرَةَ يُحَدِّثُ وَيَقُولُ اسْمَعِي يَا رَبَّةَ الْحُجْرَةِ اسْمَعِي يَا رَبَّةَ الْحُجْرَةِ وَعَائِشَةُ تُصَلِّي فَلَمَّا قَضَتْ صَلَاتَهَا قَالَتْ لِعُرْوَةَ أَلَا تَسْمَعُ إِلَى هَذَا وَمَقَالَتِهِ آنِفًا إِنَّمَا كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُحَدِّثُ حَدِيثًا لَوْ عَدَّهُ الْعَادُّ لَأَحْصَاهُ
+traduction: It was reported that Abu Huraira used to say: Listen to me, inmate of the apartment; listen to me, inmate of the apartment, while 'A'isha (Allah be pleased with her) had been busy in observing prayer. As she finished prayer, she said to Urwa: Did you hear his words? And this is how Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) used to utter (so distinctly) that if one intended to count (the words uttered) he would be able to do so.
+grade: sahih
+chapitre: 54 - The Book of Zuhd and Softening of Hearts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا هَارُونُ بْنُ مَعْرُوفٍ حَدَّثَنَا بِهِ سُفْيَانُ بْنُ عُيَيْنَةَ عَنْ هِشَامٍ عَنْ أَبِيهِ قَالَ كَانَ أَبُو هُرَيْرَةَ يُحَدِّثُ وَيَقُولُ اسْمَعِي يَا رَبَّةَ الْحُجْرَةِ اسْمَعِي يَا رَبَّةَ الْحُجْرَةِ وَعَائِشَةُ تُصَلِّي فَلَمَّا قَضَتْ صَلَاتَهَا قَالَتْ لِعُرْوَةَ أَلَا تَسْمَعُ 
+::ZOR//FICHE_MUSLIM_7509::

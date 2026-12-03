@@ -1,0 +1,15 @@
+textid: tirmidhi:1009
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1009
+arabe: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ الزُّهْرِيِّ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَبُو بَكْرٍ، وَعُمَرُ يَمْشُونَ أَمَامَ الْجَنَازَةِ . قَالَ الزُّهْرِيُّ: وَأَخْبَرَنِي سَالِمٌ، أَنَّ أَبَاهُ كَانَ يَمْشِي أَمَامَ الْجَنَازَةِ. قَالَ: وَفِي الْبَاب، عَنْ أَنَسٍ. قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عُمَرَ هَكَذَا رَوَاهُ ابْنُ جُرَيْجٍ، وَزِيَادُ بْنُ سَعْدٍ، وَغَيْرُ وَاحِدٍ، عَنْ الزُّهْرِيِّ، عَنْ سَالِمٍ، عَن
+traduction: Az-Zuhri said: The Prophet (PBUH), Abu Bakr, and Umar would walk in front of the funeral. Az-Zuhri said: Salim informed me that his father would walk in front of the funeral.
+grade: sahih
+chapitre: 11 - The Book on Jana`iz (Funerals)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ بْنُ حُمَيْدٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنْ الزُّهْرِيِّ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَأَبُو بَكْرٍ، وَعُمَرُ يَمْشُونَ أَمَامَ الْجَنَازَةِ . قَالَ الزُّهْرِيُّ: وَأَخْبَرَنِي سَالِمٌ، أَنَّ أَبَاهُ كَانَ يَمْشِي أَمَامَ
+::ZOR//FICHE_TIRMIDHI_1009::

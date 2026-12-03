@@ -1,0 +1,15 @@
+textid: ibnmajah:4000
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4000
+arabe: حَدَّثَنَا عِمْرَانُ بْنُ مُوسَى اللَّيْثِيُّ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ زَيْدِ بْنِ جُدْعَانَ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَامَ خَطِيبًا، فَكَانَ فِيمَا قَالَ: إِنَّ الدُّنْيَا خَضِرَةٌ حُلْوَةٌ، وَإِنَّ اللَّهَ مُسْتَخْلِفُكُمْ فِيهَا، فَنَاظِرٌ كَيْفَ تَعْمَلُونَ، أَلَا فَاتَّقُوا الدُّنْيَا، وَاتَّقُوا النِّسَاءَ .
+traduction: It was narrated from Abu Sa’eed that the Messenger of Allah (ﷺ) stood up to deliver a sermon and one of the things that he said was: “This world is fresh and sweet, and Allah will make your successive generations therein, so look at what you do and beware of (the temptations of) this world and beware of (the temptations of) women.”
+grade: sahih
+chapitre: 38 - Tribulations
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عِمْرَانُ بْنُ مُوسَى اللَّيْثِيُّ، حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ زَيْدِ بْنِ جُدْعَانَ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَامَ خَطِيبًا، فَكَانَ فِيمَا قَالَ: إِنَّ الدُّنْيَا خَضِرَةٌ حُلْوَةٌ، وَ
+::ZOR//FICHE_IBNMAJAH_4000::

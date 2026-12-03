@@ -1,0 +1,15 @@
+textid: tirmidhi:3604
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3604
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اسْتَعِيذُوا بِاللَّهِ مِنْ عَذَابِ جَهَنَّمَ، وَاسْتَعِيذُوا بِاللَّهِ مِنْ عَذَابِ الْقَبْرِ، اسْتَعِيذُوا بِاللَّهِ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَاسْتَعِيذُوا بِاللَّهِ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ . قَالَ أَبُو عِيسَى: هَذَا حَسَنٌ صَحِيحٌ.
+traduction: Abu Hurairah narrated that the Messenger of Allah (ﷺ) said: “Seek refuge with Allah from the punishment of Hell, and seek refuge in Allah from the punishment of the grave. Seek refuge in Allah from the trial of Al-Masihid-Dajjal, and seek refuge in Allah from the trials of life and death.”
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنِ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: اسْتَعِيذُوا بِاللَّهِ مِنْ عَذَابِ جَهَنَّمَ، وَاسْتَعِيذُوا بِاللَّهِ مِنْ عَذَابِ الْقَبْرِ، اسْتَعِيذُوا بِاللَّهِ
+::ZOR//FICHE_TIRMIDHI_3604::

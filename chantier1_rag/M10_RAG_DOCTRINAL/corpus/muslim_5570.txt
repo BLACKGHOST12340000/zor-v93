@@ -1,0 +1,15 @@
+textid: muslim:5570
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5570
+arabe: و حَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ عَنْ إِبْرَاهِيمَ بْنِ نَافِعٍ بِهَذَا الْإِسْنَادِ وَقَالَ لُعِنَ الْمُوصِلَاتُ
+traduction: This hadith has been narrated on the authority of Nafi' with the same chain of transmitters but with a slight variation of wording.
+grade: sahih
+chapitre: 38 - The Book of Clothes and Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ مَهْدِيٍّ عَنْ إِبْرَاهِيمَ بْنِ نَافِعٍ بِهَذَا الْإِسْنَادِ وَقَالَ لُعِنَ الْمُوصِلَاتُ
+::ZOR//FICHE_MUSLIM_5570::

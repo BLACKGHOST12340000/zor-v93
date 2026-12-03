@@ -1,0 +1,15 @@
+textid: nasai:3082
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3082
+arabe: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ أَبِي الْأَحْوَصِ، عَنْ خُصَيْفٍ، عَنْ مُجَاهِدٍ، عَنْ ابْنِ عبَّاسٍ، قَالَ: قَالَ الْفَضْلُ بْنُ عَبَّاسٍ: كُنْتُ رِدْفَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَمَا زِلْتُ أَسْمَعُهُ يُلَبِّي حَتَّى رَمَى جَمْرَةَ الْعَقَبَةِ، فَلَمَّا رَمَى قَطَعَ التَّلْبِيَةَ .
+traduction: Al-Fadl bin 'Abbas said: I was riding behind the Messenger of Allah and he continued to hear him reciting the Talbiyah until he stoned Jamratul 'Aqabah, then when he soned (the Jamrah) he stopped reciting the Talbiyah.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ أَبِي الْأَحْوَصِ، عَنْ خُصَيْفٍ، عَنْ مُجَاهِدٍ، عَنْ ابْنِ عبَّاسٍ، قَالَ: قَالَ الْفَضْلُ بْنُ عَبَّاسٍ: كُنْتُ رِدْفَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَمَا زِلْتُ أَسْمَعُهُ يُلَبِّي حَتَّى رَمَى جَمْرَةَ الْعَقَبَةِ، فَلَمَّا رَمَى ق
+::ZOR//FICHE_NASAI_3082::

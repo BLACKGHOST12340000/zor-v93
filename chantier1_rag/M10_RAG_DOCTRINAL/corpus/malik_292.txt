@@ -1,0 +1,15 @@
+textid: malik:292
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:292
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي النَّضْرِ، مَوْلَى عُمَرَ بْنِ عُبَيْدِ اللَّهِ عَنْ بُسْرِ بْنِ سَعِيدٍ، أَنَّ زَيْدَ بْنَ ثَابِتٍ، قَالَ أَفْضَلُ الصَّلاَةِ صَلاَتُكُمْ فِي بُيُوتِكُمْ إِلاَّ صَلاَةَ الْمَكْتُوبَةِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Abu\'n-Nadr, the mawla of Umar\nibn Ubaydullah from Yusr ibn Said that Zayd ibn Thabit said, "The most\nexcellent prayer is your prayer in your house, except for the\nprescribed prayers."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Prayer in Congregation
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي النَّضْرِ، مَوْلَى عُمَرَ بْنِ عُبَيْدِ اللَّهِ عَنْ بُسْرِ بْنِ سَعِيدٍ، أَنَّ زَيْدَ بْنَ ثَابِتٍ، قَالَ أَفْضَلُ الصَّلاَةِ صَلاَتُكُمْ فِي بُيُوتِكُمْ إِلاَّ صَلاَةَ الْمَكْتُوبَةِ ‏.‏
+::ZOR//FICHE_MALIK_292::

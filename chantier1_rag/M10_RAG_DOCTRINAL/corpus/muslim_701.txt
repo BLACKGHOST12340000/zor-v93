@@ -1,0 +1,15 @@
+textid: muslim:701
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:701
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، ح، وَحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، قَالَ: حَدَّثَنَا أَبِي، قَالَا: حَدَّثَنَا شُعْبَةُ بِهَذَا الْإِسْنَادِ. قَالَ ابْنُ الْمُثَنَّى: فِي حَدِيثِهِ حَدَّثَنَا الْحَكَمُ، سَمِعْتُ إِبْرَاهِيمَ يُحَدِّثُ
+traduction: This hadith has been transmitted by Shu'ba with the same chain of transmitters. Ibn at-Muthanna said in his narration: AI-Hakam narrated to us who heard from Ibrahim narrating that.
+grade: sahih
+chapitre: 3 - The Book of Menstruation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، وَابْنُ بَشَّارٍ، قَالَا: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، ح، وَحَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، قَالَ: حَدَّثَنَا أَبِي، قَالَا: حَدَّثَنَا شُعْبَةُ بِهَذَا الْإِسْنَادِ. قَالَ ابْنُ الْمُثَنَّى: فِي حَدِيثِهِ حَدَّثَنَا الْحَكَمُ، سَمِعْتُ إِبْرَاهِ
+::ZOR//FICHE_MUSLIM_701::

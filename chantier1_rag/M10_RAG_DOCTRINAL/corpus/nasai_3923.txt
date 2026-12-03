@@ -1,0 +1,15 @@
+textid: nasai:3923
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3923
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَلِيٍّ وَهُوَ ابْنُ مَيْمُونٍ، قَالَ: حَدَّثَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ طَارِقٍ، قَالَ: سَمِعْتُ سَعِيدَ بْنَ الْمُسَيِّبِ، يَقُولُ: لَا يُصْلِحُ الزَّرْعَ غَيْرُ ثَلَاثٍ أَرْضٍ يَمْلِكُ رَقَبَتَهَا، أَوْ مِنْحَةٍ، أَوْ أَرْضٍ بَيْضَاءَ يَسْتَأْجِرُهَا بِذَهَبٍ أَوْ فِضَّةٍ . وَرَوَى الزُّهْرِيُّ الْكَلَامَ الْأَوَّلَ عَنْ سَعِيدٍ فَأَرْسَلَهُ.
+traduction: It was narrated that Tariq said: I heard Sa'eed bin Al-Musayyab say: 'Cultivating land is not allowed except in three cases: Land which one owns, land which is given to one, or land which one rents in return for gold and silver.'
+grade: sahih
+chapitre: 37 - The Book of Agriculture
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَلِيٍّ وَهُوَ ابْنُ مَيْمُونٍ، قَالَ: حَدَّثَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ طَارِقٍ، قَالَ: سَمِعْتُ سَعِيدَ بْنَ الْمُسَيِّبِ، يَقُولُ: لَا يُصْلِحُ الزَّرْعَ غَيْرُ ثَلَاثٍ أَرْضٍ يَمْلِكُ رَقَبَتَهَا، أَوْ مِنْحَةٍ، أَوْ أَرْضٍ بَيْضَاءَ يَسْتَأْجِرُه
+::ZOR//FICHE_NASAI_3923::

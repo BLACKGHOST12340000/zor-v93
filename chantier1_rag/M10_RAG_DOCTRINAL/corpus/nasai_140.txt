@@ -1,0 +1,15 @@
+textid: nasai:140
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:140
+arabe: أَخْبَرَنَا مَحْمُودُ بْنُ غَيْلَانَ، قال: حَدَّثَنَا يَعْلَى، قال: حَدَّثَنَا سُفْيَانُ، عَنْ مُوسَى بْنِ أَبِي عَائِشَةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قال: جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَسْأَلُهُ عَنِ الْوُضُوءِ فَأَرَاهُ الْوُضُوءَ ثَلَاثًا ثَلَاثًا، ثُمَّ قَالَ: هَكَذَا الْوُضُوءُ، فَمَنْ زَادَ عَلَى هَذَا فَقَدْ أَسَاءَ وَتَعَدَّى وَظَلَمَ .
+traduction: It was narrated from 'Amr bin Shu'aib, from his father, that his grandfather said: A Bedouin came to the Prophet (ﷺ) to ask him about Wudu', so he showed him how to perform Wudu', washing each part three times, then he said: 'This is Wudu'. Whoever does more than that has done badly, done to extremes and done wrong.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مَحْمُودُ بْنُ غَيْلَانَ، قال: حَدَّثَنَا يَعْلَى، قال: حَدَّثَنَا سُفْيَانُ، عَنْ مُوسَى بْنِ أَبِي عَائِشَةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، قال: جَاءَ أَعْرَابِيٌّ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَسْأَلُهُ عَنِ الْوُضُوءِ فَأَرَاهُ الْوُضُو
+::ZOR//FICHE_NASAI_140::

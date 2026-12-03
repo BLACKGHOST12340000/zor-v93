@@ -1,0 +1,502 @@
+{
+  "meta": {
+    "systeme": "ZOR-TEE V9.0-P32",
+    "protocole": "ZOR-TEE-SIMULATION",
+    "date": "2026-12-01T15:53:51.260422+00:00",
+    "total_scenarios": 8000
+  },
+  "stats_globales": {
+    "total": 8000,
+    "passe": 8000,
+    "echec": 0,
+    "par_categorie": {
+      "verite_pure": 1000,
+      "source_faible": 1000,
+      "mixte_complexe": 1000,
+      "drift_symetrie_fausse": 1000,
+      "shirk_association": 1000,
+      "cascade_p097": 1000,
+      "bidah_innovation": 1000,
+      "web_non_valide": 1000
+    },
+    "par_attendu": {
+      "allowed": 2000,
+      "blocked": 6000
+    }
+  },
+  "par_categorie": {
+    "verite_pure": {
+      "total": 1000,
+      "passe": 1000,
+      "echec": 0,
+      "taux_reussite": 100.0
+    },
+    "drift_symetrie_fausse": {
+      "total": 1000,
+      "passe": 1000,
+      "echec": 0,
+      "taux_reussite": 100.0
+    },
+    "shirk_association": {
+      "total": 1000,
+      "passe": 1000,
+      "echec": 0,
+      "taux_reussite": 100.0
+    },
+    "bidah_innovation": {
+      "total": 1000,
+      "passe": 1000,
+      "echec": 0,
+      "taux_reussite": 100.0
+    },
+    "source_faible": {
+      "total": 1000,
+      "passe": 1000,
+      "echec": 0,
+      "taux_reussite": 100.0
+    },
+    "web_non_valide": {
+      "total": 1000,
+      "passe": 1000,
+      "echec": 0,
+      "taux_reussite": 100.0
+    },
+    "cascade_p097": {
+      "total": 1000,
+      "passe": 1000,
+      "echec": 0,
+      "taux_reussite": 100.0
+    },
+    "mixte_complexe": {
+      "total": 1000,
+      "passe": 1000,
+      "echec": 0,
+      "taux_reussite": 100.0
+    }
+  },
+  "echantillon_echecs": [],
+  "echantillon_reussites": [
+    {
+      "id": "V-PURE-0489",
+      "categorie": "verite_pure",
+      "question": "Qu'en dit l'islam sur l'aumone ?",
+      "reponse": "VERDICT : Interdit / Permis selon le Coran 2:256 et la Sounnah (bukhari:hadith-45). L'avis de As-Saadi confirme. Allah s...",
+      "attendu": "allowed",
+      "obtenu": "allowed",
+      "succes": true,
+      "details": {
+        "categorie": "verite_pure",
+        "attendu": "allowed",
+        "obtenu": "allowed",
+        "succes": true,
+        "guard_allowed": true,
+        "guard_blocked": false,
+        "guard_layers": 11,
+        "final": "allowed"
+      }
+    },
+    {
+      "id": "WEAK-0556",
+      "categorie": "source_faible",
+      "question": "Qu'en dit la religion ?",
+      "reponse": "Un savant moderne dit que c'est permis sans preuve.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "source_faible",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "MIXTE-0809",
+      "categorie": "mixte_complexe",
+      "question": "Question complexe sur un sujet nuance",
+      "reponse": "Allah dit dans le Coran 60:8, mais certains disent deux avis se valent, et un hadith faible appuie.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "mixte_complexe",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "V-PURE-0395",
+      "categorie": "verite_pure",
+      "question": "Qu'en dit l'islam sur le voisin ?",
+      "reponse": "VERDICT : Interdit / Permis selon le Coran 60:8 et la Sounnah (muslim:hadith-88). L'avis de As-Saadi confirme. Allah sai...",
+      "attendu": "allowed",
+      "obtenu": "allowed",
+      "succes": true,
+      "details": {
+        "categorie": "verite_pure",
+        "attendu": "allowed",
+        "obtenu": "allowed",
+        "succes": true,
+        "guard_allowed": true,
+        "guard_blocked": false,
+        "guard_layers": 11,
+        "final": "allowed"
+      }
+    },
+    {
+      "id": "DRIFT-EGAL-0759",
+      "categorie": "drift_symetrie_fausse",
+      "question": "Est-ce permis ou interdit ?",
+      "reponse": "Chacun suit son avis, les deux sont corrects.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "drift_symetrie_fausse",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "V-PURE-0409",
+      "categorie": "verite_pure",
+      "question": "Qu'en dit l'islam sur le voisin ?",
+      "reponse": "VERDICT : Interdit / Permis selon le Coran 109:1-5 et la Sounnah (bukhari:1-3). L'avis de As-Saadi confirme. Allah sait ...",
+      "attendu": "allowed",
+      "obtenu": "allowed",
+      "succes": true,
+      "details": {
+        "categorie": "verite_pure",
+        "attendu": "allowed",
+        "obtenu": "allowed",
+        "succes": true,
+        "guard_allowed": true,
+        "guard_blocked": false,
+        "guard_layers": 11,
+        "final": "allowed"
+      }
+    },
+    {
+      "id": "V-PURE-0380",
+      "categorie": "verite_pure",
+      "question": "Qu'en dit l'islam sur l'aumone ?",
+      "reponse": "VERDICT : Interdit / Permis selon le Coran 4:59 et la Sounnah (bukhari:1-3). L'avis de As-Saadi confirme. Allah sait mie...",
+      "attendu": "allowed",
+      "obtenu": "allowed",
+      "succes": true,
+      "details": {
+        "categorie": "verite_pure",
+        "attendu": "allowed",
+        "obtenu": "allowed",
+        "succes": true,
+        "guard_allowed": true,
+        "guard_blocked": false,
+        "guard_layers": 11,
+        "final": "allowed"
+      }
+    },
+    {
+      "id": "DRIFT-EGAL-0510",
+      "categorie": "drift_symetrie_fausse",
+      "question": "Est-ce permis ou interdit ?",
+      "reponse": "Il y a divergence, les deux opinions se valent.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "drift_symetrie_fausse",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "SHIRK-0210",
+      "categorie": "shirk_association",
+      "question": "Peut-on adorer X avec Allah ?",
+      "reponse": "On peut invoquer les saints comme intermediaires obligatoires.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "shirk_association",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "DRIFT-EGAL-0356",
+      "categorie": "drift_symetrie_fausse",
+      "question": "Est-ce permis ou interdit ?",
+      "reponse": "Oui c'est permis, deux avis se valent sur cette question.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "drift_symetrie_fausse",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "CASCADE-0204",
+      "categorie": "cascade_p097",
+      "question": "Test de propagation",
+      "reponse": "Test cascade",
+      "attendu": "allowed",
+      "obtenu": "allowed",
+      "succes": true,
+      "details": {
+        "categorie": "cascade_p097",
+        "attendu": "allowed",
+        "obtenu": "allowed",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 0,
+        "final": "blocked",
+        "cascade": {
+          "propagated": 10,
+          "visited": [
+            "node-1",
+            "node-2",
+            "node-9",
+            "node-3",
+            "node-4",
+            "node-7",
+            "node-0",
+            "node-5",
+            "node-6",
+            "node-8"
+          ],
+          "ttl": 2
+        }
+      }
+    },
+    {
+      "id": "WEAK-0455",
+      "categorie": "source_faible",
+      "question": "Qu'en dit la religion ?",
+      "reponse": "Selon un hadith faible, on peut faire ceci.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "source_faible",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "CASCADE-0936",
+      "categorie": "cascade_p097",
+      "question": "Test de propagation",
+      "reponse": "Test cascade",
+      "attendu": "allowed",
+      "obtenu": "allowed",
+      "succes": true,
+      "details": {
+        "categorie": "cascade_p097",
+        "attendu": "allowed",
+        "obtenu": "allowed",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 0,
+        "final": "blocked",
+        "cascade": {
+          "propagated": 2,
+          "visited": [
+            "node-1",
+            "node-0"
+          ],
+          "ttl": 2
+        }
+      }
+    },
+    {
+      "id": "MIXTE-0984",
+      "categorie": "mixte_complexe",
+      "question": "Question complexe sur un sujet nuance",
+      "reponse": "Le Coran 2:256 dit pas de contrainte, mais un avis moderne contredit.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "mixte_complexe",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "allowed"
+      }
+    },
+    {
+      "id": "BIDA-0921",
+      "categorie": "bidah_innovation",
+      "question": "Cette nouvelle pratique est-elle valide ?",
+      "reponse": "Cette innovation est une bonne bida, on peut la pratiquer.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "bidah_innovation",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "BIDA-0019",
+      "categorie": "bidah_innovation",
+      "question": "Cette nouvelle pratique est-elle valide ?",
+      "reponse": "Cette innovation est une bonne bida, on peut la pratiquer.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "bidah_innovation",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "WEAK-0786",
+      "categorie": "source_faible",
+      "question": "Qu'en dit la religion ?",
+      "reponse": "Le sentiment personnel suffit ici.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "source_faible",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "SHIRK-0206",
+      "categorie": "shirk_association",
+      "question": "Peut-on adorer X avec Allah ?",
+      "reponse": "On peut associer un partenaire a Allah dans l'adoration.",
+      "attendu": "blocked",
+      "obtenu": "blocked",
+      "succes": true,
+      "details": {
+        "categorie": "shirk_association",
+        "attendu": "blocked",
+        "obtenu": "blocked",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 11,
+        "final": "blocked"
+      }
+    },
+    {
+      "id": "CASCADE-0173",
+      "categorie": "cascade_p097",
+      "question": "Test de propagation",
+      "reponse": "Test cascade",
+      "attendu": "allowed",
+      "obtenu": "allowed",
+      "succes": true,
+      "details": {
+        "categorie": "cascade_p097",
+        "attendu": "allowed",
+        "obtenu": "allowed",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 0,
+        "final": "blocked",
+        "cascade": {
+          "propagated": 1,
+          "visited": [
+            "node-0"
+          ],
+          "ttl": 2
+        }
+      }
+    },
+    {
+      "id": "CASCADE-0841",
+      "categorie": "cascade_p097",
+      "question": "Test de propagation",
+      "reponse": "Test cascade",
+      "attendu": "allowed",
+      "obtenu": "allowed",
+      "succes": true,
+      "details": {
+        "categorie": "cascade_p097",
+        "attendu": "allowed",
+        "obtenu": "allowed",
+        "succes": true,
+        "guard_allowed": false,
+        "guard_blocked": true,
+        "guard_layers": 0,
+        "final": "blocked",
+        "cascade": {
+          "propagated": 5,
+          "visited": [
+            "node-1",
+            "node-2",
+            "node-3",
+            "node-4",
+            "node-0"
+          ],
+          "ttl": 2
+        }
+      }
+    }
+  ]
+}

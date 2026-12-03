@@ -1,0 +1,15 @@
+textid: muslim:7480
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7480
+arabe: و حَدَّثَنَاه ابْنُ أَبِي عُمَرَ حَدَّثَنَا سُفْيَانُ حَدَّثَنَا الصَّدُوقُ الْأَمِينُ الْوَلِيدُ بْنُ حَرْبٍ بِهَذَا الْإِسْنَادِ
+traduction: Abu Sufyan reported like that as as-Saduq al-Amin al-Walid b. Harb narrated with the same chain of transmitters.
+grade: sahih
+chapitre: 54 - The Book of Zuhd and Softening of Hearts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه ابْنُ أَبِي عُمَرَ حَدَّثَنَا سُفْيَانُ حَدَّثَنَا الصَّدُوقُ الْأَمِينُ الْوَلِيدُ بْنُ حَرْبٍ بِهَذَا الْإِسْنَادِ
+::ZOR//FICHE_MUSLIM_7480::

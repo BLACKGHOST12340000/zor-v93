@@ -1,0 +1,15 @@
+textid: ahmad:270
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:270
+arabe: حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، عَنْ يَحْيَى بْنِ أَبِي إِسْحَاقَ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، قَالَ كَانَ عُمَرُ رَجُلًا غَيُورًا فَكَانَ إِذَا خَرَجَ إِلَى الصَّلَاةِ اتَّبَعَتْهُ عَاتِكَةُ ابْنَةُ زَيْدٍ فَكَانَ يَكْرَهُ خُرُوجَهَا وَيَكْرَهُ مَنْعَهَا وَكَانَ يُحَدِّثُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ إِذَا اسْتَأْذَنَتْكُمْ نِسَاؤُكُمْ إِلَى الصَّلَاةِ فَلَا تَمْنَعُوهُنَّ‏.‏
+traduction: {'narrator': 'It was narrated that Salim bin ‘Abdullah said:', 'text': 'ʼUmar was a man of protective jealousy, and when he went out to pray, `Atikah bint Zaid would follow him, although he did not like her going out, but he did not like to stop her. He used to narrate that the Messenger of Allah (ﷺ) said: `if your womenfolk ask you for permission to pray in the mosque, do not prevent them.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا إِسْمَاعِيلُ بْنُ إِبْرَاهِيمَ، عَنْ يَحْيَى بْنِ أَبِي إِسْحَاقَ، عَنْ سَالِمِ بْنِ عَبْدِ اللَّهِ، قَالَ كَانَ عُمَرُ رَجُلًا غَيُورًا فَكَانَ إِذَا خَرَجَ إِلَى الصَّلَاةِ اتَّبَعَتْهُ عَاتِكَةُ ابْنَةُ زَيْدٍ فَكَانَ يَكْرَهُ خُرُوجَهَا وَيَكْرَهُ مَنْعَهَا وَكَانَ يُحَدِّثُ أَنَّ رَس
+::ZOR//FICHE_AHMAD_270::

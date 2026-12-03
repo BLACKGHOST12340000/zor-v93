@@ -1,0 +1,15 @@
+textid: muslim:116
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:116
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، وَمُحَمَّدُ بْنُ بَشَّارٍ، وَأَلْفَاظُهُمْ مُتَقَارِبَةٌ، قَالَ أَبُو بَكْرِ: حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، وَقَالَ الْآخَرَانِ: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي جَمْرَةَ، قَالَ: كُنْتُ أُتَرْجِمُ بَيْنَ يَدَيِ ابْنِ عَبَّاسٍ، وَبَيْنَ النَّاسِ، فَأَتَتْهُ امْرَأَةٌ، تَسْأَلُهُ عَنْ نَبِيذِ الْجَرِّ، فَقَالَ: إِنَّ وَفْدَ عَبْدِ الْقَيْسِ أَتَوْا رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ
+traduction: Abu Jamra reported: I was an interpreter between Ibn Abbas and the people, that a woman happened to come there and asked about nabidh or the pitcher of wine. He replied: A delegation of the people of 'Abdul-Qais came to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). He (the Holy Prophet (PBUH)) asked the delegation or the people (of the delegation about their identity). They replied that they belonged to the tribe of Rabi'a. He (the Holy Prophet (PBUH)) welcomed the people or the delegatio
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَمُحَمَّدُ بْنُ الْمُثَنَّى، وَمُحَمَّدُ بْنُ بَشَّارٍ، وَأَلْفَاظُهُمْ مُتَقَارِبَةٌ، قَالَ أَبُو بَكْرِ: حَدَّثَنَا غُنْدَرٌ، عَنْ شُعْبَةَ، وَقَالَ الْآخَرَانِ: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي جَمْرَةَ، قَالَ: كُنْت
+::ZOR//FICHE_MUSLIM_116::

@@ -1,0 +1,15 @@
+textid: malik:594
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:594
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ ‏:‏ أَوَّلُ مَنْ أَخَذَ مِنَ الأَعْطِيَةِ الزَّكَاةَ مُعَاوِيَةُ بْنُ أَبِي سُفْيَانَ ‏.‏ قَالَ مَالِكٌ ‏:‏ السُّنَّةُ الَّتِي لاَ اخْتِلاَفَ فِيهَا عِنْدَنَا أَنَّ الزَّكَاةَ تَجِبُ فِي عِشْرِينَ دِينَارًا عَيْنًا كَمَا تَجِبُ فِي مِائَتَىْ دِرْهَمٍ ‏.‏ قَالَ مَالِكٌ ‏:‏ لَيْسَ فِي عِشْرِينَ دِينَارًا نَاقِصَةً بَيِّنَةَ النُّقْصَانِ زَكَاةٌ، فَإِنْ زَادَتْ حَتَّى تَبْلُغَ بِزِيَادَتِهَا عِشْرِينَ دِينَارًا وَازِنَةً فَفِيهَا الزَّكَا
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Ibn Shihab said, "The first\nperson to deduct zakat from allowances was Muawiya ibn Abi Sufyan."\n(i.e. the deduction being made automatically) .\n\n\nMalik said,\n"The agreed sunna with us is that zakat has to be paid on twenty\ndinars (of gold coin), in the same way as it has to be paid on two\nhundred dirhams (of silver)."\n\n\nMalik said, "There is no zakat\nto pay on (gold) that is clearly less than twenty dinars (in weight)\nbut
+grade: Sahih (Muwatta authentique)
+chapitre: Zakat
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، أَنَّهُ قَالَ ‏:‏ أَوَّلُ مَنْ أَخَذَ مِنَ الأَعْطِيَةِ الزَّكَاةَ مُعَاوِيَةُ بْنُ أَبِي سُفْيَانَ ‏.‏ قَالَ مَالِكٌ ‏:‏ السُّنَّةُ الَّتِي لاَ اخْتِلاَفَ فِيهَا عِنْدَنَا أَنَّ الزَّكَاةَ تَجِبُ فِي عِشْرِينَ دِينَارًا عَيْنًا كَمَا تَجِبُ فِي مِائَتَ
+::ZOR//FICHE_MALIK_594::

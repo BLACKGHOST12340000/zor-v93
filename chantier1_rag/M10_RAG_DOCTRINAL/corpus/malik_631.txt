@@ -1,0 +1,15 @@
+textid: malik:631
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:631
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، أَنَّهُ قَالَ سَأَلْتُ سَعِيدَ بْنَ الْمُسَيَّبِ عَنْ صَدَقَةِ الْبَرَاذِينِ، فَقَالَ وَهَلْ فِي الْخَيْلِ مِنْ صَدَقَةٍ
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that Abdullah ibn Dinar said, "I\nasked Said ibn al-Musayyab about zakat on work-horses, and he said,\n\'Is there any zakat on horses ?\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: Zakat
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، أَنَّهُ قَالَ سَأَلْتُ سَعِيدَ بْنَ الْمُسَيَّبِ عَنْ صَدَقَةِ الْبَرَاذِينِ، فَقَالَ وَهَلْ فِي الْخَيْلِ مِنْ صَدَقَةٍ
+::ZOR//FICHE_MALIK_631::

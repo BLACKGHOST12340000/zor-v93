@@ -1,0 +1,15 @@
+textid: muslim:6046
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6046
+arabe: وَحَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ جَمِيعًا، عَنْ جَرِيرٍ، ح وَحَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا فُضَيْلُ بْنُ عِيَاضٍ كِلَاهُمَا، عَنْ مَنْصُورٍ، عَنْ مُحَمَّدٍ فِي رِوَايَةِ فُضَيْلٍ ابْنُ شِهَابٍ، وَفِي رِوَايَةِ جَرِيرٍ، مُحَمَّدٌ الزُّهْرِيُّ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ.
+traduction: The above hadith has been narrated through several other chains of transmitters.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا زُهَيْرُ بْنُ حَرْبٍ، وَإِسْحَاقُ بْنُ إِبْرَاهِيمَ جَمِيعًا، عَنْ جَرِيرٍ، ح وَحَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ، حَدَّثَنَا فُضَيْلُ بْنُ عِيَاضٍ كِلَاهُمَا، عَنْ مَنْصُورٍ، عَنْ مُحَمَّدٍ فِي رِوَايَةِ فُضَيْلٍ ابْنُ شِهَابٍ، وَفِي رِوَايَةِ جَرِيرٍ، مُحَمَّدٌ الزُّهْرِيُّ، عَنْ عُرْ
+::ZOR//FICHE_MUSLIM_6046::

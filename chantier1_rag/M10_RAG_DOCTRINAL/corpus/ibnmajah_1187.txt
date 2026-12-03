@@ -1,0 +1,15 @@
+textid: ibnmajah:1187
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1187
+arabe: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا ابْنُ أَبِي غَنِيَّةَ، حَدَّثَنَا الْأَعْمَشُ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ خَافَ مِنْكُمْ أَنْ لَا يَسْتَيْقِظَ مِنْ آخِرِ اللَّيْلِ، فَلْيُوتِرْ مِنْ أَوَّلِ اللَّيْلِ ثُمَّ لِيَرْقُدْ، وَمَنْ طَمِعَ مِنْكُمْ أَنْ يَسْتَيْقِظَ مِنْ آخِرِ اللَّيْلِ، فَلْيُوتِرْ مِنْ آخِرِ اللَّيْلِ، فَإِنَّ قِرَاءَةَ آخِرِ اللَّيْلِ مَحْضُورَةٌ، وَذَلِكَ أَفْضَلُ .
+traduction: It was narrated from Jabir that the Messenger of Allah (ﷺ) said: “Whoever among you fears that he will not wake up at the end of the night, let him pray Witr at the beginning of the night, then go to sleep. Whoever hopes that he will wake up at the end of the night, let him pray Witr at the end of the night, for recitation (of the Qur’an) at the end of the night is attended (by the angels), and that is better.”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا ابْنُ أَبِي غَنِيَّةَ، حَدَّثَنَا الْأَعْمَشُ، عَنْ أَبِي سُفْيَانَ، عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ خَافَ مِنْكُمْ أَنْ لَا يَسْتَيْقِظَ مِنْ آخِرِ اللَّيْلِ، فَلْيُوتِرْ مِنْ أَوَّلِ اللَّيْلِ ثُمَّ
+::ZOR//FICHE_IBNMAJAH_1187::

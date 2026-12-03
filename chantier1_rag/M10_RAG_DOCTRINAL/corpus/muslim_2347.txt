@@ -1,0 +1,15 @@
+textid: muslim:2347
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2347
+arabe: حَدَّثَنَا عَوْنُ بْنُ سَلَّامٍ الْكُوفِيُّ حَدَّثَنَا زُهَيْرُ بْنُ مُعَاوِيَةَ الْجُعْفِيُّ عَنْ أَبِي إِسْحَقَ عَنْ عَبْدِ اللَّهِ بْنِ مَعْقِلٍ عَنْ عَدِيِّ بْنِ حَاتِمٍ قَالَ سَمِعْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ مَنْ اسْتَطَاعَ مِنْكُمْ أَنْ يَسْتَتِرَ مِنْ النَّارِ وَلَوْ بِشِقِّ تَمْرَةٍ فَلْيَفْعَلْ
+traduction: Adi b. Hatim reported that he heard Allah's Messenger (way peace be upon him) as saying: He who among you can protect himself against Fire, he should do so, even if it should be with half a date.
+grade: sahih
+chapitre: 13 - The Book of Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَوْنُ بْنُ سَلَّامٍ الْكُوفِيُّ حَدَّثَنَا زُهَيْرُ بْنُ مُعَاوِيَةَ الْجُعْفِيُّ عَنْ أَبِي إِسْحَقَ عَنْ عَبْدِ اللَّهِ بْنِ مَعْقِلٍ عَنْ عَدِيِّ بْنِ حَاتِمٍ قَالَ سَمِعْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ مَنْ اسْتَطَاعَ مِنْكُمْ أَنْ يَسْتَتِرَ مِنْ النَّارِ وَل
+::ZOR//FICHE_MUSLIM_2347::

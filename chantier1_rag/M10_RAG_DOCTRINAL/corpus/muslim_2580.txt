@@ -1,0 +1,15 @@
+textid: muslim:2580
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2580
+arabe: وحَدَّثَنِيهِ يَعْقُوبُ الدَّوْرَقِيُّ، حَدَّثَنَا إِسْمَاعِيلُ، عَنِ ابْنِ عَوْنٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، وَمَسْرُوقٍ أَنَّهُمَا دَخَلَا عَلَى أُمِّ الْمُؤْمِنِينَ لِيَسْأَلَانِهَا فَذَكَرَ نَحْوَهُ
+traduction: It is further narrated on the authority of Aswad and Masruq that they went to the Mother of the Believers and they asked her (and the rest of the hadith is the same)
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ يَعْقُوبُ الدَّوْرَقِيُّ، حَدَّثَنَا إِسْمَاعِيلُ، عَنِ ابْنِ عَوْنٍ، عَنْ إِبْرَاهِيمَ، عَنِ الْأَسْوَدِ، وَمَسْرُوقٍ أَنَّهُمَا دَخَلَا عَلَى أُمِّ الْمُؤْمِنِينَ لِيَسْأَلَانِهَا فَذَكَرَ نَحْوَهُ
+::ZOR//FICHE_MUSLIM_2580::

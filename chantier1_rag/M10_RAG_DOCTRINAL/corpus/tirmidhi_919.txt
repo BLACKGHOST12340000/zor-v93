@@ -1,0 +1,15 @@
+textid: tirmidhi:919
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:919
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا هُشَيْمٌ، عَنْ ابْنِ أَبِي لَيْلَى، عَنْ عَطَاءٍ، عَنْ ابْنِ عَبَّاسٍ يَرْفَعُ الْحَدِيثَ أَنَّهُ كَانَ يُمْسِكُ عَنِ التَّلْبِيَةِ فِي الْعُمْرَةِ إِذَا اسْتَلَمَ الْحَجَرَ . قَالَ: وَفِي الْبَاب عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو. قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عَبَّاسٍ حَسَنٌ صَحِيحٌ، وَالْعَمَلُ عَلَيْهِ عِنْدَ أَكْثَرِ أَهْلِ الْعِلْمِ، قَالُوا: لَا يَقْطَعُ الْمُعْتَمِرُ التَّلْبِيَةَ حَتَّى يَسْتَلِمَ الْحَجَرَ، وقَالَ بَعْضُهُمْ: إِذَا انْتَهَى إِلَى بُيُ
+traduction: Ibn Abbas narrated: (that the Prophet (PBUH)): Would stop saying the Talbiyah during Umrah when he touched the (Black) Stone.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا هُشَيْمٌ، عَنْ ابْنِ أَبِي لَيْلَى، عَنْ عَطَاءٍ، عَنْ ابْنِ عَبَّاسٍ يَرْفَعُ الْحَدِيثَ أَنَّهُ كَانَ يُمْسِكُ عَنِ التَّلْبِيَةِ فِي الْعُمْرَةِ إِذَا اسْتَلَمَ الْحَجَرَ . قَالَ: وَفِي الْبَاب عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو. قَالَ أَبُو عِيسَى: حَدِيثُ ابْنِ عَب
+::ZOR//FICHE_TIRMIDHI_919::

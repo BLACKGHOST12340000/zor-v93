@@ -1,0 +1,17 @@
+textid: malik:223
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:223
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ إِنِّي لأَنْسَى أَوْ أُنَسَّى لأَسُنَّ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that the\nMessenger of Allah, may Allah bless him and grant him peace, said, "I\nforget or I am made to forget so that I may establish the sunna."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Forgetfulness in Prayer
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ إِنِّي لأَنْسَى أَوْ أُنَسَّى لأَسُنَّ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_223::

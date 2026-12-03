@@ -1,0 +1,15 @@
+textid: tirmidhi:2108
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2108
+arabe: حَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا حُصَيْنُ بْنُ نُمَيْرٍ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا يَتَوَارَثُ أَهْلُ مِلَّتَيْنِ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ لَا نَعْرِفُهُ مِنْ حَدِيثِ جَابِرٍ إِلَّا مِنْ حَدِيثِ ابْنِ أَبِي لَيْلَى.
+traduction: Jabir narrated that the Prophet (PBUH)(S.A.W) said: The people of two religions do not inherit from each other.
+grade: sahih
+chapitre: 30 - Chapter on Inheritance
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا حُمَيْدُ بْنُ مَسْعَدَةَ، حَدَّثَنَا حُصَيْنُ بْنُ نُمَيْرٍ، عَنِ ابْنِ أَبِي لَيْلَى، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا يَتَوَارَثُ أَهْلُ مِلَّتَيْنِ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ لَا نَعْرِفُهُ مِنْ حَدِيثِ جَابِرٍ 
+::ZOR//FICHE_TIRMIDHI_2108::

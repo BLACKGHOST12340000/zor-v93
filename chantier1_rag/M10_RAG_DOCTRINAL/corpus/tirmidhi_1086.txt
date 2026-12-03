@@ -1,0 +1,15 @@
+textid: tirmidhi:1086
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1086
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ مُوسَى، أَخْبَرَنَا إِسْحَاق بْنُ يُوسُفَ الْأَزْرَقُ، أَخْبَرَنَا عَبْدُ الْمَلِكِ بْنُ أَبِي سُلَيْمَانَ، عَنْ عَطَاءٍ، عَنْ جَابِرٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنَّ الْمَرْأَةَ تُنْكَحُ عَلَى دِينِهَا، وَمَالِهَا، وَجَمَالِهَا، فَعَلَيْكَ بِذَاتِ الدِّينِ تَرِبَتْ يَدَاكَ . قَالَ: وَفِي الْبَاب، عَنْ عَوْفِ بْنِ مَالِكٍ، وَعَائِشَةَ، وَعَبْدِ اللَّهِ بْنِ عَمْرٍو، وَأَبِي سَعِيدٍ. قَالَ أَبُو عِيسَى: حَدِيثُ جَابِرٍ حَدِي
+traduction: Jabir narrated that: The Prophet (PBUH) said: Indeed the woman is married for her religion, her wealth, and her beauty, so take the one with religion, and may your hands be dusty.
+grade: sahih
+chapitre: 12 - The Book on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ مُوسَى، أَخْبَرَنَا إِسْحَاق بْنُ يُوسُفَ الْأَزْرَقُ، أَخْبَرَنَا عَبْدُ الْمَلِكِ بْنُ أَبِي سُلَيْمَانَ، عَنْ عَطَاءٍ، عَنْ جَابِرٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنَّ الْمَرْأَةَ تُنْكَحُ عَلَى دِينِهَا، وَمَالِهَا، وَجَمَالِهَ
+::ZOR//FICHE_TIRMIDHI_1086::

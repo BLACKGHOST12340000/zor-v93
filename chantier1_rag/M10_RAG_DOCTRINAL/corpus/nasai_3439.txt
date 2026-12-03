@@ -1,0 +1,15 @@
+textid: nasai:3439
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3439
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ نَصْرِ بْنِ عَلِيٍّ، قَالَ: حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، قَالَ: قُلْتُ لِأَيُّوبَ: هَلْ عَلِمْتَ أَحَدًا، قَالَ فِي أَمْرِكِ بِيَدِكِ، أَنَّهَا ثَلَاثٌ غَيْرَ الْحَسَنِ ؟ فَقَالَ: لَا، ثُمَّ قَالَ: اللَّهُمَّ غَفْرًا، إِلَّا مَا حَدَّثَنِي قَتَادَةُ، عَنْ كَثِيرٍ مَوْلَى ابْنِ سَمُرَةَ، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: ثَلَاثٌ ، فَلَقِيتُ كَثِيرًا، فَسَأَلْت
+traduction: Hammad bin Zaid said: I said to Ayyub: 'Do you know anyone who said concerning the phrase 'It is up to you' that it is equivalent to three (divorces) except Al-Hasan?' He said: 'No.' Then he said: 'O Allah! Grant forgiveness, sorry.' Qatadah narrated to me from Kathir the freed slave of Ibn Samurah, from Abu Salamah, from Abu Hurairah, that the Prophet said: Three. I met Kathir and asked him, and he did not know of it. I went back to Qatadah and told him, and he said: He forgot.
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ نَصْرِ بْنِ عَلِيٍّ، قَالَ: حَدَّثَنَا سُلَيْمَانُ بْنُ حَرْبٍ، قَالَ: حَدَّثَنَا حَمَّادُ بْنُ زَيْدٍ، قَالَ: قُلْتُ لِأَيُّوبَ: هَلْ عَلِمْتَ أَحَدًا، قَالَ فِي أَمْرِكِ بِيَدِكِ، أَنَّهَا ثَلَاثٌ غَيْرَ الْحَسَنِ ؟ فَقَالَ: لَا، ثُمَّ قَالَ: اللَّهُمَّ غَفْرًا، إِلَّا مَا
+::ZOR//FICHE_NASAI_3439::

@@ -1,0 +1,15 @@
+textid: nasai:485
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:485
+arabe: أَخْبَرَنَا عَمْرُو بْنُ يَزِيدَ، قال: حَدَّثَنَا بَهْزُ بْنُ أَسَدٍ، قال: حَدَّثَنَا شُعْبَةُ، قال: حَدَّثَنَا سَلَمَةُ بْنُ كُهَيْلٍ، قال: سَمِعْتُسَعِيدَ بْنَ جُبَيْرٍ، قال: رَأَيْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ صَلَّى بِجَمْعٍ فَأَقَامَ فَصَلَّى الْمَغْرِبَ ثَلَاثًا، ثُمَّ صَلَّى الْعِشَاءَ رَكْعَتَيْنِ ، ثُمَّ قَالَ: هَكَذَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَصْنَعُ فِي هَذَا الْمَكَانِ.
+traduction: Salamah bin Kuhail narrated: I heard Sa'eed bin Jubair say: 'I saw 'Abdullah bin 'Umar pray in Jam'; he made the Iqamah and prayed Maghrib, three Rak'ahs, then he prayed 'Isha', two Rak'ahs, then he said: 'This is what I saw the Messenger of Allah (ﷺ) do in this place.'
+grade: sahih
+chapitre: 5 - The Book of Salah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ يَزِيدَ، قال: حَدَّثَنَا بَهْزُ بْنُ أَسَدٍ، قال: حَدَّثَنَا شُعْبَةُ، قال: حَدَّثَنَا سَلَمَةُ بْنُ كُهَيْلٍ، قال: سَمِعْتُسَعِيدَ بْنَ جُبَيْرٍ، قال: رَأَيْتُ عَبْدَ اللَّهِ بْنَ عُمَرَ صَلَّى بِجَمْعٍ فَأَقَامَ فَصَلَّى الْمَغْرِبَ ثَلَاثًا، ثُمَّ صَلَّى الْعِشَاءَ رَكْعَ
+::ZOR//FICHE_NASAI_485::

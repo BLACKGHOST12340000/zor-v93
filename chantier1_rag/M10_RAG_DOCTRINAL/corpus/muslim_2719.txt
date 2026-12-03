@@ -1,0 +1,15 @@
+textid: muslim:2719
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2719
+arabe: وحَدَّثَنِي أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، وَهِشَامٍ، عَنْ مُحَمَّدٍ، عَنْ عَبْدِ اللهِ بْنِ شَقِيقٍ - قَالَ حَمَّادٌ: وَأَظُنُّ أَيُّوبَ، قَدْ سَمِعَهُ مِنْ عَبْدِ اللهِ بْنِ شَقِيقٍ -، قَالَ: سَأَلْتُ عَائِشَةَ رَضِيَ اللهُ عَنْهَا، عَنْ صَوْمِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَقَالَتْ: كَانَ يَصُومُ حَتَّى نَقُولَ: قَدْ صَامَ، قَدْ صَامَ، وَيُفْطِرُ حَتَّى نَقُولَ: قَدْ أَفْطَرَ، قَدْ أَفْطَرَ، قَالَتْ: وَمَا رَأَيْتُهُ صَامَ شَهْرًا كَامِلًا
+traduction: Abdullah b. Shaqiq reported. I asked 'A'isha (Allah be pleased with her) about fasting of the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). She said: He used to observe fast (at times) so continuously that we said: He has fasted, he has fasted. And (at times) he did not observe fast (for days) and we began to say: He has abandoned fasting, he has abandoned fasting. She said: I did not see him observing fast throughout the whole of the month since he arrived in Medina, but that of Ramadan.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا حَمَّادٌ، عَنْ أَيُّوبَ، وَهِشَامٍ، عَنْ مُحَمَّدٍ، عَنْ عَبْدِ اللهِ بْنِ شَقِيقٍ - قَالَ حَمَّادٌ: وَأَظُنُّ أَيُّوبَ، قَدْ سَمِعَهُ مِنْ عَبْدِ اللهِ بْنِ شَقِيقٍ -، قَالَ: سَأَلْتُ عَائِشَةَ رَضِيَ اللهُ عَنْهَا، عَنْ صَوْمِ النَّبِيِّ صَل
+::ZOR//FICHE_MUSLIM_2719::

@@ -1,0 +1,15 @@
+textid: muslim:30
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:30
+arabe: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا الْأَصْمَعِيُّ، عَنِ ابْنِ أَبِي الزِّنَادِ، عَنْ أَبِيهِ قَالَ: أَدْرَكْتُ بِالْمَدِينَةِ مِائَةً، كُلُّهُمْ مَأْمُونٌ، مَا يُؤْخَذُ عَنْهُمُ الْحَدِيثُ، يُقَالُ: لَيْسَ مِنْ أَهْلِهِ
+traduction: He said: "I met one hundred [transmitters] in al-Madīnah, each of whom were reliable. Narrations were not taken from one about who it was said, 'he is not from its people'."
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ الْجَهْضَمِيُّ، حَدَّثَنَا الْأَصْمَعِيُّ، عَنِ ابْنِ أَبِي الزِّنَادِ، عَنْ أَبِيهِ قَالَ: أَدْرَكْتُ بِالْمَدِينَةِ مِائَةً، كُلُّهُمْ مَأْمُونٌ، مَا يُؤْخَذُ عَنْهُمُ الْحَدِيثُ، يُقَالُ: لَيْسَ مِنْ أَهْلِهِ
+::ZOR//FICHE_MUSLIM_30::

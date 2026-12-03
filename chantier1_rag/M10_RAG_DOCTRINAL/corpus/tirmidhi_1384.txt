@@ -1,0 +1,15 @@
+textid: tirmidhi:1384
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1384
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ أَبِي حُصَيْنٍ، عَنْ مُجَاهِدٍ، عَنْ رَافِعِ بْنِ خَدِيجٍ، قَالَ: نَهَانَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ أَمْرٍ كَانَ لَنَا نَافِعًا، إِذَا كَانَتْ لِأَحَدِنَا أَرْضٌ، أَنْ يُعْطِيَهَا بِبَعْضِ خَرَاجِهَا، أَوْ بِدَرَاهِمَ، وَقَالَ: إِذَا كَانَتْ لِأَحَدِكُمْ أَرْضٌ، فَلْيَمْنَحْهَا أَخَاهُ، أَوْ لِيَزْرَعْهَا .
+traduction: Narrated Rafi' bin Khadij: The Messenger of Allah (ﷺ) forbade us from a matter that was of benefit for us. When one of us had some land and we would let someone use it for a portion of its produce or some Dirham. He said: 'When one of you has some land then let him grant it to his brother, or let him farm it.'
+grade: sahih
+chapitre: 16 - The Chapters On Judgements From The Messenger of Allah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا أَبُو بَكْرِ بْنُ عَيَّاشٍ، عَنْ أَبِي حُصَيْنٍ، عَنْ مُجَاهِدٍ، عَنْ رَافِعِ بْنِ خَدِيجٍ، قَالَ: نَهَانَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ أَمْرٍ كَانَ لَنَا نَافِعًا، إِذَا كَانَتْ لِأَحَدِنَا أَرْضٌ، أَنْ يُعْطِيَهَا بِبَعْضِ خَرَاجِهَا، أَوْ
+::ZOR//FICHE_TIRMIDHI_1384::

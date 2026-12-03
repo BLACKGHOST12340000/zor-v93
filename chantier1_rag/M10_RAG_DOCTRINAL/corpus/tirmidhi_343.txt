@@ -1,0 +1,15 @@
+textid: tirmidhi:343
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:343
+arabe: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي مَعْشَرٍ مِثْلَهُ. قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ، قَدْ رُوِيَ عَنْهُ مِنْ غَيْرِ هَذَا الْوَجْهِ. وَقَدْ تَكَلَّمَ بَعْضُ أَهْلِ الْعِلْمِ فِي أَبِي مَعْشَرٍ مِنْ قِبَلِ حِفْظِهِ، وَاسْمُهُ: نَجِيحٌ مَوْلَى بَنِي هَاشِمٍ، قَالَ مُحَمَّدٌ: لَا أَرْوِي عَنْهُ شَيْئًا، وَقَدْ رَوَى عَنْهُ النَّاسُ، قَالَ مُحَمَّدٌ: وَحَدِيثُ عَبْدِ اللَّهِ بْنِ جَعْفَرٍ الْمَخْرَمِيِّ، عَنْ عُثْمَانَ بْنِ مُحَمَّدٍ الْأَخْنَسِيِّ، عَنْ س
+traduction: Abu Hurairah narrated: (Another chain with a similar narration)
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا مُحَمَّدُ بْنُ أَبِي مَعْشَرٍ مِثْلَهُ. قَالَ أَبُو عِيسَى: حَدِيثُ أَبِي هُرَيْرَةَ، قَدْ رُوِيَ عَنْهُ مِنْ غَيْرِ هَذَا الْوَجْهِ. وَقَدْ تَكَلَّمَ بَعْضُ أَهْلِ الْعِلْمِ فِي أَبِي مَعْشَرٍ مِنْ قِبَلِ حِفْظِهِ، وَاسْمُهُ: نَجِيحٌ مَوْلَى بَنِي هَاشِمٍ،
+::ZOR//FICHE_TIRMIDHI_343::

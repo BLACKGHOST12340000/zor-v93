@@ -1,0 +1,15 @@
+textid: nasai:2375
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2375
+arabe: أَخْبَرَنِي حَاجِبُ بْنُ سُلَيْمَانَ، قَالَ: حَدَّثَنَا الْحَارِثُ بْنُ عَطِيَّةَ، قَالَ: حَدَّثَنَا الْأَوْزَاعِيُّ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ صَامَ الْأَبَدَ فَلَا صَامَ .
+traduction: It was narrated that 'Abdullah bin 'Umar said: The Messenger of Allah said: 'Whoever fasts every day of his life, then he has not fasted. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي حَاجِبُ بْنُ سُلَيْمَانَ، قَالَ: حَدَّثَنَا الْحَارِثُ بْنُ عَطِيَّةَ، قَالَ: حَدَّثَنَا الْأَوْزَاعِيُّ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ صَامَ الْأَبَدَ فَلَا صَامَ .
+::ZOR//FICHE_NASAI_2375::

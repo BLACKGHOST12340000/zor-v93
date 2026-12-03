@@ -1,0 +1,15 @@
+textid: nasai:4149
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4149
+arabe: أخبرنا عمرو بن يحيى بن الحارث قال حدثنا محبوب قال أنبأنا أبو إسحاق عن موسى بن أبي عائشة قال سألت يحيى بن الجزار عن هذه الآية واعلموا أنما غنمتم من شىء فأن لله خمسه وللرسول  قال قلت كم كان للنبي صلى الله عليه وسلم من الخمس قال خمس الخمس .
+traduction: It was narrated that Musa bin Abi 'Aishah said: I asked Yahya bin Al-Jazzar about this Verse: and know that whatever of spoils of war that you may gain, verily, one-fifth of it is assigned to Allah, and to the Messenger . He said: I said: 'How much of the Khumus did he Prophet take?' He said: 'One-fifth of the Khumus. '
+grade: sahih
+chapitre: 39 - The Book Of The Distribution Of Al-Fay'
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا عمرو بن يحيى بن الحارث قال حدثنا محبوب قال أنبأنا أبو إسحاق عن موسى بن أبي عائشة قال سألت يحيى بن الجزار عن هذه الآية واعلموا أنما غنمتم من شىء فأن لله خمسه وللرسول  قال قلت كم كان للنبي صلى الله عليه وسلم من الخمس قال خمس الخمس .
+::ZOR//FICHE_NASAI_4149::

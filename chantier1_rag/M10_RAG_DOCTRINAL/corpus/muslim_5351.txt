@@ -1,0 +1,15 @@
+textid: muslim:5351
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5351
+arabe: و حَدَّثَنَاه مُوسَى بْنُ قُرَيْشِ بْنِ نَافِعٍ التَّمِيمِيُّ حَدَّثَنَا يَحْيَى بْنُ صَالِحٍ الْوُحَاظِيُّ حَدَّثَنَا سُلَيْمَانُ بْنُ بِلَالٍ بِهَذَا الْإِسْنَادِ وَقَالَ نِعْمَ الْأُدُمُ وَلَمْ يَشُكَّ
+traduction: This hadith has been reported on the authority of Sulaiman b. Bilal with the same chain of transmitters and he is reported to have said: The best condiment. And he did not doubt (about this word).
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه مُوسَى بْنُ قُرَيْشِ بْنِ نَافِعٍ التَّمِيمِيُّ حَدَّثَنَا يَحْيَى بْنُ صَالِحٍ الْوُحَاظِيُّ حَدَّثَنَا سُلَيْمَانُ بْنُ بِلَالٍ بِهَذَا الْإِسْنَادِ وَقَالَ نِعْمَ الْأُدُمُ وَلَمْ يَشُكَّ
+::ZOR//FICHE_MUSLIM_5351::

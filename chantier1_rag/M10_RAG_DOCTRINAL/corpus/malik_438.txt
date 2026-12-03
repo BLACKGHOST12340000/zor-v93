@@ -1,0 +1,15 @@
+textid: malik:438
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:438
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ أَخْبَرَهُ أَنَّ النَّاسَ كَانُوا يُؤْمَرُونَ بِالأَكْلِ يَوْمَ الْفِطْرِ قَبْلَ الْغُدُوِّ ‏.‏ قَالَ مَالِكٌ وَلاَ أَرَى ذَلِكَ عَلَى النَّاسِ فِي الأَضْحَى ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Ibn Shihab that Said al-\nMusayyab told him that people used to be told to eat on the day of\nFitr before setting out. Malik said that he did not consider that\npeople had to do that for Adha.'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Two 'Ids
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّهُ أَخْبَرَهُ أَنَّ النَّاسَ كَانُوا يُؤْمَرُونَ بِالأَكْلِ يَوْمَ الْفِطْرِ قَبْلَ الْغُدُوِّ ‏.‏ قَالَ مَالِكٌ وَلاَ أَرَى ذَلِكَ عَلَى النَّاسِ فِي الأَضْحَى ‏.‏
+::ZOR//FICHE_MALIK_438::

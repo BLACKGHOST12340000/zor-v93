@@ -1,0 +1,15 @@
+textid: ahmad:286
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:286
+arabe: حَدَّثَنَا يَزِيدُ، أَنْبَأَنَا يَحْيَى، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ قَالَ إِيَّاكُمْ أَنْ تَهْلِكُوا عَنْ آيَةِ الرَّجْمِ وَأَنْ يَقُولَ قَائِلٌ لَا نَجِدُ حَدَّيْنِ فِي كِتَابِ اللَّهِ تَعَالَى فَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَجَمَ وَرَجَمْنَا بَعْدَهُ‏.‏
+traduction: {'narrator': 'It was narrated from Sa’eed bin al-Musayyab that `Umar bin al-Khattab رضي الله عنه said:', 'text': 'Beware of overlooking the verse of stoning and (do not let) anyone say: “We do not find two hadd punishments in the Book of Allah, for I saw the Messenger of Allah (ﷺ) stone  after he was gone.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا يَزِيدُ، أَنْبَأَنَا يَحْيَى، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، أَنَّ عُمَرَ بْنَ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ قَالَ إِيَّاكُمْ أَنْ تَهْلِكُوا عَنْ آيَةِ الرَّجْمِ وَأَنْ يَقُولَ قَائِلٌ لَا نَجِدُ حَدَّيْنِ فِي كِتَابِ اللَّهِ تَعَالَى فَقَدْ رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ 
+::ZOR//FICHE_AHMAD_286::

@@ -1,0 +1,15 @@
+textid: ibnmajah:3182
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3182
+arabe: حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنْ ابْنِ كَعْبِ بْنِ مَالِكٍ، عَنْ أَبِيهِ أَنَّ امْرَأَةً ذَبَحَتْ شَاةً بِحَجَرٍ، فَذُكِرَ ذَلِكَ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمْ يَرَ بِهِ بَأْسًا .
+traduction: It was narrated from a son of Ka’b bin Malik, from his father, that a woman slaughtered a sheep with a stone, and that was mentioned to the Messenger of Allah (ﷺ), but he did not see anything wrong with that.
+grade: sahih
+chapitre: 29 - The Chapter on Slaughtering
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا عَبْدَةُ بْنُ سُلَيْمَانَ، عَنْ عُبَيْدِ اللَّهِ، عَنْ نَافِعٍ، عَنْ ابْنِ كَعْبِ بْنِ مَالِكٍ، عَنْ أَبِيهِ أَنَّ امْرَأَةً ذَبَحَتْ شَاةً بِحَجَرٍ، فَذُكِرَ ذَلِكَ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَلَمْ يَرَ بِهِ بَأْسًا .
+::ZOR//FICHE_IBNMAJAH_3182::

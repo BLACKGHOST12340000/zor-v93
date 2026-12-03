@@ -1,0 +1,15 @@
+textid: nasai:5047
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5047
+arabe: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: خَمْسٌ مِنَ الْفِطْرَةِ: تَقْلِيمُ الْأَظْفَارِ، وَقَصُّ الشَّارِبِ، وَنَتْفُ الْإِبْطِ، وَحَلْقُ الْعَانَةِ، وَالْخِتَانُ .
+traduction: It was narrated that Abu Hurairah said: Five things are of the Fitrah: Clipping the nails, trimming the mustache, plucking the armpit hairs, shaving the pubes, and circumcision. (Sahih Mawquf)
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، عَنْ مَالِكٍ، عَنْ الْمَقْبُرِيِّ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: خَمْسٌ مِنَ الْفِطْرَةِ: تَقْلِيمُ الْأَظْفَارِ، وَقَصُّ الشَّارِبِ، وَنَتْفُ الْإِبْطِ، وَحَلْقُ الْعَانَةِ، وَالْخِتَانُ .
+::ZOR//FICHE_NASAI_5047::

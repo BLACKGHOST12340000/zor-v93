@@ -1,0 +1,15 @@
+textid: ibnmajah:106
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:106
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ سَلَمَةَ، قَالَ: سَمِعْتُ عَلِيًّا، يَقُول: خَيْرُ النَّاسِ بَعْدَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، أَبُو بَكْرٍ، وَخَيْرُ النَّاسِ بَعْدَ أَبِي بَكْرٍ، عُمَرُ .
+traduction: It was narrated that 'Abdullah bin Salimah said: I heard 'Ali say: 'The best of people after the Messenger of Allah is Abu Bakr, and the best of people after Abu Bakr is 'Umar.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرِو بْنِ مُرَّةَ، عَنْ عَبْدِ اللَّهِ بْنِ سَلَمَةَ، قَالَ: سَمِعْتُ عَلِيًّا، يَقُول: خَيْرُ النَّاسِ بَعْدَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، أَبُو بَكْرٍ، وَخَيْرُ النَّاسِ بَعْدَ أَبِي بَكْرٍ، ع
+::ZOR//FICHE_IBNMAJAH_106::

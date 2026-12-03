@@ -1,0 +1,24 @@
+{
+  "total_cycles": 8,
+  "total_transmissions": 16,
+  "total_success": 8,
+  "total_failed": 8,
+  "total_skipped": 0,
+  "total_cost_usd": 0.0,
+  "last_cycle": 8,
+  "last_timestamp": "2026-11-27T15:29:49.852773",
+  "last_interval": 94,
+  "providers_configured": [
+    "groq",
+    "openrouter"
+  ],
+  "api_keys_present": {
+    "groq": true,
+    "huggingface": true,
+    "together": true,
+    "fireworks": true,
+    "google": true,
+    "openrouter": true,
+    "deepseek": true
+  }
+}

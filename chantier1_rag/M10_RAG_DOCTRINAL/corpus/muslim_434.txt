@@ -1,0 +1,15 @@
+textid: muslim:434
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:434
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ الْعَنْبَرِيُّ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ سُلَيْمَانَ الشَّيْبَانِيِّ، سَمِعَ زِرَّ بْنَ حُبَيْشٍ، عَنْ عَبْدِ اللهِ، قَالَ: {لَقَدْ رَأَى مِنْ آيَاتِ رَبِّهِ الْكُبْرَى} [النجم: 18]، قَالَ: «رَأَى جِبْرِيلَ فِي صُورَتِهِ لَهُ سِتُّمِائَةِ جَنَاحٍ»
+traduction: Zirr b. Hubaish narrated it on the authority of 'Abdullah (that the words of Allah): Certainly he saw of the greatest signs of Allah (al-Qur'an, liii. 18) imply that he saw Gabriel in his (original) form and he had six hundred wings.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ الْعَنْبَرِيُّ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ سُلَيْمَانَ الشَّيْبَانِيِّ، سَمِعَ زِرَّ بْنَ حُبَيْشٍ، عَنْ عَبْدِ اللهِ، قَالَ: {لَقَدْ رَأَى مِنْ آيَاتِ رَبِّهِ الْكُبْرَى} [النجم: 18]، قَالَ: «رَأَى جِبْرِيلَ فِي صُورَتِهِ لَهُ سِتُّمِائَةِ جَن
+::ZOR//FICHE_MUSLIM_434::

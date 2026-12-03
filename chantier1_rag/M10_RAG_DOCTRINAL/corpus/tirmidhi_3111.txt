@@ -1,0 +1,15 @@
+textid: tirmidhi:3111
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3111
+arabe: حَدَّثَنَا بُنْدَارٌ مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ هُوَ عَبْدُ الْمَلِكِ بْنُ عَمْرٍو، حَدَّثَنَا سُلَيْمَانُ بْنُ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: لَمَّا نَزَلَتْ هَذِهِ الْآيَةَ فَمِنْهُمْ شَقِيٌّ وَسَعِيدٌ سورة هود آية 105 سَأَلْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقُلْتُ: يَا نَبِيَّ اللَّهِ، فَعَلَى مَا نَعْمَلُ عَلَى شَيْءٍ قَدْ فُرِغَ مِنْهُ أَوْ عَلَى شَيْءٍ لَمْ يُفْر
+traduction: Narrated Ibn 'Umar: that 'Umar bin Al-Khattab said: When this Ayah was revealed: Some among them will be wretches and (others) blessed (11:105). I asked the Messenger of Allah (ﷺ) saying: 'O Prophet (PBUH) of Allah! Based upon what are we then working; something that has already finished or something that has not yet happened?' He said: 'Rather something that has happened, and the Pens have already passed over it O 'Umar! But for everyone, what he has been created for is made easy.'
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بُنْدَارٌ مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا أَبُو عَامِرٍ الْعَقَدِيُّ هُوَ عَبْدُ الْمَلِكِ بْنُ عَمْرٍو، حَدَّثَنَا سُلَيْمَانُ بْنُ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ دِينَارٍ، عَنِ ابْنِ عُمَرَ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، قَالَ: لَمَّا نَزَلَتْ هَذِهِ الْآيَةَ فَمِنْهُمْ شَقِيٌّ
+::ZOR//FICHE_TIRMIDHI_3111::

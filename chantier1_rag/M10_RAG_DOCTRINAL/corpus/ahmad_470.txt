@@ -1,0 +1,15 @@
+textid: ahmad:470
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:470
+arabe: حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، قَالَ قَالَ قَيْسٌ فَحَدَّثَنِي أَبُو سَهْلَةَ، أَنَّ عُثْمَانَ، قَالَ يَوْمَ الدَّارِ حِينَ حُصِرَ إِنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَهِدَ إِلَيَّ عَهْدًا فَأَنَا صَابِرٌ عَلَيْهِ قَالَ قَيْسٌ فَكَانُوا يَرَوْنَهُ ذَلِكَ الْيَوْمَ‏.‏
+traduction: {'narrator': 'Abu Sahlah narrated that `Uthman (رضي الله عنه) said on the day of the house when he was under siege. The Prophet (ﷺ) solemnly advised me and I shall follow his advice with patience. Qais said:', 'text': 'They thought it (his advice) was about that day.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، عَنْ إِسْمَاعِيلَ بْنِ أَبِي خَالِدٍ، قَالَ قَالَ قَيْسٌ فَحَدَّثَنِي أَبُو سَهْلَةَ، أَنَّ عُثْمَانَ، قَالَ يَوْمَ الدَّارِ حِينَ حُصِرَ إِنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَهِدَ إِلَيَّ عَهْدًا فَأَنَا صَابِرٌ عَلَيْهِ قَالَ قَيْسٌ فَكَانُوا يَرَوْنَهُ ذَلِكَ ال
+::ZOR//FICHE_AHMAD_470::

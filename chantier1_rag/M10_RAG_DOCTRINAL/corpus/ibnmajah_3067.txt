@@ -1,0 +1,15 @@
+textid: ibnmajah:3067
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3067
+arabe: حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا ابْنُ أَبِي زَائِدَةَ،  وَعَبْدَةُ،  وَوَكِيعٌ،  وَأَبُو مُعَاوِيَةَ، ح وحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَاوَكِيعٌ،  وَأَبُو مُعَاوِيَةَ، ح وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، كُلُّهُمْ عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْأَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: إِنَّ نُزُولَ الْأَبْطَحِ لَيْسَ بِسُنَّةٍ، إِنَّمَا نَزَلَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لِيَكُونَ أَسْمَحَ لِخُرُوجِهِ .
+traduction: It was narrated that ‘Aishah said: “Staying in Abtah is not Sunnah; the Messenger of Allah (ﷺ) only stayed there because it was more convenient for his departure.”
+grade: sahih
+chapitre: 27 - The Chapter on Hajj Rituals
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادُ بْنُ السَّرِيِّ، حَدَّثَنَا ابْنُ أَبِي زَائِدَةَ،  وَعَبْدَةُ،  وَوَكِيعٌ،  وَأَبُو مُعَاوِيَةَ، ح وحَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَاوَكِيعٌ،  وَأَبُو مُعَاوِيَةَ، ح وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا حَفْصُ بْنُ غِيَاثٍ، كُلُّهُمْ عَنْ هِشَامِ 
+::ZOR//FICHE_IBNMAJAH_3067::

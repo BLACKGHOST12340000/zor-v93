@@ -1,0 +1,15 @@
+textid: ibnmajah:2301
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2301
+arabe: حَدَّثَنَا هَدِيَّةُ بْنُ عَبْدِ الْوَهَّابِ،  وَأَيُّوبُ بْنُ حَسَّانَ الْوَاسِطِيُّ،  وعلي بن سلمة قَالُوا: حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ الطَّائِفِيُّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا مَرَّ أَحَدُكُمْ بِحَائِطٍ، فَلْيَأْكُلْ وَلَا يَتَّخِذْ خُبْنَةً .
+traduction: It was narrated from Ibn 'Umar that the Messenger of Allah (ﷺ) said: When anyone of you passes by a garden let him eat therefrom, but he should not carry any away in his garment. '
+grade: sahih
+chapitre: 14 - The Chapter on Business Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَدِيَّةُ بْنُ عَبْدِ الْوَهَّابِ،  وَأَيُّوبُ بْنُ حَسَّانَ الْوَاسِطِيُّ،  وعلي بن سلمة قَالُوا: حَدَّثَنَا يَحْيَى بْنُ سُلَيْمٍ الطَّائِفِيُّ، عَنْ عُبَيْدِ اللَّهِ بْنِ عُمَرَ، عَنْ نَافِعٍ، عَنْ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا مَرّ
+::ZOR//FICHE_IBNMAJAH_2301::

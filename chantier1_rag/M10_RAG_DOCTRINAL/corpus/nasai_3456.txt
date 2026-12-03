@@ -1,0 +1,15 @@
+textid: nasai:3456
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3456
+arabe: أَخْبَرَنِي مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا مُحَمَّدٌ وَهُوَ ابْنُ ثَوْرٍ، عَنْ مَعْمَرٍ، عَنْ الزُّهْرِيِّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ كَعْبِ بْنِ مَالِكٍ، عَنْ أَبِيهِ، قَالَ فِي حَدِيثِهِ: إِذَا رَسُولٌ مِنَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ أَتَانِي، فَقَالَ: اعْتَزِلِ امْرَأَتَكَ، فَقُلْتُ: أُطَلِّقُهَا ؟ قَالَ: لَا، وَلَكِنْ لَا تَقْرَبْهَا ، وَلَمْ يَذْكُرْ فِيهِ، الْحَقِي بِأَهْلِكِ.
+traduction: It was narrated from 'Abdur-Rahman bin Ka'b bin Malik that his father said: The envoy of the Messenger of Allah came to me and said: 'Keep away from your wife.' I said: 'Should I divorce her?' He said: 'No, but do not approach her.' And he (the narrator) did not mention (the words): Go to your family.
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا مُحَمَّدٌ وَهُوَ ابْنُ ثَوْرٍ، عَنْ مَعْمَرٍ، عَنْ الزُّهْرِيِّ، عَنْ عَبْدِ الرَّحْمَنِ بْنِ كَعْبِ بْنِ مَالِكٍ، عَنْ أَبِيهِ، قَالَ فِي حَدِيثِهِ: إِذَا رَسُولٌ مِنَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَدْ أَتَانِي، فَقَالَ
+::ZOR//FICHE_NASAI_3456::

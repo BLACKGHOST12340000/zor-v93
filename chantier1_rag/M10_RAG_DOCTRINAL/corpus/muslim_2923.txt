@@ -1,0 +1,15 @@
+textid: muslim:2923
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2923
+arabe: حَدَّثَنِي يَحْيَى بْنُ أَيُّوبَ، حَدَّثَنَا عَبَّادُ بْنُ عَبَّادٍ الْمُهَلَّبِيُّ، حَدَّثَنَا عُبَيْدُ اللهِ بْنُ عُمَرَ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ أُمِّ الْمُؤْمِنِينَ عَائِشَةَ رَضِيَ اللهُ عَنْهَا، قَالَتْ: «مِنَّا مَنْ أَهَلَّ بِالْحَجِّ مُفْرَدًا، وَمِنَّا مَنْ قَرَنَ، وَمِنَّا مَنْ تَمَتَّعَ»
+traduction: A'isha (Allah be pleased with her) said: Some among us put on Ihram for Hajj alone (Hajj Mufrad) ; some of us for Hajj and Umra together (Qiran), and some of us for Tamattal (first for Umra and after completing it for Hajj).
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي يَحْيَى بْنُ أَيُّوبَ، حَدَّثَنَا عَبَّادُ بْنُ عَبَّادٍ الْمُهَلَّبِيُّ، حَدَّثَنَا عُبَيْدُ اللهِ بْنُ عُمَرَ، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ أُمِّ الْمُؤْمِنِينَ عَائِشَةَ رَضِيَ اللهُ عَنْهَا، قَالَتْ: «مِنَّا مَنْ أَهَلَّ بِالْحَجِّ مُفْرَدًا، وَمِنَّا مَنْ قَرَنَ، وَمِنَّا مَن
+::ZOR//FICHE_MUSLIM_2923::

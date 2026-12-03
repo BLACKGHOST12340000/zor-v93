@@ -1,0 +1,15 @@
+textid: tirmidhi:2113
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2113
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: أَيُّمَا رَجُلٍ عَاهَرَ بِحُرَّةٍ أَوْ أَمَةٍ، فَالْوَلَدُ وَلَدُ زِنَا لَا يَرِثُ وَلَا يُورَثُ ، قَالَ أَبُو عِيسَى: وَقَدْ رَوَى غَيْرُ ابْنِ لَهِيعَةَ هَذَا الْحَدِيثَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، وَالْعَمَلُ عَلَى هَذَا عِنْدَ أَهْلِ الْعِلْمِ: أَنَّ وَلَدَ الزِّنَا لَا يَرِثُ مِنْ أَبِيهِ.
+traduction: Amr bin Su'aib narrated from his father, from his grandfather, that the Messenger of Allah(S.A.W) said: Any man who fornicates with a free woman, or a slave woman, then the child born from Zina does not inherit, nor is it inherited from.
+grade: sahih
+chapitre: 30 - Chapter on Inheritance
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا ابْنُ لَهِيعَةَ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ أَبِيهِ، عَنْ جَدِّهِ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: أَيُّمَا رَجُلٍ عَاهَرَ بِحُرَّةٍ أَوْ أَمَةٍ، فَالْوَلَدُ وَلَدُ زِنَا لَا يَرِثُ وَلَا يُورَثُ ، قَالَ أَبُو عِيسَى: وَقَدْ رَوَى
+::ZOR//FICHE_TIRMIDHI_2113::

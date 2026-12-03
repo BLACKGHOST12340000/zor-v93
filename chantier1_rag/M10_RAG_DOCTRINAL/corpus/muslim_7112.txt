@@ -1,0 +1,15 @@
+textid: muslim:7112
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7112
+arabe: و حَدَّثَنِيهِ يُونُسُ بْنُ عَبْدِ الْأَعْلَى الصَّدَفِيُّ أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ عَنْ بُكَيْرِ بْنِ الْأَشَجِّ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ بِرَحْمَةٍ مِنْهُ وَفَضْلٍ وَلَمْ يَذْكُرْ وَلَكِنْ سَدِّدُوا
+traduction: This hadith has been transmitted on the authority of Bukair b. al-Ashajj with a slight variation of wording.
+grade: sahih
+chapitre: 51 - Characteristics of The Hypocrites And Rulings Concerning Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِيهِ يُونُسُ بْنُ عَبْدِ الْأَعْلَى الصَّدَفِيُّ أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ عَنْ بُكَيْرِ بْنِ الْأَشَجِّ بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ بِرَحْمَةٍ مِنْهُ وَفَضْلٍ وَلَمْ يَذْكُرْ وَلَكِنْ سَدِّدُوا
+::ZOR//FICHE_MUSLIM_7112::

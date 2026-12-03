@@ -1,0 +1,15 @@
+textid: ahmad:406
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:406
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قَالَ قَالَ عَبْدُ اللَّهِ بْنُ شَقِيقٍ كَانَ عُثْمَانُ رَضِيَ اللَّهُ عَنْهُ يَنْهَى عَنْ الْمُتْعَةِ وَعَلِيٌّ رَضِيَ اللَّهُ عَنْهُ يَأْمُرُ بِهَا فَقَالَ عُثْمَانُ رَضِيَ اللَّهُ عَنْهُ لِعَلِيٍّ قَوْلًا ثُمَّ قَالَ عَلِيٌّ رَضِيَ اللَّهُ عَنْهُ لَقَدْ عَلِمْتَ أَنَّا قَدْ تَمَتَّعْنَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ أَجَلْ وَلَكِنَّا كُنَّا خَائِفِينَ‏.‏
+traduction: {'narrator': 'It was narrated that Qatadah said.  `Abdullah bin Shaqeeq said:', 'text': '`Uthman used to forbid mut’ah (of Hajj, i.e., tamattu`) and ‘Ali used to enjoin it. `Uthman said something to `Ali, then `Ali said: You know that we did tamattu` with the Messenger of Allah (ﷺ) . He said: Yes, but we were in a state of fear then.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، قَالَ قَالَ عَبْدُ اللَّهِ بْنُ شَقِيقٍ كَانَ عُثْمَانُ رَضِيَ اللَّهُ عَنْهُ يَنْهَى عَنْ الْمُتْعَةِ وَعَلِيٌّ رَضِيَ اللَّهُ عَنْهُ يَأْمُرُ بِهَا فَقَالَ عُثْمَانُ رَضِيَ اللَّهُ عَنْهُ لِعَلِيٍّ قَوْلًا ثُمَّ قَالَ عَلِيٌّ
+::ZOR//FICHE_AHMAD_406::

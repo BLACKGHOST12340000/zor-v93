@@ -1,0 +1,15 @@
+textid: muslim:3032
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3032
+arabe: وحَدَّثَنِيهِ حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ حَنْظَلَةَ بْنِ عَلِيٍّ الْأَسْلَمِيِّ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ، يَقُولُ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «وَالَّذِي نَفْسِي بِيَدِهِ» بِمِثْلِ حَدِيثِهِمَا
+traduction: Hanzala b. 'Ali al-Aslaml reported that he had heard Abu Huraira (Allah be pleased with him) as saying that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had said: By Him In Whose Hand is my life; the rest of the hadith is the same.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ، عَنْ حَنْظَلَةَ بْنِ عَلِيٍّ الْأَسْلَمِيِّ، أَنَّهُ سَمِعَ أَبَا هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ، يَقُولُ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «وَالَّذِي نَفْسِي بِيَدِهِ» بِمِث
+::ZOR//FICHE_MUSLIM_3032::

@@ -1,0 +1,15 @@
+textid: nasai:2799
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2799
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ قُدَامَةَ، قَالَ: حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ الْأَسْوَدِ، عَنْ عَائَشَةَ، قَالَتْ: لَقَدْ رَأَيْتُنِي أَفْتِلُ قَلَائِدَ هَدْيِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنَ الْغَنَمِ، فَيَبْعَثُ بِهَا، ثُمَّ يُقِيمُ فِينَا حَلَالًا .
+traduction: It was narrated that Aishah said: I remember twisting the garlands for the sacrificial sheep of the Messenger of Allah, then he sent them and stayed with us as a non-Muhrim (not in a state of Ihram).
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ قُدَامَةَ، قَالَ: حَدَّثَنَا جَرِيرٌ، عَنْ مَنْصُورٍ، عَنْ إِبْرَاهِيمَ، عَنْ الْأَسْوَدِ، عَنْ عَائَشَةَ، قَالَتْ: لَقَدْ رَأَيْتُنِي أَفْتِلُ قَلَائِدَ هَدْيِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنَ الْغَنَمِ، فَيَبْعَثُ بِهَا، ثُمَّ يُقِيمُ فِينَا حَلَالً
+::ZOR//FICHE_NASAI_2799::

@@ -1,0 +1,15 @@
+textid: nasai:319
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:319
+arabe: أخبرنا إسماعيل بن مسعود أنبأنا خالد أنبأنا شعبة عن الحكم سمعت ذرا يحدث عن ابن أبزى عن أبيه قال وقد سمعه الحكم من ابن عبد الرحمن قال أجنب رجل فأتى عمر - رضى الله عنه - فقال إني أجنبت فلم أجد ماء . قال لا تصل . قال له عمار أما تذكر أنا كنا في سرية فأجنبنا فلم نجد ماء فأما أنت فلم تصل وأما أنا فإني تمعكت فصليت ثم أتيت النبي صلى الله عليه وسلم فذكرت ذلك له فقال إنما كان يكفيك . وضرب شعبة بكفيه ضربة ونفخ فيهما ثم دلك إحداهما بالأخرى ثم مسح بهما وجهه . فقال عمر شيئا لا أدري ما هو . فقال إن شئت لا حدثت
+traduction: It was narrated that Ibn 'Abdur-Rahman said: A man became Junub and came to 'Umar, may Allah be pleased with him, and said: 'I have become Junub and I cannot find any water.' He said: 'Do not pray.' 'Ammar said to him: 'Do you not remember when we were on a campaign and became Junub. You did not prayed, then I came to the Prophet (ﷺ) and told him that, and he said: 'This would have been sufficient for you.' - (One of the narrators) Shu'bah struck his hands once and blew into them, then he rubbed
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا إسماعيل بن مسعود أنبأنا خالد أنبأنا شعبة عن الحكم سمعت ذرا يحدث عن ابن أبزى عن أبيه قال وقد سمعه الحكم من ابن عبد الرحمن قال أجنب رجل فأتى عمر - رضى الله عنه - فقال إني أجنبت فلم أجد ماء . قال لا تصل . قال له عمار أما تذكر أنا كنا في سرية فأجنبنا فلم نجد ماء فأما أنت فلم تصل وأما أنا فإني تمع
+::ZOR//FICHE_NASAI_319::

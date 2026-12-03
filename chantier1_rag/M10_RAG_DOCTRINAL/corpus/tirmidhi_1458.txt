@@ -1,0 +1,15 @@
+textid: tirmidhi:1458
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1458
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ الْبَصْرِيُّ، حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، حَدَّثَنَا أَيُّوبُ، عَنْ عِكْرِمَةَ، أَنَّ عَلِيًّا حَرَّقَ قَوْمًا ارْتَدُّوا عَنِ الْإِسْلَامِ، فَبَلَغَ ذَلِكَ ابْنَ عَبَّاسٍ، فَقَالَ: لَوْ كُنْتُ أَنَا لَقَتَلْتُهُمْ، لِقَوْلِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ بَدَّلَ دِينَهُ فَاقْتُلُوهُ ، وَلَمْ أَكُنْ لِأُحَرِّقَهُمْ، لِقَوْلِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا تُعَذِّبُوا بِعَذَابِ اللَّهِ ،
+traduction: Narrated 'Ikrimah: That 'Ali burnt some people who apostasized from Islam. This news reached Ibn 'Abbas, so he said: If it were me I would have killed them according to the statement of Messenger of Allah (ﷺ). The Messenger of Allah (ﷺ) said: 'Whoever changes his religion then kill him.' And I would not have burned them because the Messenger of Allah (ﷺ) said: 'Do not punish with the punishment of Allah.' So this reached 'Ali, and he said: Ibn 'Abbas has told the truth.
+grade: sahih
+chapitre: 18 - The Book on Legal Punishments (Al-Hudud)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَبْدَةَ الضَّبِّيُّ الْبَصْرِيُّ، حَدَّثَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، حَدَّثَنَا أَيُّوبُ، عَنْ عِكْرِمَةَ، أَنَّ عَلِيًّا حَرَّقَ قَوْمًا ارْتَدُّوا عَنِ الْإِسْلَامِ، فَبَلَغَ ذَلِكَ ابْنَ عَبَّاسٍ، فَقَالَ: لَوْ كُنْتُ أَنَا لَقَتَلْتُهُمْ، لِقَوْلِ رَسُولِ اللَّ
+::ZOR//FICHE_TIRMIDHI_1458::

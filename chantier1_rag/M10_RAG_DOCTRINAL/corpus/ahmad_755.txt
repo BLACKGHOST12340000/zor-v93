@@ -1,0 +1,15 @@
+textid: ahmad:755
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:755
+arabe: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا حَمَّادٌ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ زَاذَانَ، أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ، رَضِيَ اللَّهُ عَنْهُ شَرِبَ قَائِمًا فَنَظَرَ إِلَيْهِ النَّاسُ كَأَنَّهُمْ أَنْكَرُوهُ فَقَالَ مَا تَنْظُرُونَ إِنْ أَشْرَبْ قَائِمًا فَقَدْ رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَشْرَبُ قَائِمًا وَإِنْ أَشْرَبْ قَاعِدًا فَقَدْ رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَشْرَبُ قَاعِدًا‏.‏
+traduction: {'narrator': 'It was narrated from Zadhan that `Ali bin Abi Talib (رضي الله عنه) drank whilst standing and the people looked at him as if they found it odd. He said:', 'text': 'What are you looking at? If I drink whilst standing, I saw the Prophet (ﷺ) drink whilst standing, and if I drink whilst sitting, I saw the Prophet (ﷺ) drink whilst sitting.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَفَّانُ، حَدَّثَنَا حَمَّادٌ، عَنْ عَطَاءِ بْنِ السَّائِبِ، عَنْ زَاذَانَ، أَنَّ عَلِيَّ بْنَ أَبِي طَالِبٍ، رَضِيَ اللَّهُ عَنْهُ شَرِبَ قَائِمًا فَنَظَرَ إِلَيْهِ النَّاسُ كَأَنَّهُمْ أَنْكَرُوهُ فَقَالَ مَا تَنْظُرُونَ إِنْ أَشْرَبْ قَائِمًا فَقَدْ رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ ع
+::ZOR//FICHE_AHMAD_755::

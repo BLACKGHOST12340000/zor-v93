@@ -1,0 +1,15 @@
+textid: ibnmajah:3200
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3200
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي التَّيَّاحِ، قَالَ: سَمِعْتُ مُطَرِّفًا يُحَدِّثُ، عَنْ عَبْدِ اللَّهِ بْنِ مُغَفَّلٍ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، أَمَرَ بِقَتْلِ الْكِلَابِ، ثُمَّ قَالَ: مَا لَهُمْ وَلِلْكِلَابِ، ثُمَّ رَخَّصَ لَهُمْ فِي كَلْبِ الصَّيْدِ.
+traduction: It was narrated from ‘Abdullah bin Mughaffal that the Messenger of Allah (ﷺ) commanded that dogs be killed, then he said: “What do they use dogs for?” Then he permitted them to keep hunting dogs.
+grade: sahih
+chapitre: 30 - The Chapter on Hunting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا شَبَابَةُ، حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي التَّيَّاحِ، قَالَ: سَمِعْتُ مُطَرِّفًا يُحَدِّثُ، عَنْ عَبْدِ اللَّهِ بْنِ مُغَفَّلٍ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، أَمَرَ بِقَتْلِ الْكِلَابِ، ثُمَّ قَالَ: مَا لَهُمْ وَلِلْ
+::ZOR//FICHE_IBNMAJAH_3200::

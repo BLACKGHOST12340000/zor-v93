@@ -1,0 +1,15 @@
+textid: nasai:2913
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2913
+arabe: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ ابْنِ أَبِي زَائِدَةَ، قَالَ: حَدَّثَنَا ابْنُ أَبِي سُلَيْمَانَ، عَنْ عَطَاءٍ، قَالَ ابْنُ الزُّبَيْرِ: سَمِعْتُ عَائِشَةَ تَقُولُ: إِنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَوْلَا أَنَّ النَّاسَ حَدِيثٌ عَهْدُهُمْ بِكُفْرٍ، وَلَيْسَ عِنْدِي مِنَ النَّفَقَةِ مَا يُقَوِّي عَلَى بِنَائِهِ، لَكُنْتُ أَدْخَلْتُ فِيهِ مِنَ الْحِجْرِ خَمْسَةَ أَذْرُعٍ، وَجَعَلْتُ لَهُ بَابًا يَدْخُلُ النَّاسُ مِنْهُ، وَبَابًا يَخْرُجُونَ مِنْهُ .
+traduction: Aishah said: The Prophet said: 'Were it not for the fact that the people have recently left disbelief, and that I do not have enough funds to enable me to build it. I would have incorporated five cubits of the Hijr in it, and given it a door through which the people could enter, and another door through which they exit.'
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ ابْنِ أَبِي زَائِدَةَ، قَالَ: حَدَّثَنَا ابْنُ أَبِي سُلَيْمَانَ، عَنْ عَطَاءٍ، قَالَ ابْنُ الزُّبَيْرِ: سَمِعْتُ عَائِشَةَ تَقُولُ: إِنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَوْلَا أَنَّ النَّاسَ حَدِيثٌ عَهْدُهُمْ بِكُفْرٍ، وَلَيْسَ عِنْدِ
+::ZOR//FICHE_NASAI_2913::

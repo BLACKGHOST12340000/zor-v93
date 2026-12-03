@@ -1,0 +1,15 @@
+textid: nasai:5308
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5308
+arabe: أَخْبَرَنَا عَمْرُو بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ، قَالَ: أَنْبَأَنَا حَرْبٌ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، قَالَ: حَدَّثَنِي عِمْرَانُ بْنُ حِطَّانَ، أَنَّهُ سَأَلَ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ: عَنْ لُبْسِ الْحَرِيرِ ؟ فَقَالَ: سَلْ عَائِشَةَ، فَسَأَلَتْ عَائِشَةَ، قَالَتْ: سَلْ عَبْدَ اللَّهِ بْنَ عُمَرَ، فَسَأَلْتُ ابْنَ عُمَرَ، فَقَالَ: حَدَّثَنِي أَبُو حَفْصٍ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ لَبِسَ الْحَرِيرَ فِي الدُّنْ
+traduction: Imran bin Hittan narrated that : He asked 'Abdullah bin 'Abbas about wearing silk. He said: Ask 'Aishah. So I asked 'Aishah and she said: 'Ask 'Abdullah bin 'Umar.' So I asked Ibn 'Umar and he said: 'Abu Hafs told me, that the Messenger of Allah [SAW] said: Whoever wears silk in this world will have no share in the Hereafter.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ رَجَاءٍ، قَالَ: أَنْبَأَنَا حَرْبٌ، عَنْ يَحْيَى بْنِ أَبِي كَثِيرٍ، قَالَ: حَدَّثَنِي عِمْرَانُ بْنُ حِطَّانَ، أَنَّهُ سَأَلَ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ: عَنْ لُبْسِ الْحَرِيرِ ؟ فَقَالَ: سَلْ عَائِشَةَ، فَسَأَلَتْ عَائِشَة
+::ZOR//FICHE_NASAI_5308::

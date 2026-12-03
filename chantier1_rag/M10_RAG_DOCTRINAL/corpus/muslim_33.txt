@@ -1,0 +1,15 @@
+textid: muslim:33
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:33
+arabe: وحَدَّثَنِي أَبُو بَكْرِ بْنُ النَّضْرِ بْنِ أَبِي النَّضْرِ، قَالَ: حَدَّثَنِي أَبُو النَّضْرِ هَاشِمُ بْنُ الْقَاسِمِ، حَدَّثَنَا أَبُو عَقِيلٍ، صَاحِبُ بُهَيَّةَ، قَالَ: كُنْتُ جَالِسًا عِنْدَ الْقَاسِمِ بْنِ عُبَيْدِ اللهِ، وَيَحْيَى بْنِ سَعِيدٍ، فَقَالَ يَحْيَى لِلْقَاسِمِ: يَا أَبَا مُحَمَّدٍ إِنَّهُ قَبِيحٌ عَلَى مِثْلِكَ، عَظِيمٌ أَنْ تُسْأَلَ عَنْ شَيْءٍ مِنْ أَمْرِ هَذَا الدِّينِ، فَلَا يُوجَدَ عِنْدَكَ مِنْهُ عِلْمٌ، وَلَا فَرَجٌ - أَوْ عِلْمٌ، وَلَا مَخْرَجٌ - فَقَالَ لَهُ الْقَاسِم
+traduction: He said: ‘I was sitting near al-Qāsim bin Ubayd Allah and Yahyā bin Sa’īd [bin Qays al-Madanī al-Qāḍī], when Yahyā said to al-Qāsim: ‘Oh Abā Muhammad! Indeed it is gravely harmful for the likes of you to be asked about something from the affair of this Dīn, and then knowledge of it is not found with you, and no relief [in the form of an answer]’ -or- ‘…knowledge and no articulation’. So al-Qāsim said [to Yahyā bin Sa’īd]: ‘Where did that come from?’ [Yahyā] said: ‘It is because you are the son o
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي أَبُو بَكْرِ بْنُ النَّضْرِ بْنِ أَبِي النَّضْرِ، قَالَ: حَدَّثَنِي أَبُو النَّضْرِ هَاشِمُ بْنُ الْقَاسِمِ، حَدَّثَنَا أَبُو عَقِيلٍ، صَاحِبُ بُهَيَّةَ، قَالَ: كُنْتُ جَالِسًا عِنْدَ الْقَاسِمِ بْنِ عُبَيْدِ اللهِ، وَيَحْيَى بْنِ سَعِيدٍ، فَقَالَ يَحْيَى لِلْقَاسِمِ: يَا أَبَا مُحَمَّدٍ
+::ZOR//FICHE_MUSLIM_33::

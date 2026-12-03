@@ -1,0 +1,15 @@
+textid: nasai:924
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:924
+arabe: أَخْبَرَنِي هَارُونُ بْنُ عَبْدِ اللَّهِ قال: حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ قال: حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ قال: حَدَّثَنِي أَبُو الزَّاهِرِيَّةِقال: حَدَّثَنِي كَثِيرُ بْنُ مُرَّةَ الْحَضْرَمِيُّ، عَنْ أَبِي الدَّرْدَاءِ سَمِعَهُ يَقُولُ: سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَفِي كُلِّ صَلَاةٍ قِرَاءَةٌ، قَالَ: نَعَمْ قَالَ رَجُلٌ مِنَ الْأَنْصَارِ: وَجَبَتْ هَذِهِ فَالْتَفَتَ إِلَيَّ وَكُنْتُ أَقْرَبَ الْقَوْمِ مِنْهُ فَقَالَ: مَا أَرَى الْإِمَامَ إِذَا أَمَّ
+traduction: Kathir bin Murrah Al-Hadrami narrated that : He heard Abu Ad-Darda say: The Messenger of Allah (ﷺ) was asked: 'Is there recitation in every prayer?' He said: 'Yes.' A man among the Ansar said: 'Is that obligatory?' He (Abu Ad-Darda) turned to me (Kathir), as I was closest of the people to him, and said: 'I think that if the Imam leads the people, that is sufficient for them.'
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي هَارُونُ بْنُ عَبْدِ اللَّهِ قال: حَدَّثَنَا زَيْدُ بْنُ الْحُبَابِ قال: حَدَّثَنَا مُعَاوِيَةُ بْنُ صَالِحٍ قال: حَدَّثَنِي أَبُو الزَّاهِرِيَّةِقال: حَدَّثَنِي كَثِيرُ بْنُ مُرَّةَ الْحَضْرَمِيُّ، عَنْ أَبِي الدَّرْدَاءِ سَمِعَهُ يَقُولُ: سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ 
+::ZOR//FICHE_NASAI_924::

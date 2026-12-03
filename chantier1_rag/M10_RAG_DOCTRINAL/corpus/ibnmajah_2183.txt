@@ -1,0 +1,15 @@
+textid: ibnmajah:2183
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2183
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى،  وَإِسْحَاق بْنُ مَنْصُورٍ، قَالَا: حَدَّثَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ الْحَسَنِ، عَنْ سَمُرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا .
+traduction: It was narrated from Samurah that the Messenger of Allah (ﷺ) said: The two parties to a transaction have the choice (of annulling it) so long as they have not yet parted.
+grade: sahih
+chapitre: 14 - The Chapter on Business Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ يَحْيَى،  وَإِسْحَاق بْنُ مَنْصُورٍ، قَالَا: حَدَّثَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا شُعْبَةُ، عَنْ قَتَادَةَ، عَنْ الْحَسَنِ، عَنْ سَمُرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا .
+::ZOR//FICHE_IBNMAJAH_2183::

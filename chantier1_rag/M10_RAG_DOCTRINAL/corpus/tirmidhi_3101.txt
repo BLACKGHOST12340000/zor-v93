@@ -1,0 +1,15 @@
+textid: tirmidhi:3101
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3101
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْخَلِيلِ كُوفِيٌّ، عَنْ عَلِيٍّ، قَالَ: سَمِعْتُ رَجُلًا يَسْتَغْفِرُ لِأَبَوَيْهِ وَهُمَا مُشْرِكَانِ، فَقُلْتُ لَهُ: أَتَسْتَغْفِرُ لِأَبَوَيْكَ وَهُمَا مُشْرِكَانِ ؟ فَقَالَ: أَوَلَيْسَ اسْتَغْفَرَ إِبْرَاهِيمُ لِأَبِيهِ وَهُوَ مُشْرِكٌ ؟ فَذَكَرْتُ ذَلِكَ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَنَزَلَتْ مَا كَانَ لِلنَّبِيِّ وَالَّذِينَ آمَنُوا أَنْ يَسْتَغْفِرُوا لِلْمُشْ
+traduction: Narrated 'Ali: I heard a man seeking forgiveness for his parents who were idolaters, so I said to him: 'You seek forgiveness for your parents while they are idolaters?' He said: 'Did Ibrahim not seek forgiveness for his father, and he was an idolater?' So I mentioned that to the Prophet (PBUH) (ﷺ) and (the following) was revealed: It is not for the Prophet (PBUH) nor those who believe, that they should seek forgiveness for the idolaters (9:113).
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْخَلِيلِ كُوفِيٌّ، عَنْ عَلِيٍّ، قَالَ: سَمِعْتُ رَجُلًا يَسْتَغْفِرُ لِأَبَوَيْهِ وَهُمَا مُشْرِكَانِ، فَقُلْتُ لَهُ: أَتَسْتَغْفِرُ لِأَبَوَيْكَ وَهُمَا مُشْرِكَانِ ؟ فَقَالَ: أَوَلَيْس
+::ZOR//FICHE_TIRMIDHI_3101::

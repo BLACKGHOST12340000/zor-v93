@@ -1,0 +1,15 @@
+textid: ibnmajah:259
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:259
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ عَاصِمٍ الْعَبَّادَانِيُّ، حَدَّثَنَا بَشِيرُ بْنُ مَيْمُونٍ، قَالَ: سَمِعْتُ أَشْعَثَ بْنَ سَوَّارٍ، عَنْ ابْنِ سِيرِينَ، عَنْحُذَيْفَةَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: لَا تَعَلَّمُوا الْعِلْمَ لِتُبَاهُوا بِهِ الْعُلَمَاءَ، أَوْ لِتُمَارُوا بِهِ السُّفَهَاءَ، أَوْ لِتَصْرِفُوا وُجُوهَ النَّاسِ إِلَيْكُمْ، فَمَنْ فَعَلَ ذَلِكَ فَهُوَ فِي النَّارِ .
+traduction: It was narrated that Hudhaifah said: I heard the Messenger of Allah say: 'Do not acquire knowledge in order to show off before the scholars, or to argue with the foolish, or to attract people's attention, for whoever does that will be in Hell.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ عَاصِمٍ الْعَبَّادَانِيُّ، حَدَّثَنَا بَشِيرُ بْنُ مَيْمُونٍ، قَالَ: سَمِعْتُ أَشْعَثَ بْنَ سَوَّارٍ، عَنْ ابْنِ سِيرِينَ، عَنْحُذَيْفَةَ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: لَا تَعَلَّمُوا الْعِلْمَ لِتُبَاهُوا بِهِ الْعُلَمَاءَ، أَوْ
+::ZOR//FICHE_IBNMAJAH_259::

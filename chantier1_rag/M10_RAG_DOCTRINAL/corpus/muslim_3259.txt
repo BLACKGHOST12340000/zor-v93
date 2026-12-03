@@ -1,0 +1,15 @@
+textid: muslim:3259
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3259
+arabe: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ نُمَيْرٍ، وَأَبُو أُسَامَةَ، ح وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، جَمِيعًا عَنْ عُبَيْدِ اللهِ، بِهَذَا الْإِسْنَادِ، فِي رِوَايَةِ أَبِي بَكْرٍ: فَوْقَ ثَلَاثٍ، وَقَالَ ابْنُ نُمَيْرٍ فِي رِوَايَتِهِ: عَنْ أَبِيهِ: «ثَلَاثَةً إِلَّا وَمَعَهَا ذُو مَحْرَمٍ»
+traduction: This hadith has been narrated on the same authority by Ubaidullah. And in the narration of Abu Bakr (the words are): More than three (days). Ibn Numair narrated on the authority of his father, (and the words are): Three (days) except (when) she has a Mahram with her.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا عَبْدُ اللهِ بْنُ نُمَيْرٍ، وَأَبُو أُسَامَةَ، ح وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، جَمِيعًا عَنْ عُبَيْدِ اللهِ، بِهَذَا الْإِسْنَادِ، فِي رِوَايَةِ أَبِي بَكْرٍ: فَوْقَ ثَلَاثٍ، وَقَالَ ابْنُ نُمَيْرٍ فِي رِوَايَتِهِ: عَنْ أَبِيه
+::ZOR//FICHE_MUSLIM_3259::

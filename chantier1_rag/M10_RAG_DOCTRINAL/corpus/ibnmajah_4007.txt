@@ -1,0 +1,15 @@
+textid: ibnmajah:4007
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4007
+arabe: حَدَّثَنَا عِمْرَانُ بْنُ مُوسَى، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ زَيْدِ بْنِ جَدْعَانَ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَامَ خَطِيبًا، فَكَانَ فِيمَا قَالَ: أَلَا لَا يَمْنَعَنَّ رَجُلًا هَيْبَةُ النَّاسِ أَنْ يَقُولَ بِحَقٍّ إِذَا عَلِمَهُ ، قَالَ: فَبَكَى أَبُو سَعِيدٍ، وَقَالَ: قَدْ وَاللَّهِ رَأَيْنَا أَشْيَاءَ فَهِبْنَا.
+traduction: It was narrated from Abu Sa’eed Al-Khudri that the Messenger of Allah (ﷺ) stood up to deliver a sermon, and one of the things he said was: “Indeed, fear of people should not prevent a man from speaking the truth, if he knows it.” Then Abu Sa'eed wept and said: By Allah, we have seen things that made us scared (and we did not speak up).
+grade: sahih
+chapitre: 38 - Tribulations
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عِمْرَانُ بْنُ مُوسَى، أَنْبَأَنَا حَمَّادُ بْنُ زَيْدٍ، حَدَّثَنَا عَلِيُّ بْنُ زَيْدِ بْنِ جَدْعَانَ، عَنْ أَبِي نَضْرَةَ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَامَ خَطِيبًا، فَكَانَ فِيمَا قَالَ: أَلَا لَا يَمْنَعَنَّ رَجُلًا هَيْبَة
+::ZOR//FICHE_IBNMAJAH_4007::

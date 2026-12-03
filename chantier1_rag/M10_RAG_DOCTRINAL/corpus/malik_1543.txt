@@ -1,0 +1,15 @@
+textid: malik:1543
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1543
+arabe: وَحَدَّثَنِي مَالِكٌ، عَنْ نَافِعٍ، أَنَّ رَجُلاً، وَجَدَ لُقَطَةً فَجَاءَ إِلَى عَبْدِ اللَّهِ بْنِ عُمَرَ فَقَالَ لَهُ إِنِّي وَجَدْتُ لُقَطَةً فَمَاذَا تَرَى فِيهَا فَقَالَ لَهُ عَبْدُ اللَّهِ بْنُ عُمَرَ عَرِّفْهَا ‏.‏ قَالَ قَدْ فَعَلْتُ ‏.‏ قَالَ زِدْ ‏.‏ قَالَ قَدْ فَعَلْتُ ‏.‏ فَقَالَ عَبْدُ اللَّهِ لاَ آمُرُكَ أَنْ تَأْكُلَهَا وَلَوْ شِئْتَ لَمْ تَأْخُذْهَا ‏.‏
+traduction: {'narrator': '', 'text': 'Malik related to me from Nafi that a man found something and went\nto Abdullah ibn Umar and said to him, "I have found something. What do\nyou think I should do about it?" Abdullah ibn Umar said to him,\n"Publicise it!" He said, "I have done so." He said, "Do it again." He\nsaid, "I have done so." Abdullah said, "I do not order you to use it.\nIf you wished, you could have left it."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Judgements
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي مَالِكٌ، عَنْ نَافِعٍ، أَنَّ رَجُلاً، وَجَدَ لُقَطَةً فَجَاءَ إِلَى عَبْدِ اللَّهِ بْنِ عُمَرَ فَقَالَ لَهُ إِنِّي وَجَدْتُ لُقَطَةً فَمَاذَا تَرَى فِيهَا فَقَالَ لَهُ عَبْدُ اللَّهِ بْنُ عُمَرَ عَرِّفْهَا ‏.‏ قَالَ قَدْ فَعَلْتُ ‏.‏ قَالَ زِدْ ‏.‏ قَالَ قَدْ فَعَلْتُ ‏.‏ فَقَالَ عَبْدُ
+::ZOR//FICHE_MALIK_1543::

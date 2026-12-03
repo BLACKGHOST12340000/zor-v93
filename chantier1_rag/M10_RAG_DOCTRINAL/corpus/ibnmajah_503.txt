@@ -1,0 +1,15 @@
+textid: ibnmajah:503
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:503
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ حَجَّاجٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ زَيْنَبَ السَّهْمِيَّةِ، عَنْ عَائِشَةَ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَتَوَضَّأُ، ثُمَّ يُقَبِّلُ وَيُصَلِّي وَلَا يَتَوَضَّأُ، وَرُبَّمَا فَعَلَهُ بِي .
+traduction: It was narrated from 'Aishah: The Messenger of Allah would perform ablution, then he would kiss, then he would perform prayer without performing ablution again. And sometimes he did that with me.
+grade: sahih
+chapitre: 2 - The Book of Purification and its Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، عَنْ حَجَّاجٍ، عَنْ عَمْرِو بْنِ شُعَيْبٍ، عَنْ زَيْنَبَ السَّهْمِيَّةِ، عَنْ عَائِشَةَ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَتَوَضَّأُ، ثُمَّ يُقَبِّلُ وَيُصَلِّي وَلَا يَتَوَضَّأُ، وَرُبَّمَا
+::ZOR//FICHE_IBNMAJAH_503::

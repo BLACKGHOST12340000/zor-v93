@@ -1,0 +1,15 @@
+textid: malik:1657
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1657
+arabe: باب مَا يُنْهَى أَنْ يُنْبَذَ فِيهِ
+traduction: {'narrator': '', 'text': ''}
+grade: Sahih (Muwatta authentique)
+chapitre: Drinks
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: باب مَا يُنْهَى أَنْ يُنْبَذَ فِيهِ
+::ZOR//FICHE_MALIK_1657::

@@ -1,0 +1,15 @@
+textid: nasai:2892
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2892
+arabe: أَخْبَرَنَا عِيسَى بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ: أَخْبَرَنِي يُونُسُ، عَنْ ابْنِ شِهَابٍ، أَنَّ سَالِمَ بْنَ عَبْدِ اللَّهِأَخْبَرَهُ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ: قَالَتْ حَفْصَةُ زَوْجُ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: خَمْسٌ مِنَ الدَّوَابِّ لَا حَرَجَ عَلَى مَنْ قَتَلَهُنَّ: الْعَقْرَبُ، وَالْغُرَابُ، وَالْحِدَأَةُ، وَالْفَأْرَةُ، وَالْكَلْبُ الْعَقُورُ .
+traduction: It was narrated that Ibn Umar said: Hafsha the wife of the Prophet said: 'The Messenger of Allah said: Thee are five animals for which there is no sin on the one who kill them: Scorpions, crows, kites, mice and vicious dogs.'
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عِيسَى بْنُ إِبْرَاهِيمَ، قَالَ: حَدَّثَنَا ابْنُ وَهْبٍ، قَالَ: أَخْبَرَنِي يُونُسُ، عَنْ ابْنِ شِهَابٍ، أَنَّ سَالِمَ بْنَ عَبْدِ اللَّهِأَخْبَرَهُ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، قَالَ: قَالَتْ حَفْصَةُ زَوْجُ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قَالَ رَسُولُ اللَّهِ صَلّ
+::ZOR//FICHE_NASAI_2892::

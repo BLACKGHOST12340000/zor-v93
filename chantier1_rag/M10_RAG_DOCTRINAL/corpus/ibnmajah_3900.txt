@@ -1,0 +1,15 @@
+textid: ibnmajah:3900
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3900
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ رَآنِي فِي الْمَنَامِ، فَقَدْ رَآنِي فِي الْيَقَظَةِ، فَإِنَّ الشَّيْطَانَ لَا يَتَمَثَّلُ عَلَى صُورَتِي .
+traduction: It was narrated from ‘Abdullah that the Prophet (PBUH) (ﷺ) said: “Whoever sees me in a dream, has seen me in reality, for Satan cannot appear in my form.”
+grade: sahih
+chapitre: 37 - Interpretation of Dreams
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْأَحْوَصِ، عَنْ عَبْدِ اللَّهِ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: مَنْ رَآنِي فِي الْمَنَامِ، فَقَدْ رَآنِي فِي الْيَقَظَةِ، فَإِنَّ الشَّيْطَانَ لَا يَتَمَثَّلُ عَلَى صُور
+::ZOR//FICHE_IBNMAJAH_3900::

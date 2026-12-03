@@ -1,0 +1,15 @@
+textid: ibnmajah:2676
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2676
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ الْأَزْهَرِ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ هَمَّامٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: النَّارُ جُبَارٌ، وَالْبِئْرُ جَبَارٌ .
+traduction: It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said: “(The injuries caused by) a fire are without liability, and by falling into a well.”
+grade: sahih
+chapitre: 23 - The Chapter on Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ الْأَزْهَرِ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، عَنْ مَعْمَرٍ، عَنْ هَمَّامٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: النَّارُ جُبَارٌ، وَالْبِئْرُ جَبَارٌ .
+::ZOR//FICHE_IBNMAJAH_2676::

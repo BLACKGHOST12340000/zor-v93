@@ -1,0 +1,15 @@
+textid: nasai:1154
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1154
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا عَبْدُ الْوَهَّابِ، قال: حَدَّثَنَا خَالِدٌ، عَنْ أَبِي قِلَابَةَ، قال: كَانَ مَالِكُ بْنُ الْحُوَيْرِثِيَأْتِينَا فَيَقُولُ: أَلَا أُحَدِّثُكُمْ عَنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَيُصَلِّي فِي غَيْرِ وَقْتِ الصَّلَاةِ فَإِذَا رَفَعَ رَأْسَهُ مِنَ السَّجْدَةِ الثَّانِيَةِ فِي أَوَّلِ الرَّكْعَةِ اسْتَوَى قَاعِدًا ثُمَّ قَامَ فَاعْتَمَدَ عَلَى الْأَرْضِ .
+traduction: It was narrated that Abu Qibalah said: Malik bin Al-Huwairith used to come to us and say: Shall I not tell you about the prayer of the Messenger of Allah (ﷺ)? He was praying at a time other than the time of prayer, and when he raised his head from the second prostration in the first rak'ah, he settled in a seated position, then he stood up, and he supported himself on the ground (while doing so).
+grade: sahih
+chapitre: 12 - The Book of The At-Tatbiq (Clasping One's Hands Together)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قال: حَدَّثَنَا عَبْدُ الْوَهَّابِ، قال: حَدَّثَنَا خَالِدٌ، عَنْ أَبِي قِلَابَةَ، قال: كَانَ مَالِكُ بْنُ الْحُوَيْرِثِيَأْتِينَا فَيَقُولُ: أَلَا أُحَدِّثُكُمْ عَنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَيُصَلِّي فِي غَيْرِ وَقْتِ الصَّلَاة
+::ZOR//FICHE_NASAI_1154::

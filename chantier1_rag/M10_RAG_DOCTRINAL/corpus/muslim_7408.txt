@@ -1,0 +1,15 @@
+textid: muslim:7408
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7408
+arabe: و حَدَّثَنَا أَبُو غَسَّانَ الْمِسْمَعِيُّ حَدَّثَنَا مُعْتَمِرٌ عَنْ أَبِيهِ عَنْ مَعْبَدٍ عَنْ أَنَسٍ قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بُعِثْتُ أَنَا وَالسَّاعَةُ كَهَاتَيْنِ قَالَ وَضَمَّ السَّبَّابَةَ وَالْوُسْطَى
+traduction: Anas reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: I and the Last Hour have been sent like this and (he while doing it) joined the forefinger with the middle finger.
+grade: sahih
+chapitre: 53 - The Book of Tribulations and Portents of the Last Hour
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَا أَبُو غَسَّانَ الْمِسْمَعِيُّ حَدَّثَنَا مُعْتَمِرٌ عَنْ أَبِيهِ عَنْ مَعْبَدٍ عَنْ أَنَسٍ قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بُعِثْتُ أَنَا وَالسَّاعَةُ كَهَاتَيْنِ قَالَ وَضَمَّ السَّبَّابَةَ وَالْوُسْطَى
+::ZOR//FICHE_MUSLIM_7408::

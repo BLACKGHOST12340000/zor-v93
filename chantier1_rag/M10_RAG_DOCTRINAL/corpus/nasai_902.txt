@@ -1,0 +1,15 @@
+textid: nasai:902
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:902
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى قال: حَدَّثَنَا حَجَّاجٌ قال: حَدَّثَنَا حَمَّادٌ، عَنْ ثَابِتٍ وَقَتَادَةَ، وَحُمَيْدٍ، عَنْ أَنَسٍ أَنَّهُ قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي بِنَا إِذْ جَاءَ رَجُلٌ فَدَخَلَ الْمَسْجِدَ وَقَدْ حَفَزَهُ النَّفَسُ فَقَالَ: اللَّهُ أَكْبَرُ، الْحَمْدُ لِلَّهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ فَلَمَّا قَضَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ صَلَاتَهُ قَالَ: أَيُّكُمُ الَّذِي تَكَلَّمَ بِكَلِمَاتٍ
+traduction: It was narrated that Anas said: The Messenger of Allah (ﷺ) was leading us in prayer when a man came and entered the masjid, and he was out of breath. He said: 'Allahu Akbar, al-hamdulillahi hamdan kathiran tayiban mubarakan fih. (Allah is Most Great, praise be to Allah, much good and blessed praise.)' When the Messenger of Allah (ﷺ) had finished his prayer he said: 'Which of you is the one who spoke these words?' The people kept quiet. He said: 'He did not say anything bad.' The man said: 'I did
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى قال: حَدَّثَنَا حَجَّاجٌ قال: حَدَّثَنَا حَمَّادٌ، عَنْ ثَابِتٍ وَقَتَادَةَ، وَحُمَيْدٍ، عَنْ أَنَسٍ أَنَّهُ قَالَ: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُصَلِّي بِنَا إِذْ جَاءَ رَجُلٌ فَدَخَلَ الْمَسْجِدَ وَقَدْ حَفَزَهُ النَّفَسُ فَقَالَ: 
+::ZOR//FICHE_NASAI_902::

@@ -1,0 +1,15 @@
+textid: muslim:503
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:503
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ، حَدَّثَنَا وَكِيعٌ، وَيُونُسُ بْنُ بُكَيْرٍ، قَالَا: حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: لَمَّا نَزَلَتْ {وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ} [الشعراء: 214] قَامَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَلَى الصَّفَا، فَقَالَ: «يَا فَاطِمَةُ بِنْتَ مُحَمَّدٍ، يَا صَفِيَّةُ بِنْتَ عَبْدِ الْمُطَّلِبِ، يَا بَنِي عَبْدِ الْمُطَّلِبِ، لَا أَمْلِكُ لَكُمْ مِنَ اللهِ شَيْئًا، سَلُونِي مِنْ مَالِي مَا ش
+traduction: It is narrated on the authority of 'A'isha that when this verse was revealed: And warn thy nearest kindred, the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) stood up on Safa' and said: O Fatima, daughter of Muhammad. O Safiya, daughter of 'Abd al-Muttalib, O sons of 'Abd al-Muttalib. I have nothing which can avail you against Allah; you may ask me what you want of my worldly belongings.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ، حَدَّثَنَا وَكِيعٌ، وَيُونُسُ بْنُ بُكَيْرٍ، قَالَا: حَدَّثَنَا هِشَامُ بْنُ عُرْوَةَ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: لَمَّا نَزَلَتْ {وَأَنْذِرْ عَشِيرَتَكَ الْأَقْرَبِينَ} [الشعراء: 214] قَامَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّ
+::ZOR//FICHE_MUSLIM_503::

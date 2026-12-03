@@ -1,0 +1,15 @@
+textid: muslim:6445
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6445
+arabe: حَدَّثَنِي هَارُونُ بْنُ عَبْدِ اللهِ، حَدَّثَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنِي سَيِّدُ بَنِي تَمِيمٍ مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ أَبِي يَعْقُوبَ الضَّبِّيُّ، بِهَذَا الْإِسْنَادِ مِثْلَهُ. وَقَالَ وَجُهَيْنَةُ وَلَمْ يَقُلْ أَحْسِبُ
+traduction: This hadith has been narrated on the authority of Abu Ya'qub Dabbi with the same chain of transmitters but with a slight variation of wording.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي هَارُونُ بْنُ عَبْدِ اللهِ، حَدَّثَنَا عَبْدُ الصَّمَدِ، حَدَّثَنَا شُعْبَةُ، حَدَّثَنِي سَيِّدُ بَنِي تَمِيمٍ مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ أَبِي يَعْقُوبَ الضَّبِّيُّ، بِهَذَا الْإِسْنَادِ مِثْلَهُ. وَقَالَ وَجُهَيْنَةُ وَلَمْ يَقُلْ أَحْسِبُ
+::ZOR//FICHE_MUSLIM_6445::

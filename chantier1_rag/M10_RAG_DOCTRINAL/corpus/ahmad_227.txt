@@ -1,0 +1,15 @@
+textid: ahmad:227
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:227
+arabe: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا سُفْيَانُ، عَنِ الْأَعْمَشِ، عَنْ شَقِيقِ بْنِ سَلَمَةَ، عَنْ سَلْمَانَ بْنِ رَبِيعَةَ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ قَسَمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قِسْمَةً فَقُلْتُ يَا رَسُولَ اللَّهِ لَغَيْرُ هَؤُلَاءِ أَحَقُّ مِنْهُمْ فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِنَّهُمْ خَيَّرُونِي بَيْنَ أَنْ يَسْأَلُونِي بِالْفُحْشِ أَوْ يُبَخِّلُونِي فَلَسْتُ بِبَاخِلٍ‏.‏
+traduction: {'narrator': "It was narrated that 'Umar bin al-\xadKhattab (رضي الله عنه) said:", 'text': 'The Messenger of Allah (ﷺ) shared out (some wealth) and I said, "By Allah, O Messenger of Allah, others deserved to have it more than these people." He said: "They gave me the choice of having them ask importunately or regard me as a miser, and I am not a\nmiser."'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَنْبَأَنَا سُفْيَانُ، عَنِ الْأَعْمَشِ، عَنْ شَقِيقِ بْنِ سَلَمَةَ، عَنْ سَلْمَانَ بْنِ رَبِيعَةَ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ قَالَ قَسَمَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قِسْمَةً فَقُلْتُ يَا رَسُولَ اللَّهِ لَغَيْرُ هَؤُلَاءِ أَحَقُّ مِنْهُ
+::ZOR//FICHE_AHMAD_227::

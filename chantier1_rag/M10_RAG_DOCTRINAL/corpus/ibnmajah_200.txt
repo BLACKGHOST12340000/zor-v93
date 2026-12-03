@@ -1,0 +1,15 @@
+textid: ibnmajah:200
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:200
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِسْمَاعِيل، عَنْ مُجَالِدٍ، عَنْ أَبِي الْوَدَّاكِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ اللَّهَ لَيَضْحَكُ إِلَى ثَلَاثَةٍ لِلصَّفِّ فِي الصَّلَاةِ، وَلِلرَّجُلِ يُصَلِّي فِي جَوْفِ اللَّيْلِ، وَلِلرَّجُلِ يُقَاتِلُ أُرَاهُ قَالَ: خَلْفَ الْكَتِيبَةِ .
+traduction: It was narrated that Abu Sa'eed Al-Khudri said: The Messenger of Allah said: 'Allah smiles at three things: a row in the prayer, a man who prays in the depths of the night, and a man who fights' I think he said, 'behind the battalion.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ مُحَمَّدُ بْنُ الْعَلَاءِ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِسْمَاعِيل، عَنْ مُجَالِدٍ، عَنْ أَبِي الْوَدَّاكِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ اللَّهَ لَيَضْحَكُ إِلَى ثَلَاثَةٍ لِلصَّفِّ فِي الصَّلَاةِ،
+::ZOR//FICHE_IBNMAJAH_200::

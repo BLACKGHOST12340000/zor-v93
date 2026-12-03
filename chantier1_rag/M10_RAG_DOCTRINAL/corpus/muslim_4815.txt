@@ -1,0 +1,15 @@
+textid: muslim:4815
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4815
+arabe: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرٍو يَعْنِي ابْنَ مُرَّةَ، حَدَّثَنِي عَبْدُ اللهِ بْنُ أَبِي أَوْفَى، قَالَ: «كَانَ أَصْحَابُ الشَّجَرَةِ أَلْفًا وَثَلَاثَ مِائَةٍ، وَكَانَتْ أَسْلَمُ ثُمْنَ الْمُهَاجِرِينَ
+traduction: It has been narrated on the authority of 'Abdullah b. Abu Aufa who said: The Companions of the Tree (i e. those who swore fealty under the tree) were one thousand and three hundred, and the people of Aslam tribe were one-eighth of the Muhajirs.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عُبَيْدُ اللهِ بْنُ مُعَاذٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا شُعْبَةُ، عَنْ عَمْرٍو يَعْنِي ابْنَ مُرَّةَ، حَدَّثَنِي عَبْدُ اللهِ بْنُ أَبِي أَوْفَى، قَالَ: «كَانَ أَصْحَابُ الشَّجَرَةِ أَلْفًا وَثَلَاثَ مِائَةٍ، وَكَانَتْ أَسْلَمُ ثُمْنَ الْمُهَاجِرِينَ
+::ZOR//FICHE_MUSLIM_4815::

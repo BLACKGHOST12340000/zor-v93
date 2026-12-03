@@ -1,0 +1,15 @@
+textid: tirmidhi:2934
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2934
+arabe: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا مُعَلَّى بْنُ مَنْصُورٍ، حَدَّثَنَا مُحَمَّدُ بْنُ دِينَارٍ، عَنْ سَعْدِ بْنِ أَوْسٍ، عَنْ مِصْدَعٍ أَبِي يَحْيَى، عَنِ ابْنِ عَبَّاسٍ، عَنْ أُبَيِّ بْنِ كَعْبٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قَرَأَ فِي عَيْنٍ حَمِئَةٍ سورة الكهف آية 86 ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ غَرِيبٌ، لَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ، وَالصَّحِيحُ مَا رُوِيَ عَنِ ابْنِ عَبَّاسٍ قِرَاءَتُهُ وَيُرْوَى أَنَّ ابْنَ عَبَّاسٍ، وَعَمْرَو بْنَ الْعَاص
+traduction: Narrated Ibn 'Abbas: from Ubay bin Ka'b that the Prophet (PBUH) (ﷺ) recited: Fi 'Ainin Hami'ah (18:86)
+grade: sahih
+chapitre: 47 - Chapter on Recitation
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، حَدَّثَنَا مُعَلَّى بْنُ مَنْصُورٍ، حَدَّثَنَا مُحَمَّدُ بْنُ دِينَارٍ، عَنْ سَعْدِ بْنِ أَوْسٍ، عَنْ مِصْدَعٍ أَبِي يَحْيَى، عَنِ ابْنِ عَبَّاسٍ، عَنْ أُبَيِّ بْنِ كَعْبٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: قَرَأَ فِي عَيْنٍ حَمِئَةٍ سورة الكهف آية 86
+::ZOR//FICHE_TIRMIDHI_2934::

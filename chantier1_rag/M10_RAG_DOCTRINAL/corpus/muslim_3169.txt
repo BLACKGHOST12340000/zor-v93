@@ -1,0 +1,15 @@
+textid: muslim:3169
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3169
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ، قَالَا: حَدَّثَنَا عَبْدُ اللهِ بْنُ نُمَيْرٍ، حَدَّثَنَا هِشَامٌ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: «نُزُولُ الْأَبْطَحِ لَيْسَ بِسُنَّةٍ، إِنَّمَا نَزَلَهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، لِأَنَّهُ كَانَ أَسْمَحَ لِخُرُوجِهِ إِذَا خَرَجَ»
+traduction: A'isha (Allah be pleased with her) reported.: Halt at al-Abtah is not the Sunnah. Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) halted there simply because it was easier for him to depart from there, when he left.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، وَأَبُو كُرَيْبٍ، قَالَا: حَدَّثَنَا عَبْدُ اللهِ بْنُ نُمَيْرٍ، حَدَّثَنَا هِشَامٌ، عَنْ أَبِيهِ، عَنْ عَائِشَةَ، قَالَتْ: «نُزُولُ الْأَبْطَحِ لَيْسَ بِسُنَّةٍ، إِنَّمَا نَزَلَهُ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، لِأَنَّهُ كَانَ أَسْمَحَ لِ
+::ZOR//FICHE_MUSLIM_3169::

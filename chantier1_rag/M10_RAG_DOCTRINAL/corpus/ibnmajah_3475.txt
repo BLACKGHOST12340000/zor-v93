@@ -1,0 +1,15 @@
+textid: ibnmajah:3475
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3475
+arabe: حَدَّثَنَا أَبُو سَلَمَةَ يَحْيَى بْنُ خَلَفٍ، حَدَّثَنَا عَبْدُ الْأَعْلَى، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ الْحَسَنِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الْحُمَّى كِيرٌ مِنْ كِيرِ جَهَنَّمَ، فَنَحُّوهَا عَنْكُمْ بِالْمَاءِ الْبَارِدِ .
+traduction: It was narrated from Abu Hurairah that the Messenger of Allah (ﷺ) said: “Fever is one of the bellows of Hell, so avert it from yourselves with cold water.”
+grade: sahih
+chapitre: 33 - The Chapter on Medicine
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو سَلَمَةَ يَحْيَى بْنُ خَلَفٍ، حَدَّثَنَا عَبْدُ الْأَعْلَى، عَنْ سَعِيدٍ، عَنْ قَتَادَةَ، عَنْ الْحَسَنِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الْحُمَّى كِيرٌ مِنْ كِيرِ جَهَنَّمَ، فَنَحُّوهَا عَنْكُمْ بِالْمَاءِ الْبَارِدِ .
+::ZOR//FICHE_IBNMAJAH_3475::

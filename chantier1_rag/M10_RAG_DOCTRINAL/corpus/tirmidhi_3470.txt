@@ -1,0 +1,15 @@
+textid: tirmidhi:3470
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3470
+arabe: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى الْكُوفِيُّ، حَدَّثَنَا دَاوُدُ بْنُ الزِّبْرِقَانِ، عَنْ مَطَرٍ الْوَرَّاقِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ذَاتَ يَوْمٍ لِأَصْحَابِهِ: قُولُوا: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ مِائَةَ مَرَّةٍ، مَنْ قَالَهَا مَرَّةً كُتِبَتْ لَهُ عَشْرًا، وَمَنْ قَالَهَا عَشْرًا كُتِبَتْ لَهُ مِائَةً، وَمَنْ قَالَهَا مِائَةً كُتِبَتْ لَهُ أَلْفًا، وَمَنْ زَادَ زَادَهُ اللَّهُ، وَمَنِ اسْتَغْفَرَ اللَّهَ غَفَرَ لَه
+traduction: Ibn `Umar narrated that one day, : The Messenger of Allah (ﷺ) said to his Companions: “Say ‘Glory is to Allah and with His Praise (Subḥān Allāh, wa biḥamdih)’ a hundred times. Whoever says [it] one time, it is written for him ten, and whoever says it ten (times), it is written for him a hundred, and whoever says it a hundred (times), it is written for him a thousand, and whoever increases, Allah will increase for him, and whoever seeks Allah’s forgiveness, [Allah] will forgive him.”
+grade: sahih
+chapitre: 49 - Chapter on Supplication
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْمَاعِيل بْنُ مُوسَى الْكُوفِيُّ، حَدَّثَنَا دَاوُدُ بْنُ الزِّبْرِقَانِ، عَنْ مَطَرٍ الْوَرَّاقِ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ذَاتَ يَوْمٍ لِأَصْحَابِهِ: قُولُوا: سُبْحَانَ اللَّهِ وَبِحَمْدِهِ مِائَةَ مَرَّةٍ، مَنْ ق
+::ZOR//FICHE_TIRMIDHI_3470::

@@ -1,0 +1,15 @@
+textid: tirmidhi:220
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:220
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ سُلَيْمَانَ النَّاجِيِّ الْبَصْرِيِّ، عَنْ أَبِي الْمُتَوَكِّلِ، عَنْ أَبِي سَعِيدٍ، قَالَ: جَاءَ رَجُلٌ وَقَدْ صَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: أَيُّكُمْ يَتَّجِرُ عَلَى هَذَا ، فَقَامَ رَجُلٌ فَصَلَّى مَعَهُ. قَالَ: وَفِي الْبَاب عَنْ أَبِي أُمَامَةَ، وَأَبِي مُوسَى، وَالْحَكَمِ بْنِ عُمَيْرٍ، قَالَ أَبُو عِيسَى: وَحَدِيثُ أَبِي سَعِيدٍ حَدِيثٌ حَسَنٌ، وَهُوَ قَوْلُ غَيْرِ وَاحِد
+traduction: A man came when Allah's Messenger had already prayed, so he said: 'Which of you will give some reward to this person?' So a man stood to pray with him.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا عَبْدَةُ، عَنْ سَعِيدِ بْنِ أَبِي عَرُوبَةَ، عَنْ سُلَيْمَانَ النَّاجِيِّ الْبَصْرِيِّ، عَنْ أَبِي الْمُتَوَكِّلِ، عَنْ أَبِي سَعِيدٍ، قَالَ: جَاءَ رَجُلٌ وَقَدْ صَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: أَيُّكُمْ يَتَّجِرُ عَلَى هَذَا ، فَقَا
+::ZOR//FICHE_TIRMIDHI_220::

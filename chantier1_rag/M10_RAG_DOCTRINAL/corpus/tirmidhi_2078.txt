@@ -1,0 +1,15 @@
+textid: tirmidhi:2078
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2078
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنِي أَبِي، عَنْ قَتَادَةَ، عَنْ أَبِي عَبْدِ اللَّهِ، عَنْ زَيْدِ بْنِ أَرْقَمَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَنْعَتُ الزَّيْتَ وَالْوَرْسَ مِنْ ذَاتِ الْجَنْبِ ، قَالَ قَتَادَةُ: وَيَلُدُّهُ مِنَ الْجَانِبِ الَّذِي يَشْتَكِيهِ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ، وَأَبُو عَبْدِ اللَّهِ اسْمُهُ مَيْمُونٌ هُوَ شَيْخٌ بَصْرِيٌّ.
+traduction: Qatadah narrated from Abu 'Abdullah that Zaid bin Arqam said: The Prophet (PBUH) (S.A.W) would acclaim oil and Wars for (the treatment of) pleurisy. Qatadah said: And it is put in the mouth on the side which he is suffering.
+grade: sahih
+chapitre: 29 - Chapter on Medicine
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ، حَدَّثَنَا مُعَاذُ بْنُ هِشَامٍ، حَدَّثَنِي أَبِي، عَنْ قَتَادَةَ، عَنْ أَبِي عَبْدِ اللَّهِ، عَنْ زَيْدِ بْنِ أَرْقَمَ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَنْعَتُ الزَّيْتَ وَالْوَرْسَ مِنْ ذَاتِ الْجَنْبِ ، قَالَ قَتَادَةُ: وَيَلُدُّهُ مِنَ
+::ZOR//FICHE_TIRMIDHI_2078::

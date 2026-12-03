@@ -1,0 +1,15 @@
+textid: muslim:6320
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6320
+arabe: وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا بِشْرٌ يَعْنِي ابْنَ السَّرِيِّ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: دَخَلْتُ الْجَنَّةَ فَسَمِعْتُ خَشْفَةً، فَقُلْتُ: مَنْ هَذَا؟ قَالُوا: هَذِهِ الْغُمَيْصَاءُ بِنْتُ مِلْحَانَ أُمُّ أَنَسِ بْنِ مَالِكٍ
+traduction: Anas reported that Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: I entered Paradise and heard the noise of steps. I said: Who is it? They said: She is Ghumaisa, daughter of Milhan, the mother of Anas b. Malik.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا بِشْرٌ يَعْنِي ابْنَ السَّرِيِّ، حَدَّثَنَا حَمَّادُ بْنُ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: دَخَلْتُ الْجَنَّةَ فَسَمِعْتُ خَشْفَةً، فَقُلْتُ: مَنْ هَذَا؟ قَالُوا: هَذِهِ الْغُمَيْصَاءُ بِنْتُ مِلْ
+::ZOR//FICHE_MUSLIM_6320::

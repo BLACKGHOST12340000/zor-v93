@@ -1,0 +1,15 @@
+textid: nasai:5026
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5026
+arabe: أَخْبَرَنَا عَمْرُو بْنُ يَحْيَى بْنِ الْحَارِثِ، قَالَ: حَدَّثَنَا الْمُعَافَى، قَالَ: حَدَّثَنَا زُهَيْرٌ، قَالَ: حَدَّثَنَا مَنْصُورُ بْنُ الْمُعْتَمِرِ، عَنْ أَبِي وَائِلٍ، قَالَ: قَالَ عَبْدُ اللَّهِ: ثَلَاثٌ مَنْ كُنَّ فِيهِ فَهُوَ مُنَافِقٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا اؤْتُمِنَ خَانَ، وَإِذَا وَعَدَ أَخْلَفَ، فَمَنْ كَانَتْ فِيهِ وَاحِدَةٌ مِنْهُنَّ لَمْ تَزَلْ فِيهِ خَصْلَةٌ مِنَ النِّفَاقِ حَتَّى يَتْرُكَهَا .
+traduction: It was narrated that Abu Wa'il said: Abdullah said: 'There are three (traits), whoever has them is a hypocrite: When he speaks, he lies; when he is entrusted with something, he betrays that trust; and when he makes a promise, he breaks it. Whoever has one of these (traits) then a trait of hypocrisy has not ceased in him, until he leaves it.' (Sahih Mawquf)
+grade: sahih
+chapitre: 48 - The Book Of Faith and its Signs
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ يَحْيَى بْنِ الْحَارِثِ، قَالَ: حَدَّثَنَا الْمُعَافَى، قَالَ: حَدَّثَنَا زُهَيْرٌ، قَالَ: حَدَّثَنَا مَنْصُورُ بْنُ الْمُعْتَمِرِ، عَنْ أَبِي وَائِلٍ، قَالَ: قَالَ عَبْدُ اللَّهِ: ثَلَاثٌ مَنْ كُنَّ فِيهِ فَهُوَ مُنَافِقٌ: إِذَا حَدَّثَ كَذَبَ، وَإِذَا اؤْتُمِنَ خَانَ، وَإِ
+::ZOR//FICHE_NASAI_5026::

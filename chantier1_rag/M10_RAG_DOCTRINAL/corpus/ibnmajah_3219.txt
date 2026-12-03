@@ -1,0 +1,15 @@
+textid: ibnmajah:3219
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3219
+arabe: حَدَّثَنَا أَبُو بِشْرٍ بَكْرُ بْنُ خَلَفٍ،  وَنَصْرُ بْنُ عَلِيٍّ، قَالَا: حَدَّثَنَا زَكَرِيَّا بْنُ يَحْيَى بْنِ عُمَارَةَ، حَدَّثَنَا أَبُو الْعَوَّامِ، عَنْأَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ سَلْمَانَ، قَالَ: سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الْجَرَادِ، فَقَالَ: أَكْثَرُ جُنُودِ اللَّهِ لَا آكُلُهُ، وَلَا أُحَرِّمُهُ .
+traduction: It was narrated that Salman said: “The Messenger of Allah (ﷺ) was asked about locusts. He said: ‘(They are) the most numerous troop of Allah. I neither eat them nor forbid them.’”
+grade: sahih
+chapitre: 30 - The Chapter on Hunting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بِشْرٍ بَكْرُ بْنُ خَلَفٍ،  وَنَصْرُ بْنُ عَلِيٍّ، قَالَا: حَدَّثَنَا زَكَرِيَّا بْنُ يَحْيَى بْنِ عُمَارَةَ، حَدَّثَنَا أَبُو الْعَوَّامِ، عَنْأَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ سَلْمَانَ، قَالَ: سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ الْجَرَادِ، فَقَالَ: أَك
+::ZOR//FICHE_IBNMAJAH_3219::

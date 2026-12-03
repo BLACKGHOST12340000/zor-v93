@@ -1,0 +1,15 @@
+textid: muslim:6047
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6047
+arabe: وحَدَّثَنِيهِ حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ بِهَذَا الْإِسْنَادِ نَحْوَ، حَدِيثِ مَالِكٍ
+traduction: This hadith has been narrated on the authority of Ibn Shibab through another chain of transmitters.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ حَرْمَلَةُ بْنُ يَحْيَى، أَخْبَرَنَا ابْنُ وَهْبٍ، أَخْبَرَنِي يُونُسُ، عَنِ ابْنِ شِهَابٍ بِهَذَا الْإِسْنَادِ نَحْوَ، حَدِيثِ مَالِكٍ
+::ZOR//FICHE_MUSLIM_6047::

@@ -1,0 +1,15 @@
+textid: muslim:2855
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2855
+arabe: حَدَّثَنِي أَبُو كَامِلٍ الْجَحْدَرِيُّ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ عُثْمَانَ بْنِ عَبْدِ اللهِ بْنِ مَوْهَبٍ، عَنْ عَبْدِ اللهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ رَضِيَ اللهُ عَنْهُ، قَالَ: خَرَجَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَاجًّا، وَخَرَجْنَا مَعَهُ، قَالَ: فَصَرَفَ مِنْ أَصْحَابِهِ فِيهِمْ أَبُو قَتَادَةَ، فَقَالَ: «خُذُوا سَاحِلَ الْبَحْرِ حَتَّى تَلْقَوْنِي» قَالَ: فَأَخَذُوا سَاحِلَ الْبَحْرِ، فَلَمَّا انْصَرَفُوا قِبَلَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلّ
+traduction: Abdullah b. Abu Qatada reported on the authority of his father (Allah be pleased with him): The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) set out for Pilgrimage and we also set out along with him. He (Abu Qatada) said: There proceeded on some of his Companions and Abu Qatada was (one of them). He (the Prophet (PBUH)) said: You proceed along the coastline till you meet me. He (Abu Qatada) said: So they proceeded ahead of the Prophet (PBUH) of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ), all of them 
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَبُو كَامِلٍ الْجَحْدَرِيُّ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ عُثْمَانَ بْنِ عَبْدِ اللهِ بْنِ مَوْهَبٍ، عَنْ عَبْدِ اللهِ بْنِ أَبِي قَتَادَةَ، عَنْ أَبِيهِ رَضِيَ اللهُ عَنْهُ، قَالَ: خَرَجَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَاجًّا، وَخَرَجْنَا مَعَهُ، قَالَ: فَصَرَفَ مِنْ
+::ZOR//FICHE_MUSLIM_2855::

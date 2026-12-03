@@ -1,0 +1,15 @@
+textid: nasai:677
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:677
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ قُدَامَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مِسْعَرٍ، عَنْ مُجَمِّعٍ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلٍ، قال: سَمِعْتُ مُعَاوِيَةَ رَضِيَ اللَّهُ عَنْهُ، يَقُولُ: سَمِعْتُ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَسَمِعَ الْمُؤَذِّنَ، فَقَالَ مِثْلَ مَا قَالَ.
+traduction: It was narrated that Abu Umamah bin Sahl said: I heard Mu'awiyah say: 'I heard the Messenger of Allah (ﷺ), when he heard the Mu'adhdhin, repeating what he said.'
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ قُدَامَةَ، حَدَّثَنَا جَرِيرٌ، عَنْ مِسْعَرٍ، عَنْ مُجَمِّعٍ، عَنْ أَبِي أُمَامَةَ بْنِ سَهْلٍ، قال: سَمِعْتُ مُعَاوِيَةَ رَضِيَ اللَّهُ عَنْهُ، يَقُولُ: سَمِعْتُ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَسَمِعَ الْمُؤَذِّنَ، فَقَالَ مِثْلَ مَا قَالَ.
+::ZOR//FICHE_NASAI_677::

@@ -1,0 +1,15 @@
+textid: malik:574
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:574
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم كَانَتْ تَقُولُ كَسْرُ عَظْمِ الْمُسْلِمِ مَيْتًا كَكَسْرِهِ وَهُوَ حَىٌّ ‏.‏ تَعْنِي فِي الإِثْمِ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard that A\'isha, the\nwife of the Prophet, may Allah bless him and grant him peace, used to\nsay, "Breaking the bone of a muslim when he is dead is like breaking\nit when he is alive."  She meant if done in wrong action.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Burials
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَائِشَةَ، زَوْجَ النَّبِيِّ صلى الله عليه وسلم كَانَتْ تَقُولُ كَسْرُ عَظْمِ الْمُسْلِمِ مَيْتًا كَكَسْرِهِ وَهُوَ حَىٌّ ‏.‏ تَعْنِي فِي الإِثْمِ ‏.‏
+::ZOR//FICHE_MALIK_574::

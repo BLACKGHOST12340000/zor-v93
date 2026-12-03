@@ -1,0 +1,15 @@
+textid: ahmad:524
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:524
+arabe: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي أَبِي وَأَبُو خَيْثَمَةَ قَالَا حَدَّثَنَا مُعَاوِيَةُ بْنُ عَمْرٍو، حَدَّثَنَا زَائِدَةُ، عَنْ عَاصِمٍ، عَنْ شَقِيقٍ، قَالَ لَقِيَ عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ الْوَلِيدَ بْنَ عُقْبَةَ فَقَالَ لَهُ الْوَلِيدُ مَا لِي أَرَاكَ قَدْ جَفَوْتَ أَمِيرَ الْمُؤْمِنِينَ عُثْمَانَ رَضِيَ اللَّهُ عَنْهُ قَالَ عَبْدُ الرَّحْمَنِ أَبْلِغْهُ فَذَكَرَ الْحَدِيثَ وَأَمَّا قَوْلُهُ إِنِّي تَخَلَّفْتُ يَوْمَ بَدْرٍ فَإِنِّي كُنْتُ أُمَرِّضُ رُقَيَّةَ بِنْتَ رَسُولِ اللَّهِ 
+traduction: {'narrator': 'It was narrated that Shaqeeq said:', 'text': '`Abdur-Rahman bin ‘Awf met al-Waleed bin `Uqbah Al-Waleed said to him: Why do I see you keeping away from Ameer al-Mu`mineen `Uthman (رضي الله عنه)? `AbdurRahman said to him. Tell him that I did not flee on the day of `Ainain - ` Asim said: The day of Uhud - and I did not stay behind on the day of Badr, and I did not turn away from the way of ‘Umar (رضي الله عنه). So he went and told that to `Uthman (رضي الله عنه), who said: As for his 
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَبْد اللَّهِ، حَدَّثَنِي أَبِي وَأَبُو خَيْثَمَةَ قَالَا حَدَّثَنَا مُعَاوِيَةُ بْنُ عَمْرٍو، حَدَّثَنَا زَائِدَةُ، عَنْ عَاصِمٍ، عَنْ شَقِيقٍ، قَالَ لَقِيَ عَبْدُ الرَّحْمَنِ بْنُ عَوْفٍ الْوَلِيدَ بْنَ عُقْبَةَ فَقَالَ لَهُ الْوَلِيدُ مَا لِي أَرَاكَ قَدْ جَفَوْتَ أَمِيرَ الْمُؤْمِنِين
+::ZOR//FICHE_AHMAD_524::

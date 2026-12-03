@@ -1,0 +1,15 @@
+textid: ahmad:167
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:167
+arabe: حَدَّثَنَا سَفْيَانُ، عَنْ ابْنِ أَبِي يَزِيدٍ، عَنْ أَبِيهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الْوَلَدُ لِلْفِرَاشِ‏.‏
+traduction: {'narrator': 'It was narrated from ‘Umar bin al Khattab رضي الله عنه  that the Messenger of Allah ﷺ said:', 'text': '`The child belongs to the (husband or master of the) woman.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا سَفْيَانُ، عَنْ ابْنِ أَبِي يَزِيدٍ، عَنْ أَبِيهِ، عَنْ عُمَرَ بْنِ الْخَطَّابِ، رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ الْوَلَدُ لِلْفِرَاشِ‏.‏
+::ZOR//FICHE_AHMAD_167::

@@ -1,0 +1,15 @@
+textid: malik:963
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:963
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ لاَ تُرْمَى الْجِمَارُ فِي الأَيَّامِ الثَّلاَثَةِ حَتَّى تَزُولَ الشَّمْسُ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Abdullah ibn Umar\nused to say, "The jamras should not be stoned during the three days\nuntil after the sun has passed the meridian."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Hajj
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ نَافِعٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ، كَانَ يَقُولُ لاَ تُرْمَى الْجِمَارُ فِي الأَيَّامِ الثَّلاَثَةِ حَتَّى تَزُولَ الشَّمْسُ ‏.‏
+::ZOR//FICHE_MALIK_963::

@@ -1,0 +1,15 @@
+textid: malik:79
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:79
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، كَانَ يَرْعُفُ فَيَخْرُجُ فَيَغْسِلُ الدَّمَ عَنْهُ ثُمَّ يَرْجِعُ فَيَبْنِي عَلَى مَا قَدْ صَلَّى ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Nafi that Abdullah ibn Abbas\nused to have nose-bleeds and would leave to wash off the blood. He\nwould then return and complete his prayer.'}
+grade: Sahih (Muwatta authentique)
+chapitre: Purity
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ أَنَّ عَبْدَ اللَّهِ بْنَ عَبَّاسٍ، كَانَ يَرْعُفُ فَيَخْرُجُ فَيَغْسِلُ الدَّمَ عَنْهُ ثُمَّ يَرْجِعُ فَيَبْنِي عَلَى مَا قَدْ صَلَّى ‏.‏
+::ZOR//FICHE_MALIK_79::

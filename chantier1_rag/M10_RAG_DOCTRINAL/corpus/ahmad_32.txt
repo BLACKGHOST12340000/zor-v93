@@ -1,0 +1,15 @@
+textid: ahmad:32
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:32
+arabe: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَخْبَرَنَا صَدَقَةُ بْنُ مُوسَى، عَنْ فَرْقَدٍ السَّبَخِيِّ، عَنْ مُرَّةَ الطَّيِّبِ، عَنْ أَبِي بَكْرٍ الصِّدِّيقِ، رَضِيَ اللَّهُ عَنْهُ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا يَدْخُلُ الْجَنَّةَ خَبٌّ وَلَا بَخِيلٌ وَلَا مَنَّانٌ وَلَا سَيِّئُ الْمَلَكَةِ وَأَوَّلُ مَنْ يَدْخُلُ الْجَنَّةَ الْمَمْلُوكُ إِذَا أَطَاعَ اللَّهَ وَأَطَاعَ سَيِّدَهُ‏.‏
+traduction: {'narrator': 'It was narrated from Farqad as-Sabakhi from Murrah at-Tayyib from Abu Bakr as-Siddeeq that the Prophet (ﷺ)said:', 'text': '“No one will enter Paradise who is treacherous, miserly, reminds people of his favours or mistreats his slaves. The first to enter Paradise will be the slave, if he obeys Allah and obeys his master.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Abu Bakr as-Siddiq (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، أَخْبَرَنَا صَدَقَةُ بْنُ مُوسَى، عَنْ فَرْقَدٍ السَّبَخِيِّ، عَنْ مُرَّةَ الطَّيِّبِ، عَنْ أَبِي بَكْرٍ الصِّدِّيقِ، رَضِيَ اللَّهُ عَنْهُ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا يَدْخُلُ الْجَنَّةَ خَبٌّ وَلَا بَخِيلٌ وَلَا مَنَّانٌ وَلَا سَيِّ
+::ZOR//FICHE_AHMAD_32::

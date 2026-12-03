@@ -1,0 +1,15 @@
+textid: ahmad:1051
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1051
+arabe: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي هَاشِمِ بْنِ كَثِيرٍ، عَنْ قَيْسٍ الْخَارِفِيِّ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ قَالَ سَبَقَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَصَلَّى أَبُو بَكْرٍ وَثَلَّثَ عُمَرُ ثُمَّ خَبَطَتْنَا فِتْنَةٌ فَهُوَ مَا شَاءَ اللَّهُ‏.‏
+traduction: {'narrator': 'It was narrated that ‘Ali (رضي الله عنه) said:', 'text': 'The Messenger of Allah (ﷺ) came first, Abu Bakr came second and `Umar came third. Then we got involved in turmoil, and it is up to Allah to judge.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي هَاشِمِ بْنِ كَثِيرٍ، عَنْ قَيْسٍ الْخَارِفِيِّ، عَنْ عَلِيٍّ، رَضِيَ اللَّهُ عَنْهُ قَالَ سَبَقَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَصَلَّى أَبُو بَكْرٍ وَثَلَّثَ عُمَرُ ثُمَّ خَبَطَتْنَا فِتْنَةٌ فَهُوَ مَا شَاءَ اللَّهُ‏.‏
+::ZOR//FICHE_AHMAD_1051::

@@ -1,0 +1,15 @@
+textid: malik:612
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:612
+arabe: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ قَرَأَ كِتَابَ عُمَرَ بْنِ الْخَطَّابِ فِي الصَّدَقَةِ قَالَ فَوَجَدْتُ فِيهِ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ كِتَابُ الصَّدَقَةِ فِي أَرْبَعٍ وَعِشْرِينَ مِنَ الإِبِلِ فَدُونَهَا الْغَنَمُ فِي كُلِّ خَمْسٍ شَاةٌ وَفِيمَا فَوْقَ ذَلِكَ إِلَى خَمْسٍ وَثَلاَثِينَ ابْنَةُ مَخَاضٍ فَإِنْ لَمْ تَكُنِ ابْنَةُ مَخَاضٍ فَابْنُ لَبُونٍ ذَكَرٌ وَفِيمَا فَوْقَ ذَلِكَ إِلَى خَمْسٍ وَأَرْبَعِينَ بِنْتُ لَبُونٍ وَفِيمَا فَوْقَ ذَلِكَ إِلَى سِتِّينَ حِقَّةٌ طَرُو
+traduction: {'narrator': 'Yahya related to me from Malik that he had read what Umar ibn al-\nKhattab had written about zakat, and in it he found:', 'text': '"In the\nname of Allah, the Merciful, the ompassionate."\n\n\nThe Book of\nZakat.\n\n\nOn twenty-four camels or less zakat is paid with\nsheep, one ewe for every five camels.\n\n\nOn anything above that,\nup to thirty-five camels, a she-camel in its second year, and, if\nthere is no she camel in its second year, a male camel in its third\nyear.\n\n\nOn 
+grade: Sahih (Muwatta authentique)
+chapitre: Zakat
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي يَحْيَى، عَنْ مَالِكٍ، أَنَّهُ قَرَأَ كِتَابَ عُمَرَ بْنِ الْخَطَّابِ فِي الصَّدَقَةِ قَالَ فَوَجَدْتُ فِيهِ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ كِتَابُ الصَّدَقَةِ فِي أَرْبَعٍ وَعِشْرِينَ مِنَ الإِبِلِ فَدُونَهَا الْغَنَمُ فِي كُلِّ خَمْسٍ شَاةٌ وَفِيمَا فَوْقَ ذَلِكَ إِلَى خَمْسٍ وَث
+::ZOR//FICHE_MALIK_612::

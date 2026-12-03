@@ -1,0 +1,15 @@
+textid: muslim:4351
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4351
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ: أَخْبَرَنَا ابْنُ جُرَيْجٍ، حَدَّثَنَا ابْنُ شِهَابٍ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَزَادَ، وَقَضَى بِهَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَيْنَ نَاسٍ مِنَ الْأَنْصَارِ فِي قَتِيلٍ ادَّعَوْهُ عَلَى الْيَهُودِ
+traduction: This hadith has been narrated on the authority of Ibn Shihab with the same chain of transmitters but with this addition: Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) decided (according to Qasama) between the persons of Ansar (and yours) about a slain (Muslim) for which they made claim against the Jews
+grade: sahih
+chapitre: 29 - The Book of Oaths, Muharibin, Qasas (Retaliation), and Diyat (Blood Money)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، قَالَ: أَخْبَرَنَا ابْنُ جُرَيْجٍ، حَدَّثَنَا ابْنُ شِهَابٍ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَزَادَ، وَقَضَى بِهَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بَيْنَ نَاسٍ مِنَ الْأَنْصَارِ فِي قَتِيلٍ ادَّعَوْهُ عَلَى الْيَهُودِ
+::ZOR//FICHE_MUSLIM_4351::

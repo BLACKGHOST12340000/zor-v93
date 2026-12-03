@@ -1,0 +1,15 @@
+textid: nasai:2314
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2314
+arabe: أَخْبَرَنِي أَيُّوبُ بْنُ مُحَمَّدٍ، قَالَ: حَدَّثَنَا مَرْوَانُ، قَالَ: حَدَّثَنَا عَاصِمٌ، عَنْ أَبِي نَضْرَةَ الْمُنْذِرِ، عَنْ أَبِي سَعِيدٍ، وَجَابِرِ بْنِ عَبْدِ اللَّهِ،  أَنَّهُمَا سَافَرَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَيَصُومُ الصَّائِمُ وَيُفْطِرُ الْمُفْطِرُ، وَلَا يَعِيبُ الصَّائِمُ عَلَى الْمُفْطِرِ، وَلَا الْمُفْطِرُ عَلَى الصَّائِمِ .
+traduction: It was narrated from Abu Saeed and Jabir bin 'Abdullah: That they traveled with the Messenger of Allah. Some fasted and some did not, and those who were fasting did not criticize those who were not, and those who were not fasting did not criticize those who were.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي أَيُّوبُ بْنُ مُحَمَّدٍ، قَالَ: حَدَّثَنَا مَرْوَانُ، قَالَ: حَدَّثَنَا عَاصِمٌ، عَنْ أَبِي نَضْرَةَ الْمُنْذِرِ، عَنْ أَبِي سَعِيدٍ، وَجَابِرِ بْنِ عَبْدِ اللَّهِ،  أَنَّهُمَا سَافَرَا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَيَصُومُ الصَّائِمُ وَيُفْطِرُ الْمُفْطِرُ، وَ
+::ZOR//FICHE_NASAI_2314::

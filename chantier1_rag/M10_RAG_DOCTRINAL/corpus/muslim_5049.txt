@@ -1,0 +1,15 @@
+textid: muslim:5049
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5049
+arabe: وحَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، ح وحَدَّثَنِي يَحْيَى بْنُ حَبِيبٍ، حَدَّثَنَا خَالِدٌ يَعْنِي ابْنَ الْحَارِثِ، كِلَاهُمَا عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، وَفِي حَدِيثِ يَحْيَى: بِوَرِكِهَا أَوْ فَخِذَيْهَا
+traduction: This hadith has been transmitted on the authority of Yahya with a slight change of wording.
+grade: sahih
+chapitre: 35 - The Book of Hunting , Slaughter and what may be Eaten
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، ح وحَدَّثَنِي يَحْيَى بْنُ حَبِيبٍ، حَدَّثَنَا خَالِدٌ يَعْنِي ابْنَ الْحَارِثِ، كِلَاهُمَا عَنْ شُعْبَةَ، بِهَذَا الْإِسْنَادِ، وَفِي حَدِيثِ يَحْيَى: بِوَرِكِهَا أَوْ فَخِذَيْهَا
+::ZOR//FICHE_MUSLIM_5049::

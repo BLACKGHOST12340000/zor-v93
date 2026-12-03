@@ -1,0 +1,15 @@
+textid: tirmidhi:1407
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1407
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قُتِلَ رَجُلٌ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَدُفِعَ الْقَاتِلُ إِلَى وَلِيِّهِ، فَقَالَ الْقَاتِلُ: يَا رَسُولَ اللَّهِ، وَاللَّهِ مَا أَرَدْتُ قَتْلَهُ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَمَا إِنَّهُ إِنْ كَانَ قَوْلُهُ صَادِقًا فَقَتَلْتَهُ دَخَلْتَ النَّارَ ، فَخَلَّى عَنْهُ الرَّجُلُ، قَالَ: وَكَانَ مَكْتُوفًا
+traduction: Narrated Abu Hurairah: A man was killed during the time of the Messenger of Allah (ﷺ), so the killer was brought to the man's guardian. The killer said: 'O Messenger of Allah! By Allah! I did not mean to kill him.' So the Messenger of Allah (ﷺ) said: 'Then if what he is saying is true, and you kill him, you would enter the Fire.' So he let the man go. He said: His hands were bound behind him with a Nis'ah. He said: So he left, dragging his Nis'ah. [He said:] So he was called Dhan-Nis'ah'.
+grade: sahih
+chapitre: 17 - The Book on Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ الْأَعْمَشِ، عَنْ أَبِي صَالِحٍ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: قُتِلَ رَجُلٌ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَدُفِعَ الْقَاتِلُ إِلَى وَلِيِّهِ، فَقَالَ الْقَاتِلُ: يَا رَسُولَ اللَّهِ، وَاللَّهِ مَا أَرَدْ
+::ZOR//FICHE_TIRMIDHI_1407::

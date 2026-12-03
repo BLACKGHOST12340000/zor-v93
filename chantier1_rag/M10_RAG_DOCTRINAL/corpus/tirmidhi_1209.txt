@@ -1,0 +1,15 @@
+textid: tirmidhi:1209
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1209
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا قَبِيصَةُ، عَنْ سُفْيَانَ، عَنْ أَبِي حَمْزَةَ، عَنْ الْحَسَنِ، عَنْ أَبِي سَعِيدٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: التَّاجِرُ الصَّدُوقُ الْأَمِينُ مَعَ النَّبِيِّينَ، وَالصِّدِّيقِينَ وَالشُّهَدَاءِ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ، لَا نَعْرِفُهُ إِلَّا مِنْ هَذَا الْوَجْهِ، مِنْ حَدِيثِ الثَّوْرِيِّ، عَنْ أَبِي حَمْزَةَ، وَأَبُو حَمْزَةَ اسْمَهُ عَبْدُ اللَّهِ بْنُ جَابِرٍ وَهُوَ شَيْخٌ بَصْرِيٌّ.
+traduction: Abu Sa'eed narrated that the Prophet (PBUH) (ﷺ) said: The truthful, trustworthy merchant is with the Prophets, the truthful, and the martyrs. [Abu 'Eisa said:] This Hadith is Hasan, we do not know it except from this route, a narration of Ath-Thawri from Abu Hamzah. Abu Hamzah's name is 'Abdullah bin Jabir, and he is a Shaikh from Al-Basrah.
+grade: sahih
+chapitre: 15 - The Book on Business
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا قَبِيصَةُ، عَنْ سُفْيَانَ، عَنْ أَبِي حَمْزَةَ، عَنْ الْحَسَنِ، عَنْ أَبِي سَعِيدٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: التَّاجِرُ الصَّدُوقُ الْأَمِينُ مَعَ النَّبِيِّينَ، وَالصِّدِّيقِينَ وَالشُّهَدَاءِ . قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَن
+::ZOR//FICHE_TIRMIDHI_1209::

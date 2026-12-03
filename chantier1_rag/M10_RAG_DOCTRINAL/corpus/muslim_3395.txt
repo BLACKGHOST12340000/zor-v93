@@ -1,0 +1,15 @@
+textid: muslim:3395
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3395
+arabe: وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَبْدِ اللهِ بْنِ دِينَارٍ، أَنَّ ابْنَ عُمَرَ كَانَ يَأْتِي قُبَاءً كُلَّ سَبْتٍ، وَكَانَ يَقُولُ: «رَأَيْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَأْتِيهِ كُلَّ سَبْتٍ»
+traduction: Ibn Umar used to come to Quba' on every Saturday and he said: I saw Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) coming (to this place) on every Saturday.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ عَبْدِ اللهِ بْنِ دِينَارٍ، أَنَّ ابْنَ عُمَرَ كَانَ يَأْتِي قُبَاءً كُلَّ سَبْتٍ، وَكَانَ يَقُولُ: «رَأَيْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَأْتِيهِ كُلَّ سَبْتٍ»
+::ZOR//FICHE_MUSLIM_3395::

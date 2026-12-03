@@ -1,0 +1,15 @@
+textid: muslim:3680
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3680
+arabe: وحَدَّثَنِيهِ سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ بِهَذَا الْإِسْنَادِ، نَحْوَهُ
+traduction: Ibn Abbas (Allah be pleased with them) reported: When a man declares his wife unlawful for himself that is an oath which must be atoned, and he said: There is in the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) a noble pattern for you.
+grade: sahih
+chapitre: 19 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ سُوَيْدُ بْنُ سَعِيدٍ، حَدَّثَنَا عَلِيُّ بْنُ مُسْهِرٍ، عَنْ هِشَامِ بْنِ عُرْوَةَ بِهَذَا الْإِسْنَادِ، نَحْوَهُ
+::ZOR//FICHE_MUSLIM_3680::

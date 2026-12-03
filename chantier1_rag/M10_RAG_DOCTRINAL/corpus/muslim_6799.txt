@@ -1,0 +1,15 @@
+textid: muslim:6799
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6799
+arabe: حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى التُّجِيبِيُّ أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ حَدَّثَنِي أَبُو شُرَيْحٍ أَنَّ أَبَا الْأَسْوَدِ حَدَّثَهُ عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ قَالَ قَالَتْ لِي عَائِشَةُ يَا ابْنَ أُخْتِي بَلَغَنِي أَنَّ عَبْدَ اللَّهِ بْنَ عَمْرٍو مَارٌّ بِنَا إِلَى الْحَجِّ فَالْقَهُ فَسَائِلْهُ فَإِنَّهُ قَدْ حَمَلَ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عِلْمًا كَثِيرًا قَالَ فَلَقِيتُهُ فَسَاءَلْتُهُ عَنْ أَشْيَاءَ يَذْكُرُهَا عَنْ رَسُولِ اللَّهِ صَلَّى اللَّ
+traduction: Urwa b. Zubair reported that 'A'isha said to him: This news has reached me that 'Abdullah b. 'Amr al-'As would pass by us during the Hajj season, so you meet him and ask him (about religious matters) as he has acquired great knowledge from Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). I thus met him and asked him about things which he narrated from Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). And amongst these the one he mentioned was that Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: 
+grade: sahih
+chapitre: 48 - The Book of Knowledge
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا حَرْمَلَةُ بْنُ يَحْيَى التُّجِيبِيُّ أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ حَدَّثَنِي أَبُو شُرَيْحٍ أَنَّ أَبَا الْأَسْوَدِ حَدَّثَهُ عَنْ عُرْوَةَ بْنِ الزُّبَيْرِ قَالَ قَالَتْ لِي عَائِشَةُ يَا ابْنَ أُخْتِي بَلَغَنِي أَنَّ عَبْدَ اللَّهِ بْنَ عَمْرٍو مَارٌّ بِنَا إِلَى الْحَجِّ فَا
+::ZOR//FICHE_MUSLIM_6799::

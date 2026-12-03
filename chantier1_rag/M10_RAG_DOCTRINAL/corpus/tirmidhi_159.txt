@@ -1,0 +1,15 @@
+textid: tirmidhi:159
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:159
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ أَنَّهَا قَالَتْ: صَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعَصْرَ وَالشَّمْسُ فِي حُجْرَتِهَا وَلَمْ يَظْهَرِ الْفَيْءُ مِنْ حُجْرَتِهَا قَالَ: وَفِي الْبَاب عَنْ أَنَسٍ، وَأَبِي أَرْوَى، وَجَابِرٍ، وَرَافِعِ بْنِ خَدِيجٍ، قَالَ: وَيُرْوَى عَنْ رَافِعٍ أَيْضًا عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي تَأْخِيرِ الْعَصْرِ وَلَا يَصِحُّ. قَالَ أَبُو عِيسَى: حَدِيثُ عَائِشَة
+traduction: Allah's Messenger prayed `Asr while the sun was (shining) in her chamber, (and) no shadow appeared in her chamber.
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا اللَّيْثُ، عَنْ ابْنِ شِهَابٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ أَنَّهَا قَالَتْ: صَلَّى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْعَصْرَ وَالشَّمْسُ فِي حُجْرَتِهَا وَلَمْ يَظْهَرِ الْفَيْءُ مِنْ حُجْرَتِهَا قَالَ: وَفِي الْبَاب عَنْ أَنَسٍ، وَأَبِي أَرْوَى
+::ZOR//FICHE_TIRMIDHI_159::

@@ -1,0 +1,15 @@
+textid: muslim:4122
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4122
+arabe: حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ، حَدَّثَنَا سُلَيْمَانُ يَعْنِي ابْنَ بِلَالٍ، عَنْ يَحْيَى وَهُوَ ابْنُ سَعِيدٍ، قَالَ: كَانَ سَعِيدُ بْنُ الْمُسَيِّبِ، يُحَدِّثُ أَنَّ مَعْمَرًا، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنِ احْتَكَرَ فَهُوَ خَاطِئٌ»، فَقِيلَ لِسَعِيدٍ: فَإِنَّكَ تَحْتَكِرُ، قَالَ سَعِيدٌ: إِنَّ مَعْمَرًا الَّذِي كَانَ يُحَدِّثُ هَذَا الْحَدِيثَ، كَانَ يَحْتَكِرُ
+traduction: Ma`mar (Allah be pleased with him) reported Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) as saying: He who hoards is a sinner. It was said to Sa`id (b. al-Musayyib): You also hoard. Sa`id said: Ma`mar who narrated this hadith also hoarded.
+grade: sahih
+chapitre: 23 - The Book Of Musaqah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ، حَدَّثَنَا سُلَيْمَانُ يَعْنِي ابْنَ بِلَالٍ، عَنْ يَحْيَى وَهُوَ ابْنُ سَعِيدٍ، قَالَ: كَانَ سَعِيدُ بْنُ الْمُسَيِّبِ، يُحَدِّثُ أَنَّ مَعْمَرًا، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنِ احْتَكَرَ فَهُوَ خَاطِئٌ»، فَقِ
+::ZOR//FICHE_MUSLIM_4122::

@@ -1,0 +1,15 @@
+textid: malik:1476
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1476
+arabe: قَالَ مَالِكٌ إِنَّهُ بَلَغَهُ أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ سُئِلَ عَنِ الشُّفْعَةِ هَلْ فِيهَا مِنْ سُنَّةٍ فَقَالَ نَعَمْ الشُّفْعَةُ فِي الدُّورِ وَالأَرَضِينَ وَلاَ تَكُونُ إِلاَّ بَيْنَ الشُّرَكَاءِ ‏.‏
+traduction: {'narrator': '', 'text': 'Malik said that he heard that Said ibn al-Musayyab, when asked\nabout pre-emption and whether there was a sunna in it, said, "Yes.\nPre-emption is in houses and land, and it is only between partners."'}
+grade: Sahih (Muwatta authentique)
+chapitre: Pre-emption in Property
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: قَالَ مَالِكٌ إِنَّهُ بَلَغَهُ أَنَّ سَعِيدَ بْنَ الْمُسَيَّبِ سُئِلَ عَنِ الشُّفْعَةِ هَلْ فِيهَا مِنْ سُنَّةٍ فَقَالَ نَعَمْ الشُّفْعَةُ فِي الدُّورِ وَالأَرَضِينَ وَلاَ تَكُونُ إِلاَّ بَيْنَ الشُّرَكَاءِ ‏.‏
+::ZOR//FICHE_MALIK_1476::

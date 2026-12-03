@@ -1,0 +1,15 @@
+textid: muslim:7546
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7546
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَهَارُونُ بْنُ عَبْدِ اللَّهِ وَعَبْدُ بْنُ حُمَيْدٍ قَالَ عَبْدٌ أَخْبَرَنَا و قَالَ الْآخَرَانِ حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ أَخْبَرَنَا أَبُو عُمَيْسٍ عَنْ عَبْدِ الْمَجِيدِ بْنِ سُهَيْلٍ عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ قَالَ قَالَ لِي ابْنُ عَبَّاسٍ تَعْلَمُ وَقَالَ هَارُونُ تَدْرِي آخِرَ سُورَةٍ نَزَلَتْ مِنْ الْقُرْآنِ نَزَلَتْ جَمِيعًا قُلْتُ نَعَمْ إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ قَالَ صَدَقْتَ وَفِي رِوَايَةِ
+traduction: Ubaidullah b. 'Abdullah b. 'Utba reported: Ibn Abbas said to me: Do you know-and in the words of Harun (another narrator): Are you aware of-the last Sura which was revealed in the Qur'an as a whole? I said: Yes, When came the help from Allah and the victory (cx.). Thereupon, he said: You have told the truth. And in the narration of Abu Shaiba (the words are): Do you know the Sura? And he did not mention the words the last one .
+grade: sahih
+chapitre: 55 - The Book of Commentary on the Qur'an
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَهَارُونُ بْنُ عَبْدِ اللَّهِ وَعَبْدُ بْنُ حُمَيْدٍ قَالَ عَبْدٌ أَخْبَرَنَا و قَالَ الْآخَرَانِ حَدَّثَنَا جَعْفَرُ بْنُ عَوْنٍ أَخْبَرَنَا أَبُو عُمَيْسٍ عَنْ عَبْدِ الْمَجِيدِ بْنِ سُهَيْلٍ عَنْ عُبَيْدِ اللَّهِ بْنِ عَبْدِ اللَّهِ بْنِ عُتْبَةَ قَالَ
+::ZOR//FICHE_MUSLIM_7546::

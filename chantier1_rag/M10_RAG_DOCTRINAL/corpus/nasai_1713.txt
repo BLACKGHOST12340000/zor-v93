@@ -1,0 +1,15 @@
+textid: nasai:1713
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1713
+arabe: أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ بْنِ دَاوُدَ، قال: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قال: حَدَّثَنَا الْهَيْثَمُ بْنُ حُمَيْدٍ، قال: حَدَّثَنِي أَبُو مُعَيْدٍ، عَنِ الزُّهْرِيِّ، قال: حَدَّثَنِي عَطَاءُ بْنُ يَزِيدَ، أَنَّهُ سَمِعَ أَبَا أَيُّوبَ الْأَنْصَارِيَّ، يَقُولُ: الْوِتْرُ حَقٌّ، فَمَنْ أَحَبَّ أَنْ يُوتِرَ بِخَمْسِ رَكَعَاتٍ فَلْيَفْعَلْ، وَمَنْ أَحَبَّ أَنْ يُوتِرَ بِثَلَاثٍ فَلْيَفْعَلْ، وَمَنْ أَحَبَّ أَنْ يُوتِرَ بِوَاحِدَةٍ فَلْيَفْعَلْ .
+traduction: Abu Mu'aid narrated from Az-Zuhri, who said: Ata' bin Yazid narrated to me that he heard Abu Ayyub Al-Ansari say: 'Witr is a duty, so whoever wants to pray witr with five rak'ahs let him do so, whoever wants to pray witr with three, let him do so; and whoever wants to pray witr with one, let him do so.'
+grade: sahih
+chapitre: 20 - The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الرَّبِيعُ بْنُ سُلَيْمَانَ بْنِ دَاوُدَ، قال: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ يُوسُفَ، قال: حَدَّثَنَا الْهَيْثَمُ بْنُ حُمَيْدٍ، قال: حَدَّثَنِي أَبُو مُعَيْدٍ، عَنِ الزُّهْرِيِّ، قال: حَدَّثَنِي عَطَاءُ بْنُ يَزِيدَ، أَنَّهُ سَمِعَ أَبَا أَيُّوبَ الْأَنْصَارِيَّ، يَقُولُ: الْوِتْرُ حَق
+::ZOR//FICHE_NASAI_1713::

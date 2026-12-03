@@ -1,0 +1,15 @@
+textid: tirmidhi:670
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:670
+arabe: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا إِسْمَاعِيل بْنُ عَيَّاشٍ، حَدَّثَنَا شُرَحْبِيلُ بْنُ مُسْلِمٍ الْخَوْلَانِيُّ، عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي خُطْبَتِهِ عَامَ حَجَّةِ الْوَدَاعِ يَقُولُ: لَا تُنْفِقُ امْرَأَةٌ شَيْئًا مِنْ بَيْتِ زَوْجِهَا إِلَّا بِإِذْنِ زَوْجِهَا ، قِيلَ: يَا رَسُولَ اللَّهِ، وَلَا الطَّعَامُ ؟ قَالَ: ذَاكَ أَفْضَلُ أَمْوَالِنَا . وَفِي الْبَاب عَنْ سَعْدِ بْنِ أَبِي وَقَّاصٍ، وَأَسْمَاءَ بِنْتِ أَبِي
+traduction: Abu Umamah Al-Bahili said: During a sermon of his in the year of the Farewell Hajj, I heard the Messenger of Allah say: 'A woman is not to spend anything from her husbands house without her husband's permission.' They said: 'O Messenger of Allah! What about food?' He said: 'That is our most virtuous wealth.'
+grade: sahih
+chapitre: 8 - The Book on Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا هَنَّادٌ، حَدَّثَنَا إِسْمَاعِيل بْنُ عَيَّاشٍ، حَدَّثَنَا شُرَحْبِيلُ بْنُ مُسْلِمٍ الْخَوْلَانِيُّ، عَنْ أَبِي أُمَامَةَ الْبَاهِلِيِّ، قَالَ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي خُطْبَتِهِ عَامَ حَجَّةِ الْوَدَاعِ يَقُولُ: لَا تُنْفِقُ امْرَأَةٌ شَيْئًا مِنْ 
+::ZOR//FICHE_TIRMIDHI_670::

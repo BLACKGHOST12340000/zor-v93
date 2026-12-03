@@ -1,0 +1,15 @@
+textid: ahmad:370
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:370
+arabe: حَدَّثَنَا إِسْحَاقُ بْنُ عِيسَى، أَخْبَرَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَلَا أُخْبِرُكُمْ بِخَيْرِ دُورِ الْأَنْصَارِ بَنِي النَّجَّارِ ثُمَّ بَنِي عَبْدِ الْأَشْهَلِ ثُمَّ بَلْحَارِثِ بْنِ الْخَزْرَجِ ثُمَّ بَنِي سَاعِدَةَ وَقَالَ فِي كُلِّ دُورِ الْأَنْصَارِ خَيْرٌ‏.‏
+traduction: {'narrator': 'It was narrated from Yahya bin Sa`eed that he heard Anas bin Malik say:', 'text': 'The Messenger of Allah (ﷺ)  said: “Shall I not tell you of the best tribe of the Ansar? Banun-Najjar, then Banu `Abdul Ashhal, then Banul-Harith bin al-Khazraj. then Banu Sa`idah.` and he said: `In each tribe of the Ansar there is goodness.”'}
+grade: Sahih (Musnad authentique)
+chapitre: The Hadeeth of Saqeefah
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا إِسْحَاقُ بْنُ عِيسَى، أَخْبَرَنِي مَالِكٌ، عَنْ يَحْيَى بْنِ سَعِيدٍ، أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ، يَقُولُ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَلَا أُخْبِرُكُمْ بِخَيْرِ دُورِ الْأَنْصَارِ بَنِي النَّجَّارِ ثُمَّ بَنِي عَبْدِ الْأَشْهَلِ ثُمَّ بَلْحَارِثِ بْنِ
+::ZOR//FICHE_AHMAD_370::

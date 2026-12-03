@@ -1,0 +1,15 @@
+textid: tirmidhi:1565
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1565
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا أَبُو دَاوُدَ الطَّيَالِسِيُّ، عَنْ شُعْبَةَ، أَخْبَرَنِي سِمَاكُ بْنُ حَرْبٍ، قَال: سَمِعْتُ قَبِيصَةَ بْنَ هُلْبٍ يُحَدِّثُ، عَنْ أَبِيهِ، قَالَ: سَأَلْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ طَعَامِ النَّصَارَى ؟ فَقَالَ: لَا يَتَخَلَّجَنَّ فِي صَدْرِكَ طَعَامٌ ضَارَعْتَ فِيهِ النَّصْرَانِيَّةَ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ.
+traduction: Narrated Qabisah bin Hulb: From his father, who said: I asked the Prophet (PBUH) (ﷺ) about the food of the Christians. He (ﷺ) said: 'Do not allow food to put uneasiness in your chest similar to the doubts of Christianity about it. [Abu 'Eisa said:] This Hadith is Hasan
+grade: sahih
+chapitre: 22 - The Book on Military Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا أَبُو دَاوُدَ الطَّيَالِسِيُّ، عَنْ شُعْبَةَ، أَخْبَرَنِي سِمَاكُ بْنُ حَرْبٍ، قَال: سَمِعْتُ قَبِيصَةَ بْنَ هُلْبٍ يُحَدِّثُ، عَنْ أَبِيهِ، قَالَ: سَأَلْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ طَعَامِ النَّصَارَى ؟ فَقَالَ: لَا يَتَخَلَّج
+::ZOR//FICHE_TIRMIDHI_1565::

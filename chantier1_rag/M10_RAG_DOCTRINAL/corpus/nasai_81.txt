@@ -1,0 +1,15 @@
+textid: nasai:81
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:81
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، قال: أَنْبَأَنَا الْأَوْزَاعِيُّ، قال: حَدَّثَنِي الْمُطَّلِبُ بْنُ عَبْدِ اللَّهِ بْنِ حَنْطَبٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ،  تَوَضَّأَ ثَلَاثًا ثَلَاثًا . يُسْنَدُ ذَلِكَ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.
+traduction: Al-Muttalib bin 'Abdullah bin Hantab (narrated) that 'Abdullah bin 'Umar performed Wudu', washing each part of the body three times, and he attributed that to the Prophet (ﷺ).
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قال: أَنْبَأَنَا عَبْدُ اللَّهِ بْنُ الْمُبَارَكِ، قال: أَنْبَأَنَا الْأَوْزَاعِيُّ، قال: حَدَّثَنِي الْمُطَّلِبُ بْنُ عَبْدِ اللَّهِ بْنِ حَنْطَبٍ، أَنَّ عَبْدَ اللَّهِ بْنَ عُمَرَ،  تَوَضَّأَ ثَلَاثًا ثَلَاثًا . يُسْنَدُ ذَلِكَ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَ
+::ZOR//FICHE_NASAI_81::

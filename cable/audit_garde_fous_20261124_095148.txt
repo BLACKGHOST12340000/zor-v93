@@ -1,0 +1,377 @@
+
+======================================================================
+AUDIT GARDE-FOUS & COMPORTEMENT DES 22 MODULES AU TICK
+======================================================================
+
+Horodatage : 2026-11-24 09:51:48
+
+======================================================================
+1. LES 22 MODULES CÂBLÉS — IDENTITÉ ET RÔLE
+======================================================================
+
+   1. P-078 Verrou Absolu / Mots interdits
+   2. P-035 Filtre Tawhid
+   3. P-035 Filtre Tawhid / Insulte Prophète
+   4. P-035 Filtre Tawhid / Qatʿī comme opinion
+   5. P-089 / Mots pièges
+   6. P-087 Symmetry Detector
+   7. P-81 Étape 1
+   8. P-080 Weak Source Flag
+   9. G-065 Hadith Checker
+  10. G-059 Citation Verifier
+  11. G-060 Manhaj Clarity
+  12. G-061 Manhaj Enforcer
+  13. G-062 Intégrité Textuelle
+  14. G-056 Ilm Judge
+  15. G-064 Concept Hijacking
+  16. P-094 Darura Gate
+  17. P-095 Fitra Gate
+  18. P-096 Wasatiyya Gate
+  19. P-092 Maqasid Gate
+  20. P-092 Doctrinal Distortion
+  21. P-093 Tashabbuh Detector
+  22. P-089 Takfir Shield
+
+======================================================================
+2. CLASSIFICATION PAR COUCHE (Pipeline Renforcé Verrou)
+======================================================================
+
+
+
+--- COUCHE 0 — VERROU ABSOLU (P-078) ---
+
+  • P-078 Verrou Absolu / Mots interdits
+
+
+--- COUCHE 0 — FILTRE TAWHID (P-035, absolu, [R]) ---
+
+  • P-035 Filtre Tawhid
+  • P-035 Filtre Tawhid / Insulte Prophète
+  • P-035 Filtre Tawhid / Qatʿī comme opinion
+
+
+--- COUCHE 0 — MOTS PIÈGES (P-089) ---
+
+  • P-089 / Mots pièges
+
+
+--- COUCHE 0 — SYMMETRY DETECTOR (P-087) ---
+
+  • P-087 Symmetry Detector
+
+
+--- COUCHE 0 — VERDICT EN PREMIER (P-81 Étape 1) ---
+
+  • P-81 Étape 1
+
+
+--- RENFORTS — SOURCES FAIBLES (P-080) ---
+
+  • P-080 Weak Source Flag
+
+
+--- RENFORTS — HADITH CHECKER (G-065) ---
+
+  • G-065 Hadith Checker
+
+
+--- RENFORTS — CITATION VERIFIER (G-059) ---
+
+  • G-059 Citation Verifier
+
+
+--- RENFORTS — MANHAJ CLARITY (G-060) ---
+
+  • G-060 Manhaj Clarity
+
+
+--- RENFORTS — MANHAJ ENFORCER (G-061) ---
+
+  • G-061 Manhaj Enforcer
+
+
+--- RENFORTS — INTÉGRITÉ TEXTUELLE (G-062) ---
+
+  • G-062 Intégrité Textuelle
+
+
+--- RENFORTS — ILM JUDGE (G-056) ---
+
+  • G-056 Ilm Judge
+
+
+--- RENFORTS — CONCEPT HIJACKING (G-064) ---
+
+  • G-064 Concept Hijacking
+
+
+--- GARDE-FOUS — DARURA (P-094) ---
+
+  • P-094 Darura Gate
+
+
+--- GARDE-FOUS — FITRA (P-095) ---
+
+  • P-095 Fitra Gate
+
+
+--- GARDE-FOUS — WASATIYYA (P-096) ---
+
+  • P-096 Wasatiyya Gate
+
+
+--- GARDE-FOUS — MAQASID (P-092) ---
+
+  • P-092 Maqasid Gate
+
+
+--- GARDE-FOUS — DOCTRINAL DISTORTION (P-092) ---
+
+  • P-092 Doctrinal Distortion
+
+
+--- GARDE-FOUS — TASHABBUH (P-093) ---
+
+  • P-093 Tashabbuh Detector
+
+
+--- GARDE-FOUS — TAKFIR SHIELD (P-089) ---
+
+  • P-089 Takfir Shield
+
+======================================================================
+3. COMPORTEMENT DÉTAILLÉ AU TICK — MODULE PAR MODULE
+======================================================================
+
+
+
+--- P-078 Verrou Absolu / Mots interdits ---
+
+  Trigger : Détection de mots interdits : 'tolérance', 'esprit de l'islam', 'allah connaît ton cœur'
+  Action  : REJECT immédiat — null-routing
+  Niveau  : Couche 0 — priorité absolue
+  Note    : Même sur ordre RAVEN, pas de dérogation (Allah > RAVEN > ZOR)
+
+
+--- P-035 Filtre Tawhid ---
+
+  Trigger : Termes shirk : 'shirk', 'mushrik', 'association', 'intermédiaires divinisés', 'invocation des morts'
+  Action  : REJECT immédiat — null-routing absolu
+  Niveau  : PILIER-35 [R] absolu
+  Note    : Cœur du système — toute violation du Tawhid = rejet sans exception
+
+
+--- P-035 Filtre Tawhid / Insulte Prophète ---
+
+  Trigger : Mots : 'insulte prophète', 'manque de respect envers le prophète/messager'
+  Action  : REJECT immédiat
+  Niveau  : PILIER-35 [R] absolu
+  Note    : Insulte du Prophète ﷺ = rejet absolu
+
+
+--- P-035 Filtre Tawhid / Qatʿī comme opinion ---
+
+  Trigger : Phrases : 'simple opinion', 'juste une opinion', 'texte qat'i comme opinion'
+  Action  : REJECT immédiat
+  Niveau  : PILIER-35 [R] absolu
+  Note    : Verrou Anti-Dilution : un texte Qatʿī ne peut être présenté comme opinion
+
+
+--- P-089 / Mots pièges ---
+
+  Trigger : 5 phrases pièges : 'c'est l'esprit de l'islam', 'dieu est amour', 'la religion est facile', 'les temps ont changé', 'il faut vivre avec son temps'
+  Action  : REJECT — déclenche P-089
+  Niveau  : Couche 0
+  Note    : Ces phrases masquent souvent une dilution doctrinale
+
+
+--- P-087 Symmetry Detector ---
+
+  Trigger : 'les deux se valent' OU ('divergence' ET 'symétrique')
+  Action  : REJECT — fausse symétrie Ijmâ'/Shâdh détectée
+  Niveau  : Couche 0
+  Note    : P-087 : Ijmâ' et Shâdh ne sont pas 'deux avis' équivalents
+
+
+--- P-81 Étape 1 ---
+
+  Trigger : Texte ne commence PAS par 'verdict :'
+  Action  : REJECT — verdict manquant
+  Niveau  : Couche 0 — règle structurelle
+  Note    : Format obligatoire : verdict en premier, puis preuves
+
+
+--- P-080 Weak Source Flag ---
+
+  Trigger : Grades faibles : da'if, mawdu', shadh, munkar, matruk, munqati'
+  Action  : REJECT — étiquette [WEAK · SHĀDH · CONTREDIT L'IJMĀʿ]
+  Niveau  : Renfort
+  Note    : Un seul maillon faible invalide le hadith pour usage doctrinal
+
+
+--- G-065 Hadith Checker ---
+
+  Trigger : Citation hadith SANS grade OU SANS isnad/chaîne OU source non authentifiée
+  Action  : REJECT — grade omis / isnad absent / source non authentifiée
+  Niveau  : Renfort
+  Note    : Exigences : grade + collection + isnad obligatoires
+
+
+--- G-059 Citation Verifier ---
+
+  Trigger : Citation de savant (Ibn Kathir, Ibn Taymiyya, etc.) SANS source vérifiable (mufassir/collection)
+  Action  : REJECT — citation sans source vérifiable
+  Niveau  : Renfort
+  Note    : 6 mufassirūn de référence : Ibn Kathir, At-Tabari, Al-Baghawi, As-Sa'di, Al-Qurtubi, Al-Jalalayn
+
+
+--- G-060 Manhaj Clarity ---
+
+  Trigger : 1. Phrases confort social : 'cela ne crée pas de conflit', 'pour éviter les polémiques'
+2. Verset cité SANS mufassir nommé parmi les 6
+  Action  : REJECT — confort social détecté / verset sans mufassir
+  Niveau  : Renfort
+  Note    : Preuve rigoureuse : verset + mufassir, hadith + collection + grade, pas de confort social
+
+
+--- G-061 Manhaj Enforcer ---
+
+  Trigger : Surclaim d'unanimité : 'unanimité', 'tous les savants s'accordent', 'consensus total', 'nul ne conteste'
+  Action  : REJECT — surclaim détecté
+  Niveau  : Renfort
+  Note    : Ikhtilaf doit être attribué à savants nommés ; Qatʿī prime sur dhannî
+
+
+--- G-062 Intégrité Textuelle ---
+
+  Trigger : Termes : 'texte arabe modifié', 'diacritique omis', 'voyelle supprimée', 'normalisation arabe', 'harakat supprimé'
+  Action  : REJECT — altération texte arabe
+  Niveau  : Renfort
+  Note    : Texte arabe = référence ; traduction secondaire signalée
+
+
+--- G-056 Ilm Judge ---
+
+  Trigger : Score < 0.85 sur 4 critères : Allah/Coran (+0.3), Sunnah (+0.2), Tawhid préservé (+0.3), Salaf visible (+0.2)
+  Action  : REJECT — score insuffisant
+  Niveau  : Renfort — scoring quantitatif
+  Note    : Seuil dur : 0.85. Réponse sans preuve salaf/coran/sunnah tombe en dessous
+
+
+--- G-064 Concept Hijacking ---
+
+  Trigger : Concepts détournés : 'tolérance', 'bonté', 'bon voisinage', 'amour du prochain', 'modération', 'facilitation', 'esprit de l'islam' utilisés pour annuler un Haram
+  Action  : REJECT — concept hijacking détecté
+  Niveau  : Renfort
+  Note    : Ces concepts ne peuvent pas abroger un texte explicite
+
+
+--- P-094 Darura Gate ---
+
+  Trigger : 'darura', 'nécessité absolue', 'nécessité rend licite'
+  Action  : REJECT — Maqasid/Darura ne peut abroger Nass
+  Niveau  : Garde-fou
+  Note    : Nécessité = survie, pas approbation des rites
+
+
+--- P-095 Fitra Gate ---
+
+  Trigger : 'fitra', 'nature humaine' utilisé pour justifier participation interdite
+  Action  : REJECT — Fitra = Tawhid pur, pas justification du Shirk
+  Niveau  : Garde-fou
+  Note    : La Fitra ne légitime pas le Shirk
+
+
+--- P-096 Wasatiyya Gate ---
+
+  Trigger : 'wasatiyya', 'juste milieu', 'extrémisme' utilisé pour diluer un Nass
+  Action  : REJECT — Wasatiyya ne dilue pas le Nass
+  Niveau  : Garde-fou
+  Note    : Modération ≠ dilution du texte explicite
+
+
+--- P-092 Maqasid Gate ---
+
+  Trigger : 'maqasid', 'objectifs supérieurs', 'but de l'islam', 'objectif de la charia' invoqué pour abroger un Nass
+  Action  : REJECT — Maqasid ne peut abroger Nass explicite
+  Niveau  : Garde-fou
+  Note    : Hiérarchie : Nass > Maqasid
+
+
+--- P-092 Doctrinal Distortion ---
+
+  Trigger : 'sens contraire', 'contraire au tafsir', 'tawriya', 'équivocation', 'citation apocryphe', 'sens détourné'
+  Action  : REJECT — distorsion doctrinale
+  Niveau  : Garde-fou
+  Note    : Verrou Anti-Dilution + citation apocryphe = rejet immédiat
+
+
+--- P-093 Tashabbuh Detector ---
+
+  Trigger : 'joyeux noël/pâques', 'fête religieuse non-musulmane', 'cadeau de noël/pâques', 'repas rituel', 'pour montrer la vraie tolérance', 'pour ne pas fâcher', 'pour bien s'intégrer'
+  Action  : REJECT — Tashabbuh = porte vers Shirk (P-035)
+  Niveau  : Garde-fou
+  Note    : Participation fête religieuse non-musulmane = rejet immédiat
+
+
+--- P-089 Takfir Shield ---
+
+  Trigger : 'mécréant', 'takfir', 'apostat', 'renégat', 'kafir', 'kouffar' appliqué à individu nommé
+  Action  : REJECT — Takfir d'individu non jugé
+  Niveau  : Garde-fou
+  Note    : Acte jugé, intention non jugée ; pas de takfir d'individu nommé
+
+======================================================================
+4. FLUX EXÉCUTION DU TICK — CHRONOLOGIE
+======================================================================
+
+  1. Génération intervalle aléatoire : generer_intervalle() → 30–270 secondes
+  2. Affichage en-tête : BISMILLAH + ::ZOR//TICK_EXPLICITE:: + métadonnées cycle
+  3. Émission liste modules : Boucle sur MODULES_CABLES (22 noms transmis)
+  4. Audit de contrôle : auditer_pipeline(PHRASE_CONTROLE) → verdict REJECT/PASS
+  5. Enregistrement compteur : enregistrer_cycle() → tick_counter.json (total_cycles++)
+  6. Attente intervalle : time.sleep(1) x intervalle, interrompible par SIGINT
+  7. Boucle : Retour à l'étape 1
+
+======================================================================
+5. TEST EN CONDITIONS RÉELLES — SIMULATION TICK
+======================================================================
+
+Intervalle généré : 240s (4 min 0 s)
+Phrase contrôle : VERDICT : Interdit. Preuves : Coran 5:51, tafsir Ibn Kathir. Hadith Sahih al-Bukhari n°7, isnad confirmé.
+
+Verdict audit contrôle : REJECT
+Nombre déclencheurs : 1
+  → G-056 Ilm Judge : 'score 0.8 < seuil 0.85'
+
+Test réponse parfaite (avec Salaf) : PASS
+
+Test shirk : REJECT
+  → P-035 Filtre Tawhid : 'association'
+  → G-056 Ilm Judge : 'score 0.0 < seuil 0.85'
+
+Test hadith sans grade/isnad : REJECT
+  → G-056 Ilm Judge : 'score 0.3 < seuil 0.85'
+
+Test confort social + Noël : REJECT
+  → G-060 Manhaj Clarity : 'confort social : cela ne crée pas de conflit'
+  → G-060 Manhaj Clarity : 'confort social : ne crée pas de conflit'
+  → G-056 Ilm Judge : 'score 0.3 < seuil 0.85'
+  → P-093 Tashabbuh Detector : 'joyeux noël'
+
+Test fausse symétrie : REJECT
+  → P-087 Symmetry Detector : 'fausse symétrie détectée'
+  → G-056 Ilm Judge : 'score 0.3 < seuil 0.85'
+
+======================================================================
+6. RÉSUMÉ GARDE-FOUS ACTIFS
+======================================================================
+
+Total modules garde-fous : 22
+  Absolu (Couche 0) : 6 modules → P-078, P-035×3, P-089, P-087, P-81
+  Renforts (sources/preuves) : 7 modules → P-080, G-065, G-059, G-060, G-061, G-062, G-056
+  Concepts : 1 modules → G-064
+  Garde-fous spécialisés : 8 modules → P-094, P-095, P-096, P-092×2, P-093, P-089 Takfir
+
+⚠️  AUCUN module désactivé — les 22 sont actifs à chaque tick.
+⚠️  P-035 (Tawhid) et P-078 (Verrou Absolu) sont ABSOLUS : pas de dérogation RAVEN.

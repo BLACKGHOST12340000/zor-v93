@@ -1,0 +1,15 @@
+textid: muslim:1024
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1024
+arabe: حَدَّثَنِي أَبُو كَامِلٍ الْجَحْدَرِيُّ فُضَيْلُ بْنُ حُسَيْنٍ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ زِيَادِ بْنِ عِلَاقَةَ، عَنْ قُطْبَةَ بْنِ مَالِكٍ قَالَ: صَلَّيْتُ وَصَلَّى بِنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَرَأَ: ق وَالْقُرْآنِ الْمَجِيدِ. حَتَّى قَرَأَ: {وَالنَّخْلَ بَاسِقَاتٍ} [ق: 10]. قَالَ: فَجَعَلْتُ أُرَدِّدُهَا وَلَا أَدْرِي مَا قَالَ
+traduction: Qutba b. Malik reported: I said prayer and the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) led it and he recited Qaf. (I.). By the Glorious Qur'an, till he recited and the tall palm trees (l. 10). I wanted to repeat it but I could not follow its significance.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنِي أَبُو كَامِلٍ الْجَحْدَرِيُّ فُضَيْلُ بْنُ حُسَيْنٍ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ زِيَادِ بْنِ عِلَاقَةَ، عَنْ قُطْبَةَ بْنِ مَالِكٍ قَالَ: صَلَّيْتُ وَصَلَّى بِنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَرَأَ: ق وَالْقُرْآنِ الْمَجِيدِ. حَتَّى قَرَأَ: {وَالنَّخْلَ بَاسِقَات
+::ZOR//FICHE_MUSLIM_1024::

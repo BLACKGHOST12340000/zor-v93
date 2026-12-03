@@ -1,0 +1,15 @@
+textid: nasai:80
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:80
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، قال: حَدَّثَنَا زَيْدُ بْنُ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ ابْنِ عَبَّاسٍ، قال: أَلَا أُخْبِرُكُمْ بِوُضُوءِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ؟ فَتَوَضَّأَ مَرَّةً مَرَّةً .
+traduction: It was narrated that Ibn 'Abbas said: Shall I not tell you of the Wudu' of the Messenger of Allah (ﷺ)? He performed Wudu' by washing each part of the body once.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا يَحْيَى، عَنْ سُفْيَانَ، قال: حَدَّثَنَا زَيْدُ بْنُ أَسْلَمَ، عَنْ عَطَاءِ بْنِ يَسَارٍ، عَنْ ابْنِ عَبَّاسٍ، قال: أَلَا أُخْبِرُكُمْ بِوُضُوءِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ؟ فَتَوَضَّأَ مَرَّةً مَرَّةً .
+::ZOR//FICHE_NASAI_80::

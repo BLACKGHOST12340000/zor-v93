@@ -1,0 +1,15 @@
+textid: nasai:4804
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4804
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا سَهْلُ بْنُ يُوسُفَ، قَالَ: حَدَّثَنَا حُمَيْدٌ، عَنْ الْقَاسِمِ بْنِ رَبِيعَةَ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الْخَطَأُ شِبْهُ الْعَمْدِ يَعْنِي بِالْعَصَا، وَالسَّوْطِ مِائَةٌ مِنَ الْإِبِلِ مِنْهَا أَرْبَعُونَ فِي بُطُونِهَا أَوْلَادُهَا .
+traduction: It was narrated from Al- Qasim bin Rabi'ah that the Messenger jof Allah said: The accident that resembles on purpose, meaning (killing) with a stick or a whip, (for which the Diyah is) one hundred camels, of which forty should be (pregnant she-camels), with their young in their wombs.
+grade: sahih
+chapitre: 46 - The Book of Oaths (qasamah), Retaliation and Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا سَهْلُ بْنُ يُوسُفَ، قَالَ: حَدَّثَنَا حُمَيْدٌ، عَنْ الْقَاسِمِ بْنِ رَبِيعَةَ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: الْخَطَأُ شِبْهُ الْعَمْدِ يَعْنِي بِالْعَصَا، وَالسَّوْطِ مِائَةٌ مِنَ الْإِبِلِ مِنْهَا أَرْبَع
+::ZOR//FICHE_NASAI_4804::

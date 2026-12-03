@@ -1,0 +1,15 @@
+textid: muslim:1587
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1587
+arabe: و حَدَّثَنَاه قُتَيْبَةُ حَدَّثَنَا أَبُو عَوَانَةَ ح و حَدَّثَنَاه أَبُو كُرَيْبٍ حَدَّثَنَا ابْنُ عُلَيَّةَ جَمِيعًا عَنْ يَحْيَى بْنِ أَبِي إِسْحَقَ عَنْ أَنَسٍ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِثْلِ حَدِيثِ هُشَيْمٍ
+traduction: A hadith like this has been narrated by Anas by another chain of transmitters.
+grade: sahih
+chapitre: 6 - The Book of Prayer - Travellers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه قُتَيْبَةُ حَدَّثَنَا أَبُو عَوَانَةَ ح و حَدَّثَنَاه أَبُو كُرَيْبٍ حَدَّثَنَا ابْنُ عُلَيَّةَ جَمِيعًا عَنْ يَحْيَى بْنِ أَبِي إِسْحَقَ عَنْ أَنَسٍ عَنْ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِمِثْلِ حَدِيثِ هُشَيْمٍ
+::ZOR//FICHE_MUSLIM_1587::

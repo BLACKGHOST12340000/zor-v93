@@ -1,0 +1,15 @@
+textid: muslim:4698
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4698
+arabe: وحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا حَاتِمٌ، بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ فِي كِلْتَيْهِمَا: سَبْعَ غَزَوَاتٍ
+traduction: The (foregoing) tradition has also been narrated on the authority of Hatim through the same chain of transmitters with the difference that according to this version both these types of expeditions were seven in number.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا حَاتِمٌ، بِهَذَا الْإِسْنَادِ غَيْرَ أَنَّهُ قَالَ فِي كِلْتَيْهِمَا: سَبْعَ غَزَوَاتٍ
+::ZOR//FICHE_MUSLIM_4698::

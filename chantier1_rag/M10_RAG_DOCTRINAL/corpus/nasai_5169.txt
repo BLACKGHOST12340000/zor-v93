@@ -1,0 +1,15 @@
+textid: nasai:5169
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5169
+arabe: أَخْبَرَنِي مُحَمَّدُ بْنُ آدَمَ، عَنْ عَبْدِ الرَّحِيمِ، عَنْ زَكَرِيَّا، عَنْ أَبِي إِسْحَاق، عَنْ هُبَيْرَةَ، عَنْ عَلِيٍّ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ خَاتَمِ الذَّهَبِ، وَعَنِ الْقَسِّيِّ، وَعَنِ الْمَيَاثِرِ الْحُمْرِ .
+traduction: It was narrated that 'Ali said: The Prophet [SAW] forbade me to wear gold rings, and Al-Qassi, red Al-Miyathir.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي مُحَمَّدُ بْنُ آدَمَ، عَنْ عَبْدِ الرَّحِيمِ، عَنْ زَكَرِيَّا، عَنْ أَبِي إِسْحَاق، عَنْ هُبَيْرَةَ، عَنْ عَلِيٍّ، قَالَ: نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ خَاتَمِ الذَّهَبِ، وَعَنِ الْقَسِّيِّ، وَعَنِ الْمَيَاثِرِ الْحُمْرِ .
+::ZOR//FICHE_NASAI_5169::

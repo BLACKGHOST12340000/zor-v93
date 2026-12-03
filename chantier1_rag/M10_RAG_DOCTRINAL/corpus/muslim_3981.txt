@@ -1,0 +1,15 @@
+textid: muslim:3981
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3981
+arabe: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا لَيْثٌ، عَنْ بُكَيْرٍ، عَنْ عِيَاضِ بْنِ عَبْدِ اللهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: أُصِيبَ رَجُلٌ فِي عَهْدِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي ثِمَارٍ ابْتَاعَهَا، فَكَثُرَ دَيْنُهُ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «تَصَدَّقُوا عَلَيْهِ»، فَتَصَدَّقَ النَّاسُ عَلَيْهِ، فَلَمْ يَبْلُغْ ذَلِكَ وَفَاءَ دَيْنِهِ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ لِغُرَمَائِهِ: «خُذُوا مَا وَجَدْتُمْ
+traduction: Abu Sa'id al-Khudri (Allah be pleeased with him) reported that in the time of Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) a man suffered loss in fruits he had bought and his debt increased; so Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) told (the people) to give him charity and they gave him charity, but that was not enough to pay the debt in full, whereupon Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said to his creditors: Take what you find, you will have nothing but alms.
+grade: sahih
+chapitre: 23 - The Book Of Musaqah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ بْنُ سَعِيدٍ، حَدَّثَنَا لَيْثٌ، عَنْ بُكَيْرٍ، عَنْ عِيَاضِ بْنِ عَبْدِ اللهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: أُصِيبَ رَجُلٌ فِي عَهْدِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي ثِمَارٍ ابْتَاعَهَا، فَكَثُرَ دَيْنُهُ، فَقَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْه
+::ZOR//FICHE_MUSLIM_3981::

@@ -1,0 +1,15 @@
+textid: muslim:275
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:275
+arabe: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَعَبْدُ بْنُ حُمَيْدٍ قَالَا: أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، قَالَ، أَخْبَرَنَا مَعْمَرٌ ح، وَحَدَّثَنَا إِسْحَاقُ بْنُ مُوسَى الْأَنْصَارِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، عَنِ الْأَوْزَاعِيِّ ح، وَحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْدُ الرَّزَّاقِ، أَخْبَرَنَا ابْنُ جُرَيْجٍ جَمِيعًا عَنِ الزُّهْرِيِّ بِهَذَا الْإِسْنَادِ. أَمَّا الْأَوْزَاعِيُّ، وَابْنُ جُرَيْجٍ فَفِي حَدِيثِهِمَا قَالَ: أَسْلَمْتُ لِلَّهِ كَمَا قَالَ اللَّيْثُ. 
+traduction: The same hadith has been transmitted by the same chain of narrators. The hadith transmitted by Auza'i and Ibn Juraij contains these words: I embraced Islam for Allah's sake. and in the hadith narrated by Ma'mar the words are: I knelt down to kill him, that he said; There is no god but Allah.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَعَبْدُ بْنُ حُمَيْدٍ قَالَا: أَخْبَرَنَا عَبْدُ الرَّزَّاقِ، قَالَ، أَخْبَرَنَا مَعْمَرٌ ح، وَحَدَّثَنَا إِسْحَاقُ بْنُ مُوسَى الْأَنْصَارِيُّ، حَدَّثَنَا الْوَلِيدُ بْنُ مُسْلِمٍ، عَنِ الْأَوْزَاعِيِّ ح، وَحَدَّثَنَا مُحَمَّدُ بْنُ رَافِعٍ، حَدَّثَنَا عَبْد
+::ZOR//FICHE_MUSLIM_275::

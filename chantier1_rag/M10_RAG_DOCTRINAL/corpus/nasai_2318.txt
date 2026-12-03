@@ -1,0 +1,15 @@
+textid: nasai:2318
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2318
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: أَنْبَأَنَا بَكْرٌ وَهُوَ ابْنُ مُضَرَ، عَنْ عَمْرِو بْنِ الْحَارِثِ، عَنْ بُكَيْرٍ، عَنْ يَزِيدَ مَوْلَى سَلَمَةَ بْنِ الْأَكْوَعِ، عَنْ سَلَمَةَ بْنِ الْأَكْوَعِ، قَالَ: لَمَّا نَزَلَتْ هَذِهِ الْآيَةُ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ سورة البقرة آية 184، كَانَ مَنْ أَرَادَ مِنَّا أَنْ يُفْطِرَ، وَيَفْتَدِيَ حَتَّى نَزَلَتِ الْآيَةُ الَّتِي بَعْدَهَا فَنَسَخَتْهَا .
+traduction: It was narrated that salamah bin Al-Akwa said: When this verse was revealed 'And as for those who can fast with difficulty, (e.g. an old man), they have (a choice either to fast or) to feed a miskin (poor person) (for every day). Those among us who did not want to fast would pay the fidyah, until the verse after it was revealed and abrogated this.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: أَنْبَأَنَا بَكْرٌ وَهُوَ ابْنُ مُضَرَ، عَنْ عَمْرِو بْنِ الْحَارِثِ، عَنْ بُكَيْرٍ، عَنْ يَزِيدَ مَوْلَى سَلَمَةَ بْنِ الْأَكْوَعِ، عَنْ سَلَمَةَ بْنِ الْأَكْوَعِ، قَالَ: لَمَّا نَزَلَتْ هَذِهِ الْآيَةُ وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ سورة ال
+::ZOR//FICHE_NASAI_2318::

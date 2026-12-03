@@ -1,0 +1,15 @@
+textid: nasai:2416
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2416
+arabe: أَخْبَرَنَا الْحَسَنُ بْنُ مُحَمَّدٍ الزَّعْفَرَانِيُّ، قَالَ: حَدَّثَنَا سَعِيدُ بْنُ سُلَيْمَانَ، عَنْ شَرِيكٍ، عَنِ الْحُرِّ بْنِ صَيَّاحٍ، عَنِ ابْنِ عُمَرَ،  أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَصُومُ ثَلَاثَةَ أَيَّامٍ مِنْ كُلِّ شَهْرٍ، يَوْمَ الِاثْنَيْنِ مِنْ أَوَّلِ الشَّهْرِ، وَالْخَمِيسِ الَّذِي يَلِيهِ، ثُمَّ الْخَمِيسِ الَّذِي يَلِيهِ .
+traduction: It was narrated from Ibn 'Umar that: the Messenger of Allah used to fast three days of each month: Monday at the beginning of the month, the following Thursday, then the Thursday after that.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا الْحَسَنُ بْنُ مُحَمَّدٍ الزَّعْفَرَانِيُّ، قَالَ: حَدَّثَنَا سَعِيدُ بْنُ سُلَيْمَانَ، عَنْ شَرِيكٍ، عَنِ الْحُرِّ بْنِ صَيَّاحٍ، عَنِ ابْنِ عُمَرَ،  أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَصُومُ ثَلَاثَةَ أَيَّامٍ مِنْ كُلِّ شَهْرٍ، يَوْمَ الِاثْنَيْنِ مِنْ أَوّ
+::ZOR//FICHE_NASAI_2416::

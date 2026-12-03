@@ -1,0 +1,15 @@
+textid: muslim:5964
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5964
+arabe: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا ابْنُ مَهْدِيٍّ، حَدَّثَنَا سَلِيمٌ بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَقَالَ بَدَلَ - أَتَمَّهَا - أَحْسَنَهَا
+traduction: This hadith has been narrated through another chain of transmitters but with a slight variation of wording.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنِيهِ مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا ابْنُ مَهْدِيٍّ، حَدَّثَنَا سَلِيمٌ بِهَذَا الْإِسْنَادِ مِثْلَهُ، وَقَالَ بَدَلَ - أَتَمَّهَا - أَحْسَنَهَا
+::ZOR//FICHE_MUSLIM_5964::

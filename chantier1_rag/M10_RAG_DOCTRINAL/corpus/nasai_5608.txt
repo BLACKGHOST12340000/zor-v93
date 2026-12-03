@@ -1,0 +1,15 @@
+textid: nasai:5608
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5608
+arabe: أَخْبَرَنَا أَبُو بَكْرِ بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، قَالَ: أَخْبَرَنِي أَبِي، قَالَ: حَدَّثَنَا إِبْرَاهِيمُ بْنُ نَافِعٍ، عَنْ ابْنِ طَاوُسٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ، قَالَ: خَطَبَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرَ آيَةَ الْخَمْرِ، فَقَالَ رَجُلٌ: يَا رَسُولَ اللَّهِ، أَرَأَيْتَ الْمِزْرَ ؟، قَالَ: وَمَا الْمِزْرُ ؟ ، قَالَ: حَبَّةٌ تُصْنَعُ بِالْيَمَنِ، فَقَالَ: تُسْكِرُ ؟ ، قَالَ: نَعَمْ، قَالَ: كُلُّ مُسْكِرٍ حَرَامٌ .
+traduction: It was narrated that Ibn 'Umar said: The Messenger of Allah [SAW] delivered a Khutbah and quoted the Verse about Khamr. A man said: 'O Messenger of Allah, what do you think about Al-Mizr (beer)?' He said: 'What is beer?' He said: 'A (drink) from grains that is made in Yemen.' He said: 'Does it intoxicate?' He said: 'Yes.' He said: 'Every intoxicant is unlawful.'
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَبُو بَكْرِ بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا نَصْرُ بْنُ عَلِيٍّ، قَالَ: أَخْبَرَنِي أَبِي، قَالَ: حَدَّثَنَا إِبْرَاهِيمُ بْنُ نَافِعٍ، عَنْ ابْنِ طَاوُسٍ، عَنْ أَبِيهِ، عَنْ ابْنِ عُمَرَ، قَالَ: خَطَبَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرَ آيَةَ الْخَمْرِ، فَقَالَ
+::ZOR//FICHE_NASAI_5608::

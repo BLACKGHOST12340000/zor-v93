@@ -1,0 +1,15 @@
+textid: ibnmajah:1833
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1833
+arabe: حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدِ اللَّهِ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ،  وَأَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْوَسْقُ سِتُّونَ صَاعًا .
+traduction: It was narrated that: Jabir bin Abdullah said: “The Messenger of Allah said: 'A Wasq is sixty Sa.' ”
+grade: sahih
+chapitre: 10 - The Chapter Regarding Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ الْمُنْذِرِ، حَدَّثَنَا مُحَمَّدُ بْنُ فُضَيْلٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدِ اللَّهِ، عَنْ عَطَاءِ بْنِ أَبِي رَبَاحٍ،  وَأَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْوَسْقُ سِتُّونَ صَاعًا .
+::ZOR//FICHE_IBNMAJAH_1833::

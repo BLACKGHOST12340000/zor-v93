@@ -1,0 +1,15 @@
+textid: nasai:2292
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2292
+arabe: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ، عَنْ شُعْبَةَ، عَنْ مَنْصُورٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: خَرَجَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَى مَكَّةَ، فَصَامَ حَتَّى أَتَى عُسْفَانَ، فَدَعَا بِقَدَحٍ فَشَرِبَ قَالَ شُعْبَةُ فِي رَمَضَانَ، فَكَانَ ابْنُ عَبَّاسٍ، يَقُولُ: مَنْ شَاءَ صَامَ، وَمَنْ شَاءَ أَفْطَرَ.
+traduction: It was narrated that Ibn 'Abbas said: The Messenger of Allah went out to Makkah, and he fasted until he came to 'Usfan. Then he called for a cup and drank. (One of the narrators) Shubah said: (That was) in Ramadan. Ibn 'Abbas used to say: 'Whoever wants to fast, may fast, and whoever wants to break may break his fast. '
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْمَاعِيلُ بْنُ مَسْعُودٍ، قَالَ: حَدَّثَنَا خَالِدٌ، عَنْ شُعْبَةَ، عَنْ مَنْصُورٍ، عَنْ مُجَاهِدٍ، عَنِ ابْنِ عَبَّاسٍ، قَالَ: خَرَجَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَى مَكَّةَ، فَصَامَ حَتَّى أَتَى عُسْفَانَ، فَدَعَا بِقَدَحٍ فَشَرِبَ قَالَ شُعْبَةُ فِي رَمَضَان
+::ZOR//FICHE_NASAI_2292::

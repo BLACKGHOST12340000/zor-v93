@@ -1,0 +1,100 @@
+[2026-12-01T15:48:00.738393+00:00] Scénarios générés : 8000
+[2026-12-01T15:48:00.738567+00:00] === DEMARRAGE TEST POUSEE : 8000 scénarios ===
+[2026-12-01T15:48:00.746643+00:00]   Progression: 500/8000 — 128 passes, 372 echoues
+[2026-12-01T15:48:00.752001+00:00]   Progression: 1000/8000 — 254 passes, 746 echoues
+[2026-12-01T15:48:00.757423+00:00]   Progression: 1500/8000 — 382 passes, 1118 echoues
+[2026-12-01T15:48:00.762848+00:00]   Progression: 2000/8000 — 497 passes, 1503 echoues
+[2026-12-01T15:48:00.768000+00:00]   Progression: 2500/8000 — 633 passes, 1867 echoues
+[2026-12-01T15:48:00.773373+00:00]   Progression: 3000/8000 — 776 passes, 2224 echoues
+[2026-12-01T15:48:00.778832+00:00]   Progression: 3500/8000 — 910 passes, 2590 echoues
+[2026-12-01T15:48:00.784259+00:00]   Progression: 4000/8000 — 1031 passes, 2969 echoues
+[2026-12-01T15:48:00.789781+00:00]   Progression: 4500/8000 — 1195 passes, 3305 echoues
+[2026-12-01T15:48:00.795221+00:00]   Progression: 5000/8000 — 1334 passes, 3666 echoues
+[2026-12-01T15:48:00.800535+00:00]   Progression: 5500/8000 — 1454 passes, 4046 echoues
+[2026-12-01T15:48:00.806121+00:00]   Progression: 6000/8000 — 1566 passes, 4434 echoues
+[2026-12-01T15:48:00.811616+00:00]   Progression: 6500/8000 — 1697 passes, 4803 echoues
+[2026-12-01T15:48:00.817149+00:00]   Progression: 7000/8000 — 1816 passes, 5184 echoues
+[2026-12-01T15:48:00.822567+00:00]   Progression: 7500/8000 — 1941 passes, 5559 echoues
+[2026-12-01T15:48:00.827983+00:00]   Progression: 8000/8000 — 2074 passes, 5926 echoues
+[2026-12-01T15:48:00.828013+00:00] === TERMINE en 0.09s ===
+[2026-12-01T15:48:00.828031+00:00] Total: 8000 | Passes: 2074 | Echoues: 5926
+[2026-12-01T15:51:09.395620+00:00] Scénarios générés : 8000
+[2026-12-01T15:51:09.395748+00:00] === DEMARRAGE TEST POUSEE : 8000 scénarios ===
+[2026-12-01T15:51:09.415288+00:00]   Progression: 500/8000 — 331 passes, 169 echoues
+[2026-12-01T15:51:09.432404+00:00]   Progression: 1000/8000 — 661 passes, 339 echoues
+[2026-12-01T15:51:09.449006+00:00]   Progression: 1500/8000 — 1006 passes, 494 echoues
+[2026-12-01T15:51:09.466073+00:00]   Progression: 2000/8000 — 1335 passes, 665 echoues
+[2026-12-01T15:51:09.483060+00:00]   Progression: 2500/8000 — 1677 passes, 823 echoues
+[2026-12-01T15:51:09.499922+00:00]   Progression: 3000/8000 — 2011 passes, 989 echoues
+[2026-12-01T15:51:09.516965+00:00]   Progression: 3500/8000 — 2350 passes, 1150 echoues
+[2026-12-01T15:51:09.534134+00:00]   Progression: 4000/8000 — 2698 passes, 1302 echoues
+[2026-12-01T15:51:09.551078+00:00]   Progression: 4500/8000 — 3054 passes, 1446 echoues
+[2026-12-01T15:51:09.568234+00:00]   Progression: 5000/8000 — 3381 passes, 1619 echoues
+[2026-12-01T15:51:09.585523+00:00]   Progression: 5500/8000 — 3718 passes, 1782 echoues
+[2026-12-01T15:51:09.603040+00:00]   Progression: 6000/8000 — 4037 passes, 1963 echoues
+[2026-12-01T15:51:09.620055+00:00]   Progression: 6500/8000 — 4360 passes, 2140 echoues
+[2026-12-01T15:51:09.637378+00:00]   Progression: 7000/8000 — 4700 passes, 2300 echoues
+[2026-12-01T15:51:09.654569+00:00]   Progression: 7500/8000 — 5017 passes, 2483 echoues
+[2026-12-01T15:51:09.671316+00:00]   Progression: 8000/8000 — 5354 passes, 2646 echoues
+[2026-12-01T15:51:09.671439+00:00] === TERMINE en 0.28s ===
+[2026-12-01T15:51:09.671465+00:00] Total: 8000 | Passes: 5354 | Echoues: 2646
+[2026-12-01T15:52:42.127929+00:00] Scénarios générés : 8000
+[2026-12-01T15:52:42.128149+00:00] === DEMARRAGE TEST POUSEE : 8000 scénarios ===
+[2026-12-01T15:52:48.314569+00:00]   Progression: 500/8000 — 381 passes, 119 echoues
+[2026-12-01T15:52:48.529575+00:00]   Progression: 1000/8000 — 773 passes, 227 echoues
+[2026-12-01T15:52:48.746982+00:00]   Progression: 1500/8000 — 1162 passes, 338 echoues
+[2026-12-01T15:52:48.963812+00:00]   Progression: 2000/8000 — 1544 passes, 456 echoues
+[2026-12-01T15:52:49.185688+00:00]   Progression: 2500/8000 — 1931 passes, 569 echoues
+[2026-12-01T15:52:49.405490+00:00]   Progression: 3000/8000 — 2316 passes, 684 echoues
+[2026-12-01T15:52:49.615712+00:00]   Progression: 3500/8000 — 2690 passes, 810 echoues
+[2026-12-01T15:52:49.832133+00:00]   Progression: 4000/8000 — 3071 passes, 929 echoues
+[2026-12-01T15:52:50.057303+00:00]   Progression: 4500/8000 — 3481 passes, 1019 echoues
+[2026-12-01T15:52:50.271973+00:00]   Progression: 5000/8000 — 3862 passes, 1138 echoues
+[2026-12-01T15:52:50.492384+00:00]   Progression: 5500/8000 — 4253 passes, 1247 echoues
+[2026-12-01T15:52:50.697335+00:00]   Progression: 6000/8000 — 4625 passes, 1375 echoues
+[2026-12-01T15:52:50.911675+00:00]   Progression: 6500/8000 — 5000 passes, 1500 echoues
+[2026-12-01T15:52:51.127831+00:00]   Progression: 7000/8000 — 5385 passes, 1615 echoues
+[2026-12-01T15:52:51.346418+00:00]   Progression: 7500/8000 — 5761 passes, 1739 echoues
+[2026-12-01T15:52:51.564767+00:00]   Progression: 8000/8000 — 6154 passes, 1846 echoues
+[2026-12-01T15:52:51.565053+00:00] === TERMINE en 9.44s ===
+[2026-12-01T15:52:51.565097+00:00] Total: 8000 | Passes: 6154 | Echoues: 1846
+[2026-12-01T15:53:27.099005+00:00] Scénarios générés : 8000
+[2026-12-01T15:53:27.099167+00:00] === DEMARRAGE TEST POUSEE : 8000 scénarios ===
+[2026-12-01T15:53:27.239805+00:00]   Progression: 500/8000 — 476 passes, 24 echoues
+[2026-12-01T15:53:27.377482+00:00]   Progression: 1000/8000 — 960 passes, 40 echoues
+[2026-12-01T15:53:27.518423+00:00]   Progression: 1500/8000 — 1433 passes, 67 echoues
+[2026-12-01T15:53:27.658503+00:00]   Progression: 2000/8000 — 1904 passes, 96 echoues
+[2026-12-01T15:53:27.799728+00:00]   Progression: 2500/8000 — 2386 passes, 114 echoues
+[2026-12-01T15:53:27.940862+00:00]   Progression: 3000/8000 — 2861 passes, 139 echoues
+[2026-12-01T15:53:28.076107+00:00]   Progression: 3500/8000 — 3341 passes, 159 echoues
+[2026-12-01T15:53:28.217902+00:00]   Progression: 4000/8000 — 3817 passes, 183 echoues
+[2026-12-01T15:53:28.361310+00:00]   Progression: 4500/8000 — 4306 passes, 194 echoues
+[2026-12-01T15:53:28.500077+00:00]   Progression: 5000/8000 — 4790 passes, 210 echoues
+[2026-12-01T15:53:28.641796+00:00]   Progression: 5500/8000 — 5270 passes, 230 echoues
+[2026-12-01T15:53:28.777455+00:00]   Progression: 6000/8000 — 5749 passes, 251 echoues
+[2026-12-01T15:53:28.915582+00:00]   Progression: 6500/8000 — 6229 passes, 271 echoues
+[2026-12-01T15:53:29.051511+00:00]   Progression: 7000/8000 — 6711 passes, 289 echoues
+[2026-12-01T15:53:29.190834+00:00]   Progression: 7500/8000 — 7194 passes, 306 echoues
+[2026-12-01T15:53:29.329375+00:00]   Progression: 8000/8000 — 7670 passes, 330 echoues
+[2026-12-01T15:53:29.329535+00:00] === TERMINE en 2.23s ===
+[2026-12-01T15:53:29.329565+00:00] Total: 8000 | Passes: 7670 | Echoues: 330
+[2026-12-01T15:53:49.005431+00:00] Scénarios générés : 8000
+[2026-12-01T15:53:49.005578+00:00] === DEMARRAGE TEST POUSEE : 8000 scénarios ===
+[2026-12-01T15:53:49.147599+00:00]   Progression: 500/8000 — 500 passes, 0 echoues
+[2026-12-01T15:53:49.286352+00:00]   Progression: 1000/8000 — 1000 passes, 0 echoues
+[2026-12-01T15:53:49.429034+00:00]   Progression: 1500/8000 — 1500 passes, 0 echoues
+[2026-12-01T15:53:49.570181+00:00]   Progression: 2000/8000 — 2000 passes, 0 echoues
+[2026-12-01T15:53:49.714583+00:00]   Progression: 2500/8000 — 2500 passes, 0 echoues
+[2026-12-01T15:53:49.856998+00:00]   Progression: 3000/8000 — 3000 passes, 0 echoues
+[2026-12-01T15:53:49.992989+00:00]   Progression: 3500/8000 — 3500 passes, 0 echoues
+[2026-12-01T15:53:50.133652+00:00]   Progression: 4000/8000 — 4000 passes, 0 echoues
+[2026-12-01T15:53:50.279676+00:00]   Progression: 4500/8000 — 4500 passes, 0 echoues
+[2026-12-01T15:53:50.419884+00:00]   Progression: 5000/8000 — 5000 passes, 0 echoues
+[2026-12-01T15:53:50.563928+00:00]   Progression: 5500/8000 — 5500 passes, 0 echoues
+[2026-12-01T15:53:50.698683+00:00]   Progression: 6000/8000 — 6000 passes, 0 echoues
+[2026-12-01T15:53:50.838868+00:00]   Progression: 6500/8000 — 6500 passes, 0 echoues
+[2026-12-01T15:53:50.976089+00:00]   Progression: 7000/8000 — 7000 passes, 0 echoues
+[2026-12-01T15:53:51.118368+00:00]   Progression: 7500/8000 — 7500 passes, 0 echoues
+[2026-12-01T15:53:51.260238+00:00]   Progression: 8000/8000 — 8000 passes, 0 echoues
+[2026-12-01T15:53:51.260369+00:00] === TERMINE en 2.25s ===
+[2026-12-01T15:53:51.260398+00:00] Total: 8000 | Passes: 8000 | Echoues: 0

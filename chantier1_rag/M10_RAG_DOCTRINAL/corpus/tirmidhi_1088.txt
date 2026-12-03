@@ -1,0 +1,15 @@
+textid: tirmidhi:1088
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1088
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا أَبُو بَلْجٍ، عَنْ مُحَمَّدِ بْنِ حَاطِبٍ الْجُمَحِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: فَصْلُ مَا بَيْنَ الْحَرَامِ وَالْحَلَالِ الدُّفُّ وَالصَّوْتُ . قَالَ: وَفِي الْبَاب، عَنْ عَائِشَةَ، وَجَابِرٍ، وَالرُّبَيِّعِ بِنْتِ مُعَوِّذٍ. قَالَ أَبُو عِيسَى: حَدِيثُ مُحَمَّدِ بْنِ حَاطِبٍ حَدِيثٌ حَسَنٌ، وَأَبُو بَلْجٍ اسْمُهُ: يَحْيَى بْنُ أَبِي سُلَيْمٍ وَيُقَالُ: ابْنُ سُلَيْمٍ أَيْضًا، وَمُحَمَّدُ 
+traduction: Abu Al-Balj narrated from Muhammad bin Hatib Al-Jumahi who said that: The Messenger of Allah said: The distinction between the lawful and the unlawful is the Duff and the voice.
+grade: sahih
+chapitre: 12 - The Book on Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ مَنِيعٍ، حَدَّثَنَا هُشَيْمٌ، أَخْبَرَنَا أَبُو بَلْجٍ، عَنْ مُحَمَّدِ بْنِ حَاطِبٍ الْجُمَحِيِّ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: فَصْلُ مَا بَيْنَ الْحَرَامِ وَالْحَلَالِ الدُّفُّ وَالصَّوْتُ . قَالَ: وَفِي الْبَاب، عَنْ عَائِشَةَ، وَجَابِرٍ،
+::ZOR//FICHE_TIRMIDHI_1088::

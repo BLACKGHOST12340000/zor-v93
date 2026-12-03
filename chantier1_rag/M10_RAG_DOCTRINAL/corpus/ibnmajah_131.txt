@@ -1,0 +1,15 @@
+textid: ibnmajah:131
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:131
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، وَخَالِي يَعْلَى،  وَوَكِيعٌ، عَنْ إِسْمَاعِيل، عَنْ قَيْسٍ، قَالَ: سَمِعْتُسَعْدَ بْنَ أَبِي وَقَّاصٍ، يَقُولُ: إِنِّي لَأَوَّلُ الْعَرَبِ رَمَى بِسَهْمٍ فِي سَبِيلِ اللَّهِ .
+traduction: It was narrated that Qais said: I heard Sa'd bin Abu Waqqas say: 'I am the first of the Arabs to shoot an arrow in the cause of Allah.'
+grade: sahih
+chapitre: 1 - The Book of the Sunnah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا عَبْدُ اللَّهِ بْنُ إِدْرِيسَ، وَخَالِي يَعْلَى،  وَوَكِيعٌ، عَنْ إِسْمَاعِيل، عَنْ قَيْسٍ، قَالَ: سَمِعْتُسَعْدَ بْنَ أَبِي وَقَّاصٍ، يَقُولُ: إِنِّي لَأَوَّلُ الْعَرَبِ رَمَى بِسَهْمٍ فِي سَبِيلِ اللَّهِ .
+::ZOR//FICHE_IBNMAJAH_131::

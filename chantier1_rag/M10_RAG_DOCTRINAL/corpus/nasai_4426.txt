@@ -1,0 +1,15 @@
+textid: nasai:4426
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4426
+arabe: أَخْبَرَنِي مُحَمَّدُ بْنُ آدَمَ، قَالَ: حَدَّثَنَا عَبْدَةُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ فَاطِمَةَ، عَنْ أَسْمَاءَ، قَالَتْ: ذَبَحْنَا عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَرَسًا، وَنَحْنُ بِالْمَدِينَةِ فَأَكَلْنَاهُ .
+traduction: It was narrated that Asma said: We slaughtered (naharna) a horse during the time of the Messenger of Allah while we were in Al-Madinah, and we ate it. (Sahih )
+grade: sahih
+chapitre: 44 - The Book of Ad-Dahaya (Sacrifices)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي مُحَمَّدُ بْنُ آدَمَ، قَالَ: حَدَّثَنَا عَبْدَةُ، عَنْ هِشَامِ بْنِ عُرْوَةَ، عَنْ فَاطِمَةَ، عَنْ أَسْمَاءَ، قَالَتْ: ذَبَحْنَا عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَرَسًا، وَنَحْنُ بِالْمَدِينَةِ فَأَكَلْنَاهُ .
+::ZOR//FICHE_NASAI_4426::

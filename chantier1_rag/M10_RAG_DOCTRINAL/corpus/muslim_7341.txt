@@ -1,0 +1,15 @@
+textid: muslim:7341
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7341
+arabe: و حَدَّثَنِي ابْنُ الْمُثَنَّى وَابْنُ بَشَّارٍ قَالَا حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ حَدَّثَنَا شُعْبَةُ عَنْ سِمَاكٍ بِهَذَا الْإِسْنَادِ مِثْلَهُ قَالَ سِمَاكٌ وَسَمِعْتُ أَخِي يَقُولُ قَالَ جَابِرٌ فَاحْذَرُوهُمْ
+traduction: This hadith has been narrated on the authority of Simak with the same chain of transmitters. and Simak said: I heard my brother say that jabir had stated: Be on your guard against them.
+grade: sahih
+chapitre: 53 - The Book of Tribulations and Portents of the Last Hour
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي ابْنُ الْمُثَنَّى وَابْنُ بَشَّارٍ قَالَا حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ حَدَّثَنَا شُعْبَةُ عَنْ سِمَاكٍ بِهَذَا الْإِسْنَادِ مِثْلَهُ قَالَ سِمَاكٌ وَسَمِعْتُ أَخِي يَقُولُ قَالَ جَابِرٌ فَاحْذَرُوهُمْ
+::ZOR//FICHE_MUSLIM_7341::

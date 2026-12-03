@@ -1,0 +1,15 @@
+textid: muslim:4155
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4155
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يَحْيَى يَعْنِي ابْنَ آدَمَ، حَدَّثَنَا عَمَّارٌ وَهُوَ ابْنُ رُزَيْقٍ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْبَرَاءِ، بِمِثْلِهِ، غَيْرَ أَنَّهُ قَالَ: آخِرُ سُورَةٍ أُنْزِلَتْ كَامِلَةً
+traduction: Aba Ishaq reported this hadith on the authority of al-Bara' (Allah be pleased with him) with a slight variation of words, viz. the last sura that was revealed complete.
+grade: sahih
+chapitre: 24 - The Book Of The Rules Of Inheritance
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا يَحْيَى يَعْنِي ابْنَ آدَمَ، حَدَّثَنَا عَمَّارٌ وَهُوَ ابْنُ رُزَيْقٍ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْبَرَاءِ، بِمِثْلِهِ، غَيْرَ أَنَّهُ قَالَ: آخِرُ سُورَةٍ أُنْزِلَتْ كَامِلَةً
+::ZOR//FICHE_MUSLIM_4155::

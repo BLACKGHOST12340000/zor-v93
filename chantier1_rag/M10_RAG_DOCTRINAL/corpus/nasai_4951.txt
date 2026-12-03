@@ -1,0 +1,15 @@
+textid: nasai:4951
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4951
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: أَنْبَأَنَا شَرِيكٌ، عَنْ مَنْصُورٍ، عَنْ عَطَاءٍ، وَمُجَاهِدٍ، عَنْ أَيْمَنَ ابْنِ أُمِّ أَيْمَنَ، يَرْفَعُهُ، قَالَ: لَا تُقْطَعُ الْيَدُ إِلَّا فِي ثَمَنِ الْمِجَنِّ، وَثَمَنُهُ يَوْمَئِذٍ دِينَارٌ .
+traduction: It was narrated that Ayman bin Umm Ayman who attributed it to the Prophet said: The (hand of) a thief is not to be cut off except for the price of a shield, and in those days the price of a shield was a Dinar.
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ حُجْرٍ، قَالَ: أَنْبَأَنَا شَرِيكٌ، عَنْ مَنْصُورٍ، عَنْ عَطَاءٍ، وَمُجَاهِدٍ، عَنْ أَيْمَنَ ابْنِ أُمِّ أَيْمَنَ، يَرْفَعُهُ، قَالَ: لَا تُقْطَعُ الْيَدُ إِلَّا فِي ثَمَنِ الْمِجَنِّ، وَثَمَنُهُ يَوْمَئِذٍ دِينَارٌ .
+::ZOR//FICHE_NASAI_4951::

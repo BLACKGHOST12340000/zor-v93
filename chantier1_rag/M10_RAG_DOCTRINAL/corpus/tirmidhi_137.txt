@@ -1,0 +1,15 @@
+textid: tirmidhi:137
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:137
+arabe: حَدَّثَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، أَخْبَرَنَا الْفَضْلُ بْنُ مُوسَى، عَنْ أَبِي حَمْزَةَ السُّكَّرِيِّ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ مِقْسَمٍ، عَنْ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا كَانَ دَمًا أَحْمَرَ فَدِينَارٌ، وَإِذَا كَانَ دَمًا أَصْفَرَ فَنِصْفُ دِينَارٍ . قَالَ أَبُو عِيسَى: حَدِيثُ الْكَفَّارَةِ فِي إِتْيَانِ الْحَائِضِ قَدْ رُوِيَ عَنْ ابْنِ عَبَّاسٍ مَوْقُوفًا وَمَرْفُوعًا، وَهُوَ قَوْلُ بَعْضِ أَهْلِ الْعِلْمِ، وَبِهِ يَقُولُ أَحْمَدُ
+traduction: The Prophet (PBUH) said: When the blood is red then (give) a Dinar. And when the blood is yellow then half Dinar.
+grade: sahih
+chapitre: 1 - The Book on Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا الْحُسَيْنُ بْنُ حُرَيْثٍ، أَخْبَرَنَا الْفَضْلُ بْنُ مُوسَى، عَنْ أَبِي حَمْزَةَ السُّكَّرِيِّ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ مِقْسَمٍ، عَنْ ابْنِ عَبَّاسٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِذَا كَانَ دَمًا أَحْمَرَ فَدِينَارٌ، وَإِذَا كَانَ دَمًا أَصْفَرَ فَنِصْ
+::ZOR//FICHE_TIRMIDHI_137::

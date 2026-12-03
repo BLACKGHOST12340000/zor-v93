@@ -1,0 +1,15 @@
+textid: muslim:22
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:22
+arabe: حَدَّثَنَا دَاوُدُ بْنُ عَمْرٍو الضَّبِّيُّ، حَدَّثَنَا نَافِعُ بْنُ عُمَرَ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، قَالَ: كَتَبْتُ إِلَى ابْنِ عَبَّاسٍ أَسْأَلُهُ أَنْ يَكْتُبَ لِي كِتَابًا، وَيُخْفِي عَنِّي، فَقَالَ: «وَلَدٌ نَاصِحٌ أَنَا أَخْتَارُ لَهُ الْأُمُورَ اخْتِيَارًا، وَأُخْفِي عَنْهُ»، قَالَ: فَدَعَا بِقَضَاءِ عَلِيٍّ، فَجَعَلَ يَكْتُبُ مِنْهُ أَشْيَاءَ، وَيَمُرُّ بِهِ الشَّيْءُ، فَيَقُولُ: «وَاللهِ مَا قَضَى بِهَذَا عَلِيٌّ إِلَّا أَنْ يَكُونَ ضَلَّ»
+traduction: He said: ‘I wrote to Ibn Abbās asking him to write something [pertaining to knowledge] for me and he withheld from me quite a bit, and said: ‘As [if he were] a sincere child, I will write for him something especially suited to his status withholding from him what would not benefit him’. [Ibn Abī Mulaykah] said: ‘So [Ibn Abbās] called for the judgment of Alī [bin Abī Tālib which was a book with which Alī would pass verdicts in Kuffah], and he began to write from it [with respect to the request of
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا دَاوُدُ بْنُ عَمْرٍو الضَّبِّيُّ، حَدَّثَنَا نَافِعُ بْنُ عُمَرَ، عَنِ ابْنِ أَبِي مُلَيْكَةَ، قَالَ: كَتَبْتُ إِلَى ابْنِ عَبَّاسٍ أَسْأَلُهُ أَنْ يَكْتُبَ لِي كِتَابًا، وَيُخْفِي عَنِّي، فَقَالَ: «وَلَدٌ نَاصِحٌ أَنَا أَخْتَارُ لَهُ الْأُمُورَ اخْتِيَارًا، وَأُخْفِي عَنْهُ»، قَالَ: فَدَ
+::ZOR//FICHE_MUSLIM_22::

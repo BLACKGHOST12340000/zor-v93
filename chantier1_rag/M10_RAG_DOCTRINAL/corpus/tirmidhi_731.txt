@@ -1,0 +1,15 @@
+textid: tirmidhi:731
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:731
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ ابْنِ أُمِّ هَانِئٍ، عَنْ أُمِّ هَانِئٍ، قَالَتْ: كُنْتُ قَاعِدَةً عِنْدَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَأُتِيَ بِشَرَابٍ فَشَرِبَ مِنْهُ، ثُمَّ نَاوَلَنِي فَشَرِبْتُ مِنْهُ، فَقُلْتُ: إِنِّي أَذْنَبْتُ فَاسْتَغْفِرْ لِي، فَقَالَ: وَمَا ذَاكِ ؟ قَالَتْ: كُنْتُ صَائِمَةً فَأَفْطَرْتُ، فَقَالَ: أَمِنْ قَضَاءٍ كُنْتِ تَقْضِينَهُ ، قَالَتْ: لَا، قَالَ: فَلَا يَضُرُّكِ . قَالَ: وَفِي الْبَاب عَنْ أَبِي
+traduction: Umm Hani narrated: I was sitting with the Prophet (PBUH) when some drink was brought, so he drank from it, then he offered it to me and I drank it. Then I said: 'I have indeed sinned, so seek forgiveness for me.' He said: 'What is that?' I said: 'I was fasting, then I broke the fast.' He said: 'Were you performing a fast that you had to make up?' I said: 'No.' He said: 'Then it is no harm for you.'
+grade: sahih
+chapitre: 9 - The Book on Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا أَبُو الْأَحْوَصِ، عَنْ سِمَاكِ بْنِ حَرْبٍ، عَنْ ابْنِ أُمِّ هَانِئٍ، عَنْ أُمِّ هَانِئٍ، قَالَتْ: كُنْتُ قَاعِدَةً عِنْدَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَأُتِيَ بِشَرَابٍ فَشَرِبَ مِنْهُ، ثُمَّ نَاوَلَنِي فَشَرِبْتُ مِنْهُ، فَقُلْتُ: إِنِّي أَذْنَبْ
+::ZOR//FICHE_TIRMIDHI_731::

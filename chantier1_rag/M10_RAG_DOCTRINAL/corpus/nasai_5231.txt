@@ -1,0 +1,15 @@
+textid: nasai:5231
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5231
+arabe: أَخْبَرَنِي إِبْرَاهِيمُ بْنُ الْحَسَنِ، قَالَ: حَدَّثَنَا حَجَّاجٌ، قَالَ: قَالَ ابْنُ جُرَيْجٍ: أَخْبَرَنِي عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ أَنَّهُ أَخْبَرَهُ، أَنَّهُ سَمِعَ ابْنَ عُمَرَ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَنْهَى عَنِ الْقَزَعِ .
+traduction: Ibn 'Umar said: I heard the Messenger of Allah [SAW] forbidding Al-Qaza' (shaving part of the head and leaving part).
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي إِبْرَاهِيمُ بْنُ الْحَسَنِ، قَالَ: حَدَّثَنَا حَجَّاجٌ، قَالَ: قَالَ ابْنُ جُرَيْجٍ: أَخْبَرَنِي عُبَيْدُ اللَّهِ، عَنْ نَافِعٍ أَنَّهُ أَخْبَرَهُ، أَنَّهُ سَمِعَ ابْنَ عُمَرَ، يَقُولُ: سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يَنْهَى عَنِ الْقَزَعِ .
+::ZOR//FICHE_NASAI_5231::

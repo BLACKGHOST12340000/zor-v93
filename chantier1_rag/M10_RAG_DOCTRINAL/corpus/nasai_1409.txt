@@ -1,0 +1,15 @@
+textid: nasai:1409
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1409
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ يَزِيدَ، قال: حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ عَجْلَانَ، عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ، قال: سَمِعْتُأَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ: جَاءَ رَجُلٌ يَوْمَ الْجُمُعَةِ وَالنَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ بِهَيْئَةٍ بَذَّةٍ، فَقَالَ لَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: أَصَلَّيْتَ ، قَالَ: لَا، قَالَ: صَلِّ رَكْعَتَيْنِ ، وَحَثَّ النَّاسَ عَلَى الصَّدَقَةِ، فَأَلْقَوْا ثِيَابًا فَأَعْطَاهُ مِنْهَا ثَوْبَيْ
+traduction: It was narrated that Iyad bin 'Abdullah said: I heard Abu Sa'eed Al-Khudri say: 'A man who appeared shabbily came on a Friday, while the Prophet (ﷺ) was delivering the Khutbah. The Messenger of Allah (ﷺ) said to him: 'Have you prayed? He said: 'No. He said: 'Pray two rak'ahs.' And he urged the people to give in charity. They gave clothes, and he gave him two garments. The following Friday, he came when the Messenger of Allah (ﷺ) was delivering the khutbah, and he urged the people to give charity
+grade: sahih
+chapitre: 14 - The Book of Jumu`ah (Friday Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ يَزِيدَ، قال: حَدَّثَنَا سُفْيَانُ، عَنِ ابْنِ عَجْلَانَ، عَنْ عِيَاضِ بْنِ عَبْدِ اللَّهِ، قال: سَمِعْتُأَبَا سَعِيدٍ الْخُدْرِيَّ، يَقُولُ: جَاءَ رَجُلٌ يَوْمَ الْجُمُعَةِ وَالنَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ بِهَيْئَةٍ بَذَّةٍ، فَق
+::ZOR//FICHE_NASAI_1409::

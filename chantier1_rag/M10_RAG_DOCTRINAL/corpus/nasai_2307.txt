@@ -1,0 +1,15 @@
+textid: nasai:2307
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2307
+arabe: أَخْبَرَنَا عَلِيُّ بْنُ الْحَسَنِ اللَّانِيُّ بِالْكُوفَةِ، قَالَ: حَدَّثَنَا عَبْدُ الرَّحِيمِ الرَّازِيُّ، عَنْ هِشَامٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، عَنْ حَمْزَةَ بْنِ عَمْرٍو، أَنَّهُ قَالَ: يَا رَسُولَ اللَّهِ ! إِنِّي رَجُلٌ أَصُومُ أَفَأَصُومُ فِي السَّفَرِ ؟ قَالَ: إِنْ شِئْتَ فَصُمْ وَإِنْ شِئْتَ فَأَفْطِرْ .
+traduction: It was narrated from 'Aishah that Hamzah bin 'Amr said: O Messenger of Allah, I am a man who fasts, so should I fast while traveling? He said: If you wish then fast, and if you wish then do not fast.
+grade: sahih
+chapitre: 22 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَلِيُّ بْنُ الْحَسَنِ اللَّانِيُّ بِالْكُوفَةِ، قَالَ: حَدَّثَنَا عَبْدُ الرَّحِيمِ الرَّازِيُّ، عَنْ هِشَامٍ، عَنْ عُرْوَةَ، عَنْ عَائِشَةَ، عَنْ حَمْزَةَ بْنِ عَمْرٍو، أَنَّهُ قَالَ: يَا رَسُولَ اللَّهِ ! إِنِّي رَجُلٌ أَصُومُ أَفَأَصُومُ فِي السَّفَرِ ؟ قَالَ: إِنْ شِئْتَ فَصُمْ وَإِ
+::ZOR//FICHE_NASAI_2307::

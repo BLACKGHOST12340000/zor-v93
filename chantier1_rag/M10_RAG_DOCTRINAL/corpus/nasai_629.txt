@@ -1,0 +1,15 @@
+textid: nasai:629
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:629
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا شُعْبَةُ، قال: حَدَّثَنِي أَبُو جَعْفَرٍ، عَنْ أَبِي الْمُثَنَّى، عَنْ ابْنِ عُمَرَ، قال: كَانَ الْأَذَانُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَثْنَى مَثْنَى، وَالْإِقَامَةُ مَرَّةً مَرَّةً، إِلَّا أَنَّكَ تَقُولُ: قَدْ قَامَتِ الصَّلَاةُ، قَدْ قَامَتِ الصَّلَاةُ .
+traduction: It was narrated that Ibn 'Umar said: At the time of the Messenger of Allah (ﷺ) the phrases of the Adhan were said twice and the phrases of the Iqamah were said once, except that you should I say: 'Qad Qamatis-Salah, Qad Qamatis-Salah (prayer is about to begin, prayer is about to begin).'
+grade: sahih
+chapitre: 7 - The Book of the Adhan (The Call to Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا يَحْيَى، قال: حَدَّثَنَا شُعْبَةُ، قال: حَدَّثَنِي أَبُو جَعْفَرٍ، عَنْ أَبِي الْمُثَنَّى، عَنْ ابْنِ عُمَرَ، قال: كَانَ الْأَذَانُ عَلَى عَهْدِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَثْنَى مَثْنَى، وَالْإِقَامَةُ مَرَّةً مَرَّةً، إِلَّا
+::ZOR//FICHE_NASAI_629::

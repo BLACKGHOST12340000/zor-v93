@@ -1,0 +1,15 @@
+textid: muslim:2724
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2724
+arabe: حَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ أَبِي بِشْرٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، قَالَ: مَا صَامَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ شَهْرًا كَامِلًا قَطُّ، غَيْرَ رَمَضَانَ، وَكَانَ يَصُومُ إِذَا صَامَ، حَتَّى يَقُولَ الْقَائِلُ: لَا، وَاللهِ، لَا يُفْطِرُ، وَيُفْطِرُ، إِذَا أَفْطَرَ، حَتَّى يَقُولَ الْقَائِلُ: لَا، وَاللهِ، لَا يَصُومُ
+traduction: Ibn Abbas (Allah be pleased with both of them) reported: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) did not fast throughout any month except during ramadan. And when he observed fast (he fasted so continuously) that one would say that he would not break (them) and when he Abandoned, he abandoned (so continuously) that one would say: By Allah, perhaps he would never fast.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو الرَّبِيعِ الزَّهْرَانِيُّ، حَدَّثَنَا أَبُو عَوَانَةَ، عَنْ أَبِي بِشْرٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، قَالَ: مَا صَامَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ شَهْرًا كَامِلًا قَطُّ، غَيْرَ رَمَضَانَ، وَكَانَ يَصُومُ إِذَا صَامَ، حَ
+::ZOR//FICHE_MUSLIM_2724::

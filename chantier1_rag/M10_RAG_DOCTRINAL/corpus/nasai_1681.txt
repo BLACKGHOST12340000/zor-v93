@@ -1,0 +1,15 @@
+textid: nasai:1681
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1681
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا مُحَمَّدٌ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْأَسْوَدِ بْنِ يَزِيدَ، قال: سَأَلْتُعَائِشَةَ عَنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَتْ: كَانَ يَنَامُ أَوَّلَ اللَّيْلِ ثُمَّ يَقُومُ، فَإِذَا كَانَ مِنَ السَّحَرِ أَوْتَرَ، ثُمَّ أَتَى فِرَاشَهُ فَإِذَا كَانَ لَهُ حَاجَةٌ أَلَمَّ بِأَهْلِهِ فَإِذَا سَمِعَ الْأَذَانَ وَثَبَ، فَإِنْ كَانَ جُنُبًا أَفَاضَ عَلَيْهِ مِنَ الْمَاءِ وَإِلَّا تَوَضَّ
+traduction: It was narrated that Al-Aswad bin Yazid said: I asked 'Aishah about the prayer of the Messenger of Allah (ﷺ). She said: 'He used to sleep during the first part of the night, then get up during the time before dawn and pray witr. Then he would go to his bed and if he needed to be intimate he would go to his wife. Then when he heard the Adhan he would get up, and if he was junub he would pour water over himself, otherwise he would perform wudu, then he would go out to the prayer.'
+grade: sahih
+chapitre: 20 - The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قال: حَدَّثَنَا مُحَمَّدٌ، قال: حَدَّثَنَا شُعْبَةُ، عَنْ أَبِي إِسْحَاقَ، عَنِ الْأَسْوَدِ بْنِ يَزِيدَ، قال: سَأَلْتُعَائِشَةَ عَنْ صَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَتْ: كَانَ يَنَامُ أَوَّلَ اللَّيْلِ ثُمَّ يَقُومُ، فَإِذَا ك
+::ZOR//FICHE_NASAI_1681::

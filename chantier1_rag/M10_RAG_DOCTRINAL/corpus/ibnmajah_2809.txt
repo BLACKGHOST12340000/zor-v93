@@ -1,0 +1,15 @@
+textid: ibnmajah:2809
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2809
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ سَمُرَةَ، أَنْبَأَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْخَلِيلِ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ: كَانَ الْمُغِيرَةُ بْنُ شُعْبَةَ إِذَا غَزَا مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَمَلَ مَعَهُ رُمْحًا، فَإِذَا رَجَعَ طَرَحَ رُمْحَهُ حَتَّى يُحْمَلَ لَهُ، فَقَالَ لَهُ عَلِيٌّ: لَأَذْكُرَنَّ ذَلِكَ لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: لَا تَفْعَلْ، فَإِنَّكَ إِنْ فَعَلْتَ لَمْ تُرْفَعْ
+traduction: It was narrated that ‘Ali bin Abi Talib said: “When Mughirah bin Shu’bah fought alongside the Prophet (PBUH) (ﷺ) he would carry a spear, and when he would come back he would throw his spear down so that someone would pick it up and give it back to him.” ‘Ali said to him: “I will tell the Messenger of Allah (ﷺ) about that.” He (the Prophet (PBUH) (ﷺ)) said: “Do not do that, for it you do that it will not be picked up as a lost item to be returned.”
+grade: sahih
+chapitre: 26 - The Chapter on Jihad
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ إِسْمَاعِيل بْنِ سَمُرَةَ، أَنْبَأَنَا وَكِيعٌ، عَنْ سُفْيَانَ، عَنْ أَبِي إِسْحَاق، عَنْ أَبِي الْخَلِيلِ، عَنْ عَلِيِّ بْنِ أَبِي طَالِبٍ، قَالَ: كَانَ الْمُغِيرَةُ بْنُ شُعْبَةَ إِذَا غَزَا مَعَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ حَمَلَ مَعَهُ رُمْحًا، فَإِذَا 
+::ZOR//FICHE_IBNMAJAH_2809::

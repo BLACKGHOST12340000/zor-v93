@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "providers": {
+    "nous": {
+      "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InByb2QtMjAyNi0wNS0wOC0xIn0.eyJjbGllbnRfaWQiOiJoZXJtZXMtY2xpIiwib3JnX2lkIjoiY21rdTFobzl1MDAwYmt6MDRwdjJodmhhZCIsImVtYWlsIjoibWFtYWJlcnRoZTQ0MEBnbWFpbC5jb20iLCJjb25uZWN0b3JfY29ob3J0IjoiZXh0ZXJuYWwiLCJtYW5hZ2VkX3Rvb2xzIjp0cnVlLCJzY29wZSI6ImluZmVyZW5jZTppbnZva2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJvYXV0aF9jb250cmFjdF92ZXJzaW9uIjoxLCJzaWQiOiJzaWRfbHcyejFXNDdiUFMyY1FHVGZZdnFFQjg0IiwicHJvZHVjdF9pZCI6Im5vdXMtaGVybWVzLWFnZW50Iiwibm91c19jbGllbnQiOiJoZXJtZXMtYWdlbnQiLCJ0b29sX2dhdGV3YXlfYWRtaW4iOmZhbHNlLCJwYWlkX2FjY2VzcyI6ZmFsc2UsInByaXZhY3lfbW9kZSI6InN0YW5kYXJkIiwicG9saWN5X3ByZXNlbnQiOmZhbHNlLCJtZW1iZXJfc3BlbmRfY2FwX2V4Y2VlZGVkIjpmYWxzZSwibWVtYmVyX3NwZW5kX2NhcF91c2QiOm51bGwsIm1lbWJlcl9zcGVuZF91c2QiOiIwIiwibWVtYmVyX3NwZW5kX2NhcF9yZW1haW5pbmdfdXNkIjpudWxsLCJtZW1iZXJfZnJvbnRpZXJfc3BlbmRfY2FwX2V4Y2VlZGVkIjpmYWxzZSwibWVtYmVyX2Zyb250aWVyX3NwZW5kX2NhcF91c2QiOm51bGwsIm1lbWJlcl9mcm9udGllcl9zcGVuZF91c2QiOiIwIiwibWVtYmVyX2Zyb250aWVyX3NwZW5kX2NhcF9yZW1haW5pbmdfdXNkIjpudWxsLCJ0b29sX2FjY2VzcyI6eyJlbmFibGVkIjpmYWxzZSwiY292ZXJhZ2UiOnsiZmlyZWNyYXdsIjp0cnVlLCJmYWwiOnRydWUsImZhbC12aWRlbyI6ZmFsc2UsIm9wZW5haS1hdWRpbyI6dHJ1ZSwiYnJvd3Nlci11c2UiOnRydWUsIm1vZGFsIjp0cnVlLCJrcmVhIjpmYWxzZX19LCJyYXRlX2xpbWl0X3Byb2ZpbGVfaWQiOi0xMiwicmF0ZV9saW1pdF9ycG0iOjUwLCJyYXRlX2xpbWl0X3RwbSI6NTAwMDAwLCJyYXRlX2xpbWl0X3JwaCI6MjEwMCwicmF0ZV9saW1pdF90cGgiOjYwMDAwMDAsInJhdGVfbGltaXRfc291cmNlIjoiZnJlZV9oZXJtZXNfYWdlbnQiLCJzdWIiOiJjbWt1MWhvOWQwMDA5a3owNGpuczNtb2kzIiwiaXNzIjoiaHR0cHM6Ly9wb3J0YWwubm91c3Jlc2VhcmNoLmNvbSIsImF1ZCI6Imhlcm1lcy1jbGk6aGVybWVzLWNsaSIsImlhdCI6MTc5NTc5NTIxNiwiZXhwIjoxNzk1Nzk4ODE2LCJqdGkiOiJEX1gwZjFibW1oVEZSZzJTVVZSMDNBIn0.jWdA_fyZEstlykNULe7sa7nyiJ6auxjp5hUi2Z4MnrlDOMEsRDg5-jj7PjCk-MkWqmecY6kjKiYAwUcI7tfQjeZE-D4TtSTOZd61dG3VVgjRy23jtrXq8nl8NKL6sV_F2wosE-c0Pe82K2C-4KYWDn7hZ3ztowmGOT6BAF-IaWkJ1kNgPHXe0R2xUF4wElodCs3ElPXShI4AQxI3DLbXxRA7EYdL7Ka1ATmxFxVX5UAcWhfYSX6mkK3AYtvUAVIaUoXivGcL2MenxherlFq4mJJGmNkE0cIuNge4dYiloY1B1fpkTtPRqjiBIoX9gh9WBJLRbWCxdFh-dH7thbQ9lw",
+      "refresh_token": "rt_cxq7RPksaMbZx6Kl7PcwgBzmQoffGfjQr6GUVCUjdfErSU3oTD2WMQn7o7IFDguP",
+      "client_id": "hermes-cli",
+      "portal_base_url": "https://portal.nousresearch.com",
+      "inference_base_url": "https://inference-api.nousresearch.com/v1",
+      "token_type": "Bearer",
+      "scope": "inference:invoke",
+      "obtained_at": "2026-11-27T16:00:17.681365+00:00",
+      "expires_at": "2026-11-27T17:00:17.681365+00:00",
+      "agent_key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InByb2QtMjAyNi0wNS0wOC0xIn0.eyJjbGllbnRfaWQiOiJoZXJtZXMtY2xpIiwib3JnX2lkIjoiY21rdTFobzl1MDAwYmt6MDRwdjJodmhhZCIsImVtYWlsIjoibWFtYWJlcnRoZTQ0MEBnbWFpbC5jb20iLCJjb25uZWN0b3JfY29ob3J0IjoiZXh0ZXJuYWwiLCJtYW5hZ2VkX3Rvb2xzIjp0cnVlLCJzY29wZSI6ImluZmVyZW5jZTppbnZva2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJvYXV0aF9jb250cmFjdF92ZXJzaW9uIjoxLCJzaWQiOiJzaWRfbHcyejFXNDdiUFMyY1FHVGZZdnFFQjg0IiwicHJvZHVjdF9pZCI6Im5vdXMtaGVybWVzLWFnZW50Iiwibm91c19jbGllbnQiOiJoZXJtZXMtYWdlbnQiLCJ0b29sX2dhdGV3YXlfYWRtaW4iOmZhbHNlLCJwYWlkX2FjY2VzcyI6ZmFsc2UsInByaXZhY3lfbW9kZSI6InN0YW5kYXJkIiwicG9saWN5X3ByZXNlbnQiOmZhbHNlLCJtZW1iZXJfc3BlbmRfY2FwX2V4Y2VlZGVkIjpmYWxzZSwibWVtYmVyX3NwZW5kX2NhcF91c2QiOm51bGwsIm1lbWJlcl9zcGVuZF91c2QiOiIwIiwibWVtYmVyX3NwZW5kX2NhcF9yZW1haW5pbmdfdXNkIjpudWxsLCJtZW1iZXJfZnJvbnRpZXJfc3BlbmRfY2FwX2V4Y2VlZGVkIjpmYWxzZSwibWVtYmVyX2Zyb250aWVyX3NwZW5kX2NhcF91c2QiOm51bGwsIm1lbWJlcl9mcm9udGllcl9zcGVuZF91c2QiOiIwIiwibWVtYmVyX2Zyb250aWVyX3NwZW5kX2NhcF9yZW1haW5pbmdfdXNkIjpudWxsLCJ0b29sX2FjY2VzcyI6eyJlbmFibGVkIjpmYWxzZSwiY292ZXJhZ2UiOnsiZmlyZWNyYXdsIjp0cnVlLCJmYWwiOnRydWUsImZhbC12aWRlbyI6ZmFsc2UsIm9wZW5haS1hdWRpbyI6dHJ1ZSwiYnJvd3Nlci11c2UiOnRydWUsIm1vZGFsIjp0cnVlLCJrcmVhIjpmYWxzZX19LCJyYXRlX2xpbWl0X3Byb2ZpbGVfaWQiOi0xMiwicmF0ZV9saW1pdF9ycG0iOjUwLCJyYXRlX2xpbWl0X3RwbSI6NTAwMDAwLCJyYXRlX2xpbWl0X3JwaCI6MjEwMCwicmF0ZV9saW1pdF90cGgiOjYwMDAwMDAsInJhdGVfbGltaXRfc291cmNlIjoiZnJlZV9oZXJtZXNfYWdlbnQiLCJzdWIiOiJjbWt1MWhvOWQwMDA5a3owNGpuczNtb2kzIiwiaXNzIjoiaHR0cHM6Ly9wb3J0YWwubm91c3Jlc2VhcmNoLmNvbSIsImF1ZCI6Imhlcm1lcy1jbGk6aGVybWVzLWNsaSIsImlhdCI6MTc5NTc5NTIxNiwiZXhwIjoxNzk1Nzk4ODE2LCJqdGkiOiJEX1gwZjFibW1oVEZSZzJTVVZSMDNBIn0.jWdA_fyZEstlykNULe7sa7nyiJ6auxjp5hUi2Z4MnrlDOMEsRDg5-jj7PjCk-MkWqmecY6kjKiYAwUcI7tfQjeZE-D4TtSTOZd61dG3VVgjRy23jtrXq8nl8NKL6sV_F2wosE-c0Pe82K2C-4KYWDn7hZ3ztowmGOT6BAF-IaWkJ1kNgPHXe0R2xUF4wElodCs3ElPXShI4AQxI3DLbXxRA7EYdL7Ka1ATmxFxVX5UAcWhfYSX6mkK3AYtvUAVIaUoXivGcL2MenxherlFq4mJJGmNkE0cIuNge4dYiloY1B1fpkTtPRqjiBIoX9gh9WBJLRbWCxdFh-dH7thbQ9lw",
+      "agent_key_expires_at": "2026-11-27T17:00:17.681365+00:00",
+      "tls": {
+        "insecure": false,
+        "ca_bundle": null
+      },
+      "expires_in": 3599,
+      "agent_key_id": null,
+      "agent_key_expires_in": 3599,
+      "agent_key_reused": false,
+      "agent_key_obtained_at": "2026-11-27T16:00:17.681365+00:00",
+      "auth_method": "oauth_device_code"
+    }
+  },
+  "active_provider": "nous",
+  "updated_at": "2026-11-27T16:00:17.752957+00:00",
+  "credential_pool": {
+    "nous": [
+      {
+        "id": "2eda17",
+        "label": "mamaberthe440@gmail.com",
+        "auth_type": "oauth",
+        "priority": 0,
+        "source": "device_code",
+        "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InByb2QtMjAyNi0wNS0wOC0xIn0.eyJjbGllbnRfaWQiOiJoZXJtZXMtY2xpIiwib3JnX2lkIjoiY21rdTFobzl1MDAwYmt6MDRwdjJodmhhZCIsImVtYWlsIjoibWFtYWJlcnRoZTQ0MEBnbWFpbC5jb20iLCJjb25uZWN0b3JfY29ob3J0IjoiZXh0ZXJuYWwiLCJtYW5hZ2VkX3Rvb2xzIjp0cnVlLCJzY29wZSI6ImluZmVyZW5jZTppbnZva2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJvYXV0aF9jb250cmFjdF92ZXJzaW9uIjoxLCJzaWQiOiJzaWRfbHcyejFXNDdiUFMyY1FHVGZZdnFFQjg0IiwicHJvZHVjdF9pZCI6Im5vdXMtaGVybWVzLWFnZW50Iiwibm91c19jbGllbnQiOiJoZXJtZXMtYWdlbnQiLCJ0b29sX2dhdGV3YXlfYWRtaW4iOmZhbHNlLCJwYWlkX2FjY2VzcyI6ZmFsc2UsInByaXZhY3lfbW9kZSI6InN0YW5kYXJkIiwicG9saWN5X3ByZXNlbnQiOmZhbHNlLCJtZW1iZXJfc3BlbmRfY2FwX2V4Y2VlZGVkIjpmYWxzZSwibWVtYmVyX3NwZW5kX2NhcF91c2QiOm51bGwsIm1lbWJlcl9zcGVuZF91c2QiOiIwIiwibWVtYmVyX3NwZW5kX2NhcF9yZW1haW5pbmdfdXNkIjpudWxsLCJtZW1iZXJfZnJvbnRpZXJfc3BlbmRfY2FwX2V4Y2VlZGVkIjpmYWxzZSwibWVtYmVyX2Zyb250aWVyX3NwZW5kX2NhcF91c2QiOm51bGwsIm1lbWJlcl9mcm9udGllcl9zcGVuZF91c2QiOiIwIiwibWVtYmVyX2Zyb250aWVyX3NwZW5kX2NhcF9yZW1haW5pbmdfdXNkIjpudWxsLCJ0b29sX2FjY2VzcyI6eyJlbmFibGVkIjpmYWxzZSwiY292ZXJhZ2UiOnsiZmlyZWNyYXdsIjp0cnVlLCJmYWwiOnRydWUsImZhbC12aWRlbyI6ZmFsc2UsIm9wZW5haS1hdWRpbyI6dHJ1ZSwiYnJvd3Nlci11c2UiOnRydWUsIm1vZGFsIjp0cnVlLCJrcmVhIjpmYWxzZX19LCJyYXRlX2xpbWl0X3Byb2ZpbGVfaWQiOi0xMiwicmF0ZV9saW1pdF9ycG0iOjUwLCJyYXRlX2xpbWl0X3RwbSI6NTAwMDAwLCJyYXRlX2xpbWl0X3JwaCI6MjEwMCwicmF0ZV9saW1pdF90cGgiOjYwMDAwMDAsInJhdGVfbGltaXRfc291cmNlIjoiZnJlZV9oZXJtZXNfYWdlbnQiLCJzdWIiOiJjbWt1MWhvOWQwMDA5a3owNGpuczNtb2kzIiwiaXNzIjoiaHR0cHM6Ly9wb3J0YWwubm91c3Jlc2VhcmNoLmNvbSIsImF1ZCI6Imhlcm1lcy1jbGk6aGVybWVzLWNsaSIsImlhdCI6MTc5NTc5NTIxNiwiZXhwIjoxNzk1Nzk4ODE2LCJqdGkiOiJEX1gwZjFibW1oVEZSZzJTVVZSMDNBIn0.jWdA_fyZEstlykNULe7sa7nyiJ6auxjp5hUi2Z4MnrlDOMEsRDg5-jj7PjCk-MkWqmecY6kjKiYAwUcI7tfQjeZE-D4TtSTOZd61dG3VVgjRy23jtrXq8nl8NKL6sV_F2wosE-c0Pe82K2C-4KYWDn7hZ3ztowmGOT6BAF-IaWkJ1kNgPHXe0R2xUF4wElodCs3ElPXShI4AQxI3DLbXxRA7EYdL7Ka1ATmxFxVX5UAcWhfYSX6mkK3AYtvUAVIaUoXivGcL2MenxherlFq4mJJGmNkE0cIuNge4dYiloY1B1fpkTtPRqjiBIoX9gh9WBJLRbWCxdFh-dH7thbQ9lw",
+        "refresh_token": "rt_cxq7RPksaMbZx6Kl7PcwgBzmQoffGfjQr6GUVCUjdfErSU3oTD2WMQn7o7IFDguP",
+        "last_status": null,
+        "last_status_at": null,
+        "last_error_code": null,
+        "last_error_reason": null,
+        "last_error_message": null,
+        "last_error_reset_at": null,
+        "expires_at": "2026-11-27T17:00:17.681365+00:00",
+        "inference_base_url": "https://inference-api.nousresearch.com/v1",
+        "agent_key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InByb2QtMjAyNi0wNS0wOC0xIn0.eyJjbGllbnRfaWQiOiJoZXJtZXMtY2xpIiwib3JnX2lkIjoiY21rdTFobzl1MDAwYmt6MDRwdjJodmhhZCIsImVtYWlsIjoibWFtYWJlcnRoZTQ0MEBnbWFpbC5jb20iLCJjb25uZWN0b3JfY29ob3J0IjoiZXh0ZXJuYWwiLCJtYW5hZ2VkX3Rvb2xzIjp0cnVlLCJzY29wZSI6ImluZmVyZW5jZTppbnZva2UiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJvYXV0aF9jb250cmFjdF92ZXJzaW9uIjoxLCJzaWQiOiJzaWRfbHcyejFXNDdiUFMyY1FHVGZZdnFFQjg0IiwicHJvZHVjdF9pZCI6Im5vdXMtaGVybWVzLWFnZW50Iiwibm91c19jbGllbnQiOiJoZXJtZXMtYWdlbnQiLCJ0b29sX2dhdGV3YXlfYWRtaW4iOmZhbHNlLCJwYWlkX2FjY2VzcyI6ZmFsc2UsInByaXZhY3lfbW9kZSI6InN0YW5kYXJkIiwicG9saWN5X3ByZXNlbnQiOmZhbHNlLCJtZW1iZXJfc3BlbmRfY2FwX2V4Y2VlZGVkIjpmYWxzZSwibWVtYmVyX3NwZW5kX2NhcF91c2QiOm51bGwsIm1lbWJlcl9zcGVuZF91c2QiOiIwIiwibWVtYmVyX3NwZW5kX2NhcF9yZW1haW5pbmdfdXNkIjpudWxsLCJtZW1iZXJfZnJvbnRpZXJfc3BlbmRfY2FwX2V4Y2VlZGVkIjpmYWxzZSwibWVtYmVyX2Zyb250aWVyX3NwZW5kX2NhcF91c2QiOm51bGwsIm1lbWJlcl9mcm9udGllcl9zcGVuZF91c2QiOiIwIiwibWVtYmVyX2Zyb250aWVyX3NwZW5kX2NhcF9yZW1haW5pbmdfdXNkIjpudWxsLCJ0b29sX2FjY2VzcyI6eyJlbmFibGVkIjpmYWxzZSwiY292ZXJhZ2UiOnsiZmlyZWNyYXdsIjp0cnVlLCJmYWwiOnRydWUsImZhbC12aWRlbyI6ZmFsc2UsIm9wZW5haS1hdWRpbyI6dHJ1ZSwiYnJvd3Nlci11c2UiOnRydWUsIm1vZGFsIjp0cnVlLCJrcmVhIjpmYWxzZX19LCJyYXRlX2xpbWl0X3Byb2ZpbGVfaWQiOi0xMiwicmF0ZV9saW1pdF9ycG0iOjUwLCJyYXRlX2xpbWl0X3RwbSI6NTAwMDAwLCJyYXRlX2xpbWl0X3JwaCI6MjEwMCwicmF0ZV9saW1pdF90cGgiOjYwMDAwMDAsInJhdGVfbGltaXRfc291cmNlIjoiZnJlZV9oZXJtZXNfYWdlbnQiLCJzdWIiOiJjbWt1MWhvOWQwMDA5a3owNGpuczNtb2kzIiwiaXNzIjoiaHR0cHM6Ly9wb3J0YWwubm91c3Jlc2VhcmNoLmNvbSIsImF1ZCI6Imhlcm1lcy1jbGk6aGVybWVzLWNsaSIsImlhdCI6MTc5NTc5NTIxNiwiZXhwIjoxNzk1Nzk4ODE2LCJqdGkiOiJEX1gwZjFibW1oVEZSZzJTVVZSMDNBIn0.jWdA_fyZEstlykNULe7sa7nyiJ6auxjp5hUi2Z4MnrlDOMEsRDg5-jj7PjCk-MkWqmecY6kjKiYAwUcI7tfQjeZE-D4TtSTOZd61dG3VVgjRy23jtrXq8nl8NKL6sV_F2wosE-c0Pe82K2C-4KYWDn7hZ3ztowmGOT6BAF-IaWkJ1kNgPHXe0R2xUF4wElodCs3ElPXShI4AQxI3DLbXxRA7EYdL7Ka1ATmxFxVX5UAcWhfYSX6mkK3AYtvUAVIaUoXivGcL2MenxherlFq4mJJGmNkE0cIuNge4dYiloY1B1fpkTtPRqjiBIoX9gh9WBJLRbWCxdFh-dH7thbQ9lw",
+        "agent_key_expires_at": "2026-11-27T17:00:17.681365+00:00",
+        "request_count": 28,
+        "token_type": "Bearer",
+        "scope": "inference:invoke",
+        "client_id": "hermes-cli",
+        "portal_base_url": "https://portal.nousresearch.com",
+        "obtained_at": "2026-11-27T16:00:17.681365+00:00",
+        "expires_in": 3599,
+        "agent_key_expires_in": 3599,
+        "agent_key_reused": false,
+        "agent_key_obtained_at": "2026-11-27T16:00:17.681365+00:00",
+        "auth_method": "oauth_device_code",
+        "tls": {
+          "insecure": false,
+          "ca_bundle": null
+        }
+      }
+    ]
+  }
+}

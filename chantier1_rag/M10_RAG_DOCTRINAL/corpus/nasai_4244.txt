@@ -1,0 +1,15 @@
+textid: nasai:4244
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4244
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ قُدَامَةَ، عَنْ جَرِيرٍ، عَنْ مُغِيرَةَ، عَنِ الشَّعْبِيِّ، قَالَ: قَالَ ابْنُ عَبَّاسٍ: مَرَّ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى شَاةٍ مَيِّتَةٍ، فَقَالَ: أَلَّا انْتَفَعْتُمْ بِإِهَابِهَا .
+traduction: Ibn 'Abbas said: The Prophet passed by a dead sheep and said: 'Why don't you make use of its skin'?
+grade: sahih
+chapitre: 42 - The Book of Al-Fara` and Al-`Atirah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ قُدَامَةَ، عَنْ جَرِيرٍ، عَنْ مُغِيرَةَ، عَنِ الشَّعْبِيِّ، قَالَ: قَالَ ابْنُ عَبَّاسٍ: مَرَّ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَلَى شَاةٍ مَيِّتَةٍ، فَقَالَ: أَلَّا انْتَفَعْتُمْ بِإِهَابِهَا .
+::ZOR//FICHE_NASAI_4244::

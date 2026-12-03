@@ -1,0 +1,15 @@
+textid: ibnmajah:1296
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1296
+arabe: حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا زُهَيْرٌ، عَنْ أَبِي إِسْحَاق، عَنْ الْحَارِثِ، عَنْ عَلِيٍّ، قَالَ: إِنَّ مِنَ السُّنَّةِ أَنْ يُمْشَى إِلَى الْعِيدِ .
+traduction: It was narrated that ‘Ali said: “It is part of the Sunnah to walk to ‘Eid (prayers).”
+grade: sahih
+chapitre: 7 - Establishing the Prayer and the Sunnah Regarding Them
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ حَكِيمٍ، حَدَّثَنَا أَبُو دَاوُدَ، حَدَّثَنَا زُهَيْرٌ، عَنْ أَبِي إِسْحَاق، عَنْ الْحَارِثِ، عَنْ عَلِيٍّ، قَالَ: إِنَّ مِنَ السُّنَّةِ أَنْ يُمْشَى إِلَى الْعِيدِ .
+::ZOR//FICHE_IBNMAJAH_1296::

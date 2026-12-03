@@ -1,0 +1,15 @@
+textid: ibnmajah:2048
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:2048
+arabe: حَدَّثَنَا أَحْمَدُ بْنُ سَعِيدٍ الدَّارِمِيُّ، حَدَّثَنَا عَلِيُّ بْنُ الْحُسَيْنِ بْنِ وَاقِدٍ، حَدَّثَنَا هِشَامُ بْنُ سَعْدٍ، عَنْ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ الْمِسْوَرِ بْنِ مَخْرَمَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا طَلَاقَ قَبْلَ نِكَاحٍ وَلَا عِتْقَ قَبْلَ مِلْكٍ .
+traduction: It was narrated from Miswar bin Makharamah that the Prophet (PBUH) (ﷺ) said: There is no divorce before marriage, and no manumission before taking possession.
+grade: sahih
+chapitre: 12 - The Chapter on Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَحْمَدُ بْنُ سَعِيدٍ الدَّارِمِيُّ، حَدَّثَنَا عَلِيُّ بْنُ الْحُسَيْنِ بْنِ وَاقِدٍ، حَدَّثَنَا هِشَامُ بْنُ سَعْدٍ، عَنْ الزُّهْرِيِّ، عَنْ عُرْوَةَ، عَنْ الْمِسْوَرِ بْنِ مَخْرَمَةَ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: لَا طَلَاقَ قَبْلَ نِكَاحٍ وَلَا عِتْقَ قَبْل
+::ZOR//FICHE_IBNMAJAH_2048::

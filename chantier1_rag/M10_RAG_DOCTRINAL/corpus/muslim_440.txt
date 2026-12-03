@@ -1,0 +1,15 @@
+textid: muslim:440
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:440
+arabe: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا دَاوُدُ، بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ ابْنِ عُلَيَّةَ، وَزَادَ قَالَتْ: وَلَوْ كَانَ مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَاتِمًا شَيْئًا مِمَّا أُنْزِلَ عَلَيْهِ لَكَتَمَ هَذِهِ الْآيَةَ: {وَإِذْ تَقُولُ لِلَّذِي أَنْعَمَ اللهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ أَمْسِكْ عَلَيْكَ زَوْجَكَ وَاتَّقِ اللهَ وَتُخْفِي فِي نَفْسِكَ مَا اللهُ مُبْدِيهِ وَتَخْشَى النَّاسَ وَاللهُ أَحَقُّ أَنْ تَخْشَاهُ} [الأحزاب
+traduction: Dawud reported on the same authorities the hadith as narrated above by Ibn 'Uliyya and added: She ('A'isha) said: If Muhammad were to conceal anything which was sent to him, he would have certainly concealed this verse: And when thou saidst to him on whom Allah had conferred favour and thou too had conferred favour: Keep thy wife to thyself and fear Allah, and thou wast concealing in thy heart that which Allah was going to disclose, and thou wast fearing men while Allah has a better right that t
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنَا عَبْدُ الْوَهَّابِ، حَدَّثَنَا دَاوُدُ، بِهَذَا الْإِسْنَادِ نَحْوَ حَدِيثِ ابْنِ عُلَيَّةَ، وَزَادَ قَالَتْ: وَلَوْ كَانَ مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَاتِمًا شَيْئًا مِمَّا أُنْزِلَ عَلَيْهِ لَكَتَمَ هَذِهِ الْآيَةَ: {وَإِذْ تَقُولُ
+::ZOR//FICHE_MUSLIM_440::

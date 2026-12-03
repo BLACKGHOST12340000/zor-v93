@@ -1,0 +1,15 @@
+textid: muslim:1039
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1039
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا مِسْعَرٌ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، قَالَ: سَمِعْتُ الْبَرَاءَ بْنَ عَازِبٍ قَالَ: سَمِعْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَرَأَ فِي الْعِشَاءِ بِـ التِّينِ وَالزَّيْتُونِ فَمَا سَمِعْتُ أَحَدًا أَحْسَنَ صَوْتًا مِنْهُ
+traduction: Al-Bara' b. 'Azib reported: I heard the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) reciting in the night prayer: By the Fig and the Olive, and I have never heard anyone with a sweeter voice than he.
+grade: sahih
+chapitre: 4 - The Book of Prayers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، حَدَّثَنَا مِسْعَرٌ، عَنْ عَدِيِّ بْنِ ثَابِتٍ، قَالَ: سَمِعْتُ الْبَرَاءَ بْنَ عَازِبٍ قَالَ: سَمِعْتُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَرَأَ فِي الْعِشَاءِ بِـ التِّينِ وَالزَّيْتُونِ فَمَا سَمِعْتُ أَحَدًا أَحْسَنَ
+::ZOR//FICHE_MUSLIM_1039::

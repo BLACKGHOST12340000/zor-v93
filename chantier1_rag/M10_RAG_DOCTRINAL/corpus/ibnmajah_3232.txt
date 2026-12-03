@@ -1,0 +1,15 @@
+textid: ibnmajah:3232
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3232
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ الزُّهْرِيِّ، أَخْبَرَنِي أَبُو إِدْرِيسَ الْخَوْلَانِيُّ، عَنْ أَبِي ثَعْلَبَةَ الْخُشَنِيِّ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنْ أَكْلِ كُلِّ ذِي نَابٍ مِنَ السِّبَاعِ ، قَالَ الزُّهْرِيُّ: وَلَمْ أَسْمَعْ بِهَذَا حَتَّى دَخَلْتُ الشَّامَ.
+traduction: It was narrated from Abu Tha’labah Al-Khushani that the Prophet (PBUH) (ﷺ) forbade eating any predatory animal that has fangs.
+grade: sahih
+chapitre: 30 - The Chapter on Hunting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الصَّبَّاحِ، أَنْبَأَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ الزُّهْرِيِّ، أَخْبَرَنِي أَبُو إِدْرِيسَ الْخَوْلَانِيُّ، عَنْ أَبِي ثَعْلَبَةَ الْخُشَنِيِّ: أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنْ أَكْلِ كُلِّ ذِي نَابٍ مِنَ السِّبَاعِ ، قَالَ الزُّهْرِيُّ:
+::ZOR//FICHE_IBNMAJAH_3232::

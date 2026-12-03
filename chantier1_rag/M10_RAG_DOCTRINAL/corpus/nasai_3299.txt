@@ -1,0 +1,15 @@
+textid: nasai:3299
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3299
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: أَخْبَرَنِي عَاصِمٌ، قَالَ: قَرَأْتُ عَلَى الشَّعْبِيِّ كِتَابًا فِيهِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا تُنْكَحُ الْمَرْأَةُ عَلَى عَمَّتِهَا، وَلَا عَلَى خَالَتِهَا ، قَالَ: سَمِعْتُ هَذَا مِنْ جَابِرٍ.
+traduction: Asim said: I read a book to Ash-Sha'bi in which it was narrated from Jabir that the Prophet said: 'A woman should not be taken as a co-wife to her paternal aunt or her maternal aunt.' He said: 'I heard that from Jabir.'
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: أَخْبَرَنِي عَاصِمٌ، قَالَ: قَرَأْتُ عَلَى الشَّعْبِيِّ كِتَابًا فِيهِ، عَنْ جَابِرٍ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: لَا تُنْكَحُ الْمَرْأَةُ عَلَى عَمَّتِهَا، وَلَا
+::ZOR//FICHE_NASAI_3299::

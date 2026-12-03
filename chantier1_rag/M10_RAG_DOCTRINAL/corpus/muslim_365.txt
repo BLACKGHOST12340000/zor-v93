@@ -1,0 +1,15 @@
+textid: muslim:365
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:365
+arabe: وَحَدَّثَنِي الْقَاسِمُ بْنُ زَكَرِيَّاءَ، حَدَّثَنَا حُسَيْنٌ يَعْنِي الْجُعْفِيَّ، عَنْ زَائِدَةَ، عَنْ هِشَامٍ، قَالَ: قَالَ الْحَسَنُ: كُنَّا عِنْدَ مَعْقِلِ بْنِ يَسَارٍ نَعُودُهُ، فَجَاءَ عُبَيْدُ اللهِ بْنُ زِيَادٍ، فَقَالَ لَهُ مَعْقِلٌ: إِنِّي سَأُحَدِّثُكَ حَدِيثًا سَمِعْتُهُ مِنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، ثُمَّ ذَكَرَ بِمَعْنَى حَدِيثِهِمَا
+traduction: Hasan reported: We were with Ma'qil b. Yasar inquiring about his health that Ubaidullah b. Ziyad came there. Ma'qil said to him: Verily I am going to narrate to you a hadith which I heard from the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). Then he narrated the hadith like those two (mentioned above).
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي الْقَاسِمُ بْنُ زَكَرِيَّاءَ، حَدَّثَنَا حُسَيْنٌ يَعْنِي الْجُعْفِيَّ، عَنْ زَائِدَةَ، عَنْ هِشَامٍ، قَالَ: قَالَ الْحَسَنُ: كُنَّا عِنْدَ مَعْقِلِ بْنِ يَسَارٍ نَعُودُهُ، فَجَاءَ عُبَيْدُ اللهِ بْنُ زِيَادٍ، فَقَالَ لَهُ مَعْقِلٌ: إِنِّي سَأُحَدِّثُكَ حَدِيثًا سَمِعْتُهُ مِنْ رَسُولِ 
+::ZOR//FICHE_MUSLIM_365::

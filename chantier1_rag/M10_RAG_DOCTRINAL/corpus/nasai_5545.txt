@@ -1,0 +1,15 @@
+textid: nasai:5545
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5545
+arabe: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: حُرِّمَتِ الْخَمْرُ حِينَ حُرِّمَتْ، وَإِنَّهُ لَشَرَابُهُمُ الْبُسْرُ وَالتَّمْرُ .
+traduction: It was narrated that Anas bin Malik said: When Khamr was forbidden, their drink was (made from) unripe dates and dried dates.
+grade: sahih
+chapitre: 52 - The Book of Drinks
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا سُوَيْدُ بْنُ نَصْرٍ، قَالَ: أَنْبَأَنَا عَبْدُ اللَّهِ، عَنْ حُمَيْدٍ الطَّوِيلِ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: حُرِّمَتِ الْخَمْرُ حِينَ حُرِّمَتْ، وَإِنَّهُ لَشَرَابُهُمُ الْبُسْرُ وَالتَّمْرُ .
+::ZOR//FICHE_NASAI_5545::

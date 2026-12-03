@@ -1,0 +1,15 @@
+textid: ahmad:1041
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1041
+arabe: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، قَالَ قَالَ عَلِيٌّ قُلْتُ يَا رَسُولَ اللَّهِ أَلَا أَدُلُّكَ عَلَى أَجْمَلِ فَتَاةٍ فِي قُرَيْشٍ قَالَ وَمَنْ هِيَ قُلْتُ ابْنَةُ حَمْزَةَ قَالَ أَمَا عَلِمْتَ أَنَّهَا ابْنَةُ أَخِي مِنْ الرَّضَاعَةِ إِنَّ اللَّهَ حَرَّمَ مِنْ الرَّضَاعَةِ مَا حَرَّمَ مِنْ النَّسَبِ‏.‏
+traduction: {'narrator': 'It was narrated that Sa’eed bin al-Musayyab said:', 'text': '‘Ali (رضي الله عنه) said: I said: O Messenger of Allah (ﷺ), shall I not tell you about the most beautiful girl of Quraish? He said: “who is she?` I said: The daughter of Hamzah. He said: `Don`t you know that she is the daughter of my brother through breastfeeding? Allah has forbidden (for marriage) through breastfeeding that which He has forbidden through blood ties.”'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad 'Ali Ibn Abi Talib
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، عَنْ عَلِيِّ بْنِ زَيْدٍ، عَنْ سَعِيدِ بْنِ الْمُسَيَّبِ، قَالَ قَالَ عَلِيٌّ قُلْتُ يَا رَسُولَ اللَّهِ أَلَا أَدُلُّكَ عَلَى أَجْمَلِ فَتَاةٍ فِي قُرَيْشٍ قَالَ وَمَنْ هِيَ قُلْتُ ابْنَةُ حَمْزَةَ قَالَ أَمَا عَلِمْتَ أَنَّهَا ابْنَةُ أَخِي مِنْ الرَّضَاعَ
+::ZOR//FICHE_AHMAD_1041::

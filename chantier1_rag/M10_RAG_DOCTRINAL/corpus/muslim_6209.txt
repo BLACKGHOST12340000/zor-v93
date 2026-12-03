@@ -1,0 +1,15 @@
+textid: muslim:6209
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6209
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَيَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ، وَابْنُ حُجْرٍ - قَالَ: يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا، وقَالَ الْآخَرُونَ: حَدَّثَنَا - إِسْمَاعِيلُ يَعْنُونَ ابْنَ جَعْفَرٍ، عَنْ مُحَمَّدِ بْنِ أَبِي حَرْمَلَةَ، عَنْ عَطَاءٍ، وَسُلَيْمَانَ، ابْنَيْ يَسَارٍ، وَأَبِي سَلَمَةَ بْنِ عَبْدِ الرَّحْمَنِ، أَنَّ عَائِشَةَ، قَالَتْ: كَانَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مُضْطَجِعًا فِي بَيْتِي، كَاشِفًا عَنْ فَخِذَيْهِ، أَوْ سَاقَيْهِ، فَاسْتَأْذَنَ أَبُو بَكْرٍ
+traduction: `Aisha reported: Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was lying in the bed in my apartment with his thigh uncovered and Abu Bakr sought permission to enter. It was given to him and he conversed in the same very state (the Prophet (PBUH)'s thigh or shank uncovered). Then `Umar sought permission for entering and it was given to him and he conversed in that very state. Then `Uthman sought permission to enter; Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) sat down and he set right his clo
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، وَيَحْيَى بْنُ أَيُّوبَ، وَقُتَيْبَةُ، وَابْنُ حُجْرٍ - قَالَ: يَحْيَى بْنُ يَحْيَى، أَخْبَرَنَا، وقَالَ الْآخَرُونَ: حَدَّثَنَا - إِسْمَاعِيلُ يَعْنُونَ ابْنَ جَعْفَرٍ، عَنْ مُحَمَّدِ بْنِ أَبِي حَرْمَلَةَ، عَنْ عَطَاءٍ، وَسُلَيْمَانَ، ابْنَيْ يَسَارٍ، وَأَبِي سَلَم
+::ZOR//FICHE_MUSLIM_6209::

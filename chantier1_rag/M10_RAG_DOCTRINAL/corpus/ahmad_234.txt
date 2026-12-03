@@ -1,0 +1,15 @@
+textid: ahmad:234
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:234
+arabe: حَدَّثَنَا خَلَفُ بْنُ الْوَلِيدِ، حَدَّثَنَا خَالِدٌ، عَنْ خَالِدٍ، عَنْ أَبِي عُثْمَانَ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَخَّصَ فِي الْحَرِيرِ فِي إِصْبَعَيْنِ‏.‏
+traduction: {'narrator': 'It was narrated from ʼUmar رضي الله عنه that:', 'text': 'The Messenger of Allah (ﷺ) granted a concession allowing silk the width of two fingers.'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad `Umar b. al-Khattab (ra)
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا خَلَفُ بْنُ الْوَلِيدِ، حَدَّثَنَا خَالِدٌ، عَنْ خَالِدٍ، عَنْ أَبِي عُثْمَانَ، عَنْ عُمَرَ، رَضِيَ اللَّهُ عَنْهُ أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رَخَّصَ فِي الْحَرِيرِ فِي إِصْبَعَيْنِ‏.‏
+::ZOR//FICHE_AHMAD_234::

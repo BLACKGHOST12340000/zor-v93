@@ -1,0 +1,15 @@
+textid: nasai:2456
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2456
+arabe: أَخْبَرَنَا وَاصِلُ بْنُ عَبْدِ الْأَعْلَى، عَنِ ابْنِ فُضَيْلٍ، عَنْ عَبْدِ الْمَلِكِ بْنِ أَبِي سُلَيْمَانَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا مِنْ صَاحِبِ إِبِلٍ وَلَا بَقَرٍ وَلَا غَنَمٍ لَا يُؤَدِّي حَقَّهَا، إِلَّا وُقِفَ لَهَا يَوْمَ الْقِيَامَةِ بِقَاعٍ قَرْقَرٍ، تَطَؤُهُ ذَاتُ الْأَظْلَافِ بِأَظْلَافِهَا، وَتَنْطَحُهُ ذَاتُ الْقُرُونِ بِقُرُونِهَا، لَيْسَ فِيهَا يَوْمَئِذٍ جَمَّاءُ وَلَا مَكْسُور
+traduction: It was narrated that Jabir bin Abdullah said: The Messenger of Allah said: 'There is no owner of camels or cattle or sheep who does not give what is due on them, but he will be made to stand for them on the Day of Resurrection in a flat arena, and those with hooves will trample him with their hooves, and those with horns will gore him with their horns. And on that day there will be none that are hornless or have broken horns.' We said: 'O Messenger of Allah, what is due on them?' He said: Lendin
+grade: sahih
+chapitre: 23 - The Book of Zakah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا وَاصِلُ بْنُ عَبْدِ الْأَعْلَى، عَنِ ابْنِ فُضَيْلٍ، عَنْ عَبْدِ الْمَلِكِ بْنِ أَبِي سُلَيْمَانَ، عَنْ أَبِي الزُّبَيْرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا مِنْ صَاحِبِ إِبِلٍ وَلَا بَقَرٍ وَلَا غَنَمٍ لَا يُؤَدِّي حَقّ
+::ZOR//FICHE_NASAI_2456::

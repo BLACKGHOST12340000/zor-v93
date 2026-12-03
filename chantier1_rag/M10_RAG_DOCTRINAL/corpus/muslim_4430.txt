@@ -1,0 +1,15 @@
+textid: muslim:4430
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4430
+arabe: وحَدَّثَنَا سُرَيْجُ بْنُ يُونُسَ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، ح وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ هِشَامٍ، حَدَّثَنَا سُفْيَانُ، كِلَاهُمَا عَنْ دَاوُدَ، بِهَذَا الْإِسْنَادِ بَعْضَ هَذَا الْحَدِيثِ، غَيْرَ أَنَّ فِي حَدِيثِ سُفْيَانَ: فَاعْتَرَفَ بِالزِّنَى ثَلَاثَ مَرَّاتٍ
+traduction: This hadith has been narrated on the authority of Dawud with the same chain of transmitters but with this variation that in the hadith narrated by Sufyan (the words are): He made a confession of having committed adultery, thrice.
+grade: sahih
+chapitre: 30 - The Book Of Legal Punishments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا سُرَيْجُ بْنُ يُونُسَ، حَدَّثَنَا يَحْيَى بْنُ زَكَرِيَّا بْنِ أَبِي زَائِدَةَ، ح وحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ هِشَامٍ، حَدَّثَنَا سُفْيَانُ، كِلَاهُمَا عَنْ دَاوُدَ، بِهَذَا الْإِسْنَادِ بَعْضَ هَذَا الْحَدِيثِ، غَيْرَ أَنَّ فِي حَدِيثِ سُفْي
+::ZOR//FICHE_MUSLIM_4430::

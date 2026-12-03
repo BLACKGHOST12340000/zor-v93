@@ -1,0 +1,15 @@
+textid: nasai:3625
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3625
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنِي أَبُو إِسْحَاق، قَالَ: سَمِعْتُ عَمْرَو بْنَ الْحَارِثِ، يَقُولُ: مَا تَرَكَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَّا بَغْلَتَهُ الْبَيْضَاءَ، وَسِلَاحَهُ، وَأَرْضًا تَرَكَهَا صَدَقَةً .
+traduction: Abu Ishaq narrated: I heard 'Amr bin Al-Harith say: 'The Messenger of Allah did not leave behind anything except his white mule, his weapon and some land which he left as a charity.'
+grade: sahih
+chapitre: 30 - The Book of Endowments
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنِي أَبُو إِسْحَاق، قَالَ: سَمِعْتُ عَمْرَو بْنَ الْحَارِثِ، يَقُولُ: مَا تَرَكَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَّا بَغْلَتَهُ الْبَيْضَاءَ، وَسِلَاحَهُ، وَأَرْض
+::ZOR//FICHE_NASAI_3625::

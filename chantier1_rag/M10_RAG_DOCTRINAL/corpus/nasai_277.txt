@@ -1,0 +1,15 @@
+textid: nasai:277
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:277
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ سَلَمَةَ، قال: حَدَّثَنَا ابْنُ وَهْبٍ، عَنْ عَمْرِو بْنِ الْحَارِثِ، وَذَكَرَ آخَرُ، عَنْ أَبِي الْأَسْوَدِ، عَنْ عُرْوَةَ، عَنْعَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قالت: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُخْرِجُ إِلَيَّ رَأْسَهُ مِنَ الْمَسْجِدِ وَهُوَ مُجَاوِرٌ، فَأَغْسِلُهُ وَأَنَا حَائِضٌ .
+traduction: It was narrated that 'Aishah said: The Prophet (ﷺ) would put his head out for me while he was performing I'tikaf [1] and I would wash it, when I was menstruating. [1] Mujawir ( next door ) here means while performing I'tikaf.
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ سَلَمَةَ، قال: حَدَّثَنَا ابْنُ وَهْبٍ، عَنْ عَمْرِو بْنِ الْحَارِثِ، وَذَكَرَ آخَرُ، عَنْ أَبِي الْأَسْوَدِ، عَنْ عُرْوَةَ، عَنْعَائِشَةَ رَضِيَ اللَّهُ عَنْهَا، قالت: كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُخْرِجُ إِلَيَّ رَأْسَهُ مِنَ الْمَسْجِدِ وَهُو
+::ZOR//FICHE_NASAI_277::

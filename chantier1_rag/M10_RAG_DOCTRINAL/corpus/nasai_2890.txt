@@ -1,0 +1,15 @@
+textid: nasai:2890
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2890
+arabe: أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ خَالِدٍ الرَّقِّيُّ الْقَطَّانُ، قَالَ: حَدَّثَنَا حَجَّاجٌ، قَالَ ابْنُ جُرَيْجٍ: أَخْبَرَنِي أَبَانُ بْنُ صَالِحٍ، عَنْ ابْنِ شِهَابٍ، أَنَّ عُرْوَةَ أَخْبَرَهُ، أَنَّ عَائِشَةَ، قَالَتْ: قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: خَمْسٌ مِنَ الدَّوَابِّ كُلُّهُنَّ فَاسِقٌ يُقْتَلْنَ فِي الْحِلِّ وَالْحَرَمِ: الْكَلْبُ الْعَقُورُ، وَالْغُرَابُ، وَالْحِدَأَةُ، وَالْعَقْرَبُ، وَالْفَأْرَةُ .
+traduction: It was narrated that Aishah said: The Prophet said: There are five animals all of which are vermin, and may killed outside and inside the sanctuary: Vicious dogs, crows, kites, scorpions and mice.'
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ خَالِدٍ الرَّقِّيُّ الْقَطَّانُ، قَالَ: حَدَّثَنَا حَجَّاجٌ، قَالَ ابْنُ جُرَيْجٍ: أَخْبَرَنِي أَبَانُ بْنُ صَالِحٍ، عَنْ ابْنِ شِهَابٍ، أَنَّ عُرْوَةَ أَخْبَرَهُ، أَنَّ عَائِشَةَ، قَالَتْ: قَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: خَمْسٌ مِنَ الدَّوَابّ
+::ZOR//FICHE_NASAI_2890::

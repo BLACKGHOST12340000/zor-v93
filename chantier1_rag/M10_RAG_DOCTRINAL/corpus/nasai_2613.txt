@@ -1,0 +1,15 @@
+textid: nasai:2613
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2613
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: حَدَّثَنَا الْحَكَمُ، عَنِ ابْنِ أَبِي رَافِعٍ، عَنْ أَبِيهِ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اسْتَعْمَلَ رَجُلًا مِنْ بَنِي مَخْزُومٍ عَلَى الصَّدَقَةِ، فَأَرَادَ أَبُو رَافِعٍ أَنْ يَتْبَعَهُ فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِنَّ الصَّدَقَةَ لَا تَحِلُّ لَنَا، وَإِنَّ مَوْلَى الْقَوْمِ مِنْهُمْ .
+traduction: It was narrated from Ihn Abi Rafi, from his father, that: the Messenger of Allah appointed a man from Banu Makhzum to collect Sadaqah. Abu Rafi wanted to go with him, but the Messenger of Allah said: The Sadaqah is not permissible for us, and the freed slave of a people is one of them.
+grade: sahih
+chapitre: 23 - The Book of Zakah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا شُعْبَةُ، قَالَ: حَدَّثَنَا الْحَكَمُ، عَنِ ابْنِ أَبِي رَافِعٍ، عَنْ أَبِيهِ، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اسْتَعْمَلَ رَجُلًا مِنْ بَنِي مَخْزُومٍ عَلَى الصَّدَقَةِ، فَأَرَادَ أَبُو رَافِعٍ أَن
+::ZOR//FICHE_NASAI_2613::

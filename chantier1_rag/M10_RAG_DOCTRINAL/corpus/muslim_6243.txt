@@ -1,0 +1,15 @@
+textid: muslim:6243
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6243
+arabe: حَدَّثَنَا عَمْرٌو النَّاقِدُ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، قَالَ: سَمِعْتُهُ يَقُولُ: نَدَبَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ النَّاسَ يَوْمَ الْخَنْدَقِ، فَانْتَدَبَ الزُّبَيْرُ، ثُمَّ نَدَبَهُمْ، فَانْتَدَبَ الزُّبَيْرُ، ثُمَّ نَدَبَهُمْ، فَانْتَدَبَ الزُّبَيْرُ، فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لِكُلِّ نَبِيٍّ حَوَارِيٌّ وَحَوَارِيَّ الزُّبَيْرُ»
+traduction: Jabir b. Abdullah reported: I heard Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) exhorting people on the Day of the Battle of the Ditch to fight. Zubair said: I am ready (to participate). He then again exhorted and he again said: I am ready to participate. Thereupon Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: Behold. for every Prophet (PBUH) there is a helper and my helper is Zubair.
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَمْرٌو النَّاقِدُ، حَدَّثَنَا سُفْيَانُ بْنُ عُيَيْنَةَ، عَنْ مُحَمَّدِ بْنِ الْمُنْكَدِرِ، عَنْ جَابِرِ بْنِ عَبْدِ اللهِ، قَالَ: سَمِعْتُهُ يَقُولُ: نَدَبَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ النَّاسَ يَوْمَ الْخَنْدَقِ، فَانْتَدَبَ الزُّبَيْرُ، ثُمَّ نَدَبَهُمْ، فَانْتَدَبَ 
+::ZOR//FICHE_MUSLIM_6243::

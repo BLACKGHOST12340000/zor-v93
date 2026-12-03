@@ -1,0 +1,15 @@
+textid: muslim:2973
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2973
+arabe: وحَدَّثَنَاه إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَمُحَمَّدُ بْنُ حَاتِمٍ، كِلَاهُمَا عَنْ وَكِيعٍ، حَدَّثَنَا سُفْيَانُ، عَنِ الْجُرَيْرِيِّ فِي هَذَا الْإِسْنَادِ وَقَالَ ابْنُ حَاتِمٍ فِي رِوَايَتِهِ ارْتَأَى رَجُلٌ بِرَأْيِهِ مَا شَاءَ يَعْنِي عُمَرَ
+traduction: This hadith been narrated on the authority of Jurairi with the same chain of transmitters, and Ibn Hatim said in his narration: A person said according to his personal opinion, and it was Umar.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَمُحَمَّدُ بْنُ حَاتِمٍ، كِلَاهُمَا عَنْ وَكِيعٍ، حَدَّثَنَا سُفْيَانُ، عَنِ الْجُرَيْرِيِّ فِي هَذَا الْإِسْنَادِ وَقَالَ ابْنُ حَاتِمٍ فِي رِوَايَتِهِ ارْتَأَى رَجُلٌ بِرَأْيِهِ مَا شَاءَ يَعْنِي عُمَرَ
+::ZOR//FICHE_MUSLIM_2973::

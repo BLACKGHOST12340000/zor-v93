@@ -1,0 +1,15 @@
+textid: muslim:4228
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4228
+arabe: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، ح وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، كِلَاهُمَا عَنْ مَالِكِ بْنِ مِغْوَلٍ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، غَيْرَ أَنَّ فِي حَدِيثِ وَكِيعٍ، قُلْتُ: فَكَيْفَ أُمِرَ النَّاسُ بِالْوَصِيَّةِ؟ وَفِي حَدِيثِ ابْنِ نُمَيْرٍ، قُلْتُ: كَيْفَ كُتِبَ عَلَى الْمُسْلِمِينَ الْوَصِيَّةُ
+traduction: This hadith has been narrated on the authority of Malik b. Mighwal with the same chain of transmitters but with a slight variation of words. In the hadith related by Waki (the words are) I said: How the people have been ordered about the will ; and in the hadith of Ibn Numair (the words are): How the will has been prescribed for the Muslims, '.
+grade: sahih
+chapitre: 26 - The Book Of Wills
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا وَكِيعٌ، ح وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبِي، كِلَاهُمَا عَنْ مَالِكِ بْنِ مِغْوَلٍ، بِهَذَا الْإِسْنَادِ مِثْلَهُ، غَيْرَ أَنَّ فِي حَدِيثِ وَكِيعٍ، قُلْتُ: فَكَيْفَ أُمِرَ النَّاسُ بِالْوَصِيَّةِ؟ وَفِي حَدِيثِ ابْنِ نُمَيْرٍ، 
+::ZOR//FICHE_MUSLIM_4228::

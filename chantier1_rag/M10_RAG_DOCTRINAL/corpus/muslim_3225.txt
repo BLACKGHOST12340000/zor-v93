@@ -1,0 +1,15 @@
+textid: muslim:3225
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3225
+arabe: وحَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ، حَدَّثَنَا أَفْلَح، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، قَالَتْ: كُنَّا نَتَخَوَّفُ أَنْ تَحِيضَ صَفِيَّةُ قَبْلَ أَنْ تُفِيضَ، قَالَتْ: فَجَاءَنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: «أَحَابِسَتُنَا صَفِيَّةُ؟» قُلْنَا: قَدْ أَفَاضَتْ، قَالَ: «فَلَا إِذَنْ»
+traduction: A'isha (Allah be pleased with her) reported: We feared that Safiyyah might have entered the period of menses before performing Tawaf Ifada. Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) came to us and said: Is Safiyyah going to detain us? Thereupon we said: She has performed Tawaf Ifada. He (the Holy Prophet (PBUH)) said: Then there is no detention (for us) now.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا عَبْدُ اللهِ بْنُ مَسْلَمَةَ بْنِ قَعْنَبٍ، حَدَّثَنَا أَفْلَح، عَنِ الْقَاسِمِ بْنِ مُحَمَّدٍ، عَنْ عَائِشَةَ، قَالَتْ: كُنَّا نَتَخَوَّفُ أَنْ تَحِيضَ صَفِيَّةُ قَبْلَ أَنْ تُفِيضَ، قَالَتْ: فَجَاءَنَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: «أَحَابِسَتُنَا صَفِيَّةُ؟» ق
+::ZOR//FICHE_MUSLIM_3225::

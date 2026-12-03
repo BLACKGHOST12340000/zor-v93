@@ -1,0 +1,15 @@
+textid: tirmidhi:2104
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:2104
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ مَنْصُورٍ، أَخْبَرَنَا أَبُو عَاصِمٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ عَمْرِو بْنِ مُسْلِمٍ، عَنْ طَاوُسٍ، عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْخَالُ وَارِثُ مَنْ لَا وَارِثَ لَهُ ، وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ، وَقَدْ أَرْسَلَهُ بَعْضُهُمْ وَلَمْ يَذْكُرْ فِيهِ عَنْ عَائِشَةَ، وَاخْتَلَفَ فِيهِ أَصْحَابُ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَوَرَّثَ بَعْضُهُمُ الْخَالَ وَالْخَالَةَ وَالْعَمَّةَ، وَإِلَى هَذَا الْحَدِ
+traduction: Aishah narrated that the Messenger of Allah(S.A.W) said: The maternal uncle inherits from the one who has no heirs.
+grade: sahih
+chapitre: 30 - Chapter on Inheritance
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ مَنْصُورٍ، أَخْبَرَنَا أَبُو عَاصِمٍ، عَنِ ابْنِ جُرَيْجٍ، عَنْ عَمْرِو بْنِ مُسْلِمٍ، عَنْ طَاوُسٍ، عَنْ عَائِشَةَ، قَالَتْ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: الْخَالُ وَارِثُ مَنْ لَا وَارِثَ لَهُ ، وَهَذَا حَدِيثٌ حَسَنٌ غَرِيبٌ، وَقَدْ أَرْسَلَهُ 
+::ZOR//FICHE_TIRMIDHI_2104::

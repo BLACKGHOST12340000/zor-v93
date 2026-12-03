@@ -1,0 +1,15 @@
+textid: nasai:4549
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4549
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا مَالِكٌ، قَالَ: حَدَّثَنِي عَبْدُ اللَّهِ بْنُ يَزِيدَ، عَنْ زَيْدِ بْنِ أَبِي عَيَّاشٍ، عَنْ سَعْدٍ، قَالَ: سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ التَّمْرِ بِالرُّطَبِ ؟، فَقَالَ لِمَنْ حَوْلَهُ: أَيَنْقُصُ الرُّطَبُ إِذَا يَبِسَ ؟ ، قَالُوا: نَعَمْ، فَنَهَى عَنْهُ .
+traduction: it was narrated that Sa'd said: The Messenger of Allah was asked about (buying) fresh dates with dried dates, and he said to those who were around him: 'Will fresh dates decrease (in weight or volume) when they dry out? they said Yes,' so he forbade that.
+grade: sahih
+chapitre: 45 - The Book of Financial Transactions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ، قَالَ: حَدَّثَنَا يَحْيَى، قَالَ: حَدَّثَنَا مَالِكٌ، قَالَ: حَدَّثَنِي عَبْدُ اللَّهِ بْنُ يَزِيدَ، عَنْ زَيْدِ بْنِ أَبِي عَيَّاشٍ، عَنْ سَعْدٍ، قَالَ: سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنِ التَّمْرِ بِالرُّطَبِ ؟، فَقَالَ لِمَنْ حَوْلَهُ: 
+::ZOR//FICHE_NASAI_4549::

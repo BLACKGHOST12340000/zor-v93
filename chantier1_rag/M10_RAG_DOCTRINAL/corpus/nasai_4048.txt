@@ -1,0 +1,15 @@
+textid: nasai:4048
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4048
+arabe: أخبرنا الفضل بن سهل الأعرج قال حدثنا يحيى بن غيلان - ثقة مأمون - قال حدثنا يزيد بن زريع عن سليمان التيمي عن أنس قال إنما سمل النبي صلى الله عليه وسلم أعين أولئك لأنهم سملوا أعين الرعاة .
+traduction: It was narrated that Anas said: The Prophet [SAW] only had the eyes of those people gouged out, because they had gouged out the eyes of the herdsmen.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أخبرنا الفضل بن سهل الأعرج قال حدثنا يحيى بن غيلان - ثقة مأمون - قال حدثنا يزيد بن زريع عن سليمان التيمي عن أنس قال إنما سمل النبي صلى الله عليه وسلم أعين أولئك لأنهم سملوا أعين الرعاة .
+::ZOR//FICHE_NASAI_4048::

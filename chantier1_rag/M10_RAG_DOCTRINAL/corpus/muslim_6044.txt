@@ -1,0 +1,15 @@
+textid: muslim:6044
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6044
+arabe: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، أَنَّ امْرَأَةً كَانَ فِي عَقْلِهَا شَيْءٌ، فَقَالَتْ: يَا رَسُولَ اللهِ إِنَّ لِي إِلَيْكَ حَاجَةً، فَقَالَ: «يَا أُمَّ فُلَانٍ انْظُرِي أَيَّ السِّكَكِ شِئْتِ، حَتَّى أَقْضِيَ لَكِ حَاجَتَكِ» فَخَلَا مَعَهَا فِي بَعْضِ الطُّرُقِ، حَتَّى فَرَغَتْ مِنْ حَاجَتِهَا
+traduction: Anas reported that a woman had a partial derangement in her mind, so she said. Allah's Messenger, I want something from you. He said: Mother of so and so, see on which side of the road you would like (to stand and talk) so that I may do the needful for you. He stood aside with her on the roadside until she got what she needed.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا يَزِيدُ بْنُ هَارُونَ، عَنْ حَمَّادِ بْنِ سَلَمَةَ، عَنْ ثَابِتٍ، عَنْ أَنَسٍ، أَنَّ امْرَأَةً كَانَ فِي عَقْلِهَا شَيْءٌ، فَقَالَتْ: يَا رَسُولَ اللهِ إِنَّ لِي إِلَيْكَ حَاجَةً، فَقَالَ: «يَا أُمَّ فُلَانٍ انْظُرِي أَيَّ السِّكَكِ شِئْتِ، ح
+::ZOR//FICHE_MUSLIM_6044::

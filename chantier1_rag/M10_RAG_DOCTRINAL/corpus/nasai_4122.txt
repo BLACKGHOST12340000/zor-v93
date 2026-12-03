@@ -1,0 +1,15 @@
+textid: nasai:4122
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4122
+arabe: أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ، قَالَ: حَدَّثَنَا يَعْلَى، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ رِبْعِيٍّ، عَنْ أَبِي بَكْرَةَ، قَالَ: إِذَا حَمَلَ الرَّجُلَانِ الْمُسْلِمَانِ السِّلَاحَ أَحَدُهُمَا عَلَى الْآخَرِ، فَهُمَا عَلَى جُرُفِ جَهَنَّمَ، فَإِذَا قَتَلَ أَحَدُهُمَا الْآخَرَ فَهُمَا فِي النَّارِ .
+traduction: It was narrated that Abu Bakrah said: If two Muslim men bear weapons against each other, then they are both on the brink of Hell. And if one of them kills the other, they will both be in Hell.
+grade: sahih
+chapitre: 38 - The Book of Fighting [The Prohibition of Bloodshed]
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَحْمَدُ بْنُ سُلَيْمَانَ، قَالَ: حَدَّثَنَا يَعْلَى، قَالَ: حَدَّثَنَا سُفْيَانُ، عَنْ مَنْصُورٍ، عَنْ رِبْعِيٍّ، عَنْ أَبِي بَكْرَةَ، قَالَ: إِذَا حَمَلَ الرَّجُلَانِ الْمُسْلِمَانِ السِّلَاحَ أَحَدُهُمَا عَلَى الْآخَرِ، فَهُمَا عَلَى جُرُفِ جَهَنَّمَ، فَإِذَا قَتَلَ أَحَدُهُمَا الْآخَ
+::ZOR//FICHE_NASAI_4122::

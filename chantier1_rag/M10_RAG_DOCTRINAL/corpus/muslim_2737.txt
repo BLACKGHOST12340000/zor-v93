@@ -1,0 +1,15 @@
+textid: muslim:2737
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2737
+arabe: وحَدَّثَنَاه أَبُو كُرَيْبٍ، حَدَّثَنَا ابْنُ بِشْرٍ، عَنْ مِسْعَرٍ، حَدَّثَنَا حَبِيبُ بْنُ أَبِي ثَابِتٍ، بِهَذَا الْإِسْنَادِ، وَقَالَ «وَنَفِهَتِ النَّفْسُ»
+traduction: This hadith is narrated on the authority of Habib b. Abu Thabit with the same chain of transmitters and he said: And you would become exhausted.
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَاه أَبُو كُرَيْبٍ، حَدَّثَنَا ابْنُ بِشْرٍ، عَنْ مِسْعَرٍ، حَدَّثَنَا حَبِيبُ بْنُ أَبِي ثَابِتٍ، بِهَذَا الْإِسْنَادِ، وَقَالَ «وَنَفِهَتِ النَّفْسُ»
+::ZOR//FICHE_MUSLIM_2737::

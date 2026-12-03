@@ -1,0 +1,15 @@
+textid: muslim:6212
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6212
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى الْعَنَزِيُّ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ عُثْمَانَ بْنِ غِيَاثٍ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ أَبِي مُوسَى الْأَشْعَرِيِّ، قَالَ: بَيْنَمَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فِي حَائِطٍ مِنْ حَائِطِ الْمَدِينَةِ وَهُوَ مُتَّكِئٌ يَرْكُزُ بِعُودٍ مَعَهُ بَيْنَ الْمَاءِ وَالطِّينِ، إِذَا اسْتَفْتَحَ رَجُلٌ، فَقَالَ: «افْتَحْ وَبَشِّرْهُ بِالْجَنَّةِ» قَالَ: فَإِذَا أَبُو بَكْرٍ، فَفَتَحْتُ لَهُ وَبَشَّرْتُهُ بِالْجَنَّةِ، قَال
+traduction: Abu Musa al-Ash'ari reported that while Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was in one of the gardens of Medina, reclining against a pillow and fixing a stick in a mud, that a person came asking for the gate to be opened, whereupon he said: Open it for him and give him glad tidings of Paradise and, lo, it was Abu Bakr. I opened (the gate) for him and gave him the glad tidings of Paradise. Then another person asked for the door to be opened, whereupon he said: Open it and give him the 
+grade: sahih
+chapitre: 45 - The Book of the Merits of the Companions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى الْعَنَزِيُّ، حَدَّثَنَا ابْنُ أَبِي عَدِيٍّ، عَنْ عُثْمَانَ بْنِ غِيَاثٍ، عَنْ أَبِي عُثْمَانَ النَّهْدِيِّ، عَنْ أَبِي مُوسَى الْأَشْعَرِيِّ، قَالَ: بَيْنَمَا رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فِي حَائِطٍ مِنْ حَائِطِ الْمَدِينَةِ وَهُوَ مُتَّكِئٌ
+::ZOR//FICHE_MUSLIM_6212::

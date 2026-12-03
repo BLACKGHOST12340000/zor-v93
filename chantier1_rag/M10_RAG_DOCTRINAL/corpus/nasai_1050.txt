@@ -1,0 +1,15 @@
+textid: nasai:1050
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1050
+arabe: أَخْبَرَنَا عَمْرُو بْنُ مَنْصُورٍ يَعْنِي النَّسَائِيَّ، قال: حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، قال: حَدَّثَنَا اللَّيْثُ، عَنْ مُعَاوِيَةَ يَعْنِي ابْنَ صَالِحٍ، عَنِ ابْنِ قَيْسٍ الْكِنْدِيِّ وَهُوَ عَمْرُو بْنُ قَيْسٍ، قال: سَمِعْتُ عَاصِمَ بْنَ حُمَيْدٍ قال: سَمِعْتُ عَوْفَ بْنَ مَالِكٍيَقُولُ: قُمْتُ مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لَيْلَةً فَلَمَّا رَكَعَ مَكَثَ قَدْرَ سُورَةِ الْبَقَرَةِ يَقُولُ فِي رُكُوعِهِ: سُبْحَانَ ذِي الْجَبَرُوتِ وَالْمَلَكُوتِ وَالْكِبْر
+traduction: Asim bin Humaid said: I heard 'Awf bin Malik say: 'I prayed Qiyam with the Messenger of Allah (ﷺ) one night, and when he bowed, he stayed as long as it takes to recite Surat Al-Baqarah, saying: Subhana Dhil-jabaruti wal-malakuti wal-kibriya' wal-'azamah (Glory be to the One Who has all power, sovereignty, magnificence and might).
+grade: sahih
+chapitre: 12 - The Book of The At-Tatbiq (Clasping One's Hands Together)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ مَنْصُورٍ يَعْنِي النَّسَائِيَّ، قال: حَدَّثَنَا آدَمُ بْنُ أَبِي إِيَاسٍ، قال: حَدَّثَنَا اللَّيْثُ، عَنْ مُعَاوِيَةَ يَعْنِي ابْنَ صَالِحٍ، عَنِ ابْنِ قَيْسٍ الْكِنْدِيِّ وَهُوَ عَمْرُو بْنُ قَيْسٍ، قال: سَمِعْتُ عَاصِمَ بْنَ حُمَيْدٍ قال: سَمِعْتُ عَوْفَ بْنَ مَالِكٍيَقُو
+::ZOR//FICHE_NASAI_1050::

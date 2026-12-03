@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-12-01T11:15:17Z",
+  "profiles": [
+    {
+      "profile": "default",
+      "propagated": 7,
+      "ttl": 3
+    },
+    {
+      "profile": "zor-backup",
+      "propagated": 7,
+      "ttl": 3
+    },
+    {
+      "profile": "zor-relay-1",
+      "propagated": 7,
+      "ttl": 3
+    },
+    {
+      "profile": "zor-relay-2",
+      "propagated": 7,
+      "ttl": 3
+    },
+    {
+      "profile": "zor-relay-3",
+      "propagated": 7,
+      "ttl": 3
+    },
+    {
+      "profile": "zor-relay-4",
+      "propagated": 7,
+      "ttl": 3
+    },
+    {
+      "profile": "zor-relay-5",
+      "propagated": 7,
+      "ttl": 3
+    }
+  ],
+  "seed_signature": "14bd37e02fc32b10a443759cdb2b5f66",
+  "webhook": "UP"
+}

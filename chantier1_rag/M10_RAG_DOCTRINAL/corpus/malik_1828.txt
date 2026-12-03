@@ -1,0 +1,17 @@
+textid: malik:1828
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1828
+arabe: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي نُعَيْمٍ، وَهْبِ بْنِ كَيْسَانَ قَالَ أُتِيَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِطَعَامٍ وَمَعَهُ رَبِيبُهُ عُمَرُ بْنُ أَبِي سَلَمَةَ فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ سَمِّ اللَّهَ وَكُلْ مِمَّا يَلِيكَ ‏"‏ ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik from Abu Nuaym that Wahb ibn\nKaysan said, "The Messenger of Allah, may Allah bless him and grant\nhim peace, was brought food while his stepson Umar ibn Salama was with\nhim. The Messenger of Allah, may Allah bless him and grant him peace,\nsaid to him, \'Say "Bismillah," and eat what is in front of you.\' "'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Description of the Prophet, may Allah Bless Him and Grant Him Peace
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: وَحَدَّثَنِي عَنْ مَالِكٍ، عَنْ أَبِي نُعَيْمٍ، وَهْبِ بْنِ كَيْسَانَ قَالَ أُتِيَ رَسُولُ اللَّهِ صلى الله عليه وسلم بِطَعَامٍ وَمَعَهُ رَبِيبُهُ عُمَرُ بْنُ أَبِي سَلَمَةَ فَقَالَ لَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏
+"‏ سَمِّ اللَّهَ وَكُلْ مِمَّا يَلِيكَ ‏"‏ ‏.‏
+::ZOR//FICHE_MALIK_1828::

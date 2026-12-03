@@ -1,0 +1,15 @@
+textid: nasai:1675
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1675
+arabe: أَخْبَرَنَا أَحْمَدُ بْنُ الْهَيْثَمِ، قال: حَدَّثَنَا حَرْمَلَةُ، قال: حَدَّثَنَا ابْنُ وَهْبٍ، قال: أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، أَنَّ ابْنَ شِهَابٍ حَدَّثَهُ، أَنَّ سَالِمَ بْنَ عَبْدِ اللَّهِ، وَحُمَيْدَ بْنَ عَبْدِ الرَّحْمَنِ حَدَّثَاهُ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قال: قَامَ رَجُلٌ، فَقَالَ: يَا رَسُولَ اللَّهِ، كَيْفَ صَلَاةُ اللَّيْلِ ؟ فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: صَلَاةُ اللَّيْلِ مَثْنَى مَثْنَى، فَإِذَا خِفْتَ الصُّبْحَ فَأَوْتِرْ بِوَاحِدَ
+traduction: It was narrated that Abdullah bin Umar said: A man stood up and said: 'O Messenger of Allah (ﷺ), how are the prayers at night to be done?' The Messenger of Allah (ﷺ) said: 'Prayers at night are (offered) two by two, then if you fear that dawn will come, pray witr with one.'
+grade: sahih
+chapitre: 20 - The Book of Qiyam Al-Lail (The Night Prayer) and Voluntary Prayers During the Day
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا أَحْمَدُ بْنُ الْهَيْثَمِ، قال: حَدَّثَنَا حَرْمَلَةُ، قال: حَدَّثَنَا ابْنُ وَهْبٍ، قال: أَخْبَرَنِي عَمْرُو بْنُ الْحَارِثِ، أَنَّ ابْنَ شِهَابٍ حَدَّثَهُ، أَنَّ سَالِمَ بْنَ عَبْدِ اللَّهِ، وَحُمَيْدَ بْنَ عَبْدِ الرَّحْمَنِ حَدَّثَاهُ، عَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ، قال: قَامَ رَجُ
+::ZOR//FICHE_NASAI_1675::

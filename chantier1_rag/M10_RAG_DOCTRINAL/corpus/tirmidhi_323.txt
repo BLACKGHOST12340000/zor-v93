@@ -1,0 +1,15 @@
+textid: tirmidhi:323
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:323
+arabe: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيل، عَنْ أُنَيْسِ بْنِ أَبِي يَحْيَى، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: امْتَرَى رَجُلٌ مِنْ بَنِي خُدْرَةَ وَرَجُلٌ مِنْ بَنِي عَمْرِو بْنِ عَوْفٍ فِي الْمَسْجِدِ الَّذِي أُسِّسَ عَلَى التَّقْوَى، فَقَالَ الْخُدْرِيُّ: هُوَ مَسْجِدُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَقَالَ الْآخَرُ: هُوَ مَسْجِدُ قُبَاءٍ، فَأَتَيَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي ذَلِكَ، فَقَالَ: هُوَ هَذَا يَعْنِ
+traduction: Abu Sa'eed Al-Khudri narrated: A man from Banu Khudrah and a man from Banu Amr bin Awf were disputing about the Masjid that was founded upon Taqwa. The man from Banu Khudrah said: 'It is the Masjid of Allah's Messenger.' The other one said that it was Masjid Qub. So they went to ask Allah's Messenger about that. He said: 'It is this - meaning his Masjid - 'and in that one (Masjid Quba) there is much good.'
+grade: sahih
+chapitre: 2 - The Book on Salat (Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا قُتَيْبَةُ، حَدَّثَنَا حَاتِمُ بْنُ إِسْمَاعِيل، عَنْ أُنَيْسِ بْنِ أَبِي يَحْيَى، عَنْ أَبِيهِ، عَنْ أَبِي سَعِيدٍ الْخُدْرِيِّ، قَالَ: امْتَرَى رَجُلٌ مِنْ بَنِي خُدْرَةَ وَرَجُلٌ مِنْ بَنِي عَمْرِو بْنِ عَوْفٍ فِي الْمَسْجِدِ الَّذِي أُسِّسَ عَلَى التَّقْوَى، فَقَالَ الْخُدْرِيُّ: هُوَ
+::ZOR//FICHE_TIRMIDHI_323::

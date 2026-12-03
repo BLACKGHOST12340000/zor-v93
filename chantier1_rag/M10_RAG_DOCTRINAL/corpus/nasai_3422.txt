@@ -1,0 +1,15 @@
+textid: nasai:3422
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3422
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ الْحَكَمِ، قَالَ: سَمِعْتُ مُجَاهِدًا يُحَدِّثُهُ، عَنْ ابْنِ عَبَّاسٍ، فِي قَوْلِهِ عَزَّ وَجَلَّ: يَأَيُّهَا النَّبِيُّ إِذَا طَلَّقْتُمُ النِّسَاءَ فَطَلِّقُوهُنَّ لِعِدَّتِهِنَّ سورة الطلاق آية 1، قَالَ ابْنُ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُ: قُبُلِ عِدَّتِهِنَّ .
+traduction: It was narrated from Ibn 'Abbas, concerning the saying of Allah, the Mighty and Sublime: O Prophet! When you divorce women, divorce them at their 'Iddah (prescribed periods). Ibn 'Abbas, may Allah be pleased with him, said: Before their 'Iddah elapses.
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ بَشَّارٍ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ الْحَكَمِ، قَالَ: سَمِعْتُ مُجَاهِدًا يُحَدِّثُهُ، عَنْ ابْنِ عَبَّاسٍ، فِي قَوْلِهِ عَزَّ وَجَلَّ: يَأَيُّهَا النَّبِيُّ إِذَا طَلَّقْتُمُ النِّسَاءَ فَطَلِّقُوهُنَّ لِعِدَّتِهِنَّ سورة 
+::ZOR//FICHE_NASAI_3422::

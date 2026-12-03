@@ -1,0 +1,15 @@
+textid: ahmad:1349
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:1349
+arabe: حَدَّثَنَا عَتَّابٌ، حَدَّثَنَا عَبْدُ اللَّهِ، حَدَّثَنَا فُلَيْحُ بْنُ مُحَمَّدٍ، عَنِ الْمُنْذِرِ بْنِ الزُّبَيْرِ، رَضِيَ اللَّهُ عَنْهُ عَنْ أَبِيهِ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَعْطَى الزُّبَيْرَ سَهْمًا وَأُمَّهُ سَهْمًا وَفَرَسَهُ سَهْمَيْنِ‏.‏
+traduction: {'narrator': '', 'text': 'It was narrated from al Mundhir bin az-Zubair (رضي الله عنه) from his father that The Prophet (ﷺ) gave a share to az-Zubair, a share to his mother, and two shares to his horse.'}
+grade: Sahih (Musnad authentique)
+chapitre: The Musnad of az-Zubair bin al-'Awwam
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا عَتَّابٌ، حَدَّثَنَا عَبْدُ اللَّهِ، حَدَّثَنَا فُلَيْحُ بْنُ مُحَمَّدٍ، عَنِ الْمُنْذِرِ بْنِ الزُّبَيْرِ، رَضِيَ اللَّهُ عَنْهُ عَنْ أَبِيهِ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَعْطَى الزُّبَيْرَ سَهْمًا وَأُمَّهُ سَهْمًا وَفَرَسَهُ سَهْمَيْنِ‏.‏
+::ZOR//FICHE_AHMAD_1349::

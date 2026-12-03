@@ -1,0 +1,17 @@
+textid: malik:1855
+rang: N4
+livre: Muwatta Malik
+ecole: salafi
+edition: Muwatta Malik (islamic-library-data)
+lieu: malik:1855
+arabe: حَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ إِذَا عَادَ الرَّجُلُ الْمَرِيضَ خَاضَ الرَّحْمَةَ حَتَّى إِذَا قَعَدَ عِنْدَهُ قَرَّتْ فِيهِ ‏"‏ ‏.‏ أَوْ نَحْوَ هَذَا ‏.‏
+traduction: {'narrator': '', 'text': 'Yahya related to me from Malik that he had heard from Jabir ibn\nAbdullah that the Messenger of Allah, may Allah bless him and grant\nhim peace, said, "When a man visits an invalid, he plunges into mercy\nto the extent that when he sits with him, it settles in him," or the\nlike of that.'}
+grade: Sahih (Muwatta authentique)
+chapitre: The Evil Eye
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/malik.json
+date_releve: 2026-11-26
+verification: Source GitHub - Muwatta Malik (collection authentique)
+excerpt: حَدَّثَنِي عَنْ مَالِكٍ، أَنَّهُ بَلَغَهُ عَنْ جَابِرِ بْنِ عَبْدِ اللَّهِ، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏
+"‏ إِذَا عَادَ الرَّجُلُ الْمَرِيضَ خَاضَ الرَّحْمَةَ حَتَّى إِذَا قَعَدَ عِنْدَهُ قَرَّتْ فِيهِ ‏"‏ ‏.‏ أَوْ نَحْوَ هَذَا ‏.‏
+::ZOR//FICHE_MALIK_1855::

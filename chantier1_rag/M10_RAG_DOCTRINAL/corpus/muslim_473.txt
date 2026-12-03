@@ -1,0 +1,15 @@
+textid: muslim:473
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:473
+arabe: وَحَدَّثَنَا حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا الْفَضْلُ بْنُ دُكَيْنٍ، حَدَّثَنَا أَبُو عَاصِمٍ، يَعْنِي مُحَمَّدَ بْنَ أَبِي أَيُّوبَ، قَالَ: حَدَّثَنِي يَزِيدُ الْفَقِيرُ، قَالَ: كُنْتُ قَدْ شَغَفَنِي رَأْيٌ مِنْ رَأْيِ الْخَوَارِجِ، فَخَرَجْنَا فِي عِصَابَةٍ ذَوِي عَدَدٍ نُرِيدُ أَنْ نَحُجَّ، ثُمَّ نَخْرُجَ عَلَى النَّاسِ، قَالَ: فَمَرَرْنَا عَلَى الْمَدِينَةِ، فَإِذَا جَابِرُ بْنُ عَبْدِ اللهِ يُحَدِّثُ الْقَوْمَ، جَالِسٌ إِلَى سَارِيَةٍ، عَنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّم
+traduction: Yazid al-Faqir said: This view of the Khawarij (i.e. those who commit major sins and would be eternally doomed to Hell) had obsessed me, and we set out in a large group intending to perform the Hajj and then going to the people (for the propagation of the views of the Khawarij). He (the narrator) said: We happened to past by Medina and found there Jabir b. 'Abdullah sitting near a column narrating to the people (the ahadith of) the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). When he mentioned t
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا حَجَّاجُ بْنُ الشَّاعِرِ، حَدَّثَنَا الْفَضْلُ بْنُ دُكَيْنٍ، حَدَّثَنَا أَبُو عَاصِمٍ، يَعْنِي مُحَمَّدَ بْنَ أَبِي أَيُّوبَ، قَالَ: حَدَّثَنِي يَزِيدُ الْفَقِيرُ، قَالَ: كُنْتُ قَدْ شَغَفَنِي رَأْيٌ مِنْ رَأْيِ الْخَوَارِجِ، فَخَرَجْنَا فِي عِصَابَةٍ ذَوِي عَدَدٍ نُرِيدُ أَنْ نَحُجَّ،
+::ZOR//FICHE_MUSLIM_473::

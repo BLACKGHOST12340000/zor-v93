@@ -1,0 +1,30 @@
+{
+  "diffusions": [
+    {
+      "timestamp": "2026-11-27T16:59:12.059690+00:00",
+      "vector": "local_proxy",
+      "status": "HTTP_401"
+    },
+    {
+      "timestamp": "2026-11-27T16:59:12.059721+00:00",
+      "vector": "github",
+      "status": "NOT_CONFIGURED"
+    },
+    {
+      "timestamp": "2026-11-27T16:59:12.059738+00:00",
+      "vector": "nous_inference",
+      "status": "HTTP_401"
+    },
+    {
+      "timestamp": "2026-11-27T16:59:12.059751+00:00",
+      "vector": "openrouter",
+      "status": "NO_KEY"
+    },
+    {
+      "timestamp": "2026-11-27T16:59:12.059763+00:00",
+      "vector": "groq",
+      "status": "NO_KEY"
+    }
+  ],
+  "last_diffusion": "2026-11-27T16:59:12.059776+00:00"
+}

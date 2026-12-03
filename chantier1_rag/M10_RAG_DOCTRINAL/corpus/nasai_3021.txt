@@ -1,0 +1,15 @@
+textid: nasai:3021
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3021
+arabe: أَخْبَرَنَا إِبْرَاهِيمُ بْنُ يُونُسَ بْنِ مُحَمَّدٍ، قَالَ: حَدَّثَنَا أَبِي، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ قَيْسِ بْنِ سَعْدٍ، عَنْ عَطَاءٍ، عَنْ ابْنِ عَبَاسٍ، أَنَّ أُسَامَةَ بْنَ زَيْدٍ، قَالَ: أَفَاضَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ عَرَفَةَ وَأَنَا رَدِيفُهُ فَجَعَلَ يَكْبَحُ رَاحِلَتَهُ حَتَّى أَنَّ ذِفْرَاهَا لَيَكَادُ يُصِيبُ قَادِمَةَ الرَّحْلِ وَهُوَ يَقُولُ: يَا أَيُّهَا النَّاسُ، عَلَيْكُمْ بِالسَّكِينَةِ وَالْوَقَارِ، فَإِنَّ الْبِرَّ لَيْسَ فِي إِيضَاعِ 
+traduction: It was narrated from Ibn Abbas that Usmah bin Zaid said: The Messneger of Allah departed from Arafat and I was riding behind him. He started trying to rein in his camel until its ears nearly touched the front of the saddle, and he was saying: 'O people, you must be tranquil and dignified, for righteousness does not come by making camels hurry.'
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِبْرَاهِيمُ بْنُ يُونُسَ بْنِ مُحَمَّدٍ، قَالَ: حَدَّثَنَا أَبِي، قَالَ: حَدَّثَنَا حَمَّادٌ، عَنْ قَيْسِ بْنِ سَعْدٍ، عَنْ عَطَاءٍ، عَنْ ابْنِ عَبَاسٍ، أَنَّ أُسَامَةَ بْنَ زَيْدٍ، قَالَ: أَفَاضَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ عَرَفَةَ وَأَنَا رَدِيفُهُ فَجَعَلَ
+::ZOR//FICHE_NASAI_3021::

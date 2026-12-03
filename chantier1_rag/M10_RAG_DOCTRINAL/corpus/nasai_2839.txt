@@ -1,0 +1,15 @@
+textid: nasai:2839
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2839
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنِي ابْنُ جُرَيْجٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدِ بْنِ عُمَيْرٍ، عَنْ ابْنِ أَبِي عَمَّارٍ، قَالَ: سَأَلْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ عَنِ الضَّبُعِ،  فَأَمَرَنِي بِأَكْلِهَا، قُلْتُ: أَصَيْدٌ هِيَ ؟ قَالَ: نَعَمْ، قُلْتُ: أَسَمِعْتَهُ مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ؟ قَالَ: نَعَمْ .
+traduction: It was narrated that Ibn Abi ammar said: I asked Jabir bin Abdulla about hyenas, and he told me to eat them. I said: Is it not game? He said: 'Yes' I said: 'Did you hear that from the Messenger of Allah?' He said: 'Yes.'
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُورٍ، قَالَ: حَدَّثَنَا سُفْيَانُ، قَالَ: حَدَّثَنِي ابْنُ جُرَيْجٍ، عَنْ عَبْدِ اللَّهِ بْنِ عُبَيْدِ بْنِ عُمَيْرٍ، عَنْ ابْنِ أَبِي عَمَّارٍ، قَالَ: سَأَلْتُ جَابِرَ بْنَ عَبْدِ اللَّهِ عَنِ الضَّبُعِ،  فَأَمَرَنِي بِأَكْلِهَا، قُلْتُ: أَصَيْدٌ هِيَ ؟ قَالَ: نَعَمْ
+::ZOR//FICHE_NASAI_2839::

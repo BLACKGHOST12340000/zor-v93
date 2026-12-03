@@ -1,0 +1,15 @@
+textid: muslim:270
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:270
+arabe: وَحَدَّثَنِي أَبُو أَيُّوبَ الْغَيْلَانِيُّ سُلَيْمَانُ بْنُ عُبَيْدِ اللهِ، وَحَجَّاجُ بْنُ الشَّاعِرِ، قَالَا: حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ عَمْرٍو، حَدَّثَنَا قُرَّةُ، عَنْ أَبِي الزُّبَيْرِ، حَدَّثَنَا جَابِرُ بْنُ عَبْدِ اللهِ، قَالَ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: «مَنْ لَقِيَ اللهَ لَا يُشْرِكُ بِهِ شَيْئًا دَخَلَ الْجَنَّةَ، وَمَنْ لَقِيَهُ يُشْرِكُ بِهِ دَخَلَ النَّارَ» قَالَ أَبُو أَيُّوبَ: قَالَ أَبُو الزُّبَيْرِ: عَنْ جَابِرٍ،
+traduction: It is narrated on the authority of Jabir b. Abdullah: I heard the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) saying: He who met Allah without associating anything with Allah entered Paradise and he who met Him associating (anything) with Him entered Fire.
+grade: sahih
+chapitre: 1 - The Book of Faith
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي أَبُو أَيُّوبَ الْغَيْلَانِيُّ سُلَيْمَانُ بْنُ عُبَيْدِ اللهِ، وَحَجَّاجُ بْنُ الشَّاعِرِ، قَالَا: حَدَّثَنَا عَبْدُ الْمَلِكِ بْنُ عَمْرٍو، حَدَّثَنَا قُرَّةُ، عَنْ أَبِي الزُّبَيْرِ، حَدَّثَنَا جَابِرُ بْنُ عَبْدِ اللهِ، قَالَ: سَمِعْتُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ي
+::ZOR//FICHE_MUSLIM_270::

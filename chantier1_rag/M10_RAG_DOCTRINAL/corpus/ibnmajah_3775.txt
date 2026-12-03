@@ -1,0 +1,15 @@
+textid: ibnmajah:3775
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3775
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَوَكِيعٌ، عَنْ الْأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا كُنْتُمْ ثَلَاثَةً، فَلَا يَتَنَاجَى اثْنَانِ دُونَ صَاحِبِهِمَا، فَإِنَّ ذَلِكَ يَحْزُنُهُ .
+traduction: It was narrated from Abdullah that the Messenger of Allah(ﷺ) said: When you are three, two should not converse (privately) to the exclusion of their companion, because that makes him sad.
+grade: sahih
+chapitre: 35 - Etiquette
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، وَوَكِيعٌ، عَنْ الْأَعْمَشِ، عَنْ شَقِيقٍ، عَنْ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: إِذَا كُنْتُمْ ثَلَاثَةً، فَلَا يَتَنَاجَى اثْنَانِ دُونَ صَاحِبِهِمَا، فَإِنَّ ذَلِكَ
+::ZOR//FICHE_IBNMAJAH_3775::

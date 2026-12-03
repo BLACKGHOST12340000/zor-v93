@@ -1,0 +1,15 @@
+textid: muslim:4314
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4314
+arabe: وَحَدَّثَنَاهُ أَحْمَدُ بْنُ يُونُسَ، حَدَّثَنَا زُهَيْرٌ، ح وحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، ح وحَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا عِيسَى بْنُ يُونُسَ، كُلُّهُمْ عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، وَزَادَ فِي حَدِيثِ زُهَيْرٍ، وَأَبِي مُعَاوِيَةَ بَعْدَ قَوْلِهِ: «إِنَّكَ امْرُؤٌ فِيكَ جَاهِلِيَّةٌ»، قَالَ: قُلْتُ: عَلَى حَالِ سَاعَتِي مِنَ الْكِبَرِ؟ قَالَ: «نَعَمْ»، وَفِي رِوَايَةِ أَبِي مُعَاوِيَةَ: «نَعَمْ عَلَى حَالِ سَاعَتِكَ مِنَ الْكِبَرِ»،
+traduction: This hadith has been narrated on the authority of A'mash but with a slight variation of words, e. g. in the hadith transmitted on the authority of Zuhair and Abu Mu'awiya after his words (these words of the Holy Prophet (PBUH)): You are a person having the remnants of Ignorance in him. (these words also occur, that Abu Dharr) said: Even up to this time of my old age? He (the Holy Prophet (PBUH)) said: Yes. In the tradition transmitted on the authority of Abu Mu'awiya (the words are): Yes, in thi
+grade: sahih
+chapitre: 28 - The Book Of Oaths
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَحْمَدُ بْنُ يُونُسَ، حَدَّثَنَا زُهَيْرٌ، ح وحَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، ح وحَدَّثَنَا إِسْحَاقُ بْنُ إِبْرَاهِيمَ، أَخْبَرَنَا عِيسَى بْنُ يُونُسَ، كُلُّهُمْ عَنِ الْأَعْمَشِ، بِهَذَا الْإِسْنَادِ، وَزَادَ فِي حَدِيثِ زُهَيْرٍ، وَأَبِي مُعَاوِيَةَ بَعْد
+::ZOR//FICHE_MUSLIM_4314::

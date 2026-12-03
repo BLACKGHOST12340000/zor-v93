@@ -1,0 +1,15 @@
+textid: muslim:2542
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2542
+arabe: وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبُو خَالِدٍ يَعْنِي الْأَحْمَرَ، عَنْ سُلَيْمَانَ التَّيْمِيِّ بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّهُ قَالَ: «إِنَّ الْفَجْرَ لَيْسَ الَّذِي يَقُولُ هَكَذَا - وَجَمَعَ أَصَابِعَهُ، ثُمَّ نَكَسَهَا إِلَى الْأَرْضِ - وَلَكِنِ الَّذِي يَقُولُ هَكَذَا - وَوَضَعَ الْمُسَبِّحَةَ عَلَى الْمُسَبِّحَةِ وَمَدَّ يَدَيْهِ -»
+traduction: This hadith has been narrated by Sulaiman al-Taimi with the same chain of transmitters (but with a slight variation of words) that he (the Holy Prophet (PBUH)) said: The dawn is not like it as it is said; he then gathered his fingers and lowered them. But he said, it is like this (and he placed the index finger upon the other one and spread his hand).
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا ابْنُ نُمَيْرٍ، حَدَّثَنَا أَبُو خَالِدٍ يَعْنِي الْأَحْمَرَ، عَنْ سُلَيْمَانَ التَّيْمِيِّ بِهَذَا الْإِسْنَادِ، غَيْرَ أَنَّهُ قَالَ: «إِنَّ الْفَجْرَ لَيْسَ الَّذِي يَقُولُ هَكَذَا - وَجَمَعَ أَصَابِعَهُ، ثُمَّ نَكَسَهَا إِلَى الْأَرْضِ - وَلَكِنِ الَّذِي يَقُولُ هَكَذَا - وَوَضَعَ ال
+::ZOR//FICHE_MUSLIM_2542::

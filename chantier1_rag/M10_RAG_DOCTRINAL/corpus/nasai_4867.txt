@@ -1,0 +1,15 @@
+textid: nasai:4867
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4867
+arabe: حَدَّثَنَا أَبُو عَبْدِ الرَّحْمَنِ لَفْظًا، قَالَ: أَنْبَأَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ مَنْصُورٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، قَالَ: أَمَرَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبْزَى أَنْ أَسْأَلَ ابْنَ عَبَّاسٍ عَنْ هَاتَيْنِ الْآيَتَيْنِ: وَمَنْ يَقْتُلْ مُؤْمِنًا مُتَعَمِّدًا فَجَزَاؤُهُ جَهَنَّمُ سورة النساء آية 93، فَسَأَلْتُهُ، فَقَالَ: لَمْ يَنْسَخْهَا شَيْءٌ ، وَعَنْ هَذِهِ الْآيَةِ: وَالَّذِينَ لا يَدْعُونَ مَعَ اللَّهِ إِلَهًا 
+traduction: It was narrated that Sa'eed bin Jubair said: Abdur-Rahman bin Abi Laila told me to ask Ibn 'Abbas about two Verses: 'And whoever kills a believe4r intentionally, his recompense is Hell' I asked him and he said: 'Nothing of this has been abrogated.'(And I asked him about the Verse): 'And those who invoke not any other ilah (god) along with Allah, nor kill such person as Allah has forbidden, except by right. He said: 'This was revealed concerning the people of shirk.
+grade: sahih
+chapitre: 46 - The Book of Oaths (qasamah), Retaliation and Blood Money
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو عَبْدِ الرَّحْمَنِ لَفْظًا، قَالَ: أَنْبَأَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا مُحَمَّدٌ، قَالَ: حَدَّثَنَا شُعْبَةُ، عَنْ مَنْصُورٍ، عَنْ سَعِيدِ بْنِ جُبَيْرٍ، قَالَ: أَمَرَنِي عَبْدُ الرَّحْمَنِ بْنُ أَبْزَى أَنْ أَسْأَلَ ابْنَ عَبَّاسٍ عَنْ هَاتَيْنِ الْآيَتَيْنِ: 
+::ZOR//FICHE_NASAI_4867::

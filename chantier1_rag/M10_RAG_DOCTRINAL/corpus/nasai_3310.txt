@@ -1,0 +1,15 @@
+textid: nasai:3310
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3310
+arabe: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الصَّبَّاحِ بْنِ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ سَوَاءٍ، قَالَ: حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، وَأَيُّوبُ، عَنْ صَالِحٍ أَبِي الْخَلِيلِ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ بْنِ نَوْفَلٍ، عَنْ أُمِّ الْفَضْلِ، أَنَّ نَبِيَّ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ سُئِلَ عَنِ الرَّضَاعِ، فَقَالَ: لَا تُحَرِّمُ الْإِمْلَاجَةُ، وَلَا الْإِمْلَاجَتَانِ ، وَقَالَ قَتَادَةُ: الْمَصَّةُ وَالْمَصَّتَانِ .
+traduction: It was narrated from Umm Fadl that the Prophet of Allah was asked about breast-feeding and said: Suckling (Al-Imlajah) once or twice does not make (marriage) prohibited. And (one of the narrators) Qatadah said (in his narration): Suckling (Al-Massah) once or twice does not make (marriage) prohibited.
+grade: sahih
+chapitre: 26 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَبْدُ اللَّهِ بْنُ الصَّبَّاحِ بْنِ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا مُحَمَّدُ بْنُ سَوَاءٍ، قَالَ: حَدَّثَنَا سَعِيدٌ، عَنْ قَتَادَةَ، وَأَيُّوبُ، عَنْ صَالِحٍ أَبِي الْخَلِيلِ، عَنْ عَبْدِ اللَّهِ بْنِ الْحَارِثِ بْنِ نَوْفَلٍ، عَنْ أُمِّ الْفَضْلِ، أَنَّ نَبِيَّ اللَّهِ صَلَّى اللَّ
+::ZOR//FICHE_NASAI_3310::

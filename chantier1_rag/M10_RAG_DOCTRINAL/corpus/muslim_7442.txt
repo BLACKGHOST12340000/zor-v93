@@ -1,0 +1,15 @@
+textid: muslim:7442
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:7442
+arabe: و حَدَّثَنَاه أَبُو سَعِيدٍ الْأَشَجُّ حَدَّثَنَا أَبُو أُسَامَةَ قَالَ سَمِعْتُ الْأَعْمَشَ ذَكَرَ عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ بِهَذَا الْإِسْنَادِ وَقَالَ كَفَافًا
+traduction: Umara b. al-Qa'qa' reported this hadith with the same chain of transmitters but instead of the word qut (bare subsistence) there has been used the word Kafaf (adequate means to meet the needs).
+grade: sahih
+chapitre: 54 - The Book of Zuhd and Softening of Hearts
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنَاه أَبُو سَعِيدٍ الْأَشَجُّ حَدَّثَنَا أَبُو أُسَامَةَ قَالَ سَمِعْتُ الْأَعْمَشَ ذَكَرَ عَنْ عُمَارَةَ بْنِ الْقَعْقَاعِ بِهَذَا الْإِسْنَادِ وَقَالَ كَفَافًا
+::ZOR//FICHE_MUSLIM_7442::

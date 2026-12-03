@@ -1,0 +1,15 @@
+textid: muslim:3005
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3005
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا شُعْبَةُ، عَنْ مُسْلِمٍ الْقُرِّيِّ، قَالَ: سَأَلْتُ ابْنَ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، عَنْ مُتْعَةِ الْحَجِّ؟ فَرَخَّصَ فِيهَا، وَكَانَ ابْنُ الزُّبَيْرِ يَنْهَى عَنْهَا، فَقَالَ: هَذِهِ أُمُّ ابْنِ الزُّبَيْرِ تُحَدِّثُ: أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَخَّصَ فِيهَا، فَادْخُلُوا عَلَيْهَا فَاسْأَلُوهَا، قَالَ: فَدَخَلْنَا عَلَيْهَا، فَإِذَا امْرَأَةٌ ضَخْمَةٌ عَمْيَاءُ، فَقَالَتْ: قَدْ رَخ
+traduction: Muslim al-Qurri reported: I asked Ibn Abbas (Allah be pleased with them) about Tamattu' in Hajj and he permitted it, whereas Ibn Zubair had forbidden it. He (Ibn 'Abbas) said: This is the mother of Ibn Zubair who states that Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had permitted it, so you better go to her and ask her about it. He (Muslim al-Qurri said): So we went to her and she was a bulky blind lady and she said: Verily Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) permitted it.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ حَاتِمٍ، حَدَّثَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا شُعْبَةُ، عَنْ مُسْلِمٍ الْقُرِّيِّ، قَالَ: سَأَلْتُ ابْنَ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا، عَنْ مُتْعَةِ الْحَجِّ؟ فَرَخَّصَ فِيهَا، وَكَانَ ابْنُ الزُّبَيْرِ يَنْهَى عَنْهَا، فَقَالَ: هَذِهِ أُمُّ ابْنِ الزُّبَيْرِ تُح
+::ZOR//FICHE_MUSLIM_3005::

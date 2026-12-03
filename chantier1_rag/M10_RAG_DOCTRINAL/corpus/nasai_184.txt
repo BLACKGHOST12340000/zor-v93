@@ -1,0 +1,15 @@
+textid: nasai:184
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:184
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا ابْنُ جُرَيْجٍ، قال: حَدَّثَنِي مُحَمَّدُ بْنُ يُوسُفَ، عَنْ ابْنِ يَسَارٍ، عَنْ ابْنِ عَبَّاسٍ، قال: شَهِدْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَكَلَ خُبْزًا وَلَحْمًا ثُمَّ قَامَ إِلَى الصَّلَاةِ وَلَمْ يَتَوَضَّأْ .
+traduction: 
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الْأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا ابْنُ جُرَيْجٍ، قال: حَدَّثَنِي مُحَمَّدُ بْنُ يُوسُفَ، عَنْ ابْنِ يَسَارٍ، عَنْ ابْنِ عَبَّاسٍ، قال: شَهِدْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَكَلَ خُبْزًا وَلَحْمًا ثُمَّ قَامَ إِلَى الصَّلَاة
+::ZOR//FICHE_NASAI_184::

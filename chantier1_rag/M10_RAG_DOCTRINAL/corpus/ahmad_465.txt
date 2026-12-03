@@ -1,0 +1,15 @@
+textid: ahmad:465
+rang: N4
+livre: Musnad Ahmad
+ecole: salafi
+edition: Musnad Ahmad (islamic-library-data)
+lieu: ahmad:465
+arabe: حَدَّثَنَا سُفْيَانُ، عَنْ أَيُّوبَ بْنِ مُوسَى، عَنْ نُبَيْهِ بْنِ وَهْبٍ، عَنْ أَبَانَ بْنِ عُثْمَانَ، رَضِيَ اللَّهُ عَنْهُ عَنْ عُثْمَانَ، يَبْلُغُ بِهِ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا يَنْكِحُ الْمُحْرِمُ وَلَا يَخْطُبُ‏.‏
+traduction: {'narrator': 'It was narrated from `Aban bin `Uthman (رضي الله عنه) from ‘Uthman (رضي الله عنه), who attributed it to the Prophet (ﷺ) , that  said:', 'text': '`The pilgrim in ihram should not get married or propose marriage.`'}
+grade: Sahih (Musnad authentique)
+chapitre: Musnad Uthman ibn Affan
+url: https://github.com/mohammed-2-5/islamic-library-data/blob/master/hadith/ahmed.json
+date_releve: 2026-11-26
+verification: Source GitHub - Musnad Ahmad (collection authentique)
+excerpt: حَدَّثَنَا سُفْيَانُ، عَنْ أَيُّوبَ بْنِ مُوسَى، عَنْ نُبَيْهِ بْنِ وَهْبٍ، عَنْ أَبَانَ بْنِ عُثْمَانَ، رَضِيَ اللَّهُ عَنْهُ عَنْ عُثْمَانَ، يَبْلُغُ بِهِ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ لَا يَنْكِحُ الْمُحْرِمُ وَلَا يَخْطُبُ‏.‏
+::ZOR//FICHE_AHMAD_465::

@@ -1,0 +1,15 @@
+textid: tirmidhi:940
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:940
+arabe: حَدَّثَنَا إِسْحَاق بْنُ مَنْصُورٍ، أَخْبَرَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا حَجَّاجٌ الصَّوَّافُ، حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، قَالَ: حَدَّثَنِي الْحَجَّاجُ بْنُ عَمْرٍو، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ كُسِرَ أَوْ عَرِجَ فَقَدْ حَلَّ وَعَلَيْهِ حَجَّةٌ أُخْرَى ، فَذَكَرْتُ ذَلِكَ لِأَبِي هُرَيْرَةَ، وَابْنِ عَبَّاسٍ، فَقَالَا: صَدَقَ، حَدَّثَنَا إِسْحَاق بْنُ مَنْصُورٍ، أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ الْأَنْصَارِيّ
+traduction: Ikrimah narrated from Al-Hajjaj bin Amr who narrated that: The Messenger of Allah said: Whoever suffers a fracture or becomes lame them he (leaves the state of Ihram) and is required to perform another Hajj. I (Ikrimah) mentioned that to Abu Hurairah and Ibn Abbas and they said: He told the truth.
+grade: sahih
+chapitre: 10 - The Book on Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا إِسْحَاق بْنُ مَنْصُورٍ، أَخْبَرَنَا رَوْحُ بْنُ عُبَادَةَ، حَدَّثَنَا حَجَّاجٌ الصَّوَّافُ، حَدَّثَنَا يَحْيَى بْنُ أَبِي كَثِيرٍ، عَنْ عِكْرِمَةَ، قَالَ: حَدَّثَنِي الْحَجَّاجُ بْنُ عَمْرٍو، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَنْ كُسِرَ أَوْ عَرِجَ فَقَدْ ح
+::ZOR//FICHE_TIRMIDHI_940::

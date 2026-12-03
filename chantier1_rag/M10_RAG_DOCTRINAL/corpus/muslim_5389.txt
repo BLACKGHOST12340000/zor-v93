@@ -1,0 +1,15 @@
+textid: muslim:5389
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5389
+arabe: حَدَّثَنَا أَبُو الرَّبِيعِ الْعَتَكِيُّ حَدَّثَنَا أَبُو عَوَانَةَ عَنْ أَشْعَثَ بْنِ سُلَيْمٍ بِهَذَا الْإِسْنَادِ مِثْلَهُ إِلَّا قَوْلَهُ وَإِبْرَارِ الْقَسَمِ أَوْ الْمُقْسِمِ فَإِنَّهُ لَمْ يَذْكُرْ هَذَا الْحَرْفَ فِي الْحَدِيثِ وَجَعَلَ مَكَانَهُ وَإِنْشَادِ الضَّالِّ
+traduction: This hadith has been reported on the authority of Ash'ath b. Sulaim with the same chain of transmitters but with a slight change of wording that he made no mention of: to fulfil the vows but substituted these words: finding of the lost articles .
+grade: sahih
+chapitre: 38 - The Book of Clothes and Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا أَبُو الرَّبِيعِ الْعَتَكِيُّ حَدَّثَنَا أَبُو عَوَانَةَ عَنْ أَشْعَثَ بْنِ سُلَيْمٍ بِهَذَا الْإِسْنَادِ مِثْلَهُ إِلَّا قَوْلَهُ وَإِبْرَارِ الْقَسَمِ أَوْ الْمُقْسِمِ فَإِنَّهُ لَمْ يَذْكُرْ هَذَا الْحَرْفَ فِي الْحَدِيثِ وَجَعَلَ مَكَانَهُ وَإِنْشَادِ الضَّالِّ
+::ZOR//FICHE_MUSLIM_5389::

@@ -1,0 +1,15 @@
+textid: muslim:5323
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5323
+arabe: و حَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى التُّجِيبِيُّ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ أَخْبَرَنِي أُسَامَةُ أَنَّ يَعْقُوبَ بْنَ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ الْأَنْصَارِيَّ حَدَّثَهُ أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ يَقُولُ جِئْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمًا فَوَجَدْتُهُ جَالِسًا مَعَ أَصْحَابِهِ يُحَدِّثُهُمْ وَقَدْ عَصَّبَ بَطْنَهُ بِعِصَابَةٍ قَالَ أُسَامَةُ وَأَنَا أَشُكُّ عَلَى حَجَرٍ فَقُلْتُ لِبَعْضِ أَصْحَابِهِ لِمَ عَصَّبَ رَسُولُ اللَّهِ صَلَّى
+traduction: Anas b. Malik reported: I visited Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) one day and found him sitting in the company of his Companions and talking to them, and he had tied his belly with a bandage. Usama said: I am in doubt whether there was stone on that (his belly) or not. I asked some of his Companions why Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) had bandaged his belly. They said: (He has done that to relieve) his hunger. I went to Abu Talha, the husband of Umm Sulaim, the daug
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي حَرْمَلَةُ بْنُ يَحْيَى التُّجِيبِيُّ حَدَّثَنَا عَبْدُ اللَّهِ بْنُ وَهْبٍ أَخْبَرَنِي أُسَامَةُ أَنَّ يَعْقُوبَ بْنَ عَبْدِ اللَّهِ بْنِ أَبِي طَلْحَةَ الْأَنْصَارِيَّ حَدَّثَهُ أَنَّهُ سَمِعَ أَنَسَ بْنَ مَالِكٍ يَقُولُ جِئْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمًا
+::ZOR//FICHE_MUSLIM_5323::

@@ -1,0 +1,15 @@
+textid: ibnmajah:1802
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1802
+arabe: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْرَائِيلَ، عَنْ جَابِرٍ، عَنْ عَامِرٍ، عَنْ جَرِيرِ بْنِ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا يَرْجِعُ الْمُصَدِّقُ إِلَّا عَنْ رِضًا .
+traduction: Jarir bin Abdullah narrated that: the Messenger of Allah said: “The Zakat collector should not come back unless the people are pleased with him.”
+grade: sahih
+chapitre: 10 - The Chapter Regarding Zakat
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ مُحَمَّدٍ، حَدَّثَنَا وَكِيعٌ، عَنْ إِسْرَائِيلَ، عَنْ جَابِرٍ، عَنْ عَامِرٍ، عَنْ جَرِيرِ بْنِ عَبْدِ اللَّهِ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: لَا يَرْجِعُ الْمُصَدِّقُ إِلَّا عَنْ رِضًا .
+::ZOR//FICHE_IBNMAJAH_1802::

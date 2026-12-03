@@ -1,0 +1,15 @@
+textid: ibnmajah:3636
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:3636
+arabe: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ هِشَامٍ، وَسُفْيَانُ بْنُ عُقْبَةَ، عَنْ سُفْيَانَ، عَنْ عَاصِمِ بْنِ كُلَيْبٍ، عَنْ أَبِيهِ، عَنْ وَائِلِ بْنِ حُجْرٍ، قَالَ: رَآنِي النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَلِي شَعَرٌ طَوِيلٌ، فَقَالَ: ذُبَابٌ ذُبَابٌ ، فَانْطَلَقْتُ فَأَخَذْتُهُ، فَرَآنِيَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَ: إِنِّي لَمْ أَعْنِكَ وَهَذَا أَحْسَنُ .
+traduction: It was narrated that Wa’il bin Hujr said: “The Prophet (PBUH) (ﷺ) saw me when I had long hair. He said: ‘Bad news, bad news!’ So I went away and cut it short. Then the Prophet (PBUH) (ﷺ) saw me and said: ‘I did not mean you, but this is better.’”
+grade: sahih
+chapitre: 34 - The Chapter on Dress
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ، حَدَّثَنَا مُعَاوِيَةُ بْنُ هِشَامٍ، وَسُفْيَانُ بْنُ عُقْبَةَ، عَنْ سُفْيَانَ، عَنْ عَاصِمِ بْنِ كُلَيْبٍ، عَنْ أَبِيهِ، عَنْ وَائِلِ بْنِ حُجْرٍ، قَالَ: رَآنِي النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَلِي شَعَرٌ طَوِيلٌ، فَقَالَ: ذُبَابٌ ذُبَابٌ ،
+::ZOR//FICHE_IBNMAJAH_3636::

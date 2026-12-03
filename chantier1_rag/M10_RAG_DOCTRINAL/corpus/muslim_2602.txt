@@ -1,0 +1,15 @@
+textid: muslim:2602
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2602
+arabe: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، أَخْبَرَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ يَقُولُ: أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ الْقَاسِمِ، أَنَّ مُحَمَّدَ بْنَ جَعْفَرِ بْنِ الزُّبَيْرِ، أَخْبَرَهُ، أَنَّ عَبَّادَ بْنَ عَبْدِ اللهِ بْنِ الزُّبَيْرِ، حَدَّثَهُ أَنَّهُ سَمِعَ عَائِشَةَ رَضِيَ اللهُ عَنْهَا تَقُولُ: أَتَى رَجُلٌ إِلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَذَكَرَ الْحَدِيثَ، وَلَيْسَ فِي أَوَّلِ الْحَدِيثِ «تَصَدَّقْ، تَصَدَّقْ» وَل
+traduction: Abbad b. Abdullah b. Zubair narrated that he heard 'A'isha (Allah be pleased with her) saying: A person came to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ), and he then narrated the hadith. But (neither these words are found): Give charity, give charity (nor) his words: during the day time .
+grade: sahih
+chapitre: 14 - The Book of Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وحَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، أَخْبَرَنَا عَبْدُ الْوَهَّابِ الثَّقَفِيُّ، قَالَ: سَمِعْتُ يَحْيَى بْنَ سَعِيدٍ يَقُولُ: أَخْبَرَنِي عَبْدُ الرَّحْمَنِ بْنُ الْقَاسِمِ، أَنَّ مُحَمَّدَ بْنَ جَعْفَرِ بْنِ الزُّبَيْرِ، أَخْبَرَهُ، أَنَّ عَبَّادَ بْنَ عَبْدِ اللهِ بْنِ الزُّبَيْرِ، حَدَّثَهُ 
+::ZOR//FICHE_MUSLIM_2602::

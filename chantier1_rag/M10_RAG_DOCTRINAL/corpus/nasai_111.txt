@@ -1,0 +1,15 @@
+textid: nasai:111
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:111
+arabe: أَخْبَرَنَا مَحْمُودُ بْنُ غَيْلَانَ، قال: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، ح وَأَنْبَأَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قال: حَدَّثَنَا سُفْيَانُ، وَاللَّفْظُ لَهُ، عَنْ مَنْصُورٍ، عَنْ هِلَالِ بْنِ يَسَافٍ، عَنْ أَبِي يَحْيَى، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو، قال: رَأَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَوْمًا يَتَوَضَّئُونَ فَرَأَى أَعْقَابَهُمْ تَلُوحُ، فَقَالَ: وَيْلٌ لِلْأَعْقَابِ مِنَ النَّارِ، أَسْبِغُوا الْوُضُوءَ .
+traduction: It was narrated that 'Abdullah bin 'Amr said: The Messenger of Allah (ﷺ) saw some people whose heels were still dry, so he said: 'Woe to the heels from the Fire. Perform Wudu' properly.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مَحْمُودُ بْنُ غَيْلَانَ، قال: حَدَّثَنَا وَكِيعٌ، حَدَّثَنَا سُفْيَانُ، ح وَأَنْبَأَنَا عَمْرُو بْنُ عَلِيٍّ، قال: حَدَّثَنَا عَبْدُ الرَّحْمَنِ، قال: حَدَّثَنَا سُفْيَانُ، وَاللَّفْظُ لَهُ، عَنْ مَنْصُورٍ، عَنْ هِلَالِ بْنِ يَسَافٍ، عَنْ أَبِي يَحْيَى، عَنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو،
+::ZOR//FICHE_NASAI_111::

@@ -1,0 +1,15 @@
+textid: nasai:499
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:499
+arabe: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، قال: حَدَّثَنِي حَمْزَةُ الْعَائِذِيُّ، قال: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا نَزَلَ مَنْزِلًا لَمْ يَرْتَحِلْ مِنْهُ حَتَّى يُصَلِّيَ الظُّهْرَ ، فَقَالَ رَجُلٌ: وَإِنْ كَانَتْ بِنِصْفِ النَّهَارِ ؟ قَالَ: وَإِنْ كَانَتْ بِنِصْفِ النَّهَارِ.
+traduction: Hamzah Al-'A'idhi said: I heard Anas bin Malik say: 'When the Prophet (ﷺ) halted, he would not move on until he had prayed Zuhr.' A man said: 'Even if it was the middle of the day?' He said: 'Even if it was the middle of the day.'
+grade: sahih
+chapitre: 6 - The Book of the Times (of Prayer)
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عُبَيْدُ اللَّهِ بْنُ سَعِيدٍ، حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ، عَنْ شُعْبَةَ، قال: حَدَّثَنِي حَمْزَةُ الْعَائِذِيُّ، قال: سَمِعْتُ أَنَسَ بْنَ مَالِكٍ، يَقُولُ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِذَا نَزَلَ مَنْزِلًا لَمْ يَرْتَحِلْ مِنْهُ حَتَّى يُصَلِّيَ الظُّهْرَ ،
+::ZOR//FICHE_NASAI_499::

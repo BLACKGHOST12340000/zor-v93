@@ -1,0 +1,15 @@
+textid: ibnmajah:4324
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4324
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ، عَنْ الْأَعْمَشِ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يُرْسَلُ الْبُكَاءُ عَلَى أَهْلِ النَّارِ، فَيَبْكُونَ حَتَّى يَنْقَطِعَ الدُّمُوعُ، ثُمَّ يَبْكُونَ الدَّمَ حَتَّى يَصِيرَ فِي وُجُوهِهِمْ كَهَيْئَةِ الْأُخْدُودِ، لَوْ أُرْسِلَتْ فِيهَا السُّفُنُ لَجَرَتْ .
+traduction: It was narrated from Anas bin Malik that the Messenger of Allah (ﷺ) said: “The people of Hell will be made to weep and they will weep until they run out of tears. Then they will weep blood until something like trenches appear on their faces, and if ships were placed in them they would float.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ، عَنْ الْأَعْمَشِ، عَنْ يَزِيدَ الرَّقَاشِيِّ، عَنْ أَنَسِ بْنِ مَالِكٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: يُرْسَلُ الْبُكَاءُ عَلَى أَهْلِ النَّارِ، فَيَبْكُونَ حَتَّى يَنْقَطِعَ
+::ZOR//FICHE_IBNMAJAH_4324::

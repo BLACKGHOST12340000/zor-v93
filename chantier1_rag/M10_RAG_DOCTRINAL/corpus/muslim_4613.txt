@@ -1,0 +1,15 @@
+textid: muslim:4613
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4613
+arabe: وَحَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَمُحَمَّدُ بْنُ رَافِعٍ، وَعَبْدُ بْنُ حُمَيْدٍ، جَمِيعًا عَنْ عَبْدِ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ نَحْوَهُ، غَيْرَ أَنَّهُ قَالَ: فَرْوَةُ بْنُ نُعَامَةَ الْجُذَامِيُّ، وَقَالَ: «انْهَزَمُوا وَرَبِّ الْكَعْبَةِ، انْهَزَمُوا وَرَبِّ الْكَعْبَةِ»، وَزَادَ فِي الْحَدِيثِ حَتَّى هَزَمَهُمُ اللهُ، قَالَ: وَكَأَنِّي أَنْظُرُ إِلَى النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَرْكُضُ خَلْفَهُمْ عَلَى بَغْلَتِهِ
+traduction: A version of the tradition has been transmitted through another chain of narrators. In this version the words uttered by the Prophet (PBUH) ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) (after he had thrown the pebbles in the face of the enemy) are reported as: By the Lord of the Ka'ba, they have been defeated. And there is at the end the addition of the words: Until Allah defeated them (and I imagine) as if I saw the Prophet (PBUH) of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) chasing them on his mule.
+grade: sahih
+chapitre: 33 - The Book Of Jihad And Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ إِسْحَاقُ بْنُ إِبْرَاهِيمَ، وَمُحَمَّدُ بْنُ رَافِعٍ، وَعَبْدُ بْنُ حُمَيْدٍ، جَمِيعًا عَنْ عَبْدِ الرَّزَّاقِ، أَخْبَرَنَا مَعْمَرٌ، عَنِ الزُّهْرِيِّ، بِهَذَا الْإِسْنَادِ نَحْوَهُ، غَيْرَ أَنَّهُ قَالَ: فَرْوَةُ بْنُ نُعَامَةَ الْجُذَامِيُّ، وَقَالَ: «انْهَزَمُوا وَرَبِّ الْكَعْبَ
+::ZOR//FICHE_MUSLIM_4613::

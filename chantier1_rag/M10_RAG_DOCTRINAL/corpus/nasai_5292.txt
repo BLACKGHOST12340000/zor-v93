@@ -1,0 +1,15 @@
+textid: nasai:5292
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5292
+arabe: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اصْطَنَعَ خَاتَمًا مِنْ ذَهَبٍ، وَكَانَ يَلْبَسُهُ فَجَعَلَ فَصَّهُ فِي بَاطِنِ كَفِّهِ، فَصَنَعَ النَّاسُ ثُمَّ إِنَّهُ جَلَسَ عَلَى الْمِنْبَرِ فَنَزَعَهُ، وَقَالَ: إِنِّي كُنْتُ أَلْبَسُ هَذَا الْخَاتَمَ، وَأَجْعَلُ فَصَّهُ مِنْ دَاخِلٍ، فَرَمَى بِهِ، ثُمَّ قَالَ: وَاللَّهِ لَا أَلْبَسُهُ أَبَدًا ، فَنَبَذَ النَّاسُ خَوَاتِيمَهُمْ.
+traduction: It was narrated from Ibn 'Umar that: The Messenger of Allah [SAW] had a ring made of gold and he used to wear it with the stone (Fass) against his palm, and the people did likewise. Then he sat on the Minbar and said: I used to wear this ring and put its stone (Fass) on the inside. Then he threw it away and said: By Allah, I will never wear it again. And the people threw their rings away.
+grade: sahih
+chapitre: 49 - The Book of Adornment
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا قُتَيْبَةُ، قَالَ: حَدَّثَنَا اللَّيْثُ، عَنْ نَافِعٍ، عَنِ ابْنِ عُمَرَ: أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اصْطَنَعَ خَاتَمًا مِنْ ذَهَبٍ، وَكَانَ يَلْبَسُهُ فَجَعَلَ فَصَّهُ فِي بَاطِنِ كَفِّهِ، فَصَنَعَ النَّاسُ ثُمَّ إِنَّهُ جَلَسَ عَلَى الْمِنْبَرِ فَنَزَعَهُ، 
+::ZOR//FICHE_NASAI_5292::

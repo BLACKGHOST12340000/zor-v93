@@ -1,0 +1,15 @@
+textid: tirmidhi:1609
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:1609
+arabe: حَدَّثَنَا بِذَلِكَ عَلِيُّ بْنُ عِيسَى، قَالَ: حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ عَطَاءٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ فَاطِمَةَ جَاءَتْ أَبَا بَكْرٍ، وَعُمَرَ رَضِيَ اللَّهُ عَنْهُمَا، تَسْأَلُ مِيرَاثَهَا مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَقَالَا: سَمِعْنَا رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ: إِنِّي لَا أُورَثُ ، قَالَتْ: وَاللَّهِ لَا أُكَلِّمُكُمَا أَبَدًا، فَمَاتَتْ وَلَا تُكَلِّمُهُمَا، 
+traduction: Narrated Abu Hurairah: That Fatimah came to Abu Bakr and 'Umar may Allah be pleased with them both, to ask them about her inheritance from the Messenger of Allah (ﷺ). They said: We heard the Messenger of Allah (ﷺ) say: 'I am not inherited from.' So she said: 'By Allah! I will never talk to you two again.' So she died having not talked to them. 'Ali bin 'Eisa said: The meaning of not speaking to you two is: 'Never again regarding this inheritance, because you two are truthful.'
+grade: sahih
+chapitre: 22 - The Book on Military Expeditions
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا بِذَلِكَ عَلِيُّ بْنُ عِيسَى، قَالَ: حَدَّثَنَا عَبْدُ الْوَهَّابِ بْنُ عَطَاءٍ، حَدَّثَنَا مُحَمَّدُ بْنُ عَمْرٍو، عَنْ أَبِي سَلَمَةَ، عَنْ أَبِي هُرَيْرَةَ، أَنَّ فَاطِمَةَ جَاءَتْ أَبَا بَكْرٍ، وَعُمَرَ رَضِيَ اللَّهُ عَنْهُمَا، تَسْأَلُ مِيرَاثَهَا مِنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ
+::ZOR//FICHE_TIRMIDHI_1609::

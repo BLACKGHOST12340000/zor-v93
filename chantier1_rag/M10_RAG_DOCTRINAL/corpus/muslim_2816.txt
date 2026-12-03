@@ -1,0 +1,15 @@
+textid: muslim:2816
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:2816
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ سَالِمِ بْنِ عَبْدِ اللهِ، أَنَّهُ سَمِعَ أَبَاهُ رَضِيَ اللهُ عَنْهُ، يَقُولُ: بَيْدَاؤُكُمْ هَذِهِ الَّتِي تَكْذِبُونَ عَلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِيهَا «مَا أَهَلَّ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، إِلَّا مِنْ عِنْدِ الْمَسْجِدِ» يَعْنِي ذَا الْحُلَيْفَةِ
+traduction: Salim b. 'Abdullah (Allah be pleased with them) reported that he heard his father saying: This place Baida' is for you that about which you attribute lie to the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ). And the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) did not enter upon the state of Ihram but near the mosque at Dhu'l- Hulaifa.
+grade: sahih
+chapitre: 16 - The Book of Pilgrimage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنْ مُوسَى بْنِ عُقْبَةَ، عَنْ سَالِمِ بْنِ عَبْدِ اللهِ، أَنَّهُ سَمِعَ أَبَاهُ رَضِيَ اللهُ عَنْهُ، يَقُولُ: بَيْدَاؤُكُمْ هَذِهِ الَّتِي تَكْذِبُونَ عَلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِيهَا «مَا أَهَلَّ رَسُولُ الل
+::ZOR//FICHE_MUSLIM_2816::

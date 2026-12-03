@@ -1,0 +1,15 @@
+textid: nasai:4941
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4941
+arabe: أَخْبَرَنِي هَارُونُ بْنُ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا قُدَامَةُ بْنُ مُحَمَّدٍ، قَالَ: أَنْبَأَنَا مَخْرَمَةُ، عَنْ أَبِيهِ، قَالَ: سَمِعْتُ عُثْمَانَ بْنَ أَبِي الْوَلِيدِ مَوْلَى الْأَخْنَسِيِّينَ، يَقُولُ: سَمِعْتُ عُرْوَةَ بْنَ الزُّبَيْرِ، يَقُولُ: كَانَتْ عَائِشَةُ تُحَدِّثُ، عَنِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، يَقُولُ: لَا تُقْطَعُ الْيَدُ إِلَّا فِي الْمِجَنِّ أَوْ ثَمَنِهِ .
+traduction: Makhramah narrated that his father said: I heard 'Uthman bin Abi AL-Walid, the freed slave of the Akhnasiyin, say: 'I heard 'Urwah bin Az-Zubair say;'Aishah used to narrated that the Prophet said: The hand (of the htief) should notbe cut off for anything but a shield or its equivalent in value. '
+grade: sahih
+chapitre: 47 - The Book of Cutting off the Hand of the Thief
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنِي هَارُونُ بْنُ عَبْدِ اللَّهِ، قَالَ: حَدَّثَنَا قُدَامَةُ بْنُ مُحَمَّدٍ، قَالَ: أَنْبَأَنَا مَخْرَمَةُ، عَنْ أَبِيهِ، قَالَ: سَمِعْتُ عُثْمَانَ بْنَ أَبِي الْوَلِيدِ مَوْلَى الْأَخْنَسِيِّينَ، يَقُولُ: سَمِعْتُ عُرْوَةَ بْنَ الزُّبَيْرِ، يَقُولُ: كَانَتْ عَائِشَةُ تُحَدِّثُ، عَنِ النَّب
+::ZOR//FICHE_NASAI_4941::

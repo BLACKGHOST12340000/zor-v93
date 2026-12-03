@@ -1,0 +1,15 @@
+textid: muslim:5239
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:5239
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى وَابْنُ بَشَّارٍ وَاللَّفْظُ لِابْنِ الْمُثَنَّى قَالَا حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ حَدَّثَنَا شُعْبَةُ قَالَ سَمِعْتُ أَبَا إِسْحَقَ الْهَمْدَانِيَّ يَقُولُ سَمِعْتُ الْبَرَاءَ يَقُولَ لَمَّا أَقْبَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ مَكَّةَ إِلَى الْمَدِينَةِ فَأَتْبَعَهُ سُراقَةُ بْنُ مَالِكِ بْنِ جُعْشُمٍ قَالَ فَدَعَا عَلَيْهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَسَاخَتْ فَرَسُهُ فَقَالَ ادْعُ اللَّهَ لِي وَلَ
+traduction: Al-Bara' reported: When Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) went forth from Mecca to Medina, Suraqa b. Malik b. Ju'shum pursued him. Allah's Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) invoked curse upon him, and his horse sank (in the desert). He (Suraqa) said: (Allah's Messenger), invoke blessings for me and I will do no harm to you. He (the Holy Prophet (PBUH)) then supplicated Allah. (At that time) he (the Holy Prophet (PBUH)) felt thirsty, and they happened to pass by a shepherd. Abu 
+grade: sahih
+chapitre: 37 - The Book of Drink
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى وَابْنُ بَشَّارٍ وَاللَّفْظُ لِابْنِ الْمُثَنَّى قَالَا حَدَّثَنَا مُحَمَّدُ بْنُ جَعْفَرٍ حَدَّثَنَا شُعْبَةُ قَالَ سَمِعْتُ أَبَا إِسْحَقَ الْهَمْدَانِيَّ يَقُولُ سَمِعْتُ الْبَرَاءَ يَقُولَ لَمَّا أَقْبَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِن
+::ZOR//FICHE_MUSLIM_5239::

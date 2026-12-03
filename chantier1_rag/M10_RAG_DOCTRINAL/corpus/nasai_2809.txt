@@ -1,0 +1,15 @@
+textid: nasai:2809
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2809
+arabe: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ عَبْدَةَ، عَنْ ابْنِ أَبِي عَرُوبَةَ، عَنْ مَالِكِ بْنِ دِينَارٍ، عَنْ عَطَاءٍ، قَالَ: قَالَ: سُرَاقَةُ: تَمَتَّعَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَتَمَتَّعْنَا مَعَهُ، فَقُلْنَا: أَلَنَا خَاصَّةً أَمْ لِأَبَدٍ ؟ قَالَ: بَلْ لِأَبَدٍ .
+traduction: Surqah said: 'The Messenger of Allah joined Hajj and Umrah and we did so with him. We said: Is it just for us, or for all time? He said: No, it is for all time.
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا هَنَّادُ بْنُ السَّرِيِّ، عَنْ عَبْدَةَ، عَنْ ابْنِ أَبِي عَرُوبَةَ، عَنْ مَالِكِ بْنِ دِينَارٍ، عَنْ عَطَاءٍ، قَالَ: قَالَ: سُرَاقَةُ: تَمَتَّعَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَتَمَتَّعْنَا مَعَهُ، فَقُلْنَا: أَلَنَا خَاصَّةً أَمْ لِأَبَدٍ ؟ قَالَ: بَلْ لِأَبَدٍ .
+::ZOR//FICHE_NASAI_2809::

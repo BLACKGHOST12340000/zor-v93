@@ -1,0 +1,15 @@
+textid: nasai:3486
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:3486
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، قَالَ: آلَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ نِسَائِهِ شَهْرًا فِي مَشْرَبَةٍ لَهُ، فَمَكَثَ تِسْعًا وَعِشْرِينَ لَيْلَةً، ثُمَّ نَزَلَ ، فَقِيلَ: يَا رَسُولَ اللَّهِ، أَلَيْسَ آلَيْتَ عَلَى شَهْرٍ ؟ قَالَ: الشَّهْرُ تِسْعٌ وَعِشْرُونَ .
+traduction: It was narrated that Anas said: The Prophet swore an oath of abstention from his wives for a month and stayed in his room for twenty-nine days. It was said: 'O Messenger of Allah, did you not swear an oath of abstention for a month?' He said: 'This month is twenty-nine days.'
+grade: sahih
+chapitre: 28 - The Book of Divorce
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، قَالَ: حَدَّثَنَا خَالِدٌ، قَالَ: حَدَّثَنَا حُمَيْدٌ، عَنْ أَنَسٍ، قَالَ: آلَى النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنْ نِسَائِهِ شَهْرًا فِي مَشْرَبَةٍ لَهُ، فَمَكَثَ تِسْعًا وَعِشْرِينَ لَيْلَةً، ثُمَّ نَزَلَ ، فَقِيلَ: يَا رَسُولَ اللَّهِ، أَلَيْس
+::ZOR//FICHE_NASAI_3486::

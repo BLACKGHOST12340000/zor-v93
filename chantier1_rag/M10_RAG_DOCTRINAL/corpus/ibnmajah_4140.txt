@@ -1,0 +1,15 @@
+textid: ibnmajah:4140
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:4140
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، وَيَعْلَى، عَنْ إِسْمَاعِيل بْنِ أَبِي خَالِدٍ، عَنْ نُفَيْعٍ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا مِنْ غَنِيٍّ وَلَا فَقِيرٍ إِلَّا وَدَّ يَوْمَ الْقِيَامَةِ أَنَّهُ أُتِيَ مِنَ الدُّنْيَا قُوتًا.
+traduction: It was narrated from Anas that the Messenger of Allah (ﷺ) said: “There is no rich man or poor man but he will wish on the Day of Resurrection that he had been given the bare minimum of provision.”
+grade: sahih
+chapitre: 39 - Zuhd
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ نُمَيْرٍ، حَدَّثَنَا أَبِي، وَيَعْلَى، عَنْ إِسْمَاعِيل بْنِ أَبِي خَالِدٍ، عَنْ نُفَيْعٍ، عَنْ أَنَسٍ، قَالَ: قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: مَا مِنْ غَنِيٍّ وَلَا فَقِيرٍ إِلَّا وَدَّ يَوْمَ الْقِيَامَةِ أَنَّهُ أُتِيَ مِنَ ال
+::ZOR//FICHE_IBNMAJAH_4140::

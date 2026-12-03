@@ -1,0 +1,15 @@
+textid: muslim:25
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:25
+arabe: حَدَّثَنَا عَلِيُّ بْنُ خَشْرَمٍ، أَخْبَرَنَا أَبُو بَكْرٍ يَعْنِي ابْنَ عَيَّاشٍ، قَالَ: سَمِعْتُ الْمُغِيرَةَ، يَقُولُ: «لَمْ يَكُنْ يَصْدُقُ عَلَى عَلِيٍّ رَضِيَ اللهُ عَنْهُ فِي الْحَدِيثِ عَنْهُ إِلَّا مِنْ أَصْحَابِ عَبْدِ اللهِ بْنِ مَسْعُودٍ»
+traduction: He said ‘I heard al-Mughīrah saying: ‘There are no Ḥadīth on authority of Alī, may Allah be pleased with him, that are confirmed except from the companions of Abd Allah bin Mas’ūd.’
+grade: sahih
+chapitre: 0 - Introduction
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا عَلِيُّ بْنُ خَشْرَمٍ، أَخْبَرَنَا أَبُو بَكْرٍ يَعْنِي ابْنَ عَيَّاشٍ، قَالَ: سَمِعْتُ الْمُغِيرَةَ، يَقُولُ: «لَمْ يَكُنْ يَصْدُقُ عَلَى عَلِيٍّ رَضِيَ اللهُ عَنْهُ فِي الْحَدِيثِ عَنْهُ إِلَّا مِنْ أَصْحَابِ عَبْدِ اللهِ بْنِ مَسْعُودٍ»
+::ZOR//FICHE_MUSLIM_25::

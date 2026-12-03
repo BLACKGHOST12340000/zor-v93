@@ -1,0 +1,15 @@
+textid: nasai:4338
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:4338
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ عَبْدِ الرَّحْمَنِ، عَنْ سُفْيَانَ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ عَطَاءٍ، عَنْ جَابِرٍ، قَالَ: كُنَّا نَأْكُلُ لُحُومَ الْخَيْلِ، قُلْتُ: الْبِغَالَ ؟، قَالَ: لَا .
+traduction: It was narrated from 'Ata, that Jabir said: we used to eat horseflesh. : I said: And mules? He said: No
+grade: sahih
+chapitre: 43 - The Book of Hunting and Slaughtering
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، عَنْ عَبْدِ الرَّحْمَنِ، عَنْ سُفْيَانَ، عَنْ عَبْدِ الْكَرِيمِ، عَنْ عَطَاءٍ، عَنْ جَابِرٍ، قَالَ: كُنَّا نَأْكُلُ لُحُومَ الْخَيْلِ، قُلْتُ: الْبِغَالَ ؟، قَالَ: لَا .
+::ZOR//FICHE_NASAI_4338::

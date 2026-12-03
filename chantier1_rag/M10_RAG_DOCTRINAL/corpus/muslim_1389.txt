@@ -1,0 +1,15 @@
+textid: muslim:1389
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1389
+arabe: وَحَدَّثَنِي أَحْمَدُ بْنُ يُوسُفَ الْأَزْدِيُّ، حَدَّثَنَا عُمَرُ بْنُ عَبْدِ اللهِ بْنِ رَزِينٍ، حَدَّثَنَا إِبْرَاهِيمُ يَعْنِي ابْنَ طَهْمَانَ، عَنِ الْحَجَّاجِ وَهُوَ ابْنُ حَجَّاجٍ، عَنْ قَتَادَةَ، عَنْ أَبِي أَيُّوبَ، عَنْ عَبْدِ اللهِ بْنِ عَمْرِو بْنِ الْعَاصِ، أَنَّهُ قَالَ: سُئِلَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنْ وَقْتِ الصَّلَوَاتِ، فَقَالَ «وَقْتُ صَلَاةِ الْفَجْرِ مَا لَمْ يَطْلُعْ قَرْنُ الشَّمْسِ الْأَوَّلُ، وَوَقْتُ صَلَاةِ الظُّهْرِ إِذَا زَالَتِ الشَّمْسِ عَن
+traduction: Abdullah b. 'Amr b. al-'As reported: The Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) was asked about the times of prayers. He said: The time for the morning prayer (lasts) as long as the first visible part of the rising sun does not appear and the time of the noon prayer is when the sun declines from the zenith and there is not a time for the afternoon prayer and the time for the afternoon prayer is so long as the sun does not become pale and its first visible part does not set, and the time
+grade: sahih
+chapitre: 5 - The Book of Mosques and Places of Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنِي أَحْمَدُ بْنُ يُوسُفَ الْأَزْدِيُّ، حَدَّثَنَا عُمَرُ بْنُ عَبْدِ اللهِ بْنِ رَزِينٍ، حَدَّثَنَا إِبْرَاهِيمُ يَعْنِي ابْنَ طَهْمَانَ، عَنِ الْحَجَّاجِ وَهُوَ ابْنُ حَجَّاجٍ، عَنْ قَتَادَةَ، عَنْ أَبِي أَيُّوبَ، عَنْ عَبْدِ اللهِ بْنِ عَمْرِو بْنِ الْعَاصِ، أَنَّهُ قَالَ: سُئِلَ رَسُولُ
+::ZOR//FICHE_MUSLIM_1389::

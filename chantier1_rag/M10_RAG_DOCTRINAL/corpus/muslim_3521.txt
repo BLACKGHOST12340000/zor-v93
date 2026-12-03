@@ -1,0 +1,15 @@
+textid: muslim:3521
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:3521
+arabe: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ كَانَ يَقُولُ: «بِئْسَ الطَّعَامُ طَعَامُ الْوَلِيمَةِ، يُدْعَى إِلَيْهِ الْأَغْنِيَاءُ وَيُتْرَكُ الْمَسَاكِينُ، فَمَنْ لَمْ يَأْتِ الدَّعْوَةَ، فَقَدْ عَصَى اللهَ وَرَسُولَهُ
+traduction: Abu Huraira (Allah be pleased with him) used to say: The worst kind of food is the wedding feast to which the rich are invited and the poor are ignored. He who does not come to the feast, he in fact disobeys Allah and His Messenger ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ).
+grade: sahih
+chapitre: 17 - The Book of Marriage
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ يَحْيَى، قَالَ: قَرَأْتُ عَلَى مَالِكٍ، عَنِ ابْنِ شِهَابٍ، عَنِ الْأَعْرَجِ، عَنْ أَبِي هُرَيْرَةَ، أَنَّهُ كَانَ يَقُولُ: «بِئْسَ الطَّعَامُ طَعَامُ الْوَلِيمَةِ، يُدْعَى إِلَيْهِ الْأَغْنِيَاءُ وَيُتْرَكُ الْمَسَاكِينُ، فَمَنْ لَمْ يَأْتِ الدَّعْوَةَ، فَقَدْ عَصَى اللهَ وَ
+::ZOR//FICHE_MUSLIM_3521::

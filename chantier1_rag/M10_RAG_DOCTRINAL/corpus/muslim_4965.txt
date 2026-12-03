@@ -1,0 +1,15 @@
+textid: muslim:4965
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:4965
+arabe: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنِي عَبْدُ الصَّمَدِ، حَدَّثَنَا شُعْبَةُ، عَنْ سَيَّارٍ، عَنْ عَامِرٍ، عَنْ جَابِرٍ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «إِذَا قَدِمَ أَحَدُكُمْ لَيْلًا، فَلَا يَأْتِيَنَّ أَهْلَهُ طُرُوقًا، حَتَّى تَسْتَحِدَّ الْمُغِيبَةُ، وَتَمْتَشِطَ الشَّعِثَةُ»
+traduction: It has been narrated on the authority of Jabir that the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) said: If one of you comes (back from a journey) at night. he should not enter his house as a night visitor (but should wait) until a woman whose husband has been away from house has removed the hair from her private parts and a woman with dishevelled hair has combed her hair.
+grade: sahih
+chapitre: 34 - The Book of Government
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: حَدَّثَنَا مُحَمَّدُ بْنُ الْمُثَنَّى، حَدَّثَنِي عَبْدُ الصَّمَدِ، حَدَّثَنَا شُعْبَةُ، عَنْ سَيَّارٍ، عَنْ عَامِرٍ، عَنْ جَابِرٍ، قَالَ: قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «إِذَا قَدِمَ أَحَدُكُمْ لَيْلًا، فَلَا يَأْتِيَنَّ أَهْلَهُ طُرُوقًا، حَتَّى تَسْتَحِدَّ الْمُغِيبَةُ، وَتَ
+::ZOR//FICHE_MUSLIM_4965::

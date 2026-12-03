@@ -1,0 +1,15 @@
+textid: tirmidhi:3321
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3321
+arabe: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، أَخْبَرَنَا عَبْدِ الرَّحْمَنِ بْنِ عَبْدِ اللهِ بْنِ سَعْدٍ الرّازِي، أن أباه أخبره، عن أبيه، قَالَ: رَأَيْتُ رَجُلًا بِبُخَارَى عَلَى بَغْلَةٍ وَعَلَيْهِ عِمَامَةٌ سَوْدَاءُ وَيَقُولُ: كَسَانِيهَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ .
+traduction: Abdur-Rahman bin Abdullah bin Sa’d Ar-Razi [and he is Ad-Dashtaki] narrated : that his father informed him, that his father – may Allah have mercy upon him – informed him, he said: “I saw a man in Bukhara upon a mule wearing a black Imamah, saying: ‘It was given to me by the Messenger of Allah.’”
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا يَحْيَى بْنُ مُوسَى، أَخْبَرَنَا عَبْدِ الرَّحْمَنِ بْنِ عَبْدِ اللهِ بْنِ سَعْدٍ الرّازِي، أن أباه أخبره، عن أبيه، قَالَ: رَأَيْتُ رَجُلًا بِبُخَارَى عَلَى بَغْلَةٍ وَعَلَيْهِ عِمَامَةٌ سَوْدَاءُ وَيَقُولُ: كَسَانِيهَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ .
+::ZOR//FICHE_TIRMIDHI_3321::

@@ -1,0 +1,15 @@
+textid: muslim:1704
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:1704
+arabe: و حَدَّثَنِي أَبُو الرَّبِيعِ الزَّهْرَانِيُّ أَخْبَرَنَا حَمَّادٌ يَعْنِي ابْنَ زَيْدٍ قَالَ ح و حَدَّثَنَا حَسَنُ بْنُ الرَّبِيعِ حَدَّثَنَا مَهْدِيُّ بْنُ مَيْمُونٍ ح و حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا وَكِيعٌ ح و حَدَّثَنَا أَبُو كُرَيْبٍ حَدَّثَنَا ابْنُ نُمَيْرٍ جَمِيعًا عَنْ هِشَامِ بْنِ عُرْوَةَ ح و حَدَّثَنِي زُهَيْرُ بْنُ حَرْبٍ وَاللَّفْظُ لَهُ قَالَ حَدَّثَنَا يَحْيَى بْنُ سَعِيدٍ عَنْ هِشَامِ بْنِ عُرْوَةَ قَالَ أَخْبَرَنِي أَبِي عَنْ عَائِشَةَ قَالَتْ مَا رَأَ
+traduction: A'isha reported: I did not see the Messenger of Allah ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) reciting (the Qur'an) in the night prayer in a sitting position, till he grew old and then he recited (it) in a sitting position, but when thirty or forty verses were left out of the Surah, he would then stand up, recite them and then bowed.
+grade: sahih
+chapitre: 6 - The Book of Prayer - Travellers
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: و حَدَّثَنِي أَبُو الرَّبِيعِ الزَّهْرَانِيُّ أَخْبَرَنَا حَمَّادٌ يَعْنِي ابْنَ زَيْدٍ قَالَ ح و حَدَّثَنَا حَسَنُ بْنُ الرَّبِيعِ حَدَّثَنَا مَهْدِيُّ بْنُ مَيْمُونٍ ح و حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ حَدَّثَنَا وَكِيعٌ ح و حَدَّثَنَا أَبُو كُرَيْبٍ حَدَّثَنَا ابْنُ نُمَيْرٍ جَمِيعًا 
+::ZOR//FICHE_MUSLIM_1704::

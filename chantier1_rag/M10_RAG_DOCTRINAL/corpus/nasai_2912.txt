@@ -1,0 +1,15 @@
+textid: nasai:2912
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:2912
+arabe: أَخْبَرَنَا حَاجِبُ بْنُ سُلَيْمَانَ الْمَنْبِجِيُّ، عَنْ ابْنِ أَبِي رَوَّادٍ، قَالَ: حَدَّثَنَا ابْنُ جُرَيْجٍ، عَنْ عَطَاءٍ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ: دَخَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْكَعْبَةَ، فَسَبَّحَ فِي نَوَاحِيهَا، وَكَبَّرَ، وَلَمْ يُصَلِّ، ثُمَّ خَرَجَ، فَصَلَّى خَلْفَ الْمَقَامِ رَكْعَتَيْنِ، ثُمَّ قَالَ: هَذِهِ الْقِبْلَةُ .
+traduction: It was narrated that Usmah bin Zaid said: The Messenger of Allah entered the Kabah and recited the Tasbih and the Takbir in its corners, but he did not pray. Then he came out and prayed two Rakahs behind the Maqam, then he said: 'This is Qiblah.'
+grade: sahih
+chapitre: 24 - The Book of Hajj
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا حَاجِبُ بْنُ سُلَيْمَانَ الْمَنْبِجِيُّ، عَنْ ابْنِ أَبِي رَوَّادٍ، قَالَ: حَدَّثَنَا ابْنُ جُرَيْجٍ، عَنْ عَطَاءٍ، عَنْ أُسَامَةَ بْنِ زَيْدٍ، قَالَ: دَخَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الْكَعْبَةَ، فَسَبَّحَ فِي نَوَاحِيهَا، وَكَبَّرَ، وَلَمْ يُصَلِّ، ثُمَّ خَرَجَ،
+::ZOR//FICHE_NASAI_2912::

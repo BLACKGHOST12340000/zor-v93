@@ -1,0 +1,15 @@
+textid: nasai:94
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:94
+arabe: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ وَحُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ يَزِيدَ وَهُوَ ابْنُ زُرَيْعٍ، قال: حَدَّثَنِي شُعْبَةُ، عَنْ مَالِكِ بْنِ عُرْفُطَةَ، عَنْعَبْدِ خَيْرٍ، قال: شَهِدْتُ عَلِيًّا دَعَا بِكُرْسِيٍّ فَقَعَدَ عَلَيْهِ، ثُمَّ دَعَا بِمَاءٍ فِي تَوْرٍ فَغَسَلَ يَدَيْهِ ثَلَاثًا، ثُمَّ مَضْمَضَ وَاسْتَنْشَقَ بِكَفٍّ وَاحِدٍ ثَلَاثًا، ثُمَّ غَسَلَ وَجْهَهُ ثَلَاثًا، وَيَدَيْهِ ثَلَاثًا ثَلَاثًا، ثُمَّ غَمَسَ يَدَهُ فِي الْإِنَاءِ فَمَسَحَ بِرَأْسِهِ ثُمَّ غَسَلَ رِجْلَيْهِ ثَلَاثًا ثَلَ
+traduction: It was narrated that 'Abd Khair said: I saw 'Ali call for a chair and he sat down, then he called for water in a vessel and washed his hands three times, then he rinsed his mouth and nose with one hand, three times. Then he washed his face three times, and his hands three times. Then he dipped his hand in the vessel and wiped his head, then he washed each foot three times. Then he said: 'Whoever would like to see how the Messenger of Allah (ﷺ) performed Wudu', this is his Wudu'.'
+grade: sahih
+chapitre: 1 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا عَمْرُو بْنُ عَلِيٍّ وَحُمَيْدُ بْنُ مَسْعَدَةَ، عَنْ يَزِيدَ وَهُوَ ابْنُ زُرَيْعٍ، قال: حَدَّثَنِي شُعْبَةُ، عَنْ مَالِكِ بْنِ عُرْفُطَةَ، عَنْعَبْدِ خَيْرٍ، قال: شَهِدْتُ عَلِيًّا دَعَا بِكُرْسِيٍّ فَقَعَدَ عَلَيْهِ، ثُمَّ دَعَا بِمَاءٍ فِي تَوْرٍ فَغَسَلَ يَدَيْهِ ثَلَاثًا، ثُمَّ مَض
+::ZOR//FICHE_NASAI_94::

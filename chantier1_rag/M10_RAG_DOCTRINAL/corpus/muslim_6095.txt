@@ -1,0 +1,15 @@
+textid: muslim:6095
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:6095
+arabe: وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، قَالَ: قُلْتُ لِعُرْوَةَ: كَمْ لَبِثَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمَكَّةَ؟ قَالَ: عَشْرًا، قُلْتُ: فَإِنَّ ابْنَ عَبَّاسٍ يَقُولُ: بِضْعَ عَشْرَةَ قَالَ: فَغَفَّرَهُ، وَقَالَ إِنَّمَا أَخَذَهُ مِنْ قَوْلِ الشَّاعِرِ وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، قَالَ: قُلْتُ لِعُرْوَةَ: كَمْ لَبِثَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمَكَّةَ؟ قَالَ: عَشْرًا، قُلْتُ: فَإِنَّ ابْنَ
+traduction: Amr reported: I said to 'Urwa: How long did Allah's Apostle ( ‌صلی ‌اللہ ‌علیہ ‌وسلم ‌ ) stay in Mecca? He said: For ten years. I said: Ibn Abbas says it is some years above ten. He ('Urwa) sought forgiveness for him and said: His statement is based on the verse of a poet.
+grade: sahih
+chapitre: 44 - The Book of Virtues
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَا ابْنُ أَبِي عُمَرَ، حَدَّثَنَا سُفْيَانُ، عَنْ عَمْرٍو، قَالَ: قُلْتُ لِعُرْوَةَ: كَمْ لَبِثَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِمَكَّةَ؟ قَالَ: عَشْرًا، قُلْتُ: فَإِنَّ ابْنَ عَبَّاسٍ يَقُولُ: بِضْعَ عَشْرَةَ قَالَ: فَغَفَّرَهُ، وَقَالَ إِنَّمَا أَخَذَهُ مِنْ قَوْلِ الشَّاعِر
+::ZOR//FICHE_MUSLIM_6095::

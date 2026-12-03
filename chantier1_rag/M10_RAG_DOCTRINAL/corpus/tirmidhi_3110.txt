@@ -1,0 +1,15 @@
+textid: tirmidhi:3110
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:3110
+arabe: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ بُرَيْدِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنَّ اللَّهَ تَبَارَكَ وَتَعَالَى يُمْلِي، وَرُبَّمَا قَالَ: يُمْهِلُ، لِلظَّالِمِ حَتَّى إِذَا أَخَذَهُ لَمْ يُفْلِتْهُ ثُمَّ قَرَأَ وَكَذَلِكَ أَخْذُ رَبِّكَ إِذَا أَخَذَ الْقُرَى وَهِيَ ظَالِمَةٌ سورة هود آية 102 الْآيَةَ ، قَالَ أَبُو عِيسَى: هَذَا حَدِيثٌ حَسَنٌ صَحِيحٌ غَرِيبٌ، وَقَدْ رَوَاهُ أَبُ
+traduction: Narrated Abu Musa: that the Messenger of Allah (ﷺ) said: Indeed Allah Blessed and Most High gives respite (Yumli) and perhaps he said: (Yumhil) respite to the wrong-doer until, when He seizes him, and he cannot escape. Then he recited the Ayah: Such is the punishment of your Lord when He seizes the towns while they are doing wrong (11:102).
+grade: sahih
+chapitre: 48 - Chapter on Tafsir
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا أَبُو كُرَيْبٍ، حَدَّثَنَا أَبُو مُعَاوِيَةَ، عَنْ بُرَيْدِ بْنِ عَبْدِ اللَّهِ، عَنْ أَبِي بُرْدَةَ، عَنْ أَبِي مُوسَى، أَنّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: إِنَّ اللَّهَ تَبَارَكَ وَتَعَالَى يُمْلِي، وَرُبَّمَا قَالَ: يُمْهِلُ، لِلظَّالِمِ حَتَّى إِذَا أَخَذَهُ
+::ZOR//FICHE_TIRMIDHI_3110::

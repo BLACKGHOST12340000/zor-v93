@@ -1,0 +1,15 @@
+textid: nasai:5493
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:5493
+arabe: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا سُفْيَانُ، عَنْ سُمَيٍّ، عَنْ أَبِي صَالِحٍ إِنْ شَاءَ اللَّهُ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَعَوَّذُ مِنْ هَذِهِ الثَّلَاثَةِ: مِنْ دَرَكِ الشَّقَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ، وَسُوءِ الْقَضَاءِ، وَجَهْدِ الْبَلَاءِ ، قَالَ سُفْيَانُ: هُوَ ثَلَاثَةٌ فَذَكَرْتُ أَرْبَعَةً لِأَنِّي لَا أَحْفَظُ الْوَاحِدَ الَّذِي لَيْسَ فِيهِ.
+traduction: It was narrated that Abu Hurairah said: The Prophet [SAW] used to seek refuge from these three: From being overtaken by destruction, from his enemies rejoicing in his misfortune, from being destined to an evil end, and from the difficult moment of a calamity. Sufyan (one of the narrators) said: There were three, and I mentioned four because I do not remember which one was not one of them.
+grade: sahih
+chapitre: 51 - The Book of Seeking Refuge with Allah
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا إِسْحَاق بْنُ إِبْرَاهِيمَ، قَالَ: أَنْبَأَنَا سُفْيَانُ، عَنْ سُمَيٍّ، عَنْ أَبِي صَالِحٍ إِنْ شَاءَ اللَّهُ، عَنْ أَبِي هُرَيْرَةَ، قَالَ: كَانَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَتَعَوَّذُ مِنْ هَذِهِ الثَّلَاثَةِ: مِنْ دَرَكِ الشَّقَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ، وَسُوءِ 
+::ZOR//FICHE_NASAI_5493::

@@ -1,0 +1,15 @@
+textid: ibnmajah:1640
+rang: N3
+livre: Sunan Ibn Majah
+ecole: salafi
+edition: Sunan Ibn Majah (AbdullahNaseer01/hadith-books-data)
+lieu: ibnmajah:1640
+arabe: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، حَدَّثَنِي هِشَامُ بْنُ سَعْدٍ، عَنْ أَبِي حَازِمٍ، عَنْسَهْلِ بْنِ سَعْدٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِنَّ فِي الْجَنَّةِ بَابًا، يُقَالُ لَهُ: الرَّيَّانُ يُدْعَى يَوْمَ الْقِيَامَةِ، يُقَالُ: أَيْنَ الصَّائِمُونَ؟ فَمَنْ كَانَ مِنَ الصَّائِمِينَ دَخَلَهُ، وَمَنْ دَخَلَهُ لَمْ يَظْمَأْ أَبَدًا .
+traduction: It was narrated from Sahl bin Sa’d that the Prophet (PBUH) (ﷺ) said: “In Paradise there is a gate called Rayyan. On the Day of Resurrection the call will go out saying: ‘Where are those who used to fast?’ Whoever is among those who used to fast will enter it, and whoever enters it will never thirst again.”
+grade: sahih
+chapitre: 9 - Fasting
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/ibn-e-majah.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا عَبْدُ الرَّحْمَنِ بْنُ إِبْرَاهِيمَ الدِّمَشْقِيُّ، حَدَّثَنَا ابْنُ أَبِي فُدَيْكٍ، حَدَّثَنِي هِشَامُ بْنُ سَعْدٍ، عَنْ أَبِي حَازِمٍ، عَنْسَهْلِ بْنِ سَعْدٍ، أَنّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ: إِنَّ فِي الْجَنَّةِ بَابًا، يُقَالُ لَهُ: الرَّيَّانُ يُدْعَى يَوْمَ 
+::ZOR//FICHE_IBNMAJAH_1640::

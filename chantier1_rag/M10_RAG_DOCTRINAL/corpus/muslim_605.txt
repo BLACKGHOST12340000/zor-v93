@@ -1,0 +1,15 @@
+textid: muslim:605
+rang: N1
+livre: Sahih Muslim
+ecole: salafi
+edition: Sahih Muslim (AbdullahNaseer01/hadith-books-data)
+lieu: muslim:605
+arabe: وَحَدَّثَنَاهُ أَبُو كُرَيْبٍ، أَخْبَرَنَا ابْنُ أَبِي زَائِدَةَ، عَنْ أَبِيهِ، عَنْ مُصْعَبِ بْنِ شَيْبَةَ، فِي هَذَا الْإِسْنَادِ مِثْلَهُ غَيْرَ أَنَّهُ قَالَ: قَالَ أَبُوهُ وَنَسِيتُ الْعَاشِرَةَ
+traduction: This hadith has been narrated by Mus'ab b. Shaiba with the same chain of transmitters except for these words: His father said: I forgot the tenth one.
+grade: sahih
+chapitre: 2 - The Book of Purification
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sahih-muslim.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih filtre
+excerpt: وَحَدَّثَنَاهُ أَبُو كُرَيْبٍ، أَخْبَرَنَا ابْنُ أَبِي زَائِدَةَ، عَنْ أَبِيهِ، عَنْ مُصْعَبِ بْنِ شَيْبَةَ، فِي هَذَا الْإِسْنَادِ مِثْلَهُ غَيْرَ أَنَّهُ قَالَ: قَالَ أَبُوهُ وَنَسِيتُ الْعَاشِرَةَ
+::ZOR//FICHE_MUSLIM_605::

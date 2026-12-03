@@ -1,0 +1,15 @@
+textid: tirmidhi:588
+rang: N3
+livre: Sunan al-Tirmidhi
+ecole: salafi
+edition: Sunan al-Tirmidhi (AbdullahNaseer01/hadith-books-data)
+lieu: tirmidhi:588
+arabe: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا وَكِيعٌ، عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدِ بْنِ أَبِي هِنْدٍ، عَنْ بَعْضِ أَصْحَابِ عِكْرِمَةَ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَلْحَظُ فِي الصَّلَاةِ فَذَكَرَ نَحْوَهُ، قَالَ: وَفِي الْبَاب عَنْ أَنَسٍ، وَعَائِشَةَ.
+traduction: Sa'eed bin Abi Hind narrated from some of the companions of Ikrimah: The Prophet (PBUH) would glance during Salat and he mentioned a similar narration.
+grade: sahih
+chapitre: 7 - The Book on Traveling
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/al-tirmidhi.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: حَدَّثَنَا مَحْمُودُ بْنُ غَيْلَانَ، حَدَّثَنَا وَكِيعٌ، عَنْ عَبْدِ اللَّهِ بْنِ سَعِيدِ بْنِ أَبِي هِنْدٍ، عَنْ بَعْضِ أَصْحَابِ عِكْرِمَةَ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ كَانَ يَلْحَظُ فِي الصَّلَاةِ فَذَكَرَ نَحْوَهُ، قَالَ: وَفِي الْبَاب عَنْ أَنَسٍ، وَعَائِشَةَ.
+::ZOR//FICHE_TIRMIDHI_588::

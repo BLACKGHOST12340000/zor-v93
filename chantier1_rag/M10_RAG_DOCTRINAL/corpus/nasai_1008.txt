@@ -1,0 +1,15 @@
+textid: nasai:1008
+rang: N3
+livre: Sunan al-Nasa'i
+ecole: salafi
+edition: Sunan al-Nasa'i (AbdullahNaseer01/hadith-books-data)
+lieu: nasai:1008
+arabe: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا ابْنُ جُرَيْجٍ، قال: أَخْبَرَنِي مُحَمَّدُ بْنُ عَبَّادٍ حَدِيثًا رَفَعَهُ إِلَى ابْنِ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ السَّائِبِ، قال: حَضَرْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمَ الْفَتْحِ فَصَلَّى فِي قُبُلِ الْكَعْبَةِ فَخَلَعَ نَعْلَيْهِ فَوَضَعَهُمَا عَنْ يَسَارِهِ فَافْتَتَحَ بِسُورَةِ الْمُؤْمِنِينَ فَلَمَّا جَاءَ ذِكْرُ مُوسَى أَوْ عِيسَى عَلَيْهِمَا السَّلَام أَخَذَتْهُ سَعْلَ
+traduction: It was narrated that Abdullah bin As-Sa'ib said: I was with the Messenger of Allah (ﷺ) on the day of the Conquest (of Makkah). He prayed in front of the Ka'bah. He took off his shoes and placed them to his left, and he started to recite Surat Al-Mu'minun. When he reached the passage that mentions Musa and 'Eisa, peace be upon them both, he started coughing, then he bowed.
+grade: sahih
+chapitre: 11 - The Book of the Commencement of the Prayer
+url: https://github.com/AbdullahNaseer01/hadith-books-data/blob/main/src/sunan-nasai.json
+date_releve: 2026-11-26
+verification: Source GitHub + grade Sahih/Hasan filtre
+excerpt: أَخْبَرَنَا مُحَمَّدُ بْنُ عَبْدِ الأَعْلَى، قال: حَدَّثَنَا خَالِدٌ، قال: حَدَّثَنَا ابْنُ جُرَيْجٍ، قال: أَخْبَرَنِي مُحَمَّدُ بْنُ عَبَّادٍ حَدِيثًا رَفَعَهُ إِلَى ابْنِ سُفْيَانَ، عَنْ عَبْدِ اللَّهِ بْنِ السَّائِبِ، قال: حَضَرْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَوْمَ الْفَتْح
+::ZOR//FICHE_NASAI_1008::
